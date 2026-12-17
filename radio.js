@@ -8,8 +8,8 @@
  let language=page.searchParams.get('lang');
  if(!Object.hasOwn(radioAds,language))try{language=localStorage.getItem('vclub.locale.v1')}catch{}
  if(!Object.hasOwn(radioAds,language))language='zh-CN';
- const size=radioAds[language].spots.length+1;
- const rotationKey='vc31.radio.rotation.1';
+ const size=1+radioAds[language].spots.length+radioAds[language].features.length;
+ const rotationKey='vc31.radio.rotation.2';
  let state={last:-1,bag:[]}, number, active=false, savedTitle;
  // A shuffle bag gives every spot one turn before repeating, even on reload.
  function tune(request){
@@ -35,13 +35,16 @@
  }
  function draw(){
    const code=pick.value, loc=locales[code];
-   const {labels,original,spots}=radioAds[code];
+   const {labels,original,spots,features,station}=radioAds[code];
    const [,full,select,random,back,agree,warning]=labels;
+   const [on,,liberty,santos,vice,drive,miku]=station;
+   $('tuner').querySelector('b').textContent=on;
+   $('coverDJ').querySelector('img').alt=miku+' · V-RADIO';
    air.lang=code;
    if(!active)document.documentElement.lang=code;
    pick.setAttribute('aria-label',loc.ui['语言']);
    track.setAttribute('aria-label',select);
-   track.replaceChildren(...[full,...spots.map(s=>s[0])].map((name,i)=>
+   track.replaceChildren(...[full,...spots.map(s=>s[0]),...features.map(s=>s[0])].map((name,i)=>
      new Option(String(i+1).padStart(2,'0')+'  ·  '+name,String(i))));
    track.selectedIndex=number;
    track.title=track.options[number].text;
@@ -53,18 +56,33 @@
    notice.textContent=active?'V-RADIO 39.0 FM':warning;
    const title=loc.ui['我们都是V家厨'];
    document.title='V-RADIO 39.0 FM · '+track.title+' · '+title;
-   let lines=original;
-   if(number){
+   const index=number-spots.length-1;
+   const feature=features[index];
+   copy.toggleAttribute('data-feature',!!feature);
+   let lines=original, headline=title, band=vice+'   /   '+drive+'     •     1986';
+   if(feature){
+     [headline,...lines]=feature;
+     const city=index<2?liberty:index<4?santos:vice;
+     band='V-RADIO 39.0 FM   /   '+city+'   •   '+(number+1)+' / '+size;
+   }else if(number){
      const [name,sfx,intro,exchange,plug,tag]=spots[number-1];
      lines=['~♪ '+sfx.replace(/^[♪♫]\s*/,''),intro,'>'+exchange.replaceAll('／','\n'),plug,'!'+tag,
         '~V-RADIO 39.0 FM   •   '+name];
    }
    const fragment=document.createDocumentFragment();
-   for(const text of ['~VICE CITY   /   OCEAN DRIVE     •     1986','#'+title,...lines]){
+   for(const text of ['~'+band,'#'+headline,...lines]){
      const tag=({'#':'h1','!':'strong','~':'aside','>':'blockquote'})[text[0]];
      const el=document.createElement(tag||'p');
      el.textContent=tag?text.slice(1):text;
      if(tag==='blockquote'&&!number)el.textContent=el.textContent.replaceAll('/','\n');
+     if(tag==='blockquote'&&feature){
+       el.replaceChildren(...el.textContent.split('／').map(turn=>{
+         const span=document.createElement('span');
+         span.textContent=turn;
+         return span
+       }))
+     }
+     if(text.startsWith('~>>'))el.className='legalDJ';
      if(tag==='h1')el.id='radioHeading';
      fragment.append(el)
    }
@@ -115,7 +133,7 @@
        document.body.append(js)
      });
      if(!loaded){
-       const retry=document.createElement('button');retry.textContent='↻ Reload';retry.onclick=()=>location.reload();document.body.prepend(retry);return
+       const retry=document.createElement('button');retry.textContent='↻ '+radioAds[language].station[1];retry.onclick=()=>location.reload();document.body.prepend(retry);return
      }
    }
    openRadioLink();

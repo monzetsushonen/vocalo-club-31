@@ -1080,7 +1080,7 @@ const locales = {
    "我们都是V家厨": "We’re all Vocaloid fans",
    "我是V家厨。": "I’m a Vocaloid fan.",
    "啊，我也是……哈哈。": "Oh, me too… haha.",
-   "哇，你们也是？！": "Wait, you two too?!",
+   "哇，你们也是？！": "Wait, you guys too?!",
    "我们好好相处吧！": "Let’s be friends!",
    "没问题！": "Deal!",
    "然而，这五个人却": "And yet, these five ",
@@ -1091,7 +1091,7 @@ const locales = {
    "测测我的成分": "Take the quiz",
    "拉个群试试": "Start a chat",
    "全部": "All",
-   "入坑方式": "First steps",
+   "入坑方式": "How you got here",
    "音游玩家": "Rhythm gamers",
    "单推与声库": "Faves & voicebanks",
    "音乐与创作": "Music & creation",
@@ -1108,7 +1108,7 @@ const locales = {
    "围观群聊": "Read the chat",
    "同好玩梗，测试结果仅供娱乐。": "By fans, for fun. Don’t take the quiz too seriously.",
    "回到开头": "Back to top",
-   "你是第{n}位访问本站的用户": "You’re visitor number {n}",
+   "你是第{n}位访问本站的用户": "You’re visitor #{n}",
    "正在获取访客编号…": "Getting your visitor number…",
    "计数暂不可用": "Counter unavailable",
    "离线版不计数": "Offline visits aren’t counted",
@@ -1161,7 +1161,7 @@ const locales = {
    "分": "pts",
    "最像你的群友": "Your closest match",
    "这三位怎么算出来的？": "How did I get these three?",
-   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Each answer gives three types 3, 2 and 1 points respectively. Ties go to the type with more 3-point hits, then the latest hit, then its weight. The top three are just for fun. Tap a letter for the full profile.",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Each answer gives 3, 2 and 1 points to three different fan types. Ties go to the most 3-point picks, then the most recent pick, then the higher point value on that pick. Tap a letter to meet your top three. It’s all for fun.",
    "加入我的成分": "Save to my mix",
    "让这三位聊聊": "Get these three talking",
    "你的V家厨成分": "Your Vocaloid fan mix",
@@ -1178,7 +1178,7 @@ const locales = {
    "下载 PNG": "Download PNG",
    "清空": "Clear",
    "随机组局": "Random group",
-   "选 3–5 位，点字母看介绍": "Pick 3–5. Tap letters for profiles.",
+   "选 3–5 位，点字母看介绍": "Pick 3–5 people. Tap a letter to see their profile.",
    "还差 {n} 位": "Pick {n} more",
    "开聊 · {n} 人": "Start chat · {n}",
    "临时群聊 · {n} 人": "Pop-up chat · {n}",
@@ -1293,7 +1293,7 @@ const locales = {
    "E": "On the music club application, [[E]] left “Favorite song” blank. “Can’t name a single one?” asked [[Z]] in the chat. “If I know the title, I can find it myself,” said [[E]]. “I’ve been looking for my favorite for seven years. Can I hum it here?” Ten minutes later, the form had a new button. “Upload a recording.”",
    "F": "Orientation ran for two hours. That night [[F]] posted timestamps for the replay in chat. Eight minutes in, debut stream. Thirty-six minutes in, scandal. Thirty seconds later, public apology. Last two minutes, graduation. “Who’s graduating?” asked [[AC]]. [[F]] dropped a clip of the club president begging everyone to wrap it up. “I’ve got my thesis defense in the morning.”",
    "G": "The night before the old arcade cabinet was hauled away, [[G]] went through the old regulars’ favorite outfits, one by one. [[H]] sent photos to the chat. Ten years on, everyone could still tell whose was whose. Then came the swim trunks, scarf and chef’s hat. An account that had been silent for eight years piped up. “Wrong hat.”",
-   "H": "[[H]]’s motorbike wouldn’t start, so he agreed to teach rhythm games at the arcade to pay for repairs. [[G]] knew a quicker gig. Make deliveries by bike, get paid on the spot. [[H]] showed up, helmet in hand, to collect the keys to the spare bike. [[G]] handed him a controller. By bedtime he’d earned the whole repair bill. The mechanic had one question. “Can you get that money out of the game?”",
+   "H": "[[H]]’s motorcycle wouldn’t start, so he agreed to teach rhythm games at the arcade to pay for repairs. [[G]] knew a quicker gig. Deliver pizza, cash out after every run. [[H]] showed up, helmet in hand, to collect the keys to the spare bike. [[G]] handed him a controller. By bedtime he’d earned the whole repair bill. The mechanic had one question. “Can you get that money out of the game?”",
    "I": "After the watch party, [[I]] posted the usual spreadsheet in chat, timing all six virtual singers down to the second. [[L]] insisted a whole verse was missing from Big Sis’s total. They rewound the footage. Onscreen, Big Sis held the mic out to the audience. In the screening room, [[L]] was the only one who picked up the tune. The spreadsheet gained a seventh row.",
    "J": "[[J]] invites the arcade chat and the PJSK chat to a meetup. [[D]] wants to talk story in person. [[I]] brings Virtual Singer cards to trade. How many chairs, the staff ask. [[J]] counts the avatars on both lists, then asks everyone for their name in the other chat. They give up half the space they booked.",
    "K": "[[K]] dreamed of carrying a trapped singer to safety, then standing guard at the door until her grip on the blanket eased. Just before he woke up, he caught her name. That afternoon, he’d been the one complaining in the group chat that she took up too much of his favorite singer’s space on the poster. [[K]] deleted the rest of his unfinished rant and asked if anyone had a solo of hers.",
@@ -1312,12 +1312,12 @@ const locales = {
    "X": "Eight years after the servers shut down, [[X]] finally got practice mode working in that old rhythm game. The chat wanted a video. He wanted to know if anyone remembered a little freeze after picking a song. [[G]] dug up an old screen recording. Sure enough, it froze. Half an hour later, [[X]] posted the patch notes. “Fixed an issue where the game would start immediately after song selection.”",
    "Y": "[[Y]] compiled the company president’s interviews into a book and asked the chat for feedback. “I bet he’d rather you spent the time writing a song,” said [[R]]. At two in the morning, [[Y]] posted his first original song. Everyone wanted the lyrics. A long pause. “Can somebody show me how to cite chapter seventeen first?”",
    "Z": "A newcomer asked the chat who the girl spinning the leek in the video was. “Use the search bar,” said [[Z]]. So [[AA]] did. Up came the very same question, posted over a decade ago by someone with a familiar avatar. [[Z]] stared at the screenshot for a bit, then dug out the starter playlist someone had sent him that day.",
-   "AA": "[[AA]] cleaned up the recording of their first watch party. Gone were the sizzling wok downstairs, the scraping chair and the off-key cry for an encore from the back row. Nobody in the chat wanted a copy. Back up went the original. Someone scrubbed to the instant the food hit the pan. “Listen. That’s when we got there.”",
-   "AB": "The ticket desk at [[AB]]’s fan meetup was so dead he kept yawning. Come group photo time, the itasha owners and cosplayers with free passes filled the frame. Someone in chat asked where the organizer was. The photographer posted the uncropped shot. There he was in the corner, crouched down, shoving boxes of merch out of frame.",
+   "AA": "[[AA]] cleaned up the recording of their first watch party. Gone were the sizzle from the burger joint downstairs, the scraping chair and the off-key cry for an encore from the back row. Nobody in the chat wanted a copy. Back up went the original. Someone scrubbed to the instant the patties hit the grill. “Listen. That’s when we got there.”",
+   "AB": "The ticket desk at [[AB]]’s fan meetup was so dead he kept yawning. When it was time for the group photo, the itasha owners and cosplayers with free passes filled the frame. Someone in chat asked where the organizer was. The photographer posted the uncropped shot. There he was in the corner, crouched down, shoving boxes of merch out of frame.",
    "AC": "[[AC]] wanted the warring factions to meet in person and make peace. Picking a venue started another fight. Then word got out that subway fares were going up. Suddenly rival camps were liking each other’s posts. “So now I have to buy a ticket to hear you insult me?” [[AC]] seized the moment and called a vote. For the first time in the chat’s history, a motion passed unanimously. Keep fighting online.",
-   "AD": "[[AD]] dropped the edges of a party poster into the next chat. The guy who posted it hadn’t said a word on the birthday of the girl in his avatar. Yet here he was cutting cake with his new fave. The fight over whose birthday he was celebrating got so loud that even the artist showed up. Only then did [[AD]] put the middle back in. The cake had the guy’s own employee badge printed on it. He’d thrown his job a birthday party.",
+   "AD": "[[AD]] reposted a party flyer in another chat with the middle cropped out. Some guy who’d completely ignored the birthday of the girl in his profile pic was cutting a cake with his new fave. Whose birthday was it, anyway? By the time the artist showed up to settle the fight, [[AD]] had put the middle back. There, in edible ink, was the guy’s employee badge. He was celebrating one year on the job.",
    "AE": "By one in the morning the group was still arguing over which version a beginner should hear first. “Heard them all,” said [[AE]] at last. Everyone held their breath. “Who put track three after track two? The way that breath carries over is perfect.” The admin scrolled back through five hours of messages. The files were sorted by size.",
-   "AF": "[[AF]] showed off the red happi he’d paid a fortune for, zoomed in on the design on the back and suggested seating everyone at dinner by how long they’d been fans. The original owner, an old hand, signed up and casually asked if the jacket counted too. The mod said yes. The seating chart dropped. [[AF]] went straight to the mod’s DMs. “Any chance I could sit at the same table as my jacket?”"
+   "AF": "[[AF]] showed off the red happi he’d paid a fortune for, zoomed in on the design on the back and suggested seating everyone at the afterparty by how long they’d been fans. The original owner, an old hand, signed up and casually asked if the jacket counted too. The mod said yes. The seating chart dropped. [[AF]] went straight to the mod’s DMs. “Any chance I could sit at the same table as my jacket?”"
   },
   "data": {
    "A": [
@@ -1371,9 +1371,9 @@ const locales = {
    ],
    "F": [
     "VTuber viewer",
-    "“I’m a Gen 3 main. Look at the merch I picked up yesterday!”",
+    "“I’m a huge Gen 3 fan. Check out the merch I picked up yesterday!”",
     "Two weeks in this chat and he’s still waiting for somebody to post a stream clip. Everyone’s celebrating a debut anniversary. He asks if there’s an outfit reveal tonight and promptly gets six pictures of six different outfits.",
-    "[[G]] tells him you have to unlock outfits first. [[F]] asks how many gifts you have to send. [[G]] says just clear it once on Normal. They both spend ages studying the exchange and reach the same conclusion at the same time. The other guy’s agency sure gets creative.",
+    "[[G]] tells him you have to unlock outfits first. [[F]] asks how many gift subs that takes. [[G]] says just clear it once on Normal. They both spend ages studying the exchange and reach the same conclusion at the same time. The other guy’s agency sure gets creative.",
     "How come none of you watch the streams?",
     "When’s the last time Hatsune Miku went live?",
     "He’s been in the wrong chat from day one.",
@@ -1393,8 +1393,8 @@ const locales = {
    "H": [
     "Arcade rhythm game addict",
     "Met Vocaloid through maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin or SOUND VOLTEX. Remembers songs by BPM, internal difficulty rating, note patterns, chart designer, tricky bits and achievement percentage.",
-    "You hum half the song over barbecue. He’s never heard it. You set down your chopsticks and sweep a circle from left to right along the edge of the table. His head snaps up. “OH! That’s the bit that cost me my SSS+ yesterday!”",
-    "Next day he invites you out to hear a new song. First stop is the counter for gloves. Forty minutes in line at the washing machine and it’s finally your turn. He picks a song you’ve been listening to for eight years. It just dropped in-game today. Nobody’s tried the purple chart yet.\n\nWhile queuing for maimai, he plays a round of PJSK on his phone. You ask where [[J]] is. Wasn’t he coming too? He looks up. “Which of my accounts did you add?”",
+    "You hum half the song at a diner. He’s never heard it. You put down your fries and slide a finger around the rim of your plate. His head snaps up. “OH! That’s the part that cost me my SSS+ yesterday!”",
+    "Next day he invites you out to hear a new song. First stop is the counter for gloves. Forty minutes in line for the washing machine with eight buttons and it’s finally your turn. He picks a song you’ve been listening to for eight years. It just dropped in-game today. Nobody’s tried the purple chart yet.\n\nWhile he waits for a turn on maimai, he plays a round of PJSK on his phone. You ask where [[J]] is. Wasn’t he coming too? He looks up. “Which of my accounts did you add?”",
     "What’s your favorite Vocaloid song?",
     "“The Disappearance of Hatsune Miku.”",
     "Why?",
@@ -1461,7 +1461,7 @@ const locales = {
     "All-around vocal synth fan",
     "Listens to UTAU, Synthesizer V and CeVIO alongside VOCALOID. Loves Kasane Teto, KAFU, Stardust and Hanakuma Chifuyu. Happy to follow a voice from engine to engine.",
     "Has two Kasane Teto covers with different tuning on his drive. One’s as raspy as an old radio, the other so delicate you can feel her breath against your ear. Loves both. Somebody says the new version can finally retire the old one. That night he cuts a forty-minute highlight reel for the old one.",
-    "The chat owner asks him to sort the new playlist into categories. He hands it back with the voicebank, engine and tuner listed for every song. The reply is short. “I meant Chinese and Japanese.”",
+    "The chat owner asks him to sort the new playlist into categories. He hands it back with the voicebank, engine and tuner listed for every song. The reply is short. “I meant English or Japanese.”",
     "I just like that voice.",
     "Why does it have to be VOCALOID?",
     "When you say Vocaloid, does that include UTAU?",
@@ -1482,7 +1482,7 @@ const locales = {
    "P": [
     "Original upload absolutist",
     "Takes original tracks, vocalists, upload dates and credits extremely seriously. Type “better than the original” under a cover and he’ll materialize on the spot. His absolute limit is someone mistaking a cover for the original.",
-    "There’s a bookmark folder in his browser called “Next time someone asks.” Inside, for a single song, are the original, an authorized reupload, the producer’s own vocal version and a Chinese-subbed version, plus direct links to the exact comments where people fought about it.",
+    "There’s a bookmark folder in his browser called “Next time someone asks.” Inside, for a single song, are the original, an authorized reupload, the producer’s own vocal version and a fan upload with English subs, plus direct links to the exact comments where people fought about it.",
     "One day he digs up some idiot with a default avatar asking under the original eight years ago why it doesn’t sound as good as the human version. He’s about to have a word when he spots a Delete button next to the comment.",
     "Link to the original?",
     "Please respect the original creator.",
@@ -1561,8 +1561,8 @@ const locales = {
    "W": [
     "Cosplayer, itasha owner, photographer and doll collector",
     "Loves bringing characters into the real world. Might own a Miku costume, wig, camera, anime-wrapped car or a Dollfie Dream with a wardrobe and accessories sold separately. The total spend makes casual listeners question their life choices.",
-    "The photographer says five centimeters left. The cosplayer shuffles left, the doll dad scoots left with doll in arms and the itasha owner reluctantly heads back for his keys. Turns out the one blocking the shot was the person crouched down holding up the twintails.",
-    "They shoot from afternoon till dark and come home to over nine hundred raw photos. Next day the runaway hit in chat is a passerby’s phone snap. Five Hatsune Mikus lined up outside a convenience store, waiting for the same microwave.",
+    "The photographer says two inches to the left. The cosplayer shuffles left, the doll dad scoots left with doll in arms and the itasha owner reluctantly heads back for his keys. Turns out the one blocking the shot was the person crouched down holding up the twintails.",
+    "They shoot from afternoon till dark and come home to over nine hundred raw photos. Next day the runaway hit in chat is a passerby’s phone snap. Five Hatsune Mikus at a gas station, all waiting for one microwave.",
     "This wig’s the wrong color.",
     "Can we get a car into this location?",
     "Anyone bring a reflector?",
@@ -1586,7 +1586,7 @@ const locales = {
    "Y": [
     "Crypton and Hiroyuki Itoh superfan",
     "Knows Crypton Future Media’s history, business model, licensing system, creative community and every public statement its leadership has made over the years.",
-    "Somebody asks what time tickets go on sale Friday. He posts a ninety-minute industry talk and tells everyone to pay particular attention to the second half. Somebody says there are no Chinese subs. [[Y]] immediately sends four screenshots of his own translation by ear.",
+    "Somebody asks what time tickets go on sale Friday. He posts a ninety-minute industry talk and tells everyone to pay particular attention to the second half. “Cool. Got English subs?” [[Y]] immediately sends four screenshots of his own translation by ear.",
     "Goes to an exhibition with [[K]]. While [[K]] spends ten minutes crouched in front of a life-size standee looking for the perfect angle, [[Y]] photographs the company timeline panel next door from left to right. Both come home saying they finally met their idol.",
     "You don’t understand Crypton at all.",
     "Do you know how much Hiroyuki Itoh’s done for creators?",
@@ -1622,7 +1622,7 @@ const locales = {
     "Commercial event organizer",
     "Everyone from [[A]] to [[Z]] is welcome at his events. With a ticket.",
     "Everyone’s discussing the lighting in the venue photos. He’s hunched over his computer counting outlets. A unanimous vote calls for free admission, freebies, special guests and drinks on the house. He opens a new poll. Which of you would like to pick up the tab?",
-    "Always says the vibe is everything. The most frantic call of the day comes thirty minutes before doors from the friend in charge of the vibe, standing in a stationery shop asking if they need narrow or wide double-sided tape.",
+    "He’s always saying the vibe makes or breaks a show. Half an hour before doors, his phone rings. It’s the guy in charge of the vibe, having a full-blown meltdown in the craft aisle. “Double-sided tape. Half-inch or one-inch?!”",
     "Hold that thought, everyone.",
     "Early bird sales end today.",
     "There’s exclusive merch on-site too.",
@@ -1635,9 +1635,9 @@ const locales = {
     "Loves setting up chats, appointing mods, issuing statements and mediating between factions. By the time people hear there’s a fight in chat, he’s already created a separate mod chat to discuss it.",
     "Started his own group for a simple reason. The old one had too many rules. Six months later his group publishes revised rules with an appendix on how to correctly interpret the previous revision.",
     "Group-wide vote, seventeen for, sixteen against. Someone asks about the other four hundred people. He changes “all members” to “a broad cross section of our membership” in the last line of the announcement and hits send.",
-    "Comrades, we must stand together.",
+    "Folks, it’s time to reach across the aisle.",
     "Mods, please get your stories straight.",
-    "Don’t let people with ulterior motives steer the conversation.",
+    "Don’t let the trolls hijack the conversation.",
     "This event was only possible thanks to the trust you’ve all placed in me.",
     "To cut down on group chats, you started a coordination chat."
    ],
@@ -1650,7 +1650,7 @@ const locales = {
     "I don’t mean anything by it.",
     "Just forwarding.",
     "Why’s nobody fighting yet?",
-    "They’ve barely shaken hands here and your screenshot’s already done the first half in the next chat."
+    "They’re still shaking hands in one chat. Your screenshot’s already started round two in another."
    ],
    "AE": [
     "An actual casual listener",
@@ -1716,9 +1716,9 @@ const locales = {
     "forwarded the chat log to seven other groups."
    ],
    "topic0": [
-    "Pick the school bell",
-    "School radio wants us to pick a Vocaloid song for the end-of-class bell. We get 30 seconds. Drop titles, ideally with timestamps.",
-    "School radio wrote back. “Too late. That ‘hey, hey, hey’ from the sound check just went out to the entire school.”"
+    "Pick our dismissal bell",
+    "The folks who do morning announcements need 30 seconds of Vocaloid to play over the PA at the end of class. Song picks? Timestamps would help.",
+    "Update from the office. “Too late. We just played the mic check over the whole PA system. Hey, hey, hey.”"
    ],
    "say0A": [
     "“Melt” from the top. If the teacher starts singing with the intro I’ll know exactly what site he used to hang out on."
@@ -1781,7 +1781,7 @@ const locales = {
     "The duet bit in “magnet.” You handle the bell, I’m drawing the school radio recruitment poster."
    ],
    "say0U": [
-    "Send me a pic of the form before you hand it in. Wanna see how Miku looks under the school crest. There’s potential for school-exclusive pins."
+    "Send me a pic before you turn it in. I wanna see how Miku looks under the school mascot. I could sell those pins at the next pep rally."
    ],
    "say0V": [
     "“39.” Open the windows facing the field and we can do call and response between floors."
@@ -1793,7 +1793,7 @@ const locales = {
     "I’ve seen the computer in the radio booth. An MP3 will do. Please don’t copy your entire rhythm game installer onto it."
    ],
    "say0Y": [
-    "That old “Tell Your World” commercial’s pretty short too. Might as well have school radio introduce the creative vision behind it."
+    "That old “Tell Your World” ad’s pretty short. That should leave me time to explain the creative vision behind it over the PA."
    ],
    "say0Z": [
     "I’ve got the perfect song, but if two thousand people hear it at once what am I supposed to recommend as a deep cut?"
@@ -1834,7 +1834,7 @@ const locales = {
     "If she’s here Saturday night, how’s she also in the next city at the same time? Which one’s real?"
    ],
    "say1F": [
-    "Is five minutes enough to renew my Captain sub? I don’t see anything about a members’ presale in the description."
+    "Five minutes? Think I can renew my channel membership in time? Where’s the members-only presale link?"
    ],
    "say1G": [
     "“Two-Faced Lovers” makes my fingers itch for buttons. Can I get a spot where I won’t elbow anyone?"
@@ -1882,7 +1882,7 @@ const locales = {
     "Who’s lining up for merch with me? I need someone who’ll cover my mouth before I can say “I’ll take a case.”"
    ],
    "say1V": [
-    "Ride booked, hotel booked, restaurant booked. Missing one tiny detail. Permission to enter the venue."
+    "Flights booked, hotel booked, post-show pizza figured out. Only thing I’m missing is a way into the show."
    ],
    "say1W": [
     "Room for two more in my car. Passenger’s got kinda long hair. That’s the doll. You two get the back."
@@ -1900,10 +1900,10 @@ const locales = {
     "I’ve got last time’s seating chart with every row blocked by a pillar circled. Wait. Did they put that pillar in VIP this time?"
    ],
    "say1AB": [
-    "Anyone know a place nearby that seats forty? Ticket holders go see the show. The rest of you can join me for a debrief on where we went wrong."
+    "Anybody know a diner nearby that’ll seat forty? If you scored tickets, enjoy the show. The rest of us are gonna drown our sorrows in bottomless coffee."
    ],
    "say1AC": [
-    "Type 1 if you’re going, 2 if you missed out. No voice notes please. I just counted an eight-second scream as eight people."
+    "React with 👍 if you got tickets, 😭 if you didn’t. No voice notes. I just counted one eight-second scream as eight people."
    ],
    "say1AD": [
     "One chat says it’ll flop, another says it’ll sell out in three seconds. I’m inviting both group owners in. You go grab tickets."
@@ -1929,7 +1929,7 @@ const locales = {
     "My vote’s for Miku from the Empty SEKAI. Can we please stop calling her “the white one” in polls?"
    ],
    "say2E": [
-    "Why not just use the leek? Oh, that’s the same as my mom’s grocery chat."
+    "How about the leek? Oh, great. Now we’ve got the same icon as my mom’s farmers market group."
    ],
    "say2F": [
     "Just curious, how many generations does this agency have? Everyone’s posting a different debut pic."
@@ -1977,7 +1977,7 @@ const locales = {
     "Art’s done. They have to be this close or one of them gets cropped out of the icon. Did I do that on purpose? Yes."
    ],
    "say2U": [
-    "Hold off on compression. A circle’s perfect for a 58 mm pin. How’s someone already asking if they can claim just the one on the left?"
+    "Don’t shrink it yet. That’d make a perfect two-and-a-quarter-inch button. Wait, how’s somebody already called dibs on just the one on the left?"
    ],
    "say2V": [
     "Use the group shot after the concert. Zoom in on the sea of green. The one that forgot to change the batteries is me."
@@ -2018,7 +2018,7 @@ const locales = {
     "Which karaoke stream? Send a timestamp."
    ],
    "q1": [
-    "The official account posts celebration art of the whole cast. Two fingers already on the screen. Who are you looking for?",
+    "The official account posts anniversary art of the entire cast. You’re already zooming in. Who are you looking for?",
     "The artist. New account, same way of drawing knees.",
     "Where’s KAITO? Oh, under the “Save Image” menu.",
     "Those two are wearing the matching bracelets from the last event again?!",
@@ -2028,11 +2028,11 @@ const locales = {
    "q2": [
     "The line outside the concert venue wraps around three corners. You’re busy…",
     "Asking staff how many booths would fit in that open space.",
-    "Brushing my daughter’s hair. The wind’s blown her wig higher than she is tall.",
+    "Fixing my doll’s hair. One gust of wind and her wig’s taller than she is.",
     "Listening to sound check next door to see if I’ll get nothing but bass in my seat.",
     "Checking everyone’s arrival time and booking a table for after the show.",
     "Trading pins with the person in front of me. Just one more design to go.",
-    "Ask if the fan ahead will sell that vintage happi, ticket stub included."
+    "Asking the fan ahead of me what they’d take for that vintage happi, ticket stub and all."
    ],
    "q3": [
     "Five versions of the same song on your commute again. Which one do you save?",
@@ -2074,7 +2074,7 @@ const locales = {
     "Cover photo shoot. I’ve got the car. Who’s holding the reflector?",
     "Let me hear the stems before mixing. I wanna retune one line.",
     "Commission a song. I’ve been listening since his last alias.",
-    "Price the bonuses separately. Anyone claiming this shikishi?",
+    "Price the extras separately. Who’s got dibs on the signed art board?",
     "Bring three pairs of headphones to test it. Yes, I’ll match the levels first."
    ],
    "q8": [
@@ -2089,9 +2089,9 @@ const locales = {
     "Weekend meetup. The last box on the signup form says “Other requests.” You write…",
     "Could we save one full solo for MEIKO?",
     "Far from the arcade? Should be my turn just as we wrap up.",
-    "I’m trading doujins with my deskmate. Can we have adjacent booths?",
+    "I’m trading zines with a friend from class. Can we get booths next to each other?",
     "Anyone splitting a room? I brought two sets of glow sticks.",
-    "Drawing freebies on-site. Anyone got a couple pens I can borrow?",
+    "I’m doing free sketches at the meetup. Can I borrow a couple of pens?",
     "Put me in the veterans’ row for the group photo."
    ],
    "q10": [
@@ -2103,7 +2103,7 @@ const locales = {
     "Can I request UTAU? Let’s settle that first so we don’t argue for three days again."
    ],
    "q11": [
-    "The owner’s disbanding the group. What do you do at the last second?",
+    "The admin’s about to delete the server. What’s your last move?",
     "Grab one last screenshot. Seven other chats are waiting for the ending.",
     "Back up the group files. Discover the pinned mirror link needs a mirror too.",
     "Finish posting that interview about Crypton licensing.",
@@ -2111,14 +2111,14 @@ const locales = {
     "Start a new group for people who really get Vocaloid and write the entry quiz."
    ],
    "AF": [
-    "The rookie who buys seniority",
-    "Three months in, with forty years of fandom in his wardrobe. He paid a fortune for the red “Big Red Robe” happi from MIKU EXPO 2019 ASIA. He greets every newcomer with “Which section were you in back then?”",
+    "The instant veteran",
+    "Three months in the fandom, forty years of seniority hanging in his closet. He dropped a small fortune on the red “Big Red Robe” happi from MIKU EXPO 2019 ASIA. Now he greets every newcomer with “Which section were you in back then?”",
     "[[A]] recalls rain after the show. He feels the cuff. “That explains this water stain.” [[A]] says, “I meant a different show.”",
     "His worst fear is meeting the seller. Someone posts a six-year-old group photo. He circles a red happi in the back row. “Found me!” Thirty seconds later the original owner circles the same person.",
     "Can I get the ticket stub, wristband and program as a bundle?",
     "Got a photo of this one at the show? Ideally without a face.",
     "[[U]] checked. The jacket is authentic.",
-    "Your happi was a veteran before you joined."
+    "Your jacket’s been a fan longer than you have."
    ],
    "say0AF": [
     "Play the one I heard live that year. Hang on, I’ll ask the seller."
@@ -2151,14 +2151,14 @@ const locales = {
    "我们都是V家厨": "みんなボカロ推し",
    "我是V家厨。": "私、ボカロが好き。",
    "啊，我也是……哈哈。": "あっ、私も……あはは。",
-   "哇，你们也是？！": "えっ、二人も？！",
+   "哇，你们也是？！": "えっ、二人とも？！",
    "我们好好相处吧！": "仲良くしようね！",
    "没问题！": "もちろん！",
    "然而，这五个人却": "ところが、この5人は",
    "无法成为朋友。": "友達になれなかった。",
    "群聊现场": "グループトーク",
    "随机一位": "おまかせ",
-   "我的成分": "私のタイプ",
+   "我的成分": "マイタイプ",
    "测测我的成分": "タイプ診断",
    "拉个群试试": "グループを作る",
    "全部": "すべて",
@@ -2169,10 +2169,10 @@ const locales = {
    "同人与线下": "同人と現場",
    "圈内生态": "界隈事情",
    "隐藏角色": "隠しキャラ",
-   "搜字母、歌名、梗…": "記号・曲名・ネタで検索…",
+   "搜字母、歌名、梗…": "アルファベット・曲名・ネタで検索…",
    "选择分类": "カテゴリーを選択",
    "清空搜索": "検索をクリア",
-   "互动": "遊び方",
+   "互动": "遊んでみる",
    "语言": "言語",
    "三个小时后，群里多了729条消息。": "3時間後、新着メッセージは729件。",
    "所以那首歌到底叫什么？": "で、あの曲のタイトルは？",
@@ -2191,9 +2191,9 @@ const locales = {
    "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "アルファベットは26文字使い切ったけど、まだ紹介したい人がいる。",
    "查看": "見る",
    "读全文": "続きを読む",
-   "这个群里暂时没找到。": "該当者なし。",
+   "这个群里暂时没找到。": "このグループでは見つかりませんでした。",
    "试试在全部群友里找找。": "全カテゴリーで探してみよう。",
-   "换个关键词，也可以输入群友的字母。": "別のキーワードか、メンバーの記号で検索してね。",
+   "换个关键词，也可以输入群友的字母。": "キーワードを変えるか、メンバーのアルファベットで検索してね。",
    "搜索全部分类": "全カテゴリーで検索",
    "回到全部群友": "全員を見る",
    "关闭": "閉じる",
@@ -2216,7 +2216,7 @@ const locales = {
    "仅保存在当前浏览器。": "このブラウザーにのみ保存します。",
    "当前浏览器未开启本地保存，刷新后选择将清空。": "保存が無効です。再読み込みすると選択が消えます。",
    "复制成分": "結果をコピー",
-   "我的V家厨成分": "私のボカロファン成分",
+   "我的V家厨成分": "私のボカロファンタイプ",
    "已复制": "コピーしました",
    "选中文字手动复制": "テキストを選択してコピー",
    "请长按复制": "長押しでコピー",
@@ -2232,31 +2232,31 @@ const locales = {
    "分": "点",
    "最像你的群友": "一番あなたに近い人",
    "这三位怎么算出来的？": "この3人の選び方は？",
-   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "回答ごとに3タイプに3点、2点、1点を加算。同点なら3点を取った回数、最後に得点した問題の新しさ、その得点の順で決めます。上位3人を表示するお遊びです。記号を押すと紹介が読めます。",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "回答ごとに、関連する3タイプにそれぞれ3点、2点、1点を加算。同点なら、まず3点を取った回数で比較。次に、より後の問題で得点した方、それも同じならその問題での得点が高い方を優先します。上位3人を選ぶお遊びです。アルファベットを押すと詳しい紹介が読めます。",
    "加入我的成分": "マイタイプに追加",
-   "让这三位聊聊": "3人で話してもらう",
-   "你的V家厨成分": "あなたのボカロファン成分",
+   "让这三位聊聊": "この3人に話してもらう",
+   "你的V家厨成分": "あなたのボカロファンタイプ",
    "重新测": "もう一度",
-   "保存结果卡": "結果を画像に保存",
-   "我的成分  /  TOP 3": "私のタイプ  /  TOP 3",
+   "保存结果卡": "結果カードを保存",
+   "我的成分  /  TOP 3": "マイタイプ  /  TOP 3",
    "V家图鉴    /    12 道题  ·  32 种群友": "ボカロ図鑑   /   全12問 · 32タイプ",
    "仅供娱乐": "お遊びです",
    "图片还没加载好，请返回结果页再试。": "画像の読み込みが終わっていません。結果に戻って再試行してください。",
    "结果卡": "結果カード",
    "正在生成图片…": "画像を作成中…",
    "V家厨前三项成分及分数": "上位3タイプと得点",
-   "点字母看介绍，手机上可长按图片保存。": "記号で紹介を表示。スマホでは画像を長押しして保存できます。",
+   "点字母看介绍，手机上可长按图片保存。": "アルファベットを押すと紹介が読めます。スマホでは画像を長押しして保存できます。",
    "下载 PNG": "PNGを保存",
    "清空": "クリア",
    "随机组局": "ランダム編成",
-   "选 3–5 位，点字母看介绍": "3〜5人選択。記号で紹介を表示",
+   "选 3–5 位，点字母看介绍": "3〜5人選択。アルファベットを押すと紹介が読めます。",
    "还差 {n} 位": "あと{n}人",
    "开聊 · {n} 人": "トーク開始 · {n}人",
    "临时群聊 · {n} 人": "臨時トーク · {n}人",
    "换群友": "メンバー変更",
    "随机换一桌": "シャッフル",
    "已满 5 位，先取消一位。": "5人選択済み。先に1人外してね。",
-   "已满 5 位。点亮着的名字可以取消选择。": "定員です。選択中の名前を押すと外せます。",
+   "已满 5 位。点亮着的名字可以取消选择。": "5人選択済みです。選んだ名前をもう一度押すと外せます。",
    "已满 5 位 · 开聊": "5人で開始",
    "群聊番外": "グループの番外編",
    "空耳揭晓": "空耳の答え",
@@ -2372,7 +2372,7 @@ const locales = {
    "M": "初めて歌詞を覚えた外国語のボカロ曲の話。[[M]]が通話で中国語の曲の出だしを口ずさむと、台所からサビが丸ごと返ってきた。みんなが「お母さん、沼に落ちたきっかけは？」と聞く。手を拭きながらやって来た母いわく、「中学の三年間、この子の目覚ましがこれだったの。本人が起きたことは一度もないけどね」。",
    "N": "どこまでが同じ歌声合成エンジンの仲間か、グループで二晩もめた。[[N]]は四種類のエンジンに一行ずつ歌わせ、名前を伏せて人気投票にかけた。一位は冒頭で「いち、に、さん、し」と数えた男声。「その音源どこで買える？」「二段ベッドの上で寝てるから、起きたら聞いとく」。",
    "O": "[[O]]は推しの作曲家のファングループを管理している。三か月発言がなければ退会。それで何人か外した直後、推し本人から友達申請が来た。「すみません、新譜の締め切りに追われてて」。その日、規約に小さく一行加わった。新曲一曲の発表をもって九十日分の発言とする。",
-   "P": "グループで流行ったのは「本家リンク待ち」と書かれた居眠り猫の画像。転載を重ねるうちに画質が落ちたのが気に入らず、[[P]]は六年分のログをさかのぼって元画像を発掘した。管理人が「撮ったの誰？」「俺」「猫は？」。[[P]]がカメラをつけると、同じ場所でまだ寝ていた。",
+   "P": "グルチャで流行ったのは「本家リンク待ち」と書かれた居眠り猫の画像。転載のしすぎで画質が落ちたのが気に入らず、[[P]]は6年分のログをさかのぼって元画像を発掘した。管理人が聞いた。「これ撮ったの誰？」「俺」「猫は？」。[[P]]がカメラをオンにすると、同じ場所でまだ寝ていた。",
    "Q": "上映会の途中で音が途切れた。後ろの席の女の子がそのまま高音パートを歌い切った。終演後、[[Q]]はグループでこの歌い手の配信先を聞いて回った。夜中にようやく本人から返信。「だいたい夜十時、お風呂場からです。母がノックしたら配信終了です」。",
    "R": "一か月遅れで[[R]]がようやく部歌の試聴版をグループに投下。サビは八人が一拍ずつ、違う口調で「まだ？」と歌う。部長が「これ調声大変だったでしょ」と感心した。「最初の七人は無加工。みんなが催促してきたボイスメッセージ。最後の母さんの『お風呂まだ？』だけちょっと切った」。",
    "S": "上映会が始まるなり、[[S]]がチャットに「右からちょうど二拍遅れて音が返ってくる」。音響係が右のスピーカーを抜いても消えない。二人で半曲ほど壁に耳を当ててから、隣の部屋をノックした。「そっちも同じライブですか？　二拍だけ早送りしてもらえません？」",
@@ -2386,7 +2386,7 @@ const locales = {
    "AA": "[[AA]]が初上映会の録音をきれいにした。階下で炒め物をする音、隣で椅子を引く音、最後列の調子っぱずれのアンコール。全部消した。試聴したグループの誰も欲しがらない。仕方なく元の音源を上げ直すと、誰かが鍋のジュッという音まで戻した。「ほら、ここで俺たち着いたんだよ」",
    "AB": "[[AB]]主催のオフ会。チケット売り場はあくびが出るほど暇だったのに、集合写真となると招待券で来た痛車オーナーとレイヤーで画面はぎっしり。グルチャで「主催どこ？」と聞かれ、カメラマンがトリミング前の写真を投下。隅にいた。しゃがんでグッズ満載の段ボールを必死に画面の外へ押し出していた。",
    "AC": "[[AC]]は対立する各派を集めて直接仲直りさせようとした。待ち合わせ場所を決めるだけでグルチャはまた大荒れ。そこへ地下鉄値上げの知らせが届いた。「お前に罵倒されに行くのに、こっちがチケット代払うの？」ようやく各派が互いの投稿にいいねを押し始めた。すかさず[[AC]]が採決にかけ、グループ史上初の全会一致で可決。ケンカはオンラインで続行する。",
-   "AD": "[[AD]]が隣のグルチャにお祝いポスターの端っこだけ投下した。投稿主、アイコンの子の誕生日にはだんまりだったのに、ポスターで一緒にケーキを切ってるのは新しい推しだ。いったい誰の生誕祭だと揉めに揉め、絵師まで出てきたところで、[[AD]]がようやく真ん中を戻した。ケーキにプリントされていたのは投稿主の社員証。自分の勤続年数の誕生日を祝っていた。",
+   "AD": "[[AD]]が隣のグルチャにお祝いポスターの端っこだけ投下した。投稿主、アイコンの子の誕生日にはだんまりだったのに、ポスターで一緒にケーキを切ってるのは新しい推しだ。いったい誰の生誕祭だと揉めに揉め、絵師まで出てきたところで、[[AD]]がようやく真ん中を戻した。ケーキにプリントされていたのは投稿主の社員証。自分の入社記念日を祝っていたのだ。",
    "AE": "どのバージョンを入門に勧めるか、グループの議論は深夜一時まで続いた。ようやく[[AE]]が「全部聴いたよ」。一同、息をのむ。「二曲目の次に三曲目を置いたの誰？　息継ぎがすごくきれいにつながってる」。管理人が五時間分のログをさかのぼった。ファイルサイズ順だった。",
    "AF": "大枚をはたいて手に入れた赤い法被をグルチャで披露した[[AF]]。背中の柄をわざわざ拡大してから、食事会の席はファン歴の長い順にしようと提案した。古参の前の持ち主が参加表明ついでに「法被も数に入る？」と聞くと、管理人は快諾。席次表が出るなり、[[AF]]から管理人にDM。「すみません、法被と同じテーブルにしてもらえませんか？」"
   },
@@ -2431,9 +2431,9 @@ const locales = {
     "二人の声が重なった一瞬に、そこまでの20話分の伏線を聴き取った。"
    ],
    "E": [
-    "ネットで見かけるエアプ勢",
-    "ほぼ初音ミクしか知らない。聴いたことがあるのは『千本桜』『ネギ振りの歌』『KING』。「初音ミクはソフトの名前」というのは相当なトリビアだと思っていて、キャラの話になるたびに出てきて教えてくれる。",
-    "普段はコメント欄にランダム出現。青緑のツインテールを見るや「子どもの頃の女神」と一言。別キャラだよと教えられても、すんなり「結構似てるね」と続けられる。",
+    "ネットでかじっただけのにわか勢",
+    "ほぼ初音ミクしか知らない。聴いたことがあるのは『千本桜』『Ievan Polkka』『KING』。「初音ミクはソフトの名前」というのは相当なトリビアだと思っていて、キャラの話になるたびに出てきて教えてくれる。",
+    "普段はコメント欄にランダム出現。青緑のツインテールを見るや「俺の青春だわ」と一言。別キャラだよと教えられても、すんなり「結構似てるね」と続けられる。",
     "一番好きな曲を聞かれ、十数秒ほど口ずさんだ。[[A]]は音程が違うと言い、[[B]]は速さが違うと言い、[[Q]]は誰かの歌ってみたに似てると言い張った。結局[[E]]が自分のカメラロールで発見。美容院の開店告知動画で、右下のおじさんがパーマとカラーのセット料金を読み上げていた。",
     "あー、ミク！　あの「白米、白米」ってやつ聴いたことある！",
     "初音ミクってただのソフトでしょ？",
@@ -2509,7 +2509,7 @@ const locales = {
     "ポスターの構図に求めることはただ一つ。ネギをど真ん中に。"
    ],
    "L": [
-    "クリプトンのほかの5人の誰かを単推し",
+    "ミク以外のクリプトン組を単推し",
     "鏡音リン、鏡音レン、巡音ルカ、MEIKO、KAITOのうち誰か一人を推してる。[[K]]への恨みは積もりに積もっている。公式が全員集合の記念イラストを出すと、真っ先に拡大して推しを探す。",
     "店に並ぶブラインド商品。お目当てじゃないキャラを引いた人がまず探すのがこの人だ。そのうち地元のグルチャでハンドルネームより通りのいい呼び名ができた。「この前のめーちゃん引き取ってくれる人、まだいる？」",
     "一番つらいのは終演後。連れが帰り道ずっとアンコールの余韻に浸ってる間、会場の入り口にしゃがんで土日のセトリを見比べる。朗報、ソロがある。悲報、昨日の公演に。",
@@ -2553,7 +2553,7 @@ const locales = {
    "P": [
     "本家至上主義者",
     "原曲、原曲の歌い手、投稿日時、作者のクレジットを何より重んじる。歌ってみたのコメントに「本家超え」の一言でもあれば即参上。何より許せないのはカバーを本家と間違えられること。",
-    "ブラウザのブックマークに「次に誰かに聞かれたら」というフォルダがある。開けば同じ曲の本家、許可済み転載、セルフカバー、中国語字幕版が勢ぞろい。その件で揉めたコメントへの直リンクまである。",
+    "ブラウザのブックマークに「次に誰かに聞かれたら」というフォルダがある。開けば同じ曲の本家、許可済み転載、セルフカバー、日本語字幕版が勢ぞろい。その件で揉めたコメントへの直リンクまである。",
     "ある日ログを掘ってたら、8年前に初期アイコンのバカが本家のコメント欄で「なんで人が歌ってるほうがうまいの？」と聞いていた。一言物申そうとして、コメントの右に削除ボタンがあることに気づいた。",
     "本家のリンクは？",
     "原作者に敬意を払ってください。",
@@ -2574,7 +2574,7 @@ const locales = {
    "R": [
     "本職の調声師・音楽制作者",
     "PCにちゃんとVOCALOIDエディターが入ってる。音素、パラメーター、ブレス、ダイナミクス、ミックス、マスタリング、アレンジを研究する。みんなが「初音ミクはあのキャラを好きなのか」を議論する間、この歌詞だけなぜ滑舌が悪く聞こえるか考えている。",
-    "午前2時。家族が壁越しに女の子の声を聞いた。「帰ってきて、帰ってきて、帰ってきて」。翌朝の食卓でついに一人が切り出した。「あの子とケンカでもしたの？」。「『か』がどうしても決まらなくて」",
+    "午前2時、壁の向こうから女の子の声がする。「帰ってきて、帰ってきて、帰ってきて」。翌朝、食卓でとうとう家族が切り出した。「あの子とケンカでもしたの？」「いや、どうしても最初の『か』が決まらなくて」",
     "朝、グルチャに2パターン投げて、どっちが自然か聴き比べてもらった。投票結果は17対3、圧勝。戻って書き出し履歴を見たら、同じファイルを2回送っていた。",
     "VSQXあります？",
     "ここ、子音強すぎない？",
@@ -2620,7 +2620,7 @@ const locales = {
     "現地参戦・応援ガチ勢",
     "年の最重要行事はマジカルミライ、MIKU EXPO、未来有你、初音ミクシンフォニー、各地のファンの集いや上映会。抽選、席種、座席、遠征、ペンライト、法被、コールに詳しい。",
     "半年前から会場の出口を研究し、座席表を見ればどの柱がどのスクリーンにかぶるか指させる。前回どこに座ってたか聞くと真っ黒な写真を出してきて、左下のペンライト3本を指さし「これ全部うちの連中」。",
-    "終演時にはすっかり声が枯れ、十数人で歩きながら身ぶり手ぶりでご飯の店を相談。通りの向こうで誰かがイントロを口ずさむと、さっきまで料理名も言えなかった人が車線二つをまたいでコールを丸々叫び切った。",
+    "終演後、声を枯らした十数人が身ぶり手ぶりで打ち上げの店を相談中。通りの向こうからイントロの鼻歌が聞こえた途端、さっきまで「ラーメン」のひと言すら出なかった人が、二車線先まで響く声でコールを一節まるごと叫び切った。",
     "今年はどの公演行く？",
     "SS席当たった？",
     "チケット1枚余ってる人いない？",
@@ -2657,7 +2657,7 @@ const locales = {
    "Y": [
     "クリプトン社と伊藤博之社長のファン",
     "クリプトン・フューチャー・メディアの歩み、ビジネスモデル、ライセンス制度、創作を支える仕組み、関係者の歴代の発言に詳しい。",
-    "グルチャで「金曜のチケット発売、何時？」と聞いた人に90分の業界講演を送り、特に後半が大事だと念を押した。中国語字幕がないと言われるなり、[[Y]]は自分で聴き取って訳した原稿からスクショ4枚を送った。",
+    "グルチャで「金曜のチケット、何時から？」と聞いた人に、海外のイベントで収録された90分の講演動画を送った。「特に後半は必見」。日本語字幕がないと言われるなり、[[Y]]は自分で訳しておいた原稿のスクショを4枚送ってきた。",
     "[[K]]と展示会へ。[[K]]が等身大パネルの前で10分しゃがんでベストアングルを探す横で、[[Y]]は隣の沿革パネルを左から右までくまなく撮影。帰ってきた二人は口をそろえて「やっと憧れの人に会えた」。",
     "君はクリプトンのことを何もわかってない。",
     "伊藤博之さんがクリエイターのためにどれだけのことをしてきたか知ってる？",
@@ -2692,18 +2692,18 @@ const locales = {
    "AB": [
     "商業イベントの主催者",
     "[[A]]から[[Z]]まで、誰でもイベントに参加できる。チケットを買えば。",
-    "みんなが会場写真を見て照明の話をしてる間、PCの前でコンセントの数を数えていた。投票の結果、入場無料、特典配布、ゲスト招待、ドリンク付きに全会一致で決定。新しい投票を立てた。「以上の案、お会計を引き受けてくださるのはどなたですか？」",
+    "みんなが会場写真を見て照明の話をしてる間、ひとりPCの前でコンセントの数を数えていた。入場無料、特典配布、ゲスト招待、ドリンク付きの案が全会一致で可決。すかさず新しい投票を立てた。「では、お会計はどなたが？」",
     "現場は雰囲気が命といつも言っている。開場30分前、一番切羽詰まった電話をかけてきたのは雰囲気づくり担当の友人だった。文房具屋から「両面テープ、細いのと太いのどっち？」。",
     "まあまあ、ケンカはその辺で。",
     "早割は本日までです。",
     "会場限定グッズもあります。",
     "会場の人と知り合いの方、います？",
     "初音ミクとプロセカ、どっちが好きか聞く。\n「どっちも」\n\n勝ったか負けたか聞いてみた。返事は「儲かった」。",
-    "言い争ってる両陣営とも君の早割名簿に載ってる。"
+    "揉めてる両陣営、どちらも君のところで早割チケットを買っている。"
    ],
    "AC": [
     "界隈の政治家",
-    "グルチャの立ち上げ、管理人の任命、声明の発表、各方面の調整に熱心。みんながグルチャで誰かが揉めたと知った頃には、その件だけを協議する管理人グループを結成済み。",
+    "グルチャの立ち上げ、管理人の任命、声明の発表、各方面との調整に余念がない。みんなが「え、グルチャで何か揉めてたの？」と気づいた頃には、その件だけを協議する管理人専用のグルチャを立ち上げている。",
     "グループを作ったきっかけは単純だった。前のグループはルールが多すぎた。半年後、自分のグループの規約に改訂版が出た。前回の改訂版を正しく理解するための補足説明付きで。",
     "ある全員投票で賛成17票、反対16票。「残りの400人は？」と聞かれ、お知らせの最終行の「メンバー全員」を「多くのメンバー」に直して送信した。",
     "同志諸君、今こそ団結が必要です。",
@@ -2905,7 +2905,7 @@ const locales = {
     "土曜の夜こっちにいるのに、なんで同じ時間に隣の街にもいるの？　どっちが本物？"
    ],
    "say1F": [
-    "5分あればビリビリの艦長更新間に合うかな？　概要欄にメンバー先行のこと書いてなくない？"
+    "あと5分？ 今からメンシ入り直しても間に合う？ 概要欄にメンバー先行のリンクなくない？"
    ],
    "say1G": [
     "『裏表ラバーズ』聴くとボタン押したくなるんだよね。肘が人に当たらない席にしてもらえない？"
@@ -2953,7 +2953,7 @@ const locales = {
     "誰か物販一緒に並ばない？　私が「箱でください」って言う前に口をふさいでくれる人が必要。"
    ],
    "say1V": [
-    "交通手段も宿も食事の店も予約済み。あとはほんのちょっとしたものが一つ足りないだけ。入場資格。"
+    "新幹線もホテルも打ち上げの店も予約済み。あと一つ、ほんの些細なものが足りない。ライブのチケット。"
    ],
    "say1W": [
     "うちの車あと2人乗れるよ。助手席の子は髪がちょっと長くて。ドールの話ね。二人は後ろに座って。"
@@ -2971,7 +2971,7 @@ const locales = {
     "前回の座席表あるよ。柱がかぶる列は丸つけてある。待って、あの柱、今回VIP席に入ってるんだけど？"
    ],
    "say1AB": [
-    "近くに40人入れる店知ってる人いる？　チケット取れた人はライブへ。取れなかった人はこっちで反省会ね。"
+    "近くに40人入れる居酒屋、心当たりある人？ 当選組はライブへ。落選組はこっちで反省会ね。"
    ],
    "say1AC": [
     "行ける人は1、取れなかった人は2。ボイスメッセージはやめて。さっき8秒の悲鳴を8人分で集計しちゃった。"
@@ -3081,7 +3081,7 @@ const locales = {
     "自分の画面でグループの表示名を「曲聴くとこ」に変えた。これで何に替えても見つけられるよ。"
    ],
    "q0": [
-    "友達から15秒の録音が届いた。「これ聴いたことある？」。なんて返す？",
+    "友達から15秒の録音と「これ聴いたことある？」のメッセージ。なんて返す？",
     "ある！　あの「白米、白米」ってやつ！",
     "待って、このあとテトが振り向くはず。",
     "鼻歌じゃピンとこないな。ちょっと机借りて叩いていい？",
@@ -3097,10 +3097,10 @@ const locales = {
     "空いてるとこ探して推しの相方を描き足す。"
    ],
    "q2": [
-    "ライブ会場の外の列はもう角を三つ曲がった。君が忙しくしてるのは……",
+    "ライブの入場列はもう角を三つ曲がってる。君は何に忙しい？",
     "スタッフにこの空きスペースに何ブース置けるか聞いてる。",
     "娘の髪をとかしてる。風でウィッグが本人の背より高くなっちゃった。",
-    "隣から聞こえる音チェックで、自分の席が低音しか聴こえない席かどうか見極めてる。",
+    "漏れ聞こえるサウンドチェックの音で、自分の席が低音しか聴こえない席かどうか見極めてる。",
     "グルチャのみんなに一人ずつ到着時間を聞いて、ついでに打ち上げの席を予約してる。",
     "前の人と缶バ交換。あと1種でコンプ。",
     "前の人に昔の法被と半券を譲ってくれないか聞く。"
@@ -3166,7 +3166,7 @@ const locales = {
     "集合写真は古参の列でお願いします。"
    ],
    "q10": [
-    "次に聴く曲を提案しようとしたら、グループ主がマイクを渡してくれた。君は……",
+    "次に聴く曲を提案しようとしたら、管理人がマイクを渡してくれた。君は……",
     "『千本桜』でいこう。これならさすがにみんなついてこられるよね。",
     "今の曲、バーチャル・シンガーver.に切り替えてもらえる？",
     "ちょっと待って、この曲の一番古い投稿見つけた。",
@@ -3174,9 +3174,9 @@ const locales = {
     "UTAUリクエストしていい？　先に決めとこう。また3日も議論したくないし。"
    ],
    "q11": [
-    "グループ主がグループ解散を決めた。最後の1秒に何をした？",
+    "管理人がグルチャの解散を決めた。最後の1秒で何をした？",
     "最後の画面をスクショ。隣のグループ七つが結末を待ってる。",
-    "共有ファイルをバックアップ。ピン留めの再アップ先も再アップが必要だと判明。",
+    "共有ファイルをバックアップ。ピン留めされてた再アップ先のリンクも、すでに切れてた。",
     "クリプトンのライセンスについてのインタビューを最後まで貼った。",
     "最後に一つ、明日の朝まだイベランの交代に来てくれる人いる？",
     "本当にボカロがわかる人だけのグループを別に作って入会テストを用意した。"
@@ -3195,7 +3195,7 @@ const locales = {
     "あの年現地で聴いた曲で。ちょっと待って、出品者に聞く。"
    ],
    "say1AF": [
-    "ライブだけ見て半券いらない人、買い取ります。"
+    "ライブの半券、取っておかない方いませんか？ 買い取ります。"
    ],
    "say2AF": [
     "昔の集合写真にしよう。まだ切り抜かないで。俺の法被が見つからない。"
@@ -3227,15 +3227,15 @@ const locales = {
    "没问题！": "좋아!",
    "然而，这五个人却": "그런데 이 다섯은 ",
    "无法成为朋友。": "친구가 될 수 없었다.",
-   "群聊现场": "단체 채팅",
-   "随机一位": "무작위",
+   "群聊现场": "단톡방",
+   "随机一位": "한 명 뽑기",
    "我的成分": "내 유형",
    "测测我的成分": "유형 테스트",
    "拉个群试试": "단톡방 만들기",
    "全部": "전체",
    "入坑方式": "입덕 계기",
-   "音游玩家": "리듬 게이머",
-   "单推与声库": "최애와 음원",
+   "音游玩家": "리듬 게임 유저",
+   "单推与声库": "최애와 음성 라이브러리",
    "音乐与创作": "음악과 창작",
    "同人与线下": "동인과 오프 모임",
    "圈内生态": "팬덤 생태계",
@@ -3243,16 +3243,16 @@ const locales = {
    "搜字母、歌名、梗…": "알파벳, 곡명, 밈 검색…",
    "选择分类": "분류 선택",
    "清空搜索": "검색 지우기",
-   "互动": "기능",
+   "互动": "놀이터",
    "语言": "언어",
    "三个小时后，群里多了729条消息。": "세 시간 뒤, 새 메시지 729개.",
    "所以那首歌到底叫什么？": "그래서 그 노래 제목이 뭔데?",
-   "围观群聊": "채팅 구경",
+   "围观群聊": "단톡방 구경하기",
    "同好玩梗，测试结果仅供娱乐。": "팬들끼리 즐기는 농담이에요. 테스트는 재미로만 봐 주세요.",
    "回到开头": "맨 위로",
    "你是第{n}位访问本站的用户": "{n}번째 방문자입니다",
    "正在获取访客编号…": "방문자 번호 확인 중…",
-   "计数暂不可用": "집계 일시 중단",
+   "计数暂不可用": "지금은 방문자 수를 확인할 수 없어요",
    "离线版不计数": "오프라인 방문은 집계하지 않습니다",
    "重试": "다시 시도",
    "按浏览器首次访问计数，刷新保留原编号。": "브라우저별 첫 방문 때 번호가 부여되고 새로고침해도 유지됩니다.",
@@ -3263,7 +3263,7 @@ const locales = {
    "查看": "보기",
    "读全文": "더 보기",
    "这个群里暂时没找到。": "일치하는 사람이 없어요.",
-   "试试在全部群友里找找。": "전체에서 검색해 보세요.",
+   "试试在全部群友里找找。": "전체 멤버 중에서 찾아보세요.",
    "换个关键词，也可以输入群友的字母。": "다른 검색어나 멤버의 알파벳을 입력해 보세요.",
    "搜索全部分类": "모든 분류 검색",
    "回到全部群友": "모두 보기",
@@ -3291,28 +3291,28 @@ const locales = {
    "已复制": "복사됨",
    "选中文字手动复制": "텍스트를 선택해 복사하세요",
    "请长按复制": "길게 눌러 복사",
-   "V家同好群（32）": "보컬로이드 동호회 (32)",
+   "V家同好群（32）": "보컬로이드 덕질방 (32)",
    "三小时后 · 729 条新消息": "3시간 후 · 새 메시지 729개",
    "依然没有人告诉AE这首歌叫什么名字。": "아직도 아무도 [[AE]]에게 곡명을 알려 주지 않았다.",
    "最后谁找到了？": "결국 누가 찾았을까?",
    "最后，F通过听歌识曲找到了答案。": "결국 [[F]]가 음악 인식 앱으로 찾아냈다.",
    "F是谁来着？": "F가 누구더라?",
    "成分测试": "유형 테스트",
-   "上一题": "이전 문제",
+   "上一题": "이전 문항",
    "单选，选最像你的一句": "가장 나다운 답 하나를 고르세요.",
    "分": "점",
    "最像你的群友": "나와 가장 닮은 멤버",
    "这三位怎么算出来的？": "이 세 명은 어떻게 뽑았나요?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "답마다 세 유형에 각각 3점, 2점, 1점을 줍니다. 동점이면 3점 횟수, 마지막으로 점수를 얻은 문항 번호, 그 점수 순으로 높은 쪽이 우선입니다. 재미로 보는 상위 세 명이에요. 알파벳을 누르면 소개가 열립니다.",
    "加入我的成分": "내 유형에 추가",
-   "让这三位聊聊": "셋이 대화시키기",
-   "你的V家厨成分": "나의 보컬로이드 팬 유형",
+   "让这三位聊聊": "이 셋으로 단톡방 만들기",
+   "你的V家厨成分": "당신의 보컬로이드 팬 유형",
    "重新测": "다시 하기",
    "保存结果卡": "결과 카드 저장",
    "我的成分  /  TOP 3": "내 유형  /  TOP 3",
    "V家图鉴    /    12 道题  ·  32 种群友": "보컬로이드 도감   /   12문항 · 32가지 유형",
    "仅供娱乐": "재미로만",
-   "图片还没加载好，请返回结果页再试。": "이미지를 불러오지 못했습니다. 결과로 돌아가 다시 시도하세요.",
+   "图片还没加载好，请返回结果页再试。": "이미지가 아직 다 뜨지 않았어요. 결과 화면으로 돌아가 다시 시도해 주세요.",
    "结果卡": "결과 카드",
    "正在生成图片…": "이미지 생성 중…",
    "V家厨前三项成分及分数": "상위 세 유형과 점수",
@@ -3320,23 +3320,23 @@ const locales = {
    "下载 PNG": "PNG 다운로드",
    "清空": "비우기",
    "随机组局": "무작위 구성",
-   "选 3–5 位，点字母看介绍": "3~5명 선택. 알파벳으로 소개 보기",
+   "选 3–5 位，点字母看介绍": "3~5명 선택 · 알파벳을 눌러 소개 보기",
    "还差 {n} 位": "{n}명 더 선택",
    "开聊 · {n} 人": "채팅 시작 · {n}명",
    "临时群聊 · {n} 人": "임시 채팅방 · {n}명",
    "换群友": "멤버 변경",
    "随机换一桌": "무작위 교체",
    "已满 5 位，先取消一位。": "5명입니다. 먼저 한 명을 빼세요.",
-   "已满 5 位。点亮着的名字可以取消选择。": "정원이 찼어요. 강조된 이름을 눌러 해제하세요.",
+   "已满 5 位。点亮着的名字可以取消选择。": "이미 5명을 골랐어요. 선택한 이름을 다시 누르면 빠져요.",
    "已满 5 位 · 开聊": "5명으로 시작",
    "群聊番外": "단톡방 외전",
-   "空耳揭晓": "몬더그린의 정답",
+   "空耳揭晓": "실제 가사 공개",
    "《六兆年与一夜物语》": "〈육조 년과 하룻밤 이야기〉",
    "五位虚拟歌手围在一起看手机。": "버추얼 싱어 다섯 명이 휴대폰을 들여다본다.",
    "阅读番外": "외전 읽기",
    "累计访问本站的用户共{n}人": "지금까지 총 {n}명이 방문했습니다",
    "正在获取累计访客数…": "누적 방문자 수 불러오는 중…",
-   "刷新累计访客数": "누적 방문자 수 새로 고침"
+   "刷新累计访客数": "누적 방문자 수 새로고침"
   },
   "pair": "[[H]]와 [[J]]가 입장했습니다. 둘이 같이 사진 한 장 찍어 달라는 요청이 왔습니다. 계정 전환 중…",
   "book": [
@@ -3440,7 +3440,7 @@ const locales = {
    "J": "[[J]]가 오락실 단톡방과 프세카 단톡방의 합동 정모를 제안했다. [[D]]는 직접 만나 스토리 얘기를 하고 싶다고 했고, [[I]]는 교환할 버추얼 싱어 카드를 챙겼다. 직원이 의자를 몇 개 놓을지 물었다. [[J]]는 두 명단의 프로필 사진을 세다 다들 다른 방에서 쓰는 닉네임을 물어봤다. 예약한 공간은 절반만 있어도 됐다.",
    "K": "[[K]]는 꿈에서 갇혀 있던 보컬을 업고 탈출했다. 담요를 꼭 쥔 손에 서서히 힘이 풀릴 때까지 문 앞을 지켰다. 잠에서 깨기 직전에야 그 애 이름이 또렷이 들렸다. 낮에 단톡방에서 포스터를 두고 저 애 때문에 내 최애 자리가 줄었다고 따진 게 바로 나였다. [[K]]는 마저 쓰던 장문을 지우고 단톡방에 물었다. 혹시 이 애 솔로곡 있는 사람?",
    "L": "상영회 단톡방에서 각자 최애를 넣은 기념 티켓을 만들기로 했다. [[L]]가 보낸 건 여섯 명이 나온 단체 사진. 두 번 퇴짜를 맞고 세 번째도 같은 사진을 냈다. “독사진 없어?” “있지. 솔로 때 일부러 찍었어.” 이어서 앞줄 여섯 명의 뒤통수가 올라왔다.",
-   "M": "처음으로 가사를 외운 외국어 가상 가수 노래 얘기가 나왔다. [[M]]이 음성 채팅에서 중국어 곡의 첫 소절을 흥얼거리자 부엌에서 누가 후렴을 끝까지 불렀다. 다들 어머님께 입덕 계기를 물었다. 손을 닦으며 다가온 어머니가 말했다. “얘가 중학교 삼 년 내내 이걸 알람으로 썼거든. 정작 얘는 한 번도 안 깼어.”",
+   "M": "처음으로 가사를 외운 외국어 보카로 곡 얘기가 나왔다. [[M]]이 음성 채팅에서 중국어 곡의 첫 소절을 흥얼거리자 부엌에서 누가 후렴을 끝까지 불렀다. 다들 어머님께 입덕 계기를 물었다. 손을 닦으며 다가온 어머니가 말했다. “얘가 중학교 삼 년 내내 이걸 알람으로 썼거든. 정작 얘는 한 번도 안 깼어.”",
    "N": "어느 노래 합성 엔진까지 한 식구로 쳐 줄지 단톡방에서 이틀 밤을 싸웠다. [[N]]이 네 가지 엔진에 한 소절씩 맡기고 이름을 가린 채 투표에 부쳤다. 1위는 도입부에서 “하나, 둘, 셋, 넷”을 센 남자 목소리. “그 음원 어디서 사?” “윗침대에서 자고 있어. 깨면 물어볼게.”",
    "O": "[[O]]가 운영하는 최애 작곡가 팬 단톡방은 석 달 연속 말이 없으면 강퇴다. 잠수 인원을 정리하자 작곡가 본인이 친구 신청을 보내 왔다. “죄송해요. 요즘 새 앨범 마감에 쫓겨서요.” 그날 공지에 작은 글씨로 한 줄이 추가됐다. 신곡 한 곡 발매 시 90일간 발언한 것으로 인정함.",
    "P": "단톡방에선 졸고 있는 고양이에 ‘원곡 링크 기다리는 중’이라고 쓴 짤이 유행이었다. 퍼 올 때마다 화질이 깨지는 게 싫었던 [[P]]가 6년 치 대화를 뒤져 원본을 찾아냈다. 방장이 물었다. “누가 찍었어?” “나.” “고양이는?” [[P]]가 카메라를 켰다. 아직도 그 자리에서 자고 있었다.",
@@ -3457,7 +3457,7 @@ const locales = {
    "AA": "[[AA]]가 첫 단체 상영회 녹음을 손봤다. 아래층에서 요리하는 소리, 옆자리에서 의자 끄는 소리, 맨 뒷줄에서 음이 나간 앙코르까지 싹 지웠다. 단톡방에서 들어 본 사람 중 아무도 파일을 달라고 하지 않았다. 결국 원본을 다시 올리자 누군가 팬이 지글거리는 순간으로 돌렸다. “들어 봐. 이때 딱 우리가 도착했잖아.”",
    "AB": "[[AB]]가 연 팬 모임은 매표소에서 하품만 나올 만큼 한산했다. 막상 단체 사진을 찍으니 초대권으로 온 이타샤 차주와 코스어들로 화면이 꽉 찼다. 단톡방에서 주최자는 어디 갔냐고 묻자 사진사가 자르기 전 원본을 올렸다. 구석에 쪼그려 앉아 굿즈가 가득 든 종이 상자를 화면 밖으로 밀어내고 있었다.",
    "AC": "[[AC]]는 싸우던 각 파벌을 한자리에 불러 화해시키려 했다. 어디서 만날지 정하는 것만으로도 단톡방이 또 뒤집혔다. 그때 지하철 요금 인상 소식이 떴다. “이젠 너한테 욕먹으러 가는 데 입장권까지 끊어야 되냐?” 드디어 각 파벌이 서로의 글에 좋아요를 누르기 시작했다. [[AC]]가 이때다 싶어 투표를 열었다. 톡방 역사상 최초로 만장일치 안건이 통과됐다. 싸움은 온라인으로 계속하기로.",
-   "AD": "[[AD]]가 옆 단톡방에 축하 포스터 가장자리만 잘라서 던졌다. 포스터를 올린 사람은 프사 속 캐릭터 생일엔 조용하더니 정작 포스터에서 같이 케이크를 자르는 건 새 최애였다. 대체 누구 생일을 챙기는 거냐고 싸우다 그림 그린 사람까지 등판하고 나서야 [[AD]]가 가운데 조각을 끼워 넣었다. 케이크 위에 인쇄된 건 당사자의 사원증이었다. 자기 근속 연수 생일을 챙기고 있었다.",
+   "AD": "[[AD]]가 옆 단톡방에 축하 포스터 가장자리만 잘라서 던졌다. 포스터를 올린 사람은 프사 속 캐릭터 생일엔 조용하더니 정작 포스터에서 같이 케이크를 자르는 건 새 최애였다. 대체 누구 생일을 챙기는 거냐고 싸우다 그림 그린 사람까지 등판하고 나서야 [[AD]]가 가운데 조각을 끼워 넣었다. 케이크 위에 인쇄된 건 당사자의 사원증이었다. 본인 입사 기념일을 챙기고 있었던 거다.",
    "AE": "새벽 한 시까지 단톡방에서는 입문용으로 어느 버전을 들려줄지 논쟁 중이었다. 드디어 [[AE]]가 “다 들었어”라고 했다. 모두 숨을 죽였다. “두 번째 곡 다음에 세 번째 곡 넣은 사람 누구야? 숨소리가 절묘하게 이어지더라.” 방장이 다섯 시간 치 대화를 거슬러 올라갔다. 파일 크기순이었다.",
    "AF": "[[AF]]가 거금을 주고 산 빨간 핫피를 단톡방에 자랑하고 등판 무늬까지 굳이 확대해서 보여 준 뒤, 뒤풀이 자리는 입덕순으로 정하자고 했다. 고인물인 전 주인이 참석 신청을 하다가 무심코 물었다. “옷도 쳐 줘요?” 방장이 된다고 했다. 자리표가 뜨자마자 [[AF]]가 방장에게 갠톡을 보냈다. “혹시 저랑 옷이랑 같은 테이블로 옮겨 주실 수 있나요?”"
   },
@@ -3543,7 +3543,7 @@ const locales = {
     "치기 어려워서.",
     "가사는?",
     "나중에 봤어.",
-    "노래를 듣는 동안에도 손이 쉬질 않는다. 밥상은 이미 풀콤보를 쳤다."
+    "노래만 들으면 손이 먼저 움직인다. 식탁에선 벌써 풀콤보 달성."
    ],
    "I": [
     "프로세카 버추얼 싱어 오시",
@@ -3580,7 +3580,7 @@ const locales = {
     "포스터 구도에 바라는 건 딱 하나. 대파는 정중앙에."
    ],
    "L": [
-    "크립톤 나머지 다섯 중 한 명만 파는 팬",
+    "미쿠 빼고 크립톤 다섯 중 한 명만 파는 팬",
     "카가미네 린, 카가미네 렌, 메구리네 루카, MEIKO, KAITO 중 한 명만 판다. [[K]]한테 쌓인 게 많다. 공식에서 단체 기념 일러를 올리면 일단 확대해서 최애부터 찾는다.",
     "가게에 줄지어 선 랜덤 박스. 남들이 원치 않는 캐릭터를 뽑았을 때 가장 먼저 찾는 사람이다. 그러다 보니 동네 톡방에서 닉네임보다 잘 통하는 호칭이 생겼다. “저번에 메이코 언니 데려가시던 분 아직 계세요?”",
     "제일 괴로운 건 공연이 끝난 직후. 같이 온 친구들이 돌아가는 내내 앙코르의 여운을 즐길 때 혼자 공연장 입구에 쪼그려 앉아 토요일과 일요일 세트리스트를 비교한다. 좋은 소식은 솔로곡이 있다는 것. 나쁜 소식은 그게 어제 공연이었다는 것.",
@@ -3624,7 +3624,7 @@ const locales = {
    "P": [
     "본가 지상주의자",
     "원곡, 원곡 가수, 투고 시각, 작가 표기를 대단히 중요시한다. 커버 영상에 “원곡보다 낫다”는 댓글이 하나라도 달리면 즉시 출동한다. 제일 못 참는 건 커버를 본가로 아는 것.",
-    "브라우저 즐겨찾기에 ‘다음에 또 누가 물어보면’이라는 폴더가 있다. 열어 보면 같은 곡의 본가, 허가받은 재업로드, 작곡가의 셀프 커버와 중국어 자막판이 다 있다. 어느 댓글 밑에서 이걸로 싸웠는지 바로 가는 링크까지 있다.",
+    "브라우저 즐겨찾기에 ‘다음에 또 누가 물어보면’이라는 폴더가 있다. 같은 곡의 원본, 허가받은 재업 영상, 작곡가의 셀프 커버, 한글 자막판까지 한데 모아 놨다. 이걸로 싸움이 났던 댓글까지 한 번에 찾아가는 링크도 있다.",
     "어느 날 옛날 글을 파다가 8년 전 기본 프사를 단 멍청이가 본가 댓글에 왜 사람이 부른 것보다 별로냐고 물어본 걸 발견했다. 한마디 하려는 순간 댓글 오른쪽에 삭제 버튼이 보였다.",
     "본가 링크는요?",
     "원작자를 존중해 주세요.",
@@ -3643,9 +3643,9 @@ const locales = {
     "정식 버전에서 잘려 나간 그 웃음소리가 딱 네가 저장한 이유였다."
    ],
    "R": [
-    "진짜 조교사 겸 음악 프로듀서",
+    "직접 조교하고 곡도 쓰는 프로듀서",
     "컴퓨터에 진짜로 VOCALOID 에디터가 깔려 있다. 음소, 파라미터, 호흡, 다이내믹, 믹싱, 마스터링, 편곡을 연구한다. 남들이 하츠네 미쿠가 그 캐릭터를 정말 좋아하냐고 토론할 때 왜 이 구절만 발음이 뭉개지는지 연구 중이다.",
-    "새벽 두 시, 가족들은 벽 너머로 여자아이가 “돌아와, 돌아와, 돌아와”를 되풀이하는 걸 들었다. 다음 날 아침 밥상에서 마침내 누군가 물었다. “그 애랑 무슨 일 있었니?” 대답은 “계속 ‘돌’이 원하는 소리로 안 나와서.”",
+    "새벽 두 시, 벽 너머로 여자아이가 “돌아와, 돌아와, 돌아와”를 되풀이하는 소리가 들린다. 이튿날 아침 밥상에서 보다 못한 가족이 물었다. “그 애랑 싸웠니?” “아니, 첫 음절 ‘돌’이 자꾸 이상하게 나와서.”",
     "아침에 단톡방에 두 버전을 던져 놓고 어느 쪽이 더 자연스러운지 들어 봐 달랬다. 투표 결과 17 대 3으로 압승. 돌아가서 내보내기 기록을 보고서야 같은 파일을 두 번 보냈단 걸 깨달았다.",
     "VSQX 있어요?",
     "여기 자음 너무 세지 않아요?",
@@ -3688,14 +3688,14 @@ const locales = {
     "정가, 거래가, 집에 말한 가격. 네 장부는 세 권이다."
    ],
    "V": [
-    "현장 콘서트·응원 덕후",
-    "한 해의 가장 중요한 일정은 매지컬 미라이, MIKU EXPO, 未来有你, 하츠네 미쿠 심포니, 각지의 팬 모임과 상영회다. 추첨, 티켓 등급, 좌석, 원정, 응원봉, 핫피, 콜에 빠삭하다.",
+    "콘서트 직관·응원 덕후",
+    "한 해의 가장 중요한 일정은 매지컬 미라이, MIKU EXPO, MIKU WITH YOU, 하츠네 미쿠 심포니, 각지의 팬 모임과 상영회다. 추첨, 티켓 등급, 좌석, 원정, 응원봉, 핫피, 콜에 빠삭하다.",
     "반년 전부터 공연장 출구를 연구해서 좌석 배치도만 보고 어느 기둥이 어느 스크린을 가릴지 짚어 낸다. 지난번엔 어디 앉았냐고 물으니 시커먼 사진 한 장을 꺼내 왼쪽 아래 응원봉 세 개를 가리키며 다 우리 사람들이란다.",
-    "공연이 끝나자 목이 다 쉬어서 십여 명이 걸어가며 손짓 발짓으로 어디서 밥 먹을지 정했다. 길 건너편에서 누가 전주를 흥얼거렸다. 방금까지 메뉴 이름도 못 말하던 그분이 왕복 두 차로를 가로질러 응원 구호를 한 대목 통째로 외쳤다.",
+    "공연이 끝나고 열 명 남짓한 일행이 다들 목이 쉬어 손짓 발짓으로 뒤풀이 장소를 정했다. 그때 길 건너에서 누가 전주를 흥얼거렸다. 방금까지 치킨 두 글자도 입 밖에 못 내던 그분이 차로 두 개 너머까지 쩌렁쩌렁하게 응원법 한 소절을 다 외쳤다.",
     "올해 어느 공연 가?",
     "SS석 당첨됐어?",
-    "한 장 남는 사람 없어?",
-    "이번엔 어디 호텔 묵어?",
+    "표 한 장 남는 사람 없어?",
+    "이번엔 어느 호텔에 묵어?",
     "공연 끝나고 치킨 먹으러 갈 사람?",
     "폰 갤러리는 공연장 밖에서 톡방 사람들과 찍은 단체 사진으로 가득하다. [[A]]는 상업주의에 너무 물들었다고 본다. [[V]]는 [[A]]가 현장에도 안 오면서 인터넷에서 맨날 무슨 고인물 행세냐고 생각한다.",
     "티켓 오픈 전에 뒤풀이 식당까지 예약해 뒀다."
@@ -3728,7 +3728,7 @@ const locales = {
    "Y": [
     "크립톤과 이토 히로유키 사장님 덕후",
     "크립톤 퓨처 미디어의 역사, 비즈니스 모델, 라이선스 제도, 창작 생태계와 관계자들이 그동안 해 온 발언에 정통하다.",
-    "단톡방에서 누가 금요일 티켓 오픈 몇 시냐고 물었다. 90분짜리 업계 강연을 보내면서 특히 후반부를 잘 보라고 당부했다. 중국어 자막이 없다는 말이 나오자 [[Y]]는 직접 듣고 번역해 둔 원고에서 네 화면을 캡처해 보냈다.",
+    "단톡방에서 누가 금요일 티켓팅 몇 시냐고 물었다. 90분짜리 업계 강연 영상을 보내면서 후반부는 꼭 보란다. 한글 자막이 없다는 말에 [[Y]]가 직접 번역해 둔 원고를 캡처해서 네 장이나 보냈다.",
     "[[K]]와 전시회를 보러 갔다. [[K]]가 등신대 앞에 10분간 쪼그려 앉아 각도를 찾는 동안 [[Y]]는 옆의 회사 연혁 패널을 왼쪽부터 오른쪽까지 모조리 찍었다. 돌아온 둘은 입을 모아 드디어 최애를 만났다고 했다.",
     "넌 크립톤을 전혀 몰라.",
     "이토 히로유키 씨가 창작자들을 위해 얼마나 많은 일을 했는지 알아?",
@@ -3776,7 +3776,7 @@ const locales = {
     "덕질판 정치인",
     "단톡방 개설, 관리자 임명, 입장문 발표, 각계의 관계 조율에 열심이다. 남들이 방에서 싸움이 났다는 걸 막 알았을 때 이미 그 건만 논의할 운영진 톡방을 만들어 놨다.",
     "처음 방을 만든 이유는 단순했다. 원래 방에 규칙이 너무 많아서. 반년 뒤 자기 방의 규칙 개정판이 나왔다. 지난 개정판을 올바르게 이해하는 방법에 대한 보충 설명이 첨부돼 있었다.",
-    "한번은 전체 투표에서 찬성 17표, 반대 16표가 나왔다. 누가 나머지 400명은 어떻게 계산하냐고 물었다. 공지 마지막 줄의 ‘방 멤버 전원’을 ‘많은 방 멤버’로 고쳐서 보냈다.",
+    "한번은 전체 투표에서 찬성 17표, 반대 16표가 나왔다. 누가 나머지 400명은 어떻게 된 거냐고 묻자 공지 마지막 줄의 ‘회원 전원’을 ‘다수의 회원’으로 슬쩍 고쳐서 올렸다.",
     "동지 여러분, 우리는 단결해야 합니다.",
     "관리자 여러분은 입장을 통일해 주시기 바랍니다.",
     "불순한 의도를 가진 자들의 선동에 휘둘려선 안 됩니다.",
@@ -3976,7 +3976,7 @@ const locales = {
     "토요일 밤에 여기 온다면서 어떻게 같은 시간에 옆 도시에도 있어? 어디 있는 애가 진짜야?"
    ],
    "say1F": [
-    "5분이면 비리비리 함장 멤버십 갱신 되려나? 설명에 왜 멤버십 선예매 얘기가 없지?"
+    "5분 남았다고? 지금 채널 멤버십 다시 가입해도 되나? 왜 설명란에 멤버십 선예매 링크가 없지?"
    ],
    "say1G": [
     "「겉과 속의 러버즈」만 들으면 버튼 누르고 싶어져. 팔꿈치가 남한테 안 닿는 자리로 잡아 줄 수 있어?"
@@ -4024,7 +4024,7 @@ const locales = {
     "누구 나랑 굿즈 줄 설래? 내가 “한 박스 주세요” 하기 전에 입 막아 줄 사람이 필요해."
    ],
    "say1V": [
-    "교통편도 숙소도 식당도 예약했어. 이제 아주 사소한 거 하나만 있으면 돼. 입장 자격."
+    "기차표도 끊고 숙소랑 뒤풀이할 치킨집도 예약했어. 이제 진짜 사소한 거 딱 하나만 있으면 돼. 공연 티켓."
    ],
    "say1W": [
     "내 차에 두 명 더 욱여넣을 수 있어. 조수석 애가 머리가 좀 길어. 인형 얘기야. 너희 둘은 뒷자리 타."
@@ -4042,7 +4042,7 @@ const locales = {
     "지난번 좌석도 나한테 있어. 기둥에 가리는 줄까지 동그라미 쳐 놨어. 잠깐, 이번엔 왜 그 기둥을 VIP석에 넣었지?"
    ],
    "say1AB": [
-    "근처에 40명 앉을 수 있는 가게 아는 분? 표 있는 분은 공연 보러 가시고 없는 분은 제 쪽으로 오세요. 반성회 엽니다."
+    "근처에 40명 단체 예약 되는 고깃집 아시는 분? 티켓팅 성공하신 분들은 공연 보러 가시고, 광탈하신 분들은 저랑 뒤풀이 겸 반성회 합시다."
    ],
    "say1AC": [
     "가는 사람은 1, 표 못 잡은 사람은 2. 음성 메시지 보내지 마세요. 방금 8초짜리 비명을 여덟 명으로 집계했어요."
@@ -4174,7 +4174,7 @@ const locales = {
     "옆에서 하는 사운드 체크를 들으며 내 자리에선 저음만 들릴지 가늠한다.",
     "방 사람들에게 몇 시에 도착하는지 한 명씩 물어보고 뒤풀이 자리도 예약한다.",
     "앞사람이랑 캔배지 교환 중. 이제 한 종류만 남았다.",
-    "앞사람에게 옛날 핫피를 팔 건지, 티켓도 있는지 묻는다."
+    "앞사람한테 예전 공연 핫피 양도할 생각 있는지, 티켓 반권도 남아 있는지 묻는다."
    ],
    "q3": [
     "출근길에 또 같은 곡이 다섯 버전이나 피드에 떴다. 뭘 저장할까?",
@@ -4212,7 +4212,7 @@ const locales = {
     "내 옷 몇 년도 건지 맞혀 봐."
    ],
    "q7": [
-    "방 사람들이 동인 CD를 같이 내려고 하는데 한 명이 더 필요하다. 뭘 맡을까?",
+    "단톡방 멤버들끼리 동인 CD를 내기로 했는데 한 명이 더 필요하다. 넌 뭘 맡을래?",
     "재킷 실사 촬영. 차는 나한테 있어. 반사판 누가 들어 줄래?",
     "믹싱 전에 트랙별로 한번 들려줘. 한 소절 다시 조교하고 싶어.",
     "작곡 의뢰. 그분 전 명의로 활동할 때부터 들었거든.",
@@ -4245,7 +4245,7 @@ const locales = {
     "UTAU 신청해도 돼? 미리 정해 두자. 또 사흘씩 토론하지 말고."
    ],
    "q11": [
-    "방장이 단톡방을 해산하기로 했다. 마지막 1초에 뭘 했을까?",
+    "방장이 단톡방을 없애기로 했다. 마지막 1초에 넌 뭘 했을까?",
     "마지막 화면을 캡처했다. 옆방 일곱 개가 결말을 기다리고 있다.",
     "방 공유 파일을 백업했다. 고정된 복구 링크도 복구가 필요하단 걸 알았다.",
     "크립톤 라이선스 관련 인터뷰를 끝까지 올렸다.",
@@ -4257,7 +4257,7 @@ const locales = {
     "입덕한 지 석 달, 옷장 속 팬 경력은 합쳐서 40년. MIKU EXPO 2019 ASIA의 빨간 핫피, 일명 ‘대홍포’를 거금 주고 구했다. 신입이 오면 꼭 묻는다. “그때 어느 구역에 앉았어?”",
     "[[A]]가 그날 공연 끝나고 비가 왔다고 한다. 소맷부리를 만지며 “어쩐지 물자국이 있더라.” [[A]]가 말한다. “다른 공연 얘긴데.”",
     "제일 무서운 건 원래 주인이다. 6년 전 단체 사진이 올라오자 뒷줄의 빨간 핫피에 동그라미를 쳤다. “찾았다, 이게 나야.” 30초 뒤 원래 주인도 같은 사람에게 동그라미를 쳤다.",
-    "티켓 반쪽이랑 손목띠랑 그날 프로그램북, 일괄로 파시나요?",
+    "티켓 반권이랑 손목띠, 그날 프로그램북까지 일괄로 양도하시나요?",
     "그때 이 옷 입고 공연장에서 찍은 사진 있나요? 얼굴 안 나온 걸로요.",
     "[[U]]의 감정 결과. 옷은 진품이다.",
     "입덕하던 날, 핫피는 이미 고인물이었다."
@@ -4266,7 +4266,7 @@ const locales = {
     "그때 현장에서 들은 곡으로. 잠깐만, 판매자한테 물어볼게."
    ],
    "say1AF": [
-    "공연만 보고 티켓은 안 모으는 분? 제가 사요."
+    "공연 끝나고 티켓 안 모으시는 분? 반권 삽니다."
    ],
    "say2AF": [
     "옛날 단체 사진으로 하자. 아직 자르지 마. 내 옷을 못 찾았어."
@@ -4287,28 +4287,28 @@ const locales = {
  },
  "fr": {
   "ui": {
-   "V家图鉴": "Guide des fans",
+   "V家图鉴": "Guide des fans de Vocaloid",
    "我们都是": "On est tous ",
    "V家厨": "fans de Vocaloid",
    "我们都是V家厨": "On est tous fans de Vocaloid",
-   "我是V家厨。": "J’adore Vocaloid.",
+   "我是V家厨。": "Moi, je suis fan de Vocaloid.",
    "啊，我也是……哈哈。": "Ah, moi aussi… haha.",
    "哇，你们也是？！": "Quoi, vous aussi ?!",
    "我们好好相处吧！": "Alors, on devient potes ?",
    "没问题！": "Ça marche !",
    "然而，这五个人却": "Et pourtant, ces cinq-là ",
    "无法成为朋友。": "ne deviendront jamais amis.",
-   "群聊现场": "Discussion",
-   "随机一位": "Au hasard",
+   "群聊现场": "Dans le chat",
+   "随机一位": "Un fan au hasard",
    "我的成分": "Mon profil",
    "测测我的成分": "Faire le test",
    "拉个群试试": "Créer un groupe",
    "全部": "Tous",
-   "入坑方式": "Découverte",
+   "入坑方式": "Premiers pas",
    "音游玩家": "Jeux de rythme",
-   "单推与声库": "Idoles et banques vocales",
+   "单推与声库": "Chouchous et banques vocales",
    "音乐与创作": "Musique et création",
-   "同人与线下": "Créations et rencontres",
+   "同人与线下": "Créations de fans et rencontres",
    "圈内生态": "Vie du fandom",
    "隐藏角色": "Persos cachés",
    "搜字母、歌名、梗…": "Lettre, titre, mème…",
@@ -4321,7 +4321,7 @@ const locales = {
    "围观群聊": "Lire le fil",
    "同好玩梗，测试结果仅供娱乐。": "Entre fans, pour rire. Test à prendre au second degré.",
    "回到开头": "Haut de page",
-   "你是第{n}位访问本站的用户": "Votre numéro de visiteur est le {n}",
+   "你是第{n}位访问本站的用户": "Vous êtes le visiteur nº {n}",
    "正在获取访客编号…": "Attribution du numéro…",
    "计数暂不可用": "Compteur indisponible",
    "离线版不计数": "Visites hors ligne non comptées",
@@ -4341,12 +4341,12 @@ const locales = {
    "关闭": "Fermer",
    "返回上文": "Retour au passage",
    "返回结果": "Retour au résultat",
-   "回到群聊": "Retour au groupe",
+   "回到群聊": "Retour au chat",
    "再抽一位": "Un autre",
    "回到成分": "Mon profil",
    "上一位": "Précédent",
    "下一位": "Suivant",
-   "已加入成分": "Ajouté",
+   "已加入成分": "Dans mon profil",
    "这不就是我": "C’est moi",
    "已加入我的成分": "Ajouté à mon profil",
    "已移除": "Retiré",
@@ -4372,7 +4372,7 @@ const locales = {
    "上一题": "Précédente",
    "单选，选最像你的一句": "Choisissez la réponse qui vous ressemble le plus.",
    "分": "pts",
-   "最像你的群友": "Votre meilleur match",
+   "最像你的群友": "Le fan qui vous ressemble le plus",
    "这三位怎么算出来的？": "Comment ce trio est-il choisi ?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Chaque réponse donne 3, 2 et 1 points à trois profils. En cas d’égalité, priorité au plus grand nombre de 3 points, puis à la dernière question ayant rapporté des points, puis à sa valeur. Ce trio est pour rire. Touchez une lettre pour lire la fiche.",
    "加入我的成分": "Ajouter à mon profil",
@@ -4525,7 +4525,7 @@ const locales = {
    "X": "Huit ans après la fermeture des serveurs, [[X]] a enfin réussi à faire tourner le mode entraînement de ce vieux jeu de rythme. Le groupe réclamait une vidéo. Lui voulait savoir si quelqu’un se souvenait d’un bref blocage après le choix du morceau. [[G]] a déniché une capture vidéo de l’époque. Ça bloquait bien. Une demi-heure après, [[X]] a publié les notes de mise à jour. « Correction d’un bug qui faisait démarrer la partie immédiatement après la sélection du morceau. »",
    "Y": "[[Y]] avait réuni les entretiens du patron en un volume et demandait l’avis du groupe. « À mon avis, il aurait préféré que tu passes ce temps à composer », a dit [[R]]. À deux heures du matin, [[Y]] a posté sa toute première chanson. Tout le monde réclamait les paroles. Après un long silence, il a demandé « Quelqu’un peut d’abord me montrer comment citer le chapitre dix-sept ? »",
    "Z": "Une nouvelle recrue a demandé dans le groupe le nom de la fille qui faisait tournoyer un poireau dans la vidéo. « Utilise la barre de recherche », a répondu [[Z]]. C’est ce qu’a fait [[AA]]. Même question, plus de dix ans plus tôt, sous un avatar familier. [[Z]] a fixé la capture un moment, puis a retrouvé la playlist pour débutants qu’on lui avait offerte ce jour-là.",
-   "AA": "[[AA]] a nettoyé l’enregistrement de la première projection du groupe. Adieu le grésillement du wok en bas, la chaise qu’on traîne à côté, le « bis ! » qui déraille au dernier rang. Après écoute, personne n’en voulait. Il a remis l’original en ligne. Quelqu’un a retrouvé l’instant où les légumes tombent dans le wok. « Écoutez. C’est là qu’on est arrivés. »",
+   "AA": "[[AA]] a nettoyé l’enregistrement de la première projection du groupe. Adieu le grésillement de la friteuse du snack en bas, la chaise qu’on traîne à côté, le « bis ! » qui déraille au dernier rang. Après écoute, personne n’en voulait. Il a remis l’original en ligne. Quelqu’un a retrouvé l’instant où le patron plonge les frites dans l’huile. « Écoutez. C’est là qu’on est arrivés. »",
    "AB": "À la rencontre organisée par [[AB]], on bâillait d’ennui à la billetterie. Pour la photo de groupe, les proprios d’itasha et les cosplayeurs invités gratuitement remplissaient tout le cadre. Dans le groupe, quelqu’un a demandé où était passé l’organisateur. Le photographe a posté la photo avant recadrage. Il était là, accroupi dans un coin, à pousser des cartons pleins de goodies hors champ.",
    "AC": "[[AC]] voulait réunir les clans ennemis pour qu’ils fassent la paix en personne. Rien que le choix du lieu a relancé les hostilités. Puis le groupe a appris que le prix du métro allait augmenter. « Il faut que je paie l’entrée pour venir me faire insulter par toi, maintenant ? » Les clans se sont enfin mis à liker les messages du camp adverse. [[AC]] en a profité pour lancer un vote. Pour la première fois de son histoire, le groupe a adopté une motion à l’unanimité. On continue à s’engueuler en ligne.",
    "AD": "[[AD]] a balancé dans le groupe d’à côté les bords d’une affiche de fête. Le gars qui l’avait publiée n’avait pas dit un mot pour l’anniversaire de la fille sur son avatar. Et sur l’affiche, c’était sa nouvelle chouchoute qui coupait le gâteau avec lui. L’engueulade pour savoir de qui c’était l’anniversaire a même fait débarquer l’artiste. Là, [[AD]] a enfin remis le milieu de l’image. Sur le gâteau figurait le badge du gars. Il fêtait l’anniversaire de son embauche.",
@@ -4606,7 +4606,7 @@ const locales = {
    "H": [
     "Accro aux jeux de rythme en arcade",
     "Il a découvert Vocaloid avec maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin ou SOUND VOLTEX. Pour retenir un morceau, il se fie aux BPM, à la difficulté précise, aux enchaînements, à l’auteur de la partition, aux passages corsés et au pourcentage de réussite.",
-    "Au resto de grillades, tu fredonnes le morceau un bon moment. Il connaît pas. Tu poses tes baguettes et tu frottes du bout des doigts le bord de la table en faisant un cercle de gauche à droite. Il relève la tête d’un coup. « Aaaah ! C’est juste là que j’ai raté mon SSS+ hier ! »",
+    "À la brasserie, t’as beau lui fredonner la moitié du morceau, ça lui dit rien. Tu poses ta fourchette et tu traces un arc de cercle de gauche à droite sur le bord de la table. Il relève la tête d’un coup. « Aaaah ! C’est pile là que j’ai raté mon SSS+ hier ! »",
     "Le lendemain, il t’invite à écouter un nouveau titre. Sur place, premier arrêt au comptoir pour acheter des gants. Quarante minutes d’attente devant le lave-linge et c’est enfin à vous. Il choisit un morceau que tu écoutes depuis huit ans. Il vient d’arriver dans le jeu ce matin, personne n’a encore testé la partition violette.\n\nDans la file pour maimai, il sort son portable et lance une partie de PJSK. Tu lui demandes où est [[J]], qui devait venir aussi. Il lève les yeux. « T’as ajouté lequel de mes deux comptes ? »",
     "C’est quoi ton morceau Vocaloid préféré ?",
     "« The Disappearance of Hatsune Miku ».",
@@ -4617,7 +4617,7 @@ const locales = {
     "Quand t’écoutes de la musique, tes mains s’arrêtent jamais. T’as déjà fait un Full Combo sur la table à manger."
    ],
    "I": [
-    "Fan des Virtual Singers de PJSK",
+    "Fan des chanteurs virtuels de PJSK",
     "Il joue à PJSK pour Hatsune Miku et les cinq autres Virtual Singers. Il guette les nouvelles cartes des six, leurs tenues, les clips 3D et les versions Virtual Singer. Il tient un tableau Excel du taux de présence de Miku dans les chansons de chaque groupe.",
     "Le teaser sort. [[D]] fait une capture pile sur l’image où deux persos se regardent. [[I]] écoute trois fois chaque canal du casque séparément et jure que le « ah » à droite, c’est Megurine Luka. La version complète sort le lendemain. C’est une guitare.",
     "Ses potes lui conseillent de supprimer le tableau pour arrêter de s’énerver tous les jours. Il le fait. Les premiers à demander s’il peut le récupérer, c’est eux. Demain, c’est l’anniversaire de MEIKO. Il leur faut d’urgence le minutage de chaque plan où elle apparaît seule.",
@@ -4674,7 +4674,7 @@ const locales = {
     "Fan de synthèse vocale tous moteurs confondus",
     "En plus de VOCALOID, il écoute de l’UTAU, du Synthesizer V et du CeVIO. Il adore Kasane Teto, KAFU, Stardust et Hanakuma Chifuyu. La voix change de moteur ? Il suit.",
     "Sur son disque, deux reprises de Kasane Teto aux réglages différents. L’une grésille comme si elle chantait à travers un vieux poste de radio, l’autre te frôle l’oreille d’un souffle. Il aime les deux. Quelqu’un dit que la nouvelle version peut enfin mettre l’ancienne à la retraite. Le soir même, il monte quarante minutes de best of de l’ancienne.",
-    "Le créateur du groupe lui demande de classer la nouvelle playlist. Il la rend avec la banque vocale, le moteur et la personne chargée du réglage pour chaque titre. La réponse tient en quelques mots. « Je voulais juste séparer chinois et japonais. »",
+    "Le créateur du groupe lui demande de classer la nouvelle playlist. Il la rend avec la banque vocale, le moteur et la personne chargée du réglage pour chaque titre. La réponse tient en quelques mots. « Je voulais juste une liste en français et une en japonais. »",
     "J’aime cette voix, c’est tout.",
     "Pourquoi ça devrait forcément être du VOCALOID ?",
     "Quand vous dites Vocaloid, vous comptez UTAU dedans ?",
@@ -4682,7 +4682,7 @@ const locales = {
     "Deux oreilles, quatre moteurs. La sémantique attendra."
    ],
    "O": [
-    "Fan du producteur",
+    "Fan avant tout du compositeur",
     "Ce qu’il aime, c’est le producteur lui-même et sa patte musicale. Miku, GUMI, KAFU, Teto, ou même si le producteur finit par chanter lui-même, il reste fidèle. Il collectionne les albums physiques et connaît les premières œuvres et tous les pseudos.",
     "Huit mesures à peine et il lâche « Cette basse, je sais direct qui c’est ». Il ouvre la description. Raté pour le compositeur, raté pour l’arrangeur. Il fait défiler le générique jusqu’en bas. À la basse, c’est bien la personne qu’il avait en tête. [[O]] s’attribue un sans-faute.",
     "À chaque nouveau projet de son producteur préféré, il fait écouter à tout le monde le tout premier morceau de l’artiste. Un nouveau demande où on peut l’écouter. Il fouille un bon moment, lui tend un CD épuisé depuis des lustres et lui demande au passage s’il a encore un lecteur chez lui.",
@@ -4695,7 +4695,7 @@ const locales = {
    "P": [
     "Défenseur de la version originale",
     "L’original, l’interprète d’origine, la date de publication et les crédits, c’est sacré. Écris « mieux que l’original » sous une reprise et il débarque dans la seconde. Le pire, c’est quand on prend une reprise pour l’original.",
-    "Dans ses favoris, il a un dossier « La prochaine fois qu’on me demande ». Pour un seul morceau, il y a l’original, la republication autorisée, la version chantée par l’auteur, celle sous-titrée en chinois et même les liens directs vers les commentaires où les gens se sont engueulés là-dessus.",
+    "Dans ses favoris, il a un dossier « La prochaine fois qu’on me demande ». Pour un seul morceau, il y a l’original, la republication autorisée, la version chantée par l’auteur, celle sous-titrée en français et même les liens directs vers les commentaires où les gens se sont engueulés là-dessus.",
     "En fouillant les archives, il tombe sur un abruti à l’avatar par défaut qui demandait il y a huit ans sous l’original pourquoi c’était moins bien que la version chantée par un humain. Il allait lui répondre deux mots quand il remarque le bouton « Supprimer » à droite du commentaire.",
     "Le lien de l’original ?",
     "Merci de respecter l’auteur.",
@@ -4714,7 +4714,7 @@ const locales = {
     "Ce rire qu’ils ont coupé au montage de la version officielle, c’est précisément pour lui que tu l’avais mise en favori."
    ],
    "R": [
-    "Vrai producteur et spécialiste du réglage vocal",
+    "Celui qui compose et règle les voix pour de vrai",
     "Il a vraiment l’éditeur VOCALOID sur son ordi. Il étudie les phonèmes, les paramètres, les respirations, la dynamique, le mixage, le mastering et les arrangements. Pendant qu’on se demande si Hatsune Miku aime tel ou tel personnage, lui cherche pourquoi elle articule si mal sur cette phrase.",
     "Deux heures du matin. À travers le mur, sa famille entend une fille répéter « Reviens, reviens, reviens ». Au petit déjeuner, quelqu’un finit par lui demander s’ils se sont disputés. Il explique qu’il n’arrive pas à régler le « re » de « reviens ».",
     "Le matin, il poste deux versions dans le groupe pour savoir laquelle sonne le plus naturellement. Dix-sept voix contre trois, victoire nette. Il retourne voir son historique d’export. Il a envoyé deux fois le même fichier.",
@@ -4799,11 +4799,11 @@ const locales = {
    "Y": [
     "Fan de Crypton et de Hiroyuki Itoh",
     "Il connaît l’histoire de Crypton Future Media, son modèle économique, son système de licences, sa communauté créative et les déclarations de ses dirigeants au fil des ans.",
-    "Quelqu’un demande à quelle heure les billets seront en vente vendredi. Il poste une conférence professionnelle d’une heure et demie en recommandant de bien suivre la deuxième partie. On signale l’absence de sous-titres chinois. [[Y]] envoie aussitôt quatre captures de la traduction qu’il a faite à l’oreille.",
+    "Quelqu’un demande à quelle heure les billets seront en vente vendredi. Il poste une conférence professionnelle d’une heure et demie en recommandant de bien suivre la deuxième partie. On signale l’absence de sous-titres en français. [[Y]] envoie aussitôt quatre captures de la traduction qu’il a faite à l’oreille.",
     "Il visite une expo avec [[K]]. Pendant que [[K]] passe dix minutes accroupi devant une silhouette grandeur nature à chercher le bon angle, [[Y]] photographie le panneau historique d’à côté de gauche à droite. Tous deux rentrent en disant qu’ils ont enfin vu leur idole.",
     "Tu ne connais absolument rien à Crypton.",
     "Tu sais tout ce que Hiroyuki Itoh a fait pour les créateurs ?",
-    "On devrait s’inspirer de la vision du développement de Crypton.",
+    "On ferait bien de s’inspirer de la stratégie de Crypton.",
     "Je vous conseille de lire attentivement l’interview de l’époque.",
     "[[K]] lâche « Putain, moi c’est Hatsune Miku que j’aime, Hiroyuki Itoh je m’en fous. »\n\n[[Y]] s’apprête à compiler les Œuvres choisies de Hiroyuki Itoh.",
     "Les autres collectionnent les cartes limitées. Toi, les interviews du patron en version intégrale."
@@ -4840,7 +4840,7 @@ const locales = {
     "Dernier jour pour les billets à tarif réduit.",
     "Il y aura aussi des goodies exclusifs sur place.",
     "Quelqu’un connaît du monde à la salle ?",
-    "Tu lui demandes s’il aime Miku ou PJSK.\n« Les deux. »\n\nTu lui demandes s’il a gagné ou perdu. Il répond « J’ai fait du bénéfice. »",
+    "Tu lui demandes s’il préfère Miku ou PJSK.\n« Les deux. »\n\nTu lui demandes s’il a gagné ou perdu. Il te répond « Moi, j’ai fait du bénéfice. »",
     "Les deux camps qui s’engueulent sont sur ta liste de préventes."
    ],
    "AC": [
@@ -4929,7 +4929,7 @@ const locales = {
     "a transféré l’historique de la discussion à sept groupes."
    ],
    "topic0": [
-    "Choix de la sonnerie",
+    "Une chanson pour la sonnerie du lycée",
     "La radio du lycée nous laisse choisir un titre Vocaloid pour la sonnerie de fin des cours. On a 30 secondes. Donnez les titres et si possible le minutage.",
     "Réponse de la radio du lycée. « Trop tard, le “hé, hé, hé” du test son vient de résonner dans tout le lycée. »"
    ],
@@ -5027,7 +5027,7 @@ const locales = {
     "On pourrait changer la sonnerie de début des cours aussi ? À force de passer ma chanson préférée, ils commencent à m’en dégoûter."
    ],
    "topic1": [
-    "Date de concert supplémentaire",
+    "Une date de plus !",
     "C’est officiel, ils ajoutent une date samedi soir ! Ouverture de la billetterie dans cinq minutes. Qui vient avec moi ?",
     "Cinq minutes plus tard, le groupe « Samedi on va voir Miku ensemble » a été rebaptisé « Samedi on va faire des photos ensemble devant la salle »."
    ],
@@ -5047,7 +5047,7 @@ const locales = {
     "Si elle est ici samedi soir, comment elle fait pour être aussi dans la ville d’à côté à la même heure ? C’est laquelle la vraie ?"
    ],
    "say1F": [
-    "Cinq minutes, ça suffit pour renouveler mon abonnement Capitaine ? Je vois rien sur la prévente réservée aux abonnés dans la description."
+    "Cinq minutes, j’ai le temps de me réabonner à la chaîne ? Je le trouve pas, le lien pour la prévente réservée aux abonnés."
    ],
    "say1G": [
     "Dès que j’entends « Two-Faced Lovers », j’ai envie de taper sur des boutons. Je peux avoir une place où je risque pas de filer des coups de coude ?"
@@ -5095,7 +5095,7 @@ const locales = {
     "Qui fait la queue aux goodies avec moi ? Il me faut quelqu’un pour me mettre la main sur la bouche avant que je dise « Je prends un carton »."
    ],
    "say1V": [
-    "Trajet réservé, hôtel réservé, resto réservé. Il manque juste un tout petit détail. Le droit d’entrer."
+    "Train, hôtel, resto, tout est réservé. Il me manque juste un petit détail. Le billet du concert."
    ],
    "say1W": [
     "Je peux encore caser deux personnes dans ma voiture. La passagère devant a les cheveux un peu longs. Je parle de la poupée. Vous deux, derrière."
@@ -5190,7 +5190,7 @@ const locales = {
     "Dessin terminé. Il faut qu’elles soient collées comme ça sinon le cadre en coupe une. Tu me demandes si j’ai fait exprès ? Oui."
    ],
    "say2U": [
-    "Compressez pas tout de suite, le rond est parfait pour un badge de 58 mm. Comment ça, y a déjà quelqu’un qui veut réserver juste celle de gauche ?"
+    "Compressez pas l’image tout de suite, le format rond est pile ce qu’il faut pour un badge de 58 mm. Comment ça, y a déjà quelqu’un qui veut juste le perso de gauche ?"
    ],
    "say2V": [
     "La photo de groupe après le concert. Zoomez sur la mer de lumières vertes. Le bâton qui a oublié de changer ses piles, c’est moi."
@@ -5226,7 +5226,7 @@ const locales = {
     "Un pote t’envoie quinze secondes d’enregistrement et te demande si tu connais. Tu réponds quoi ?",
     "Oui ! Celle qui fait « chili à l’ail » !",
     "Attends, juste après, Teto est censée tourner la tête.",
-    "Quand tu fredonnes, ça me dit rien. Prête-moi la table que je tape deux coups.",
+    "Comme ça, en fredonnant, ça me dit rien. Bouge ton verre, que je tape le rythme sur la table.",
     "Ça date. Rien que d’entendre ça, je revois une rangée de commentaires défiler.",
     "C’est quel live karaoké ? Envoie le minutage."
    ],
@@ -5283,7 +5283,7 @@ const locales = {
     "Tu devines de quelle année est ma tenue ?"
    ],
    "q7": [
-    "Le groupe prépare un CD de fans et il manque quelqu’un. Tu prends quelle partie ?",
+    "Le groupe prépare un CD de fans. Il manque quelqu’un dans l’équipe. Tu t’occupes de quoi ?",
     "La photo de couverture. J’ai la voiture, qui tient le réflecteur ?",
     "Faites-moi écouter les pistes séparées avant le mixage, je veux reprendre le réglage d’une phrase.",
     "Commander un morceau. Je l’écoutais déjà sous son ancien pseudo.",
@@ -5291,7 +5291,7 @@ const locales = {
     "Apporter trois casques pour l’écoute. Oui, j’égaliserai les volumes avant."
    ],
    "q8": [
-    "Quelqu’un hurle « RÉSURRECTION !!! » dans le groupe. Qu’est-ce que tu espères voir en ouvrant la discussion ?",
+    "Quelqu’un hurle « C’EST DE RETOUR !!! » dans le groupe. Qu’est-ce que tu espères voir en ouvrant le chat ?",
     "Mon idole est enfin en live. Attends, je suis dans quel groupe ?",
     "Le vieux jeu de rythme dont même l’installeur est devenu introuvable fonctionne de nouveau.",
     "Un producteur que je suivais sur Nico vient de sortir un morceau sans prévenir.",
@@ -5308,7 +5308,7 @@ const locales = {
     "Pour la photo, mettez-moi avec les anciens."
    ],
    "q10": [
-    "Le chef du groupe te tend le micro pour choisir le prochain morceau. Tu dis…",
+    "L’admin te passe le micro. À toi de choisir le prochain morceau. Tu dis…",
     "« Senbonzakura », celle-là tout le monde devrait pouvoir suivre.",
     "Celle qu’on vient d’entendre, on pourrait passer à la version Virtual Singer ?",
     "Attendez, j’ai retrouvé la toute première publication de ce titre.",
@@ -5316,7 +5316,7 @@ const locales = {
     "On peut demander de l’UTAU ? Mettons-nous d’accord avant d’y repasser trois jours."
    ],
    "q11": [
-    "Le chef décide de dissoudre le groupe. Que fais-tu à la dernière seconde ?",
+    "L’admin s’apprête à supprimer le groupe. Tu fais quoi à la dernière seconde ?",
     "Une dernière capture d’écran. Sept autres groupes attendent le dénouement.",
     "Je sauvegarde les fichiers. Le lien de secours épinglé a lui aussi besoin d’un lien de secours.",
     "Je finis de poster l’interview sur les licences de Crypton.",
@@ -5325,7 +5325,7 @@ const locales = {
    ],
    "AF": [
     "Le parvenu qui s’achète un passé de vétéran",
-    "Trois mois de fandom, quarante ans d’ancienneté dans le placard. Il a payé une fortune le happi rouge de MIKU EXPO 2019 ASIA, surnommé « la grande robe rouge ». À chaque nouveau il demande « T’étais dans quel bloc à l’époque ? »",
+    "Trois mois dans le fandom, quarante ans d’ancienneté dans le placard. Il a payé une fortune le fameux happi rouge de MIKU EXPO 2019 ASIA. Dès qu’un nouveau débarque, il lui demande « T’étais dans quelle tribune, toi, à l’époque ? »",
     "[[A]] se souvient de la pluie à la sortie. Il touche sa manche. « Ça explique cette auréole. » [[A]] précise « Je parlais d’un autre concert. »",
     "Sa hantise, c’est l’ancien propriétaire. Sur une photo de groupe prise six ans plus tôt, il entoure un happi rouge au dernier rang. « Trouvé, c’est moi ! » Trente secondes après, l’ancien propriétaire entoure la même personne.",
     "Le billet, le bracelet et le programme du jour, vous faites un lot ?",
@@ -5370,19 +5370,19 @@ const locales = {
    "然而，这五个人却": "Thế mà cả năm người ",
    "无法成为朋友。": "lại chẳng thể làm bạn.",
    "群聊现场": "Trò chuyện nhóm",
-   "随机一位": "Ngẫu nhiên",
+   "随机一位": "Chọn ngẫu nhiên",
    "我的成分": "Gu của tôi",
-   "测测我的成分": "Thử xem gu gì",
+   "测测我的成分": "Thử xem mình thuộc kiểu nào",
    "拉个群试试": "Lập nhóm thử",
    "全部": "Tất cả",
-   "入坑方式": "Cơ duyên",
-   "音游玩家": "Game âm nhạc",
-   "单推与声库": "Bias và ngân hàng giọng hát",
+   "入坑方式": "Cơ duyên lọt hố",
+   "音游玩家": "Dân chơi game nhịp điệu",
+   "单推与声库": "Bias và thư viện giọng hát",
    "音乐与创作": "Nhạc và sáng tác",
-   "同人与线下": "Đồng nhân và gặp mặt",
+   "同人与线下": "Fan sáng tác và gặp mặt",
    "圈内生态": "Chuyện fandom",
    "隐藏角色": "Nhân vật ẩn",
-   "搜字母、歌名、梗…": "Chữ cái, bài hát, meme…",
+   "搜字母、歌名、梗…": "Tìm theo chữ cái, tên bài, meme…",
    "选择分类": "Chọn danh mục",
    "清空搜索": "Xóa tìm kiếm",
    "互动": "Tương tác",
@@ -5401,19 +5401,19 @@ const locales = {
    "这不就是我吗": "Đúng là mình!",
    "查看全部": "Xem tất cả",
    "找到 {n} 位群友": "Tìm thấy {n} người",
-   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Hết 26 chữ cái rồi, nhưng vẫn còn vài nhân vật đáng kể riêng.",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Dùng hết 26 chữ cái rồi mà vẫn còn mấy gương mặt xứng đáng được giới thiệu riêng.",
    "查看": "Xem",
    "读全文": "Đọc tiếp",
    "这个群里暂时没找到。": "Không tìm thấy ai.",
-   "试试在全部群友里找找。": "Thử tìm trong mọi nhóm nhé.",
+   "试试在全部群友里找找。": "Thử tìm trong toàn bộ thành viên nhé.",
    "换个关键词，也可以输入群友的字母。": "Thử từ khóa khác hoặc mã chữ cái của thành viên.",
-   "搜索全部分类": "Tìm mọi danh mục",
+   "搜索全部分类": "Tìm trong mọi danh mục",
    "回到全部群友": "Xem mọi người",
    "关闭": "Đóng",
    "返回上文": "Quay lại",
    "返回结果": "Về kết quả",
    "回到群聊": "Về nhóm chat",
-   "再抽一位": "Chọn tiếp",
+   "再抽一位": "Chọn thêm một người",
    "回到成分": "Về gu của tôi",
    "上一位": "Trước",
    "下一位": "Sau",
@@ -5429,7 +5429,7 @@ const locales = {
    "仅保存在当前浏览器。": "Chỉ lưu trong trình duyệt này.",
    "当前浏览器未开启本地保存，刷新后选择将清空。": "Bộ nhớ cục bộ bị tắt. Tải lại sẽ xóa lựa chọn.",
    "复制成分": "Sao chép gu",
-   "我的V家厨成分": "Gu fan Vocaloid của tôi",
+   "我的V家厨成分": "Tôi thuộc kiểu fan Vocaloid nào?",
    "已复制": "Đã sao chép",
    "选中文字手动复制": "Chọn và sao chép văn bản",
    "请长按复制": "Nhấn giữ để sao chép",
@@ -5447,8 +5447,8 @@ const locales = {
    "这三位怎么算出来的？": "Ba người này được chọn thế nào?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Mỗi đáp án cộng lần lượt 3, 2, 1 điểm cho ba kiểu. Nếu hòa, ưu tiên số lần được 3 điểm, sau đó là câu ghi điểm muộn hơn rồi đến số điểm ở câu đó. Ba vị trí đầu chỉ để vui. Nhấn chữ cái để xem hồ sơ.",
    "加入我的成分": "Thêm vào gu của tôi",
-   "让这三位聊聊": "Để ba người trò chuyện",
-   "你的V家厨成分": "Gu fan Vocaloid của bạn",
+   "让这三位聊聊": "Cho ba người này nói chuyện",
+   "你的V家厨成分": "Bạn thuộc kiểu fan Vocaloid nào?",
    "重新测": "Làm lại",
    "保存结果卡": "Lưu thẻ kết quả",
    "我的成分  /  TOP 3": "Gu của tôi  /  TOP 3",
@@ -5469,7 +5469,7 @@ const locales = {
    "换群友": "Đổi thành viên",
    "随机换一桌": "Đổi nhóm ngẫu nhiên",
    "已满 5 位，先取消一位。": "Đã đủ 5 người. Bỏ chọn một người trước.",
-   "已满 5 位。点亮着的名字可以取消选择。": "Nhóm đã đủ người. Nhấn tên đang sáng để bỏ chọn.",
+   "已满 5 位。点亮着的名字可以取消选择。": "Đã đủ 5 người. Nhấn lại vào tên đang sáng để bỏ chọn.",
    "已满 5 位 · 开聊": "Bắt đầu · 5 người",
    "群聊番外": "Ngoại truyện nhóm chat",
    "空耳揭晓": "Lời thật là gì?",
@@ -5496,11 +5496,11 @@ const locales = {
    "Lời người biên soạn",
    "Bản nhại của fan. Y đặt tên bài và viết lời bình. Các giai thoại được kể lại từ nguồn công khai. Trích dẫn có nguyên văn tiếng Nhật. Bản dịch không chính thức.",
    "Bàn về tốc độ ngón tay",
-   "Hồi cấp ba, Itoh mất một tiếng rưỡi đi tàu đến trường. Tan học, ông về thẳng nhà tập ghi-ta một mình. Đám mê rock thời ấy thi thố như vận động viên. Đánh nhanh rồi còn phải biết vài ngón độc để trổ tài. Itoh dần thấy mệt. Nghe nói chỉ cần lập trình là máy tính sẽ chơi thay, ông thấy cách này hay đấy. Nhiều năm sau, trong một chương trình phát thanh, người dẫn thấy cây đàn sau lưng ông, bèn hỏi ông còn chơi không.",
+   "Hồi cấp ba, Itō mất một tiếng rưỡi đi tàu đến trường. Tan học, ông về thẳng nhà tập ghi-ta một mình. Đám mê rock thời ấy thi thố như vận động viên. Đánh nhanh rồi còn phải biết vài ngón độc để trổ tài. Itō dần thấy mệt. Nghe nói chỉ cần lập trình là máy tính sẽ chơi thay, ông thấy cách này hay đấy. Nhiều năm sau, trong một chương trình phát thanh, người dẫn thấy cây đàn sau lưng ông, bèn hỏi ông còn chơi không.",
    "Tôi chỉ chạm vào đàn để tập phục hồi chức năng ngón tay thôi.",
    "[[H]] chép câu này vào đơn xin nghỉ học. Thầy hỏi sao tập phục hồi chức năng lại phải mua tới bốn mươi xu ở tiệm game.",
    "Về thời gian đi về của một bản nhạc",
-   "Itoh và một người bạn chơi nhạc ở nước ngoài tình cờ dùng cùng loại thiết bị. Hai người hẹn cùng viết một bản nhạc. Itoh lưu phần mình vào đĩa mềm rồi gửi qua đường hàng không. Người bạn thêm một đoạn rồi gửi trả. Qua mấy lượt, lúc bản nhạc hoàn thành, Itoh chẳng còn nhớ nổi cảm giác hào hứng ban đầu. Khi biết tốc độ của Internet ở trường đại học, ông nhận ra có thể rút ngắn quãng thời gian chờ đợi ấy biết bao.",
+   "Itō và một người bạn chơi nhạc ở nước ngoài tình cờ dùng cùng loại thiết bị. Hai người hẹn cùng viết một bản nhạc. Itō lưu phần mình vào đĩa mềm rồi gửi qua đường hàng không. Người bạn thêm một đoạn rồi gửi trả. Qua mấy lượt, lúc bản nhạc hoàn thành, Itō chẳng còn nhớ nổi cảm giác hào hứng ban đầu. Khi biết tốc độ của Internet ở trường đại học, ông nhận ra có thể rút ngắn quãng thời gian chờ đợi ấy biết bao.",
    "Phải mất mấy tháng đấy.",
    "[[R]] bảo bây giờ gửi đi chỉ mất một giây. Hỏi bao lâu mới có hồi âm, cậu lật trở lại trang này.",
    "Bàn về một mẩu quảng cáo",
@@ -5508,11 +5508,11 @@ const locales = {
    "Bán những âm thanh tôi tự hào nhất!",
    "Đọc đến “vừa đủ”, [[AB]] gấp góc trang.",
    "Một cánh đồng ngô phải phát ra âm thanh thế nào?",
-   "Một giảng viên đại học ở nước ngoài viết thư hỏi Itoh có âm thanh của lửa cháy lan trên cánh đồng ngô rộng mênh mông không. Ông tự làm hiệu ứng âm thanh rồi gửi đi. Thư hồi âm bảo đúng là tiếng cần tìm, họ đã dùng trong một vở nhạc kịch, có dịp đi ngang thì mời ông ghé chơi. Thư từ qua lại đều bằng tiếng Anh. Theo Itoh, vốn tiếng Anh của ông hồi ấy chỉ vừa đủ để thi đầu vào.",
+   "Một giảng viên đại học ở nước ngoài viết thư hỏi Itō có âm thanh của lửa cháy lan trên cánh đồng ngô rộng mênh mông không. Ông tự làm hiệu ứng âm thanh rồi gửi đi. Thư hồi âm bảo đúng là tiếng cần tìm, họ đã dùng trong một vở nhạc kịch, có dịp đi ngang thì mời ông ghé chơi. Thư từ qua lại đều bằng tiếng Anh. Theo Itō, vốn tiếng Anh của ông hồi ấy chỉ vừa đủ để thi đầu vào.",
    "Tiếng Anh là chuyện về sau.",
    "[[S]] nhất quyết đòi nghe bản lossless để xem lửa cháy từ trái sang phải hay mình đeo ngược tai nghe.",
    "Bàn về chuyện công ty có trước hay hàng có trước",
-   "Đồng yên lên giá, càng bán âm thanh ra nước ngoài Itoh càng lỗ. Trong khi đó, những người bạn ở nước ngoài từng viết nhạc cùng ông bắt đầu kinh doanh âm thanh mẫu và nhờ ông bán hộ trong nước. Họ gửi đĩa CD trước, ông bán được bao nhiêu thì chuyển tiền trả bấy nhiêu. Ban ngày ông vẫn đi làm, lúc rảnh bán đĩa giúp bạn. Đến năm 1995, việc tiện tay giúp ấy đã lớn đến mức ông phải mở hẳn một công ty.",
+   "Đồng yên lên giá, càng bán âm thanh ra nước ngoài Itō càng lỗ. Trong khi đó, những người bạn ở nước ngoài từng viết nhạc cùng ông bắt đầu kinh doanh âm thanh mẫu và nhờ ông bán hộ trong nước. Họ gửi đĩa CD trước, ông bán được bao nhiêu thì chuyển tiền trả bấy nhiêu. Ban ngày ông vẫn đi làm, lúc rảnh bán đĩa giúp bạn. Đến năm 1995, việc tiện tay giúp ấy đã lớn đến mức ông phải mở hẳn một công ty.",
    "Cứ thế rồi tôi lập công ty lúc nào không hay.",
    "[[U]] hỏi trong nhóm có ai nhận bán hàng ký gửi không. Mười người hỏi hoa hồng, một người hỏi sau này được chia bao nhiêu cổ phần.",
    "Bàn về nhạc chuông mười yên",
@@ -5520,15 +5520,15 @@ const locales = {
    "Vụ này có lời đấy.",
    "[[AB]] lật lại bài thứ ba, vuốt phẳng góc trang đã gấp.",
    "Bàn về việc phát lời bài hát cho dàn hợp xướng",
-   "Đầu những năm 2000, muốn lập ban nhạc trên máy tính thì piano, violin, guitar, bass đều có đủ. Dàn hợp xướng cũng chuyển được từ “a” sang “u”. Đưa tờ lời bài hát cho họ là chịu. Bản thử nghiệm công nghệ tổng hợp giọng hát mà Itoh được nghe còn khá thô, nhưng ông đã thấy hy vọng một ngày nào đó máy có thể hát trọn lời một bài. Thỉnh thoảng giọng hát thuở đầu lại lộ chút chất máy móc, ông còn thấy thú vị.",
+   "Đầu những năm 2000, muốn lập ban nhạc trên máy tính thì piano, violin, guitar, bass đều có đủ. Dàn hợp xướng cũng chuyển được từ “a” sang “u”. Đưa tờ lời bài hát cho họ là chịu. Bản thử nghiệm công nghệ tổng hợp giọng hát mà Itō được nghe còn khá thô, nhưng ông đã thấy hy vọng một ngày nào đó máy có thể hát trọn lời một bài. Thỉnh thoảng giọng hát thuở đầu lại lộ chút chất máy móc, ông còn thấy thú vị.",
    "Cái vẻ khoa học viễn tưởng ấy cũng thú vị đấy.",
    "Bản demo [[R]] gửi hôm qua cũng chỉ có một tiếng “a”. Cậu ấy bảo phần mềm làm được từ lâu rồi. Vẫn đang đợi người ta gửi lời.",
    "Kiến nghị lược bỏ cụm từ “Bản chuyên nghiệp”",
-   "Năm 2004, Itoh từng định đặt cho VOCALOID tiếng Nhật đầu tiên một cái tên thật kêu, đại loại như “Ca sĩ ảo 2004 Bản chuyên nghiệp”. Sau này ông cười kể rằng nghe tên thôi đã thấy khó bán. Giọng trong hộp là của một ca sĩ bằng xương bằng thịt, vậy mượn luôn tên cô ấy. Ông nhờ một nhân viên biết vẽ manga thiết kế nhân vật. MEIKO lên kệ như thế và bán được khoảng 3.000 bản chỉ riêng ở Nhật.",
+   "Năm 2004, Itō từng định đặt cho VOCALOID tiếng Nhật đầu tiên một cái tên thật kêu, đại loại như “Ca sĩ ảo 2004 Bản chuyên nghiệp”. Sau này ông cười kể rằng nghe tên thôi đã thấy khó bán. Giọng trong hộp là của một ca sĩ bằng xương bằng thịt, vậy mượn luôn tên cô ấy. Ông nhờ một nhân viên biết vẽ manga thiết kế nhân vật. MEIKO lên kệ như thế và bán được khoảng 3.000 bản chỉ riêng ở Nhật.",
    "Chẳng hiểu sao tôi cứ thấy khó bán quá (cười).",
    "[[L]] thử hô cái tên dự tính ban đầu ở buổi diễn. Đến được chữ “Bản chuyên nghiệp” thì hết điệp khúc.",
    "Báo cáo điều tra về việc đặt tên cho giọng nam",
-   "Đến ca sĩ thứ hai, cả nhóm mời công chúng đề xuất tên. Có khoảng hai đến ba trăm phương án. Tên phải dễ đọc cả với người nước ngoài, viết cạnh MEIKO trên giấy lại phải đẹp. KAITO được chọn như thế. Tháng 2 năm 2006, phần mềm giọng nam ra mắt. Theo trí nhớ của Itoh, hồi đó bán được khoảng 500 bản. Mọi người vốn chẳng mong đuổi kịp MEIKO, vậy mà doanh số vẫn thấp hơn dự tính.",
+   "Đến ca sĩ thứ hai, cả nhóm mời công chúng đề xuất tên. Có khoảng hai đến ba trăm phương án. Tên phải dễ đọc cả với người nước ngoài, viết cạnh MEIKO trên giấy lại phải đẹp. KAITO được chọn như thế. Tháng 2 năm 2006, phần mềm giọng nam ra mắt. Theo trí nhớ của Itō, hồi đó bán được khoảng 500 bản. Mọi người vốn chẳng mong đuổi kịp MEIKO, vậy mà doanh số vẫn thấp hơn dự tính.",
    "Hầu như chẳng bán được.",
    "Mời [[L]] khoanh tròn hai chữ “hồi đó”. Được rồi, đừng tô nữa, sắp thủng giấy rồi.",
    "Tìm giọng hát ở đâu",
@@ -5536,7 +5536,7 @@ const locales = {
    "Vậy là chúng tôi đổi hướng, chú ý đến các diễn viên lồng tiếng.",
    "[[Z]] hãy gạch dưới “một nhân viên mới năm ấy”. Đề thi vào nhóm lần tới sẽ có câu này.",
    "Từ những đơn hàng mới cho phần mềm cũ",
-   "Cuối năm 2006, khi Itoh và đồng nghiệp vừa bắt đầu lên ý tưởng cho Hatsune Miku, phần mềm MEIKO ra mắt đã hai năm lại lác đác có đơn đặt hàng. Cả văn phòng thắc mắc, ai bỗng dưng nhớ đến cô ấy vậy? Hỏi ra mới biết có người đăng video MEIKO hát lên Niconico. Ngày 31 tháng 8 năm 2007, Hatsune Miku ra mắt. Sau đó ngày nào Itoh và nhân viên cũng lên xem video mới. Nhạc tự sáng tác thì phải nghe, nhạc tấu hài cũng chẳng nỡ bỏ qua.",
+   "Cuối năm 2006, khi Itō và đồng nghiệp vừa bắt đầu lên ý tưởng cho Hatsune Miku, phần mềm MEIKO ra mắt đã hai năm lại lác đác có đơn đặt hàng. Cả văn phòng thắc mắc, ai bỗng dưng nhớ đến cô ấy vậy? Hỏi ra mới biết có người đăng video MEIKO hát lên Niconico. Ngày 31 tháng 8 năm 2007, Hatsune Miku ra mắt. Sau đó ngày nào Itō và nhân viên cũng lên xem video mới. Nhạc tự sáng tác thì phải nghe, nhạc tấu hài cũng chẳng nỡ bỏ qua.",
    "Ban đầu tôi còn chẳng biết đến Niconico.",
    "Đề nghị [[Z]] cho giám đốc vào lại nhóm chat. [[Z]] bảo được, nhưng gửi ảnh chụp màn hình ngày đăng ký trước đã.",
    "Bàn về một lời cảm ơn",
@@ -5599,7 +5599,7 @@ const locales = {
    "AA": "[[AA]] lọc lại bản ghi âm buổi xem chung đầu tiên. Tiếng xào rau dưới lầu, tiếng kéo ghế bên cạnh, cả tiếng hô hát lại lạc giọng ở hàng cuối đều biến mất. Nhóm nghe thử xong chẳng ai xin bản nào. Đành gửi lại bản gốc. Có người tua đến đúng tiếng xèo lúc rau vào chảo. “Nghe này, lúc đó tụi mình vừa tới.”",
    "AB": "Buổi họp fan do [[AB]] tổ chức vắng đến mức ngồi bán vé chỉ biết ngáp. Đến lúc chụp ảnh chung, các chủ xe itasha và coser có vé mời lại đứng kín khung hình. Trong nhóm có người hỏi sao chẳng thấy ông tổ chức đâu. Thợ ảnh gửi bản gốc chưa cắt. Hóa ra ông ấy đang ngồi xổm trong góc, đẩy mấy thùng các tông đầy ắp đồ lưu niệm ra khỏi khung hình.",
    "AC": "[[AC]] định hẹn các phe đang cãi nhau ra gặp mặt giảng hòa. Mới bàn xem gặp ở đâu mà cả nhóm đã cãi ầm lên lần nữa. Rồi có tin giá vé tàu điện ngầm sắp tăng. “Ủa, giờ tao còn phải mua vé vào cửa để nghe mày chửi tao à?” Cuối cùng các phe cũng bắt đầu thả tim cho tin nhắn của nhau. [[AC]] chớp thời cơ mở bình chọn. Lần đầu trong lịch sử nhóm, một đề xuất được nhất trí thông qua. Chuyển sang cãi nhau online.",
-   "AD": "[[AD]] quăng sang nhóm bên tấm poster ăn mừng đã cắt chỉ còn mấy góc. Sinh nhật cô nàng trên avatar, ông bạn đăng poster im thin thít. Thế mà trên poster, người cắt bánh cùng ổng lại là bias mới. Bên kia cãi xem rốt cuộc ổng mừng sinh nhật ai, đến họa sĩ cũng phải vào cuộc. Bấy giờ [[AD]] mới ghép miếng giữa lại. Trên bánh in thẻ nhân viên của chính ông bạn. Hóa ra ổng mừng sinh nhật thâm niên đi làm của mình.",
+   "AD": "[[AD]] quăng sang nhóm bên tấm poster ăn mừng đã cắt chỉ còn mấy góc. Sinh nhật cô nàng trên avatar, ông bạn đăng poster im thin thít. Thế mà trên poster, người cắt bánh cùng ổng lại là bias mới. Bên kia cãi xem rốt cuộc ổng mừng sinh nhật ai, đến họa sĩ cũng phải vào cuộc. Bấy giờ [[AD]] mới ghép miếng giữa lại. Trên bánh in thẻ nhân viên của chính ông bạn. Hóa ra ổng ăn mừng ngày mình vào công ty.",
    "AE": "Một giờ sáng, nhóm vẫn cãi xem nên cho người mới nghe bản nào trước. Cuối cùng [[AE]] lên tiếng, “Nghe hết rồi.” Cả nhóm nín thở. “Ai xếp bài ba ngay sau bài hai thế? Nhịp lấy hơi nối sang vừa khéo luôn.” Quản trị viên kéo ngược năm tiếng tin nhắn. Các tệp được xếp theo dung lượng.",
    "AF": "[[AF]] khoe trong nhóm chiếc áo happi đỏ mua với giá cắt cổ, còn phóng to cả họa tiết sau lưng rồi đề nghị xếp chỗ ăn theo thâm niên trong fandom. Chủ cũ là fan kỳ cựu, đăng ký xong tiện miệng hỏi áo có được tính luôn không. Admin bảo có. Sơ đồ chỗ ngồi vừa lên, [[AF]] vội nhắn riêng cho admin. “Cho mình ngồi cùng bàn với áo của mình được không?”"
   },
@@ -5625,7 +5625,7 @@ const locales = {
     "Người ta nghe dạo đầu đoán bài, bạn chỉ cần đúng khung hình Teto ngoảnh mặt."
    ],
    "C": [
-    "Mọt doujinshi nhân vật",
+    "Mọt doujinshi mê nhân vật",
     "Biết Hatsune Miku chủ yếu qua mấy trang đăng doujin. Chẳng nhớ mấy producer, còn họa sĩ thì nhìn đâu trúng đó. Có khi cũng biết Yuzuki Yukari với Megurine Luka. Từng nghe ラビットホール vì đã xem cái hoạt hình kia rồi.",
     "Có người thả vào nhóm tấm hình chỉ còn nửa ống tay áo để xin nguồn. [[A]] vừa mở playlist nhạc cổ, [[T]] đang lục danh sách họa sĩ mình follow thì [[C]] đã đọc vanh vách tên tập tranh, số gian hàng và cả chuyện diễn ra trước lẫn sau trang này.",
     "Buổi off nhóm đầu tiên, cả hội hẹn mang theo mấy “quyển” để giao lưu. Đến nơi mới biết mọi người nói đến mấy “quyển” notebook, tức là laptop. Hai cuốn mang theo nằm im trong cặp cả ngày. Lúc về lại đi cùng chuyến xe với [[E]].",
@@ -5675,7 +5675,7 @@ const locales = {
     "Phần DIVA mới vẫn chưa thấy đâu, hội ngày xưa chơi chung đã lần lượt lập gia đình."
    ],
    "H": [
-    "Con nghiện game nhịp điệu máy thùng",
+    "Dân nghiện game nhạc ở khu máy thùng",
     "Biết nhạc V qua maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin và SOUND VOLTEX. Nhớ bài chủ yếu nhờ BPM, độ khó chi tiết, bố cục nốt, người làm chart, đoạn khoai và phần trăm thành tích.",
     "Ở quán thịt nướng, bạn ngân nga mãi, cậu ấy bảo chưa nghe bao giờ. Bạn đặt đũa xuống, vuốt một vòng trên mép bàn từ trái sang phải. Cậu ấy chợt ngẩng phắt lên “À à à! Hôm qua tôi hụt SSS+ đúng khúc này!”",
     "Hôm sau hẹn bạn đi nghe nhạc mới. Đến nơi ghé quầy mua đôi găng tay trước. Hai đứa đứng chờ trước cái “máy giặt” bốn mươi phút mới tới lượt. Cậu ấy chọn bài bạn đã nghe tám năm nay. Hôm nay game vừa thêm vào, chưa ai được sờ chart tím cả.\n\nĐang xếp hàng chờ chơi maimai, cậu rút điện thoại làm một ván PJSK. Bạn hỏi sao không thấy [[J]], đã hẹn cùng ra tiệm mà. Cậu ngẩng lên. “Ông kết bạn với nick nào của tôi thế?”",
@@ -5685,7 +5685,7 @@ const locales = {
     "Tại khó đánh.",
     "Thế còn lời?",
     "Sau mới xem.",
-    "Nghe nhạc là tay ngứa ngáy. Cái bàn ăn đã bị bạn đánh được Full Combo rồi."
+    "Nghe nhạc là ngứa tay. Đến cái bàn ăn bạn cũng gõ được Full Combo."
    ],
    "I": [
     "Fan dàn Virtual Singer trong PJSK",
@@ -5722,7 +5722,7 @@ const locales = {
     "Yêu cầu duy nhất của bạn về bố cục poster là cọng hành phải nằm chính giữa."
    ],
    "L": [
-    "Fan chỉ đu một trong năm nhà Crypton còn lại",
+    "Chỉ đu một trong năm người còn lại nhà Crypton",
     "Chỉ đu một người trong số Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO và KAITO. Tích oán với [[K]] đã lâu. Hễ trang chính thức đăng tranh kỷ niệm đủ mặt cả nhà, việc đầu tiên là phóng to tìm bias.",
     "Cửa hàng bày một dãy hộp mù, ai khui trúng nhân vật mình không muốn là nghĩ ngay đến bạn này. Dần dà trong nhóm địa phương có một cách gọi còn hiệu nghiệm hơn cả tên nick. “Cái bạn lần trước nhận gom chị đại còn đây không?”",
     "Khổ nhất là lúc tan concert. Bạn đồng hành suốt đường về vẫn lâng lâng nhớ màn encore, bạn ấy ngồi xổm trước cổng nhà thi đấu đối chiếu hai setlist thứ Bảy và Chủ nhật. Tin vui, có bài solo. Tin buồn, ở suất hôm qua.",
@@ -5766,7 +5766,7 @@ const locales = {
    "P": [
     "Phe bản gốc là chân ái",
     "Cực kỳ coi trọng bài gốc, giọng hát gốc, ngày đăng và tên tác giả. Dưới một bản cover chỉ cần có câu “bản gốc thua bản cover” là lập tức có mặt. Ghét nhất ai nhận nhầm cover thành bản gốc.",
-    "Có một thư mục dấu trang trên trình duyệt tên “Để lần sau còn ai hỏi”. Mở ra thấy cùng một bài mà đủ cả bản gốc, bản đăng lại có phép, bản tác giả tự hát và bản phụ đề Trung. Đến bình luận từng xảy ra cãi nhau vụ này cũng có link nhảy thẳng tới.",
+    "Trong trình duyệt có hẳn một thư mục đánh dấu tên “Phòng khi lại có người hỏi”. Cùng một bài mà đủ bản gốc, bản đăng lại có xin phép, bản tác giả tự hát và bản có phụ đề Việt. Thậm chí còn có link dẫn thẳng đến chỗ mọi người từng cãi nhau trong phần bình luận.",
     "Một hôm đào mộ thấy tám năm trước có đứa ngốc để avatar mặc định vào dưới bản gốc hỏi sao không hay bằng bản người thật hát. Định đáp cho vài câu thì thấy bên phải bình luận có nút xóa.",
     "Link gốc đâu?",
     "Làm ơn tôn trọng tác giả gốc.",
@@ -5785,7 +5785,7 @@ const locales = {
     "Tiếng cười bị cắt khỏi bản chính thức lại đúng là lý do bạn bấm lưu."
    ],
    "R": [
-    "Người chỉnh giọng kiêm làm nhạc hàng thật",
+    "Dân làm nhạc kiêm chỉnh giọng thứ thiệt",
     "Trong máy thực sự có cài trình biên tập VOCALOID. Nghiên cứu âm vị, thông số, hơi thở, cường độ, mix, master và phối khí. Trong lúc người ta bàn Hatsune Miku có yêu nhân vật nào đó không, bạn này đang tìm hiểu sao câu hát này nghe cứ như líu lưỡi.",
     "Hai giờ sáng, người nhà nghe xuyên tường thấy một cô gái cứ nói “Về đi, về đi, về đi”. Bữa sáng hôm sau cuối cùng cũng có người lên tiếng hỏi có phải cãi nhau với con nhà người ta không. Bạn ấy bảo mãi chưa chỉnh xong chữ “về”.",
     "Sáng thả hai bản vào nhóm nhờ mọi người nghe xem bản nào tự nhiên hơn. Kết quả bỏ phiếu mười bảy so với ba, thắng thua rõ ràng. Quay về xem lịch sử xuất file mới thấy mình đã gửi cùng một file hai lần.",
@@ -5830,10 +5830,10 @@ const locales = {
     "Giá niêm yết, giá chốt, giá báo với nhà, bạn giữ hẳn ba sổ."
    ],
    "V": [
-    "Fan đi concert và hô cổ vũ",
+    "Dân đi concert thuộc làu fanchant",
     "Việc trọng đại nhất năm là Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, rồi các buổi gặp mặt và xem chung ở khắp nơi. Rành bốc thăm vé, hạng vé, chỗ ngồi, đi show xa, lightstick, áo happi và fanchant.",
     "Trước nửa năm đã nghiên cứu lối ra, chỉ trên sơ đồ ghế được cột nào che màn hình nào. Bạn hỏi lần trước ngồi đâu, bạn ấy lôi ra tấm hình tối đen, chỉ ba que sáng ở góc dưới bên trái bảo toàn người phe mình đấy.",
-    "Tan show đã khản giọng, hơn chục người vừa đi vừa ra dấu bàn đi ăn đâu. Bên kia đường có người cất đoạn dạo đầu, cái người vừa rồi đến tên món còn gọi không nổi lập tức hô trọn bài cổ vũ vọng qua hai làn xe.",
+    "Tan show, hơn chục người khản cả giọng, vừa đi vừa ra hiệu xem tí nữa ăn ở đâu. Bỗng bên kia đường có người ngân nga đoạn dạo đầu. Cái người vừa nãy đến chữ “ốc” còn nói không ra hơi lập tức hô trọn một đoạn fanchant, vang tận bên kia hai làn xe.",
     "Năm nay đi suất nào?",
     "Trúng vé SS chưa?",
     "Ai dư một vé không?",
@@ -5868,15 +5868,15 @@ const locales = {
     "Máy chủ nghỉ hưu rồi, riêng màn chọn bài vẫn đi làm đều trong tay bạn."
    ],
    "Y": [
-    "Fan công ty Crypton và Ito Hiroyuki",
+    "Fan công ty Crypton và Itō Hiroyuki",
     "Rành lịch sử phát triển, mô hình kinh doanh, cơ chế cấp phép và cộng đồng sáng tạo của Crypton Future Media, thuộc cả phát biểu qua các năm của những người phụ trách.",
-    "Có người hỏi thứ Sáu mấy giờ mở bán vé, bạn ấy gửi một bài nói chuyện chuyên ngành dài chín mươi phút, dặn xem kỹ nửa sau. Có người bảo không có phụ đề Trung, [[Y]] lập tức chụp bốn màn hình từ bản mình tự nghe dịch.",
+    "Có người hỏi thứ Sáu mấy giờ mở bán vé. Cậu gửi ngay video tọa đàm về ngành nhạc dài chín mươi phút, dặn phải xem kỹ nửa sau. Có người than không có phụ đề Việt, [[Y]] liền chụp gửi bốn ảnh màn hình bản dịch do chính mình ngồi nghe rồi gõ lại.",
     "Đi triển lãm cùng [[K]], [[K]] ngồi xổm mười phút trước standee kích thước người thật để tìm góc chụp, [[Y]] ở bên cạnh chụp hết bảng lịch sử công ty từ trái sang phải. Cả hai về đều bảo cuối cùng cũng gặp được thần tượng rồi.",
     "Bạn chẳng hiểu gì về Crypton cả.",
-    "Bạn có biết Ito Hiroyuki đã làm bao nhiêu việc cho giới sáng tạo không?",
+    "Bạn có biết Itō Hiroyuki đã làm bao nhiêu việc cho giới sáng tạo không?",
     "Chúng ta nên học hỏi triết lý phát triển của Crypton.",
     "Đề nghị mọi người đọc kỹ bài phỏng vấn năm ấy.",
-    "[[K]] nói “Đệt, người tôi mê là Hatsune Miku chứ có phải Ito Hiroyuki đâu”.\n\n[[Y]] chuẩn bị biên soạn Tuyển tập Ito Hiroyuki.",
+    "[[K]] nói “Đệt, người tôi mê là Hatsune Miku chứ có phải Itō Hiroyuki đâu”.\n\n[[Y]] chuẩn bị biên soạn Tuyển tập Itō Hiroyuki.",
     "Người ta sưu tầm thẻ giới hạn, bạn sưu tầm nguyên văn phỏng vấn giám đốc."
    ],
    "Z": [
@@ -5905,8 +5905,8 @@ const locales = {
    "AB": [
     "Nhà tổ chức sự kiện thương mại",
     "Từ [[A]] đến [[Z]] ai cũng có thể dự sự kiện của người này. Miễn mua vé.",
-    "Người ta xem ảnh địa điểm rồi bàn ánh sáng, bạn này ngồi cặm cụi trước máy đếm ổ điện. Mọi người nhất trí bỏ phiếu miễn vé vào cửa, tặng quà, mời khách mời, bao nước uống. Bạn ấy mở bình chọn mới, xin hỏi vị nào ở trên tình nguyện thanh toán?",
-    "Hay bảo ở sự kiện quan trọng nhất là bầu không khí. Nửa tiếng trước giờ mở cửa, cuộc điện thoại cuống nhất hội trường đến từ người bạn phụ trách tạo bầu không khí, đang đứng trong tiệm văn phòng phẩm hỏi mua băng dính hai mặt bản to hay nhỏ.",
+    "Mọi người xem ảnh địa điểm rồi bàn chuyện ánh sáng, riêng cậu ngồi trước máy tính đếm ổ cắm điện. Cả nhóm nhất trí miễn phí vào cửa, tặng quà, mời khách giao lưu, bao luôn nước uống. Cậu mở bình chọn mới. “Trong số các vị vừa bỏ phiếu, ai xung phong trả tiền ạ?”",
+    "Lúc nào cũng bảo cái quan trọng nhất ở sự kiện là không khí. Nửa tiếng trước giờ mở cửa, người gọi điện cuống nhất lại là cậu bạn phụ trách khuấy động không khí. Cậu ta đang đứng ở tiệm văn phòng phẩm hỏi mua băng keo hai mặt bản to hay bản nhỏ.",
     "Mọi người khoan cãi.",
     "Hôm nay chốt vé early bird.",
     "Tại chỗ còn bán merch độc quyền.",
@@ -5985,7 +5985,7 @@ const locales = {
     "đang hỏi ai còn giữ bản ứng dụng cũ."
    ],
    "end13": [
-    "vừa đăng một bài phỏng vấn Ito Hiroyuki."
+    "vừa đăng một bài phỏng vấn Itō Hiroyuki."
    ],
    "end14": [
     "đang thẩm tra năm lọt hố của [[AE]]."
@@ -6118,7 +6118,7 @@ const locales = {
     "Tối thứ Bảy cô ấy ở đây, sao cùng giờ thành phố bên cũng có cô ấy? Bên nào là thật?"
    ],
    "say1F": [
-    "Năm phút đủ gia hạn gói Thuyền trưởng không nhỉ? Sao trong mô tả không thấy ghi hội viên được mua trước?"
+    "Còn năm phút, gia hạn hội viên kênh có kịp không nhỉ? Sao phần mô tả chẳng thấy link mua vé sớm cho hội viên đâu?"
    ],
    "say1G": [
     "Cứ nghe 裏表ラバーズ là tôi muốn bấm nút. Xếp cho tôi chỗ nào vung khuỷu tay không đụng người khác được không?"
@@ -6166,7 +6166,7 @@ const locales = {
     "Ai xếp hàng mua merch với tôi? Cần một người kịp bịt miệng tôi trước khi tôi bảo “Cho em một thùng”."
    ],
    "say1V": [
-    "Xe đặt rồi, phòng đặt rồi, nhà hàng cũng đặt rồi. Giờ còn thiếu một thứ be bé, quyền được vào cửa."
+    "Vé xe đặt rồi, phòng đặt rồi, bàn ở quán ốc cũng đặt rồi. Giờ chỉ thiếu một thứ be bé thôi. Vé concert."
    ],
    "say1W": [
     "Xe tôi nhét thêm được hai người. Vị ngồi ghế phụ tóc hơi dài, ý tôi là bé doll ấy, hai bạn ngồi ghế sau."
@@ -6184,7 +6184,7 @@ const locales = {
     "Sơ đồ ghế lần trước tôi có, khoanh cả mấy hàng bị cột chắn rồi. Khoan, sao lần này họ xếp cả cái cột ấy vào khu VIP?"
    ],
    "say1AB": [
-    "Ai biết quán nào gần đấy ngồi được bốn mươi người? Có vé đi xem diễn, không có vé qua chỗ tôi họp kiểm điểm."
+    "Ai biết quán ốc nào gần đây đủ chỗ cho bốn mươi người không? Ai săn được vé thì đi xem, ai trượt thì qua đây họp rút kinh nghiệm với tôi."
    ],
    "say1AC": [
     "Đi được gõ 1, trượt vé gõ 2, đừng gửi tin thoại. Tôi vừa đếm một đoạn hét tám giây thành tám người."
@@ -6310,11 +6310,11 @@ const locales = {
     "Tìm chỗ trống để vẽ nửa kia của bias tôi vào."
    ],
    "q2": [
-    "Hàng người bên ngoài địa điểm concert uốn qua ba khúc cua. Bạn đang bận…",
+    "Hàng người ngoài cổng concert đã vòng qua ba góc phố. Bạn đang bận…",
     "Hỏi nhân viên khoảng đất trống này bày được bao nhiêu gian hàng.",
     "Chải tóc cho con gái. Gió thổi bộ tóc giả dựng cao hơn cả con bé.",
     "Nghe thử âm thanh bên cạnh để đoán chỗ mình ngồi có toàn âm trầm không.",
-    "Hỏi từng người trong nhóm mấy giờ đến, tiện đặt bàn ăn sau show.",
+    "Hỏi từng người trong nhóm mấy giờ đến, tiện đặt bàn ở quán ốc cho cả hội sau show.",
     "Đổi huy hiệu với người phía trước. Giờ chỉ thiếu đúng một mẫu.",
     "Hỏi người đứng trước có bán áo happi cũ không, còn cuống vé không."
    ],
@@ -6340,7 +6340,7 @@ const locales = {
     "Quản trị viên ngủ dậy thấy nhóm thêm 729 tin nhắn. Tin nào của bạn?",
     "Mọi người khoan rời nhóm, để tôi kéo mấy quản trị viên vào nhóm riêng đã.",
     "Ai biết mốc vào top 1.000 kỳ này tăng tới đâu rồi không?",
-    "Đừng cắt nửa câu chứ. Tôi tìm thấy bài phỏng vấn Ito Hiroyuki rồi.",
+    "Đừng cắt nửa câu chứ. Tôi tìm thấy bài phỏng vấn Itō Hiroyuki rồi.",
     "Link bản gốc đây. Phiền sửa chữ “ca sĩ gốc” trên tiêu đề.",
     "Nãy đếm nhầm, câu hát bè của Miku tôi thêm vào bảng rồi."
    ],
@@ -6370,9 +6370,9 @@ const locales = {
     "Hai utaite lâu lắm rồi không song ca lại ra bài chung."
    ],
    "q9": [
-    "Buổi off cuối tuần, ô cuối phiếu đăng ký ghi “Nhu cầu khác”. Bạn điền…",
+    "Đăng ký đi offline cuối tuần, ô cuối cùng ghi “Yêu cầu khác”. Bạn điền…",
     "Để cho MEIKO hát trọn một bài solo được không?",
-    "Có xa khu máy game không? Tan buổi chắc vừa đúng tới lượt tôi.",
+    "Có xa khu máy game không? Lúc tan buổi chắc vừa tới lượt tôi chơi.",
     "Tôi muốn đổi doujinshi với bạn cùng bàn, xếp hai gian sát nhau được không?",
     "Ai ở ghép phòng không? Tôi mang hai bộ lightstick.",
     "Vẽ quà tặng tại chỗ, ai cho tôi mượn hai cây bút?",
@@ -6389,7 +6389,7 @@ const locales = {
    "q11": [
     "Trưởng nhóm quyết định giải tán nhóm. Bạn kịp làm gì vào giây cuối?",
     "Chụp nốt màn hình cuối. Bảy nhóm bên cạnh còn đang hóng kết.",
-    "Sao lưu file nhóm. Phát hiện link khôi phục file ghim trên đầu cũng cần được khôi phục.",
+    "Sao lưu file nhóm. Phát hiện đường dẫn khôi phục được ghim trên đầu nhóm cũng cần được khôi phục.",
     "Gửi nốt bài phỏng vấn về việc cấp phép của Crypton.",
     "Hỏi một câu cuối, sáng mai còn ai vào thay ca đua top với tôi được không?",
     "Lập nhóm mới chỉ nhận người thực sự hiểu Vocaloid, soạn sẵn đề xét duyệt vào nhóm."
@@ -6408,7 +6408,7 @@ const locales = {
     "Bật bài năm ấy tôi nghe trực tiếp đi. Khoan, để tôi hỏi người bán."
    ],
    "say1AF": [
-    "Ai chỉ đi xem mà không giữ cuống vé không? Tôi mua."
+    "Có ai đi xem xong không giữ cuống vé không? Tôi mua lại."
    ],
    "say2AF": [
     "Dùng ảnh nhóm cũ đi. Khoan cắt, tôi chưa tìm thấy áo của mình."
@@ -6429,7 +6429,7 @@ const locales = {
  },
  "es": {
   "ui": {
-   "V家图鉴": "Guía de fans",
+   "V家图鉴": "Guía de fans de Vocaloid",
    "我们都是": "Todos somos ",
    "V家厨": "fans de Vocaloid",
    "我们都是V家厨": "Todos somos fans de Vocaloid",
@@ -6441,16 +6441,16 @@ const locales = {
    "然而，这五个人却": "Y aun así, los cinco ",
    "无法成为朋友。": "no lograron hacerse amigos.",
    "群聊现场": "Chat del grupo",
-   "随机一位": "Al azar",
+   "随机一位": "Un fan al azar",
    "我的成分": "Mi perfil",
    "测测我的成分": "Hacer el test",
    "拉个群试试": "Crear un grupo",
    "全部": "Todos",
    "入坑方式": "Inicios",
    "音游玩家": "Juegos de ritmo",
-   "单推与声库": "Favoritos y bancos de voz",
+   "单推与声库": "Voces favoritas y bancos de voz",
    "音乐与创作": "Música y creación",
-   "同人与线下": "Fanart y encuentros",
+   "同人与线下": "Arte de fans y encuentros",
    "圈内生态": "Vida del fandom",
    "隐藏角色": "Personajes ocultos",
    "搜字母、歌名、梗…": "Letra, canción, meme…",
@@ -6464,15 +6464,15 @@ const locales = {
    "同好玩梗，测试结果仅供娱乐。": "Humor entre fans. El test es solo por diversión.",
    "回到开头": "Volver arriba",
    "你是第{n}位访问本站的用户": "Eres el visitante número {n}",
-   "正在获取访客编号…": "Obteniendo tu número…",
+   "正在获取访客编号…": "Buscando tu número de visitante…",
    "计数暂不可用": "Contador no disponible",
-   "离线版不计数": "Sin recuento en modo sin conexión",
+   "离线版不计数": "Las visitas sin conexión no cuentan",
    "重试": "Reintentar",
    "按浏览器首次访问计数，刷新保留原编号。": "Cada navegador recibe un número en la primera visita y lo conserva al recargar.",
-   "这不就是我吗": "¡Ese soy yo!",
+   "这不就是我吗": "¡Así soy yo!",
    "查看全部": "Ver todo",
    "找到 {n} 位群友": "Resultados · {n}",
-   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Se acabaron las 26 letras, pero aún quedan fans que merecen su propia ficha.",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Se nos acabaron las letras de la A a la Z y aún quedan fans que merecen su propia ficha.",
    "查看": "Ver",
    "读全文": "Leer más",
    "这个群里暂时没找到。": "No hay coincidencias.",
@@ -6511,11 +6511,11 @@ const locales = {
    "最后，F通过听歌识曲找到了答案。": "Al final, [[F]] la encontró con una app de reconocimiento musical.",
    "F是谁来着？": "¿Quién era F?",
    "成分测试": "Test de perfil",
-   "上一题": "Anterior",
+   "上一题": "Pregunta anterior",
    "单选，选最像你的一句": "Elige la respuesta que más se parezca a ti.",
    "分": "pts",
-   "最像你的群友": "Quien más se parece a ti",
-   "这三位怎么算出来的？": "¿Cómo se eligen estos tres?",
+   "最像你的群友": "El fan que más se parece a ti",
+   "这三位怎么算出来的？": "¿Cómo salieron estos tres perfiles?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Cada respuesta da 3, 2 y 1 puntos a tres perfiles. En caso de empate se comparan las veces que recibieron 3 puntos, luego la pregunta más reciente en la que puntuaron y por último su valor. El podio es solo por diversión. Pulsa una letra para leer el perfil.",
    "加入我的成分": "Añadir a mi perfil",
    "让这三位聊聊": "Que hablen los tres",
@@ -6529,7 +6529,7 @@ const locales = {
    "结果卡": "Tarjeta de resultados",
    "正在生成图片…": "Creando imagen…",
    "V家厨前三项成分及分数": "Tus tres perfiles y puntuaciones",
-   "点字母看介绍，手机上可长按图片保存。": "Pulsa una letra para ver el perfil. En el móvil, mantén pulsada la imagen para guardarla.",
+   "点字母看介绍，手机上可长按图片保存。": "Pulsa una letra para ver el perfil. En el celular, mantén pulsada la imagen para guardarla.",
    "下载 PNG": "Descargar PNG",
    "清空": "Borrar",
    "随机组局": "Grupo al azar",
@@ -6647,27 +6647,27 @@ const locales = {
    "D": "El grupo le pidió a [[D]] que subtitulara un dueto del juego. Las dos chicas acababan de pelearse, así que cada una tenía su color y su lado de la pantalla. Tras ver la prueba, [[Q]] preguntó por qué estaba todo tan pegado en la última línea. «Te volviste a saltar la escena de la reconciliación, ¿verdad? —dijo [[D]]—. Ellas ya se están abrazando y los subtítulos, ¿tienen que seguir viviendo separados?»",
    "E": "En la solicitud del club de música, [[E]] dejó en blanco la casilla «Canción favorita». «¿No sabes decir ni una?», preguntó [[Z]] en el chat. «Si sé el título, la encuentro por mi cuenta —respondió [[E]]—. Llevo siete años buscando mi favorita. ¿Puedo tararearla aquí?». Diez minutos después, el formulario tenía un botón nuevo para subir una grabación.",
    "F": "La reunión de bienvenida duró dos horas. Esa noche [[F]] publicó en el chat una guía de la grabación. Minuto ocho, directo de debut. Minuto treinta y seis, escándalo. Treinta segundos después, disculpa pública. Últimos dos minutos, graduación. «¿Quién se gradúa?», preguntó [[AC]]. [[F]] mandó un clip en el que el presidente del club suplicaba que terminaran ya la reunión. «Mañana por la mañana defiendo mi tesis».",
-   "G": "La noche antes de que se llevaran la vieja máquina recreativa, [[G]] recreó uno por uno los atuendos favoritos de los habituales de antaño. [[H]] mandaba fotos al chat. Diez años después, todos seguían sabiendo de quién era cada conjunto. Llegaron el bañador, la bufanda y el gorro de cocinero. Una cuenta que llevaba ocho años en silencio se manifestó. «Te equivocaste de gorro».",
-   "H": "La moto de [[H]] no arrancaba y aceptó dar clases de juegos de ritmo en los recreativos para pagar el arreglo. [[G]] tenía un plan más rápido. Hacer repartos en moto y cobrar en cada entrega. [[H]] llegó con el casco a por las llaves de la moto de repuesto. [[G]] le puso un mando en la mano. Esa misma noche ya tenía todo el dinero. El mecánico solo quería saber si ese dinero se podía sacar del juego.",
+   "G": "La noche antes de que se llevaran la vieja máquina de arcade, [[G]] recreó uno por uno los atuendos favoritos de los habituales de antaño. [[H]] mandaba fotos al chat. Diez años después, todos seguían sabiendo de quién era cada conjunto. Llegaron el bañador, la bufanda y el gorro de cocinero. Una cuenta que llevaba ocho años en silencio se manifestó. «Te equivocaste de gorro».",
+   "H": "La moto de [[H]] no arrancaba y aceptó dar clases de juegos de ritmo en las maquinitas para pagar el arreglo. [[G]] tenía un plan más rápido. Hacer repartos en moto y cobrar en cada entrega. [[H]] llegó con el casco puesto para recoger las llaves de la moto de repuesto. [[G]] le puso un control en la mano. Esa misma noche ya tenía todo el dinero. El mecánico solo quería saber si ese dinero se podía sacar del juego.",
    "I": "Al terminar la proyección, [[I]] compartió en el chat la tabla de siempre con los segundos que había cantado cada uno de los seis cantantes virtuales. Según [[L]], a la Hermana Mayor le faltaba una estrofa entera. Rebobinaron la grabación. En la pantalla, la Hermana Mayor le tendía el micrófono al público. En la sala, la única voz que siguió cantando fue la de [[L]]. La tabla ganó una séptima fila.",
-   "J": "[[J]] propone juntar al grupo de las recreativas y al de PJSK. [[D]] quiere comentar la historia en persona e [[I]] trae cartas de Virtual Singer para intercambiar. El local pregunta cuántas sillas hacen falta. [[J]] cuenta los avatares de ambas listas y pide a cada cual su apodo en el otro grupo. Al final les basta con la mitad del espacio reservado.",
+   "J": "[[J]] propone juntar al grupo de las maquinitas y al de PJSK. [[D]] quiere comentar la historia en persona e [[I]] trae cartas de Virtual Singer para intercambiar. El local pregunta cuántas sillas hacen falta. [[J]] cuenta los avatares de ambas listas y pide a cada cual su apodo en el otro grupo. Al final les basta con la mitad del espacio reservado.",
    "K": "[[K]] soñó que rescataba a una vocalista atrapada y la llevaba a salvo a la espalda. Se quedó vigilando la puerta hasta que ella aflojó poco a poco los dedos con que apretaba la manta. Justo antes de despertar entendió su nombre. Esa tarde, en la pelea del chat por el cartel, él mismo se había quejado de que esa chica le quitaba espacio a su diva favorita. [[K]] borró el resto del discurso que estaba escribiendo y preguntó si alguien tenía algún solo de ella.",
-   "L": "En el chat de la proyección querían hacer entradas de recuerdo con el personaje favorito de cada uno. [[L]] mandó una foto de los seis. Se la rechazaron dos veces. A la tercera, la misma foto. «¿No tienes una de él solo?» «Sí, le hice una justo cuando cantaba su solo». En la siguiente foto salían seis cogotes de la primera fila.",
-   "M": "El grupo recordaba la primera canción de un cantante virtual en otro idioma que se había aprendido de memoria. [[M]] tarareó el principio de una canción en chino en el chat de voz. Desde la cocina alguien cantó el estribillo entero. Todos querían saber cómo se había aficionado su madre. Se acercó secándose las manos. «Usó esa canción de despertador tres años en secundaria. A él nunca lo despertó».",
+   "L": "En el chat de la proyección querían hacer boletos de recuerdo con el personaje favorito de cada uno. [[L]] mandó una foto de los seis. Se la rechazaron dos veces. A la tercera, la misma foto. «¿No tienes una de él solo?» «Sí, le hice una justo cuando cantaba su solo». En la siguiente foto salían seis nucas de la primera fila.",
+   "M": "El grupo recordaba la primera canción de un cantante virtual en otro idioma que se había aprendido de memoria. [[M]] tarareó el principio de una canción en chino en el chat de voz. Desde la cocina alguien cantó el estribillo entero. Todos querían saber cómo se había aficionado su mamá. Se acercó secándose las manos. «Usó esa canción de despertador tres años en secundaria. A él nunca lo despertó».",
    "N": "Tras dos noches discutiendo en el chat qué motores de síntesis de canto eran de la misma familia, [[N]] puso a cuatro a cantar una línea cada uno y organizó una votación a ciegas. Ganó la voz masculina que contaba «uno, dos, tres, cuatro» al principio. «¿Dónde se compra ese banco de voz?» «Duerme en la litera de arriba. Le pregunto cuando se despierte».",
    "O": "[[O]] administra el chat de fans de su compositor favorito. Tres meses sin decir nada y fuera. Después de la última limpieza, el mismísimo compositor le mandó una solicitud de amistad. «Perdona, ando a contrarreloj con el disco nuevo». Ese mismo día se añadió una línea de letra pequeña al reglamento. Publicar una canción nueva equivale a noventa días de participación.",
    "P": "En el chat triunfaba un meme de un gato dormitando con el texto «Esperando el enlace al original». Harto de que la foto perdiera calidad con cada reenvío, [[P]] repasó seis años de mensajes hasta dar con la original. «¿Quién hizo la foto?», preguntó el administrador. «Yo». «¿Y el gato?» [[P]] encendió la cámara. Seguía dormido en el mismo sitio.",
-   "Q": "El sonido se cortó a media proyección. Una chica de la última fila tomó el relevo y clavó todos los agudos. Al salir, [[Q]] preguntó por todo el chat dónde hacía sus directos aquella cantante de versiones. A medianoche por fin contestó ella. «Normalmente a las diez de la noche, desde el baño. En cuanto llama mi madre a la puerta, se acaba el directo».",
-   "R": "Con un mes de retraso, [[R]] por fin compartió un adelanto del himno del club. En el estribillo, ocho voces cantaban «¿Ya está?», una por pulso, cada cual en un tono distinto. El presidente se maravilló de las horas que habría llevado ajustar las voces. «Las siete primeras van tal cual. Son vuestros audios metiéndome prisa. Solo recorté un poco el de mi madre preguntando si había acabado de ducharme».",
-   "S": "Nada más empezar la proyección, [[S]] avisó al grupo de que a la derecha había un eco que iba justo dos tiempos por detrás. El técnico desenchufó el altavoz derecho. El eco seguía ahí. Tras media canción con la oreja pegada a la pared, los dos llamaron a la puerta de la sala contigua. «¿También estáis poniendo ese concierto? ¿Podéis adelantarlo dos tiempos?»",
+   "Q": "El sonido se cortó a media proyección. Una chica de la última fila tomó el relevo y clavó todos los agudos. Al salir, [[Q]] preguntó por todo el chat dónde hacía sus directos aquella cantante de versiones. A medianoche por fin contestó ella. «Normalmente a las diez de la noche, desde el baño. En cuanto llama mi mamá a la puerta, se acaba el directo».",
+   "R": "Con un mes de retraso, [[R]] por fin compartió un adelanto del himno del club. En el estribillo, ocho voces cantaban «¿Ya está?», una por pulso, cada cual en un tono distinto. El presidente se maravilló de las horas que habría llevado ajustar las voces. «Las siete primeras van tal cual. Son sus audios apurándome. Solo recorté un poco el de mi mamá preguntando si había acabado de ducharme».",
+   "S": "Nada más empezar la proyección, [[S]] avisó al grupo de que a la derecha había un eco que iba justo dos tiempos por detrás. El técnico desenchufó el altavoz derecho. El eco seguía ahí. Tras media canción con la oreja pegada a la pared, los dos llamaron a la puerta de la sala contigua. «¿También están viendo ese concierto? ¿Pueden adelantarlo dos tiempos?»",
    "T": "En la pancarta de dedicatorias que [[T]] compartió en el chat, los dos personajes de su pareja favorita estaban cada uno en un extremo. «¿Los has separado?» El día del montaje, al envolver una columna del vestíbulo con la pancarta, las manos de los dos encajaron a la perfección. El grupo pidió una foto de frente de los dos juntos. [[T]] mandó un primer plano de la unión. Tenían los dedos entrelazados.",
-   "U": "Del pedido colectivo quedó una chapa que nadie quería. [[U]] se la quedó y la usó para sujetar el plástico de burbujas, que se enrollaba solo al preparar los paquetes. Salió en las cuarenta fotos del embalaje que mandó al grupo. Esa noche, de pronto, tres personas ofrecieron pagar una buena suma por ella. [[U]] preguntó por qué habían cambiado de opinión. «Es que la mía se hizo una foto con ella justo antes de salir».",
-   "V": "Diez minutos después de acabar la proyección del concierto, [[V]] seguía pidiendo por el chat que nadie se fuera. En la sala de al lado aún pedían un bis. Seguro que había una escena extra. [[AB]] se asomó a las dos salas. Ambas pantallas estaban en negro. Cuando la sala izquierda dejaba de gritar «¡Otra!», empezaba la derecha, y al callarse la derecha volvía la izquierda. Por fin llegó un mensaje del otro grupo. «Pero ¿cuántas veces han vuelto a salir en vuestra sala?»",
+   "U": "Del pedido en grupo sobró un pin que nadie quiso. [[U]] se lo quedó. Como el plástico de burbujas se enrollaba solo, usó el pin para sujetarlo mientras hacía los paquetes. Salió en las cuarenta fotos que mandó al chat. Para esa misma noche ya había tres personas ofreciendo una fortuna por él. [[U]] preguntó por qué habían cambiado de opinión. «Es que mi pin se tomó una foto con ese justo antes de salir».",
+   "V": "Diez minutos después de acabar la proyección del concierto, [[V]] seguía pidiendo por el chat que nadie se fuera. En la sala de al lado aún pedían un bis. Seguro que había una escena extra. [[AB]] se asomó a las dos salas. Ambas pantallas estaban en negro. Cuando la sala izquierda dejaba de gritar «¡Otra!», empezaba la derecha, y al callarse la derecha volvía la izquierda. Por fin llegó un mensaje del otro grupo. «Pero ¿cuántas veces han vuelto a salir en su sala?»",
    "W": "La exposición de itasha estaba a punto de terminar. [[W]] escribió al grupo, desesperado por encontrar los dos carteles que había junto a su coche. [[AA]] recuperó el vídeo de la tarde y amplió la imagen hasta distinguir a quien se los había llevado. [[W]] pidió retroceder diez segundos para oír quién había dado la orden. Subieron el volumen. Sonó su propia voz. «¿Me guardas esos dos en el maletero? Es que me salen en la foto».",
    "X": "Ocho años después del cierre de los servidores, [[X]] consiguió por fin hacer funcionar el modo de práctica de aquel viejo juego de ritmo. El grupo le pedía un vídeo. Él preguntó si alguien recordaba si el juego se quedaba un instante congelado al elegir canción. [[G]] encontró una grabación de pantalla de la época. En efecto, se congelaba. Media hora después, [[X]] publicó las notas de actualización. «Se ha corregido un error que hacía que la partida empezara inmediatamente después de elegir canción».",
    "Y": "[[Y]] reunió las entrevistas del director en un libro y pidió opiniones en el chat. «Seguro que él preferiría que dedicaras ese tiempo a componer», dijo [[R]]. A las dos de la mañana, [[Y]] publicó su primera canción. Todos le pedían la letra. Tras mucho dudar, preguntó «¿Alguien me enseña primero cómo se cita el capítulo diecisiete?»",
    "Z": "Alguien nuevo preguntó en el chat cómo se llamaba la chica que agitaba el puerro en el vídeo. «Usa el buscador», respondió [[Z]]. Y eso hizo [[AA]]. Encontró la misma pregunta de hacía más de diez años. El avatar resultaba familiar. [[Z]] se quedó mirando la captura y luego rescató la lista de canciones para principiantes que le habían pasado aquel día.",
-   "AA": "[[AA]] limpió el audio de la primera proyección del grupo. Fuera el chisporroteo de la sartén del piso de abajo, el arrastre de la silla de al lado y aquel «¡otra!» desafinado de la última fila. Nadie quiso una copia. Volvió a subir el original. Alguien buscó el instante en que la verdura tocaba la sartén. «Escuchad. Ahí llegamos nosotros».",
+   "AA": "[[AA]] limpió el audio de la primera proyección del grupo. Fuera el chisporroteo del comal de la taquería de abajo, la silla de al lado arrastrándose y aquel «¡otra!» desafinado de la última fila. Nadie quiso una copia. Volvió a subir el original. Alguien buscó el instante en que la cebolla tocaba el comal. «Escuchen. Ahí llegamos nosotros».",
    "AB": "En la quedada que organizó [[AB]], en taquilla no hacían más que bostezar. A la hora de la foto, los dueños de itashas y los cosplayers con entrada gratis llenaron el encuadre. En el chat preguntaron dónde estaba el organizador. El fotógrafo subió la foto sin recortar. Ahí estaba, en cuclillas en una esquina, empujando cajas de cartón llenas de merchandising para que no salieran en la foto.",
    "AC": "[[AC]] quería reunir a los bandos enfrentados para que hicieran las paces en persona. Solo con elegir dónde quedar ya se montó otra pelea. Entonces llegó la noticia de que iba a subir el precio del metro. «¿Ahora tengo que pagar entrada para ir a escuchar cómo me insultas?» Por fin los bandos rivales empezaron a darse likes. [[AC]] aprovechó para abrir una votación. Por primera vez en la historia del chat se aprobó una propuesta por unanimidad. Seguir peleándose por internet.",
    "AD": "[[AD]] soltó en el chat de al lado los bordes de un cartel de fiesta. El tipo que lo publicó no había dicho ni pío el día del cumpleaños de la chica de su avatar. Pero en el cartel cortaba el pastel con su nueva favorita. La pelea por averiguar de quién era el cumpleaños se puso tan buena que hasta apareció el dibujante. Solo entonces [[AD]] volvió a colocar el centro. El pastel llevaba impresa la credencial de empleado del propio tipo. Le festejaba el cumpleaños a su antigüedad en la empresa.",
@@ -6682,7 +6682,7 @@ const locales = {
     "En favoritos tiene un video titulado «【Alta calidad】» que solo llega a 360p. Le pones la versión restaurada en HD y encima se molesta. Justo en ese segundo de la original tenía que entrar volando por la derecha un puerro hecho con caracteres de teclado.",
     "¿Cuántos jóvenes de hoy saben siquiera quién es ryo?",
     "La música de Vocaloid de antes sí que tenía alma.",
-    "Añora muchísimo aquella época sin explotación comercial, sin guerras de fans y sin juegos para móviles. Sobre si ya había guerras de fans por aquel entonces, tiene memoria selectiva.",
+    "Añora muchísimo aquella época sin explotación comercial, sin guerras de fans y sin juegos de celular. Sobre si ya había guerras de fans por aquel entonces, tiene memoria selectiva.",
     "A las canciones que los demás desentierran en excavaciones arqueológicas las llamas «las novedades de estos días»."
    ],
    "B": [
@@ -6696,7 +6696,7 @@ const locales = {
     "Los demás reconocen la canción por la intro. A ti te basta el fotograma en que Teto gira la cabeza."
    ],
    "C": [
-    "Coleccionista de doujinshi de personajes",
+    "Coleccionista de doujinshi",
     "Conoció a Hatsune Miku sobre todo en páginas de obras de fans. Apenas conoce a un par de productores, pero con los dibujantes no falla una. Puede que también conozca a Yuzuki Yukari y Megurine Luka. Ha oído ラビットホール porque vio aquella animación cortita.",
     "Alguien mandó al grupo un recorte donde apenas se veía media manga y pidió la fuente. [[A]] abrió su lista de clásicos, [[T]] se puso a revisar a qué artistas seguía y [[C]] ya había dado el título del libro de ilustraciones, el número del puesto y lo que pasaba antes y después de esa página.",
     "Para el primer encuentro del grupo acordaron llevar unos «books» para intercambiar material. Al llegar descubrió que hablaban de sus notebooks, las computadoras portátiles. Los dos tomitos que había llevado se quedaron todo el día en la mochila. A la vuelta coincidió con [[E]] en el mismo autobús.",
@@ -6715,7 +6715,7 @@ const locales = {
     "Te bastó oírlos cantar juntos una vez para captar las pistas que habían dejado en los veinte capítulos anteriores."
    ],
    "E": [
-    "Fan de oídas de todo internet",
+    "Fan de oídas",
     "Prácticamente solo conoce a Hatsune Miku. Ha oído 千本桜, la canción del puerro y KING. Considera que «Hatsune Miku es un programa» es un dato de erudición extrema y cada vez que alguien habla del personaje tiene que salir a divulgarlo.",
     "Aparece al azar en los comentarios. Ve dos coletas turquesa y escribe «la diosa de mi infancia». Si le aclaran que la de la imagen es otra, añade con toda naturalidad «pues sí que se parecen».",
     "Le preguntaron cuál era su canción favorita y tarareó unos quince segundos. [[A]] dijo que iba fuera de tono, [[B]] que el ritmo estaba mal y [[Q]] insistió en que sonaba a cierto cover. Al final el propio [[E]] la encontró en su galería. Era un video de inauguración de una peluquería con un señor abajo a la derecha anunciando la oferta de permanente y tinte.",
@@ -6736,20 +6736,20 @@ const locales = {
    ],
    "G": [
     "Veterano de Project DIVA",
-    "Llegó por Project DIVA en PSP, PS Vita, PS3, PS4 o recreativa. Domina los módulos, los videos, los patrones de notas y la configuración de botones. Puede pasarse la noche explicando las diferencias entre Future Tone y Mega39’s.",
+    "Llegó por Project DIVA en PSP, PS Vita, PS3, PS4 o arcade. Domina los módulos, los videos, los patrones de notas y la configuración de botones. Puede pasarse la noche explicando las diferencias entre Future Tone y Mega39’s.",
     "Para enseñarte la libertad que te da el juego, primero pone un disfraz de puerro de peluche en ロミオとシンデレラ y luego le da el papel protagonista de ワールドイズマイン a KAITO en bañador. Te ríes. Te dice que esperes, que aún le faltan las gafas de sol.",
     "La PSP del cajón lleva años sin encenderse. La tomas y pruebas los cuatro botones de la derecha. Cada uno se siente distinto. Le preguntas cuál está roto y te explica que también se puede jugar con la cruceta, alternando las manos.",
     "¿Cuándo va a sacar SEGA otro Project DIVA?",
     "Me conformo con que saquen el motor de FT y le cambien los modelos.",
     "Con el código fuente hasta lo hago yo.",
-    "Se queja de que al tocar la pantalla del móvil no siente la respuesta física de los botones.",
+    "Se queja de que al tocar la pantalla del celular no siente la respuesta física de los botones.",
     "Sigues esperando el próximo DIVA. Los que jugaban contigo por aquel entonces ya han formado una familia."
    ],
    "H": [
-    "Adicto a los juegos de ritmo de arcade",
+    "Fan de los juegos de ritmo en las maquinitas",
     "Descubrió la música de Vocaloid por maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin y SOUND VOLTEX. Para recordar una canción se guía por los BPM, la dificultad exacta, el patrón de notas, quién lo diseñó, los pasajes difíciles y su porcentaje de acierto.",
-    "En un restaurante de carne a la parrilla llevas un buen rato tarareando y te dice que nunca la ha oído. Dejas los palillos y deslizas la mano haciendo un arco de izquierda a derecha por el borde de la mesa. Levanta la cabeza de golpe. «¡Ah, ah, ah! ¡Justo ahí perdí el SSS+ ayer!».",
-    "Al día siguiente te invita a escuchar música nueva. Al llegar, primero pasa por el mostrador a comprar guantes. Tras cuarenta minutos de pie frente a la «lavadora», por fin les toca. Elige una canción que llevas ocho años escuchando. La añadieron hoy y nadie ha probado aún el nivel morado.\n\nMientras espera su turno en maimai, se echa una partida de PJSK en el móvil. Le preguntas dónde está [[J]], que también iba a venir. Levanta la vista. «¿Cuál de mis dos cuentas agregaste?»",
+    "Están en una taquería. Llevas un buen rato tarareando la canción y dice que ni idea. Sueltas el taco y trazas un arco de izquierda a derecha por el borde de la mesa. Levanta la cabeza de golpe. «¡Ah, ya! ¡Justo ahí perdí el SSS+ ayer!».",
+    "Al día siguiente te invita a escuchar música nueva. Al llegar, primero pasa por el mostrador a comprar guantes. Tras cuarenta minutos de pie frente a la «lavadora», por fin les toca. Elige una canción que llevas ocho años escuchando. La añadieron hoy y nadie ha probado aún el nivel morado.\n\nMientras espera su turno en maimai, se echa una partida de PJSK en el celular. Le preguntas dónde está [[J]], que también iba a venir. Levanta la vista. «¿Cuál de mis dos cuentas agregaste?»",
     "¿Qué canción de Vocaloid te gusta más?",
     "初音ミクの消失.",
     "¿Por qué?",
@@ -6779,7 +6779,7 @@ const locales = {
     "Ni idea.",
     "¿Y por qué te matas por subir en el ranking?",
     "El título es bonito.",
-    "Cada vez que el grupo discute si tiene más mérito una puntuación en recreativa o en móvil, espera a que [[H]] termine para opinar. Cambiar de cuenta lleva un rato.",
+    "Cada vez que el grupo discute si tiene más mérito una puntuación en las maquinitas o en el celular, espera a que [[H]] termine para opinar. Cambiar de cuenta lleva un rato.",
     "Te saltaste la historia del evento con un toque y llevas tres años luciendo el título."
    ],
    "K": [
@@ -6816,7 +6816,7 @@ const locales = {
     "Fan de todas las voces sintetizadas",
     "Además de VOCALOID escucha UTAU, Synthesizer V y CeVIO. Le gustan Kasane Teto, KAFU, Stardust y Hanakuma Chifuyu. Si cambian de motor, sigue escuchando igual.",
     "En su disco duro tiene dos covers hechos con la voz de Kasane Teto. Una suena tan rasposa como si cantara a través de una vieja radio. En la otra, el aliento es tan leve que parece rozarte el oído. Le encantan ambas. Alguien dijo que con la nueva ya se podía jubilar la vieja. Esa misma noche le armó una recopilación de cuarenta minutos a la vieja.",
-    "El dueño del grupo le pidió que clasificara la lista nueva. La entregó con el banco de voz, el motor y el responsable del ajuste vocal al lado de cada tema. Recibió una respuesta breve. «Quería separarlas en chino y japonés».",
+    "El dueño del grupo le pidió que clasificara la lista nueva. La entregó con el banco de voz, el motor y el responsable del ajuste vocal al lado de cada tema. Recibió una respuesta breve. «Yo solo quería separar las que están en español de las que están en japonés».",
     "Es que me gusta esta voz.",
     "¿Por qué tiene que ser VOCALOID sí o sí?",
     "Cuando hablan de la familia Vocaloid, ¿incluyen a UTAU o no?",
@@ -6837,7 +6837,7 @@ const locales = {
    "P": [
     "Defensor a ultranza de la versión original",
     "Da una importancia extrema a la canción original, la primera voz, la fecha de publicación y los créditos. Basta que alguien escriba «el cover supera al original» para que aparezca al instante. Lo que menos soporta es que tomen un cover por el original.",
-    "Tiene una carpeta de marcadores llamada «Para la próxima vez que pregunten». La abres y ahí están el original, la resubida autorizada, la versión cantada por el autor y los subtítulos en chino de la misma canción. Hasta hay un enlace directo al comentario en el que ya se discutió el asunto.",
+    "Tiene una carpeta de marcadores llamada «Para la próxima vez que pregunten». La abres y ahí están el original, la resubida autorizada, la versión cantada por el autor y los subtítulos en español de la misma canción. Hasta hay un enlace directo al comentario en el que ya se discutió el asunto.",
     "Un día, haciendo arqueología, encontró a un idiota con la foto de perfil predeterminada que ocho años atrás había preguntado bajo el original por qué sonaba peor que la versión con voz humana. Se disponía a contestarle cuando vio un botón de eliminar a la derecha del comentario.",
     "¿Y el enlace al original?",
     "Un respeto por el autor, por favor.",
@@ -6856,7 +6856,7 @@ const locales = {
     "Esa risa que quitaron de la versión oficial era justo la razón por la que la guardaste."
    ],
    "R": [
-    "Especialista en ajuste vocal y producción musical de verdad",
+    "El que sí produce música y ajusta voces",
     "Tiene instalado de verdad el editor de VOCALOID. Estudia fonemas, parámetros, respiraciones, dinámica, mezcla, masterización y arreglos. Mientras los demás discuten si Hatsune Miku ama a cierto personaje, trata de averiguar por qué en ese verso parece que se le traba la lengua.",
     "A las dos de la madrugada su familia oyó a través de la pared la voz de una chica repitiendo «Vuelve, vuelve, vuelve». Al desayunar al día siguiente por fin alguien se atrevió a preguntar si se había peleado con ella. Dijo que todavía no le quedaba bien la sílaba «vuel».",
     "Por la mañana mandó dos versiones al grupo para que votaran cuál sonaba más natural. Diecisiete a tres, victoria aplastante. Al volver a revisar el historial de exportación descubrió que había mandado dos veces el mismo archivo.",
@@ -6890,28 +6890,28 @@ const locales = {
    ],
    "U": [
     "Economista del merch",
-    "Domina el mercado de las chapas, las figuras de acrílico, las láminas shikishi, los extras, las chaquetas happi, las figuras y los muñecos. De un vistazo sabe el precio original, el de segunda mano, el sobreprecio y cuánto se devaluó hoy la chapa que recibiste ayer.",
+    "Domina el mercado de los pines, las figuras de acrílico, las láminas shikishi, los extras, las chaquetas happi, las figuras y los muñecos. De un vistazo sabe el precio original, el de segunda mano, el sobreprecio y cuánto se devaluó hoy el pin que recibiste ayer.",
     "Puede recitar de memoria tres precios, el oficial, el de la última venta y el que le dijo a su familia. Lo único que no sabe precisar es cuánto ha gastado en estos dos años. La hoja de cálculo existe. Nunca se ha atrevido a arrastrar hacia abajo la fórmula de la suma.",
     "Siempre dice que se retira en cuanto reciba este pedido conjunto. El día del envío, entre maldiciones al plástico de burbujas, jura que jamás volverá a separar y empaquetar pedidos ajenos. Mientras tanto ya marcó en la imagen promocional de la nueva colección las dos cosas que quiere.",
     "¿Quién se queda con esta Miku?",
     "A KAITO me lo quedo yo.",
     "Podemos pedir juntos, pero va en lote.",
     "Cuando llegue al país se paga lo que falte del envío internacional.",
-    "¿Que volvieron a sacar esto? Joder.",
+    "¿Cómo que lo volvieron a sacar? No manches.",
     "El precio oficial, el que pagaste y el que contaste en casa. Llevas tres contabilidades."
    ],
    "V": [
     "Incondicional de los conciertos y los cánticos",
-    "Sus grandes citas del año son Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony y todo tipo de reuniones de fans y proyecciones colectivas. Domina los sorteos de entradas, las categorías de precio, los asientos, los viajes, las barras de luz, las chaquetas happi y los cánticos.",
+    "Sus grandes citas del año son Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony y todo tipo de reuniones de fans y proyecciones colectivas. Domina los sorteos de boletos, las categorías de precio, los asientos, los viajes, las barras de luz, las chaquetas happi y los cánticos.",
     "Con medio año de antelación ya estudia las salidas del recinto y puede señalarte en el plano qué columna tapa qué pantalla. Le preguntas dónde se sentó la vez pasada. Saca una foto a oscuras, señala tres barras luminosas en la esquina inferior izquierda y dice «Esos son todos de los nuestros».",
     "Al salir ya no le quedaba voz y una docena larga de personas iba haciendo gestos para decidir dónde cenar. Alguien al otro lado de la calle arrancó con una intro. Quien hacía un segundo ni podía pronunciar el nombre de un plato gritó el cántico entero de punta a punta de los dos carriles.",
     "¿A cuál vamos este año?",
     "¿Te tocó entrada SS en el sorteo?",
     "¿A quién le sobra una entrada?",
     "¿En qué hotel nos quedamos esta vez?",
-    "¿Nos vamos de tapas después del concierto?",
+    "¿Vamos por unos tacos al pastor saliendo del concierto?",
     "La galería del teléfono está llena de fotos con el grupo a las puertas de los recintos. [[A]] cree que se ha vendido al negocio. [[V]] se pregunta de qué va [[A]] presumiendo de veterano todo el día en internet si ni siquiera va a los conciertos.",
-    "Antes de que salgan las entradas, ya reservaste mesa para después del concierto."
+    "Antes de que salgan los boletos, ya reservaste mesa para después del concierto."
    ],
    "W": [
     "Fan del cosplay, los coches itasha, la fotografía y las muñecas",
@@ -6941,17 +6941,17 @@ const locales = {
    "Y": [
     "Fan de Crypton y de Hiroyuki Itoh",
     "Conoce la historia de Crypton Future Media, su modelo de negocio, su sistema de licencias, su comunidad creativa y las declaraciones que han hecho sus responsables a lo largo de los años.",
-    "Alguien preguntó a qué hora salían las entradas el viernes. Mandó una conferencia del sector de noventa minutos y recomendó prestar especial atención a la segunda mitad. Alguien dijo que no había subtítulos en chino. [[Y]] mandó al instante cuatro capturas de la traducción que había hecho de oído.",
+    "Alguien preguntó a qué hora salían los boletos el viernes. Mandó una conferencia del sector de noventa minutos y recomendó prestar especial atención a la segunda mitad. Alguien dijo que no había subtítulos en español. [[Y]] mandó al instante cuatro capturas de la traducción que había hecho de oído.",
     "Va a una exposición con [[K]]. Mientras [[K]] pasa diez minutos en cuclillas buscando el mejor ángulo para fotografiar una figura de tamaño natural, [[Y]] fotografía de izquierda a derecha todo el panel de historia de la empresa que hay al lado. Al volver, los dos dicen que por fin conocieron a su ídolo.",
     "No tienes ni idea de lo que es Crypton.",
     "¿Sabes cuánto ha hecho Hiroyuki Itoh por los creadores?",
     "Deberíamos aprender de la filosofía de crecimiento de Crypton.",
     "Les recomiendo que lean con atención aquella entrevista.",
-    "[[K]] dice «Joder, a mí quien me gusta es Hatsune Miku, no Hiroyuki Itoh».\n\n[[Y]] se dispone a compilar las Obras selectas de Hiroyuki Itoh.",
+    "[[K]] suelta «¡No manches! A mí me gusta Hatsune Miku. ¿Quién dijo que era fan de Hiroyuki Itoh?».\n\n[[Y]] ya prepara las Obras selectas de Hiroyuki Itoh.",
     "Los demás coleccionan cartas limitadas. Tú coleccionas las entrevistas íntegras del presidente."
    ],
    "Z": [
-    "Guardián de la élite de Vocaloid",
+    "Guardián de la pureza de Vocaloid",
     "No está claro que sepa componer, ajustar voces, dibujar o tocar un instrumento. Tampoco que haya comprado jamás una licencia de software. Lo que sí tiene clarísimo es quién merece ser fan de VOCALOID. Se especializa en el año de ingreso al fandom, los temas desconocidos, los originales y la pureza cultural.",
     "Un recién llegado menciona tres canciones y a nuestro guardián le molesta que las tres estén en el Salón de la Fama. Cuando le piden recomendaciones menos conocidas, responde que prefiere que no se entere mucha gente de cuál es su favorita. Cuando el otro la encuentra por su cuenta, vuelve para preguntarle de dónde la sacó.",
     "Su mayor miedo es que alguien desentierre sus comentarios de hace diez años. Entonces usaba la foto de perfil predeterminada y dejó tres «¿nombre de la canción?» seguidos debajo de un cover popular, el último con una ristra interminable de caritas llorando.",
@@ -6975,15 +6975,15 @@ const locales = {
    ],
    "AB": [
     "Organizador de eventos comerciales",
-    "A sus eventos puede ir cualquiera, de [[A]] a [[Z]]. Con tal de que compre entrada.",
-    "Los demás ven las fotos del recinto y hablan de la iluminación. Él se inclina ante la computadora a contar enchufes. Todos votan por unanimidad que la entrada sea gratis, haya regalos, se invite a artistas y se incluyan las bebidas. Abre otra encuesta. ¿Quién de los presentes se ofrece a pagar la cuenta?",
+    "A sus eventos puede ir cualquiera, de [[A]] a [[Z]]. Con boleto en mano, claro.",
+    "Los demás ven las fotos del salón y comentan la iluminación. Él se acerca a la pantalla para contar los enchufes. Por unanimidad se aprueban la entrada libre, los regalos, los artistas invitados y las bebidas gratis. Abre otra encuesta. ¿Quién se apunta para pagar la cuenta?",
     "Siempre dice que lo más importante de un evento es el ambiente. Media hora antes de abrir las puertas, la llamada más angustiosa de todo el recinto es la del amigo encargado del ambiente, que está en una papelería y pregunta si compra la cinta de doble cara ancha o estrecha.",
     "Dejen de discutir un momento.",
     "Hoy acaba la preventa con descuento.",
     "También habrá merch exclusivo en el recinto.",
     "¿Alguien conoce a los del local?",
-    "Le preguntas si prefiere a Hatsune Miku o PJSK.\n«Me gustan los dos».\n\nLe preguntas si ganó o perdió y dice «Salí con ganancias».",
-    "Los dos bandos que están discutiendo figuran en tu lista de entradas de preventa."
+    "Le preguntas si prefiere a Miku o a PJSK.\n«Me gustan los dos».\n\nLe preguntas si ganó o perdió. «Yo sí saqué lana».",
+    "Los dos bandos que se están peleando te compraron boletos en preventa."
    ],
    "AC": [
     "Político del fandom",
@@ -6997,10 +6997,10 @@ const locales = {
     "Para reducir el número de chats creaste un grupo especial de coordinación."
    ],
    "AD": [
-    "Amante del drama por el puro gusto",
+    "Aquí por el chisme",
     "Escucha un poco de todo y sabe un poco de todo. Su afición principal es observar los choques entre todas las especies anteriores. Cada vez que una polémica está por apagarse, trae una captura de otro grupo.",
     "Su momento favorito para soltar «Ah, ¿entonces estaban hablando de cosas distintas?» es justo cuando dos personas acaban de darse las buenas noches. Diez minutos después, las dos vuelven a conectarse. Se reclina en el asiento y enchufa el teléfono al cargador.",
-    "En otra ocasión el dueño del grupo quiso saber quién había filtrado las capturas. Comparó a toda velocidad los bordes de cada recorte y la hora. Cuanto más calculaba, más callado se quedaba. Al final cambió el color de sus propias burbujas de chat.",
+    "En otra ocasión el admin del grupo quiso saber quién había filtrado las capturas. Comparó a toda velocidad los bordes de cada recorte y la hora. Cuanto más calculaba, más callado se quedaba. Al final cambió el color de sus propias burbujas de chat.",
     "En el grupo de al lado dicen que lo de ustedes es pirata.",
     "No lo digo con segundas.",
     "Yo solo lo reenvío.",
@@ -7014,7 +7014,7 @@ const locales = {
     "Antes de entrar le daba un poco de vergüenza. Temía que la pregunta fuera demasiado sencilla. En apenas cinco segundos le contestaron ocho personas y se le llenó el corazón de alegría. «Qué comunidad tan bonita», pensó. Cuando volvió de lavar los platos, los administradores ya estaban pidiendo los historiales de chat de ambas partes.",
     "Disculpen, ¿cómo se llama la canción que acabo de mandar?",
     "Pasaron tres horas. Hay 729 mensajes nuevos en el grupo.",
-    "Solo preguntaste el nombre de una canción. ¿Cómo es que hasta cambió el dueño del grupo?"
+    "Solo preguntaste el nombre de una canción. ¿Cómo es que hasta cambió el admin del grupo?"
    ],
    "end0": [
     "discuten en qué época era mejor la música de Vocaloid."
@@ -7062,7 +7062,7 @@ const locales = {
     "está investigando en qué año entró [[AE]] al fandom."
    ],
    "end15": [
-    "vende entradas."
+    "vende boletos."
    ],
    "end16": [
     "anuncia que todo el grupo queda silenciado."
@@ -7088,7 +7088,7 @@ const locales = {
     "ロウワー tiene que ser la versión de Mizuki y Ena. Denme cinco minutos para explicarles por qué hay que empezar justo aquí."
    ],
    "say0E": [
-    "Con la del puerro basta. ¿Alguien la tiene sin un tono de llamada de móvil mezclado por encima?"
+    "Con la del puerro basta. ¿Alguien la tiene sin un tono de llamada de celular mezclado por encima?"
    ],
    "say0F": [
     "En el directo de canto de anoche, a las dos horas y siete minutos, entró su mamá a llamarla a comer en plena canción. Perfecto para la pausa del almuerzo."
@@ -7130,13 +7130,13 @@ const locales = {
     "Cuando elijan me la pasan y le pongo un acorde de cierre. El timbre anterior se cortaba en una séptima de dominante y tardé toda una clase en recuperarme."
    ],
    "say0S": [
-    "Primero arreglen el altavoz roto de la tercera planta del edificio este. La semana pasada al oír 炉心融解 pensé que de verdad había explotado."
+    "Primero arreglen la bocina del tercer piso del edificio de enfrente. La semana pasada pusieron «Meltdown» y pensé que de veras había explotado."
    ],
    "say0T": [
     "La parte a dúo de magnet. Ocúpense del timbre, yo voy a dibujar el cartel de reclutamiento de la radio."
    ],
    "say0U": [
-    "Mándenme foto del formulario antes de entregarlo. Quiero ver cómo queda Miku impresa bajo el escudo del colegio. Hay potencial para unas chapas exclusivas."
+    "Mándenme foto del formulario antes de entregarlo. Quiero ver cómo queda Miku impresa bajo el escudo del colegio. Hay potencial para unos pines exclusivos."
    ],
    "say0V": [
     "39. Al abrir la fila de ventanas que da al patio podemos alternar los cánticos entre los pisos de arriba y los de abajo."
@@ -7157,7 +7157,7 @@ const locales = {
     "Sí que usaron ブラック★ロックシューター un semestre entero. Todavía tengo la versión con el profe de educación física gritando que nos formemos."
    ],
    "say0AB": [
-    "¿Se pueden usar los 30 segundos enteros? Veo libres los primeros cinco. ¿Puedo anunciar cómo comprar entradas para la reunión de fans del fin de semana?"
+    "¿Se pueden usar los 30 segundos enteros? Veo libres los primeros cinco. ¿Puedo anunciar cómo comprar boletos para la reunión de fans del fin de semana?"
    ],
    "say0AC": [
     "Primero elijamos música de fondo para la votación. Hay tantas candidatas al timbre que leer los votos en voz alta va a llevar dos clases."
@@ -7170,7 +7170,7 @@ const locales = {
    ],
    "topic1": [
     "Otra fecha para el concierto",
-    "¡Fecha extra confirmada! Sábado por la noche. Faltan cinco minutos para que salgan las entradas. ¿Quién viene conmigo?",
+    "¡Fecha extra confirmada! Sábado por la noche. Faltan cinco minutos para que salgan los boletos. ¿Quién viene conmigo?",
     "Cinco minutos después, el grupo «El sábado vamos juntos a ver a Miku» pasó a llamarse «El sábado vamos juntos a sacarnos fotos a la puerta del recinto»."
    ],
    "say1A": [
@@ -7183,13 +7183,13 @@ const locales = {
     "Voy. Llevo años siguiendo a quien dibujó la imagen principal. Cómo fue que empecé a seguirlo, eso no me lo pregunten en persona."
    ],
    "say1D": [
-    "La página de entradas dice «invitado sorpresa» y en una esquina del cartel hay un triángulo. ¿Y si viene todo Nightcord at 25:00?"
+    "La página de boletos dice «invitado sorpresa» y en una esquina del cartel hay un triángulo. ¿Y si viene todo Nightcord at 25:00?"
    ],
    "say1E": [
     "Si el sábado por la noche está aquí, ¿cómo es que a esa misma hora también está en la ciudad de al lado? ¿Cuál es la de verdad?"
    ],
    "say1F": [
-    "¿Me alcanzan cinco minutos para renovar mi suscripción de capitán? ¿Por qué en la descripción no pone nada de venta anticipada para miembros?"
+    "¿Cinco minutos? ¿Todavía alcanzo a renovar mi membresía del canal? No veo el enlace para la preventa de miembros."
    ],
    "say1G": [
     "En cuanto oigo 裏表ラバーズ me dan ganas de apretar botones. ¿Me pueden poner donde no le dé un codazo a nadie?"
@@ -7210,13 +7210,13 @@ const locales = {
     "Quedamos en gritar MEIKO juntos esta vez, ¿eh? La vez pasada terminé de gritar y descubrí que las cinco voces que me rodeaban eran mi propio eco."
    ],
    "say1M": [
-    "¡Me apunto! Si el bis es en español, avísame. La última vez canté la versión en coreano a pleno pulmón."
+    "¡Me apunto! Si vuelven a salir y cantan en español, avísenme. La última vez canté a todo pulmón la versión en coreano."
    ],
    "say1N": [
     "Un amigo me preguntó si viene Teto y le estoy escribiendo la explicación. ¿No habrán terminado ya de pagar todos?"
    ],
    "say1O": [
-    "Le prometí a este productor que cuando su canción llegara a un gran escenario iría a escucharla sin falta. Pero en aquel entonces tampoco dijo que las entradas costarían tanto."
+    "Le prometí a este productor que cuando su canción llegara a un gran escenario iría a escucharla sin falta. Pero en aquel entonces tampoco dijo que los boletos costarían tanto."
    ],
    "say1P": [
     "Alguien preguntó de dónde salía la canción del tráiler y le respondí con la publicación original. Ahora tengo a siete personas más delante en la cola."
@@ -7237,7 +7237,7 @@ const locales = {
     "¿Quién hace cola conmigo para el merch? Necesito a alguien que me tape la boca antes de que pida «Una caja entera, por favor»."
    ],
    "say1V": [
-    "Ya reservé el transporte, la habitación y el restaurante. Solo me falta una cosita de nada, el derecho a entrar."
+    "Ya reservé el vuelo, el hotel y la mesa para cenar. Me falta un detallito. El boleto del concierto."
    ],
    "say1W": [
     "En mi coche caben dos personas más. La de copiloto tiene el pelo un poco largo. Hablo de la muñeca. Ustedes dos van atrás."
@@ -7249,19 +7249,19 @@ const locales = {
     "Ese mismo día hay una mesa redonda de productores. Que alguien me guarde un sitio delante, al concierto ya llego yo corriendo."
    ],
    "say1Z": [
-    "¿Todavía no salen las entradas y ya hay novatos preguntando por los cánticos? Voy a pasar un documento. Lean primero el índice, el cuerpo es un poco largo."
+    "¿Todavía no salen los boletos y ya hay novatos preguntando por los cánticos? Voy a pasar un documento. Lean primero el índice, el cuerpo es un poco largo."
    ],
    "say1AA": [
     "Tengo el plano de la última vez. Hasta marqué con círculos las filas donde tapaba la vista la columna. Un momento, ¿por qué esta vez pusieron la columna en la zona VIP?"
    ],
    "say1AB": [
-    "¿Alguien conoce un local cercano con sitio para cuarenta? Los que tengan entrada van al concierto. Los demás vienen conmigo a una sesión de autocrítica."
+    "¿Alguien conoce un local cercano con sitio para cuarenta? Los que tengan boleto van al concierto. Los demás vienen conmigo a una sesión de autocrítica."
    ],
    "say1AC": [
-    "Los que van, escriban 1. Los que se quedaron sin entrada, 2. Nada de audios, acabo de contar un grito de ocho segundos como ocho personas."
+    "Los que van, escriban 1. Los que se quedaron sin boleto, 2. Nada de audios, acabo de contar un grito de ocho segundos como ocho personas."
    ],
    "say1AD": [
-    "En un grupo dicen que será un fracaso seguro y en otro que se agotará en tres segundos. Voy a meter aquí a los dos dueños. Ustedes sigan buscando entradas."
+    "En un grupo dicen que será un fracaso seguro y en otro que se agotará en tres segundos. Voy a meter aquí a los dos admins. Ustedes sigan buscando boletos."
    ],
    "say1AE": [
     "Estoy eligiendo asiento. ¿En qué zona dijiste que estabas? ¿Por qué se puso todo gris en mi pantalla?"
@@ -7332,7 +7332,7 @@ const locales = {
     "Terminé el dibujo. Para que el recorte no deje fuera a ninguna tienen que estar así de pegadas. ¿Que si lo hice a propósito? Sí."
    ],
    "say2U": [
-    "No bajen la calidad todavía. Ese círculo es perfecto para una chapa de 58 mm. ¿Cómo que ya preguntan si se pueden quedar solo con la de la izquierda?"
+    "Todavía no compriman la imagen. Ese círculo queda perfecto para un pin de 58 mm. ¿Cómo que ya quieren apartar solo el personaje de la izquierda?"
    ],
    "say2V": [
     "Usemos la foto de grupo a la salida del concierto. Si amplían, en ese mar de luces verdes verán una barra a la que alguien olvidó cambiarle las pilas. Esa es la mía."
@@ -7353,7 +7353,7 @@ const locales = {
     "Tengo todas las fotos que ha tenido este grupo, ordenadas por año. Solo en la carpeta «Esta vez sí que no la cambiamos más» hay otras diecinueve."
    ],
    "say2AB": [
-    "¿Podemos reservar para el patrocinador el hueco que queda abajo del círculo? Solo seis palabras, haz clic aquí para comprar entradas."
+    "¿Podemos reservar para el patrocinador el hueco que queda abajo del círculo? Solo seis palabras, haz clic aquí para comprar boletos."
    ],
    "say2AC": [
     "Que los artistas fusionen primero las tres imágenes con más votos. Así no gana ninguno de los tres bandos y nos ahorramos otros tres comunicados."
@@ -7386,8 +7386,8 @@ const locales = {
     "Peinando a mi hija. El viento le levantó la peluca hasta dejarla más alta que ella.",
     "Escuchando la prueba de sonido de al lado para calcular si en mi sitio solo oiré graves.",
     "Preguntando uno por uno a qué hora llegan los del grupo y reservando de paso mesa para después.",
-    "Cambiando chapas con la persona de delante. Ya solo me falta un modelo.",
-    "Pregunto si quien está delante vende su viejo happi y conserva la entrada."
+    "Intercambiando pines con la persona de delante. Ya solo me falta un modelo.",
+    "Pregunto si quien está delante vende su viejo happi y conserva el boleto."
    ],
    "q3": [
     "De camino al trabajo te vuelven a salir cinco versiones de la misma canción. ¿Cuál guardas?",
@@ -7405,7 +7405,7 @@ const locales = {
     "Abrir el proyecto que dejé a medias. Bien, sigo atascado en la misma consonante.",
     "Investigar si el cliente antiguo aún llega a la pantalla de selección de canciones.",
     "Recuperar mi partida de DIVA. ¡Me pasé tres días combinando módulos!",
-    "Escaneo las entradas antiguas que compré ayer y las ordeno por año."
+    "Escaneo los boletos viejos que compré ayer y los ordeno por año."
    ],
    "q5": [
     "El administrador despierta y ve 729 mensajes nuevos. ¿Cuál es el tuyo?",
@@ -7433,7 +7433,7 @@ const locales = {
     "Llevar tres pares de auriculares para las pruebas. Sí, primero igualaré el volumen."
    ],
    "q8": [
-    "Alguien grita en el grupo «¡¡¡Ha vuelto a la vida!!!». ¿Qué te gustaría ver al abrir el chat?",
+    "Alguien escribe en el grupo «¡¡¡YA VOLVIÓ!!!». ¿Qué te gustaría encontrar al abrir el chat?",
     "Mi oshi por fin está en directo. Un momento, ¿en qué grupo estoy?",
     "Vuelve a funcionar aquel viejo juego de ritmo del que ya casi ni se encuentra el instalador.",
     "Ese productor al que seguía en Nico acaba de publicar por sorpresa una canción nueva.",
@@ -7441,7 +7441,7 @@ const locales = {
     "Esos dos utaite que llevaban tanto sin cantar a dúo volvieron a sacar algo juntos."
    ],
    "q9": [
-    "Hay reunión presencial el fin de semana. La última casilla del formulario dice «Otras necesidades». Escribes…",
+    "El grupo se va a reunir este fin de semana. La última casilla del formulario dice «Peticiones especiales». ¿Qué escribes?",
     "¿Podemos reservarle a MEIKO una canción completa en solitario?",
     "¿Queda lejos el arcade? Cuando terminemos justo me tocará jugar.",
     "Quiero intercambiar doujinshi con mi compañero de mesa. ¿Podrían ponernos los puestos juntos?",
@@ -7450,7 +7450,7 @@ const locales = {
     "En la foto ponme en la fila de los veteranos."
    ],
    "q10": [
-    "Te ofreces a proponer la siguiente canción y el dueño del grupo te pasa el micro. Dices…",
+    "El admin te pasa el micrófono. Te toca elegir la siguiente canción. ¿Qué dices?",
     "Pongamos 千本桜. Esta seguro que la podemos seguir todos.",
     "La que acaba de sonar, ¿podemos pasar a la versión Virtual Singer?",
     "Esperen, encontré la primera publicación de esta canción.",
@@ -7458,7 +7458,7 @@ const locales = {
     "¿Se puede pedir UTAU? Dejémoslo claro antes, que no volvamos a discutir tres días."
    ],
    "q11": [
-    "El dueño decide disolver el grupo. ¿Qué alcanzas a hacer en el último segundo?",
+    "El admin está por borrar el grupo. ¿Qué alcanzas a hacer en el último segundo?",
     "Capturar la última pantalla. En los otros siete grupos siguen esperando el desenlace.",
     "Respaldar los archivos del grupo. Descubro que hasta el enlace de recuperación fijado necesita que lo recuperen.",
     "Terminar de enviar la entrevista sobre las licencias de Crypton.",
@@ -7467,10 +7467,10 @@ const locales = {
    ],
    "AF": [
     "El novato que se compra una trayectoria",
-    "Lleva tres meses en el fandom y acumula cuarenta años de antigüedad en el armario. Pagó una fortuna por el happi rojo de MIKU EXPO 2019 ASIA, apodado «la gran túnica roja». A cada recién llegado le pregunta «¿En qué sector te sentaste aquella vez?».",
+    "Lleva tres meses en el fandom y tiene cuarenta años de antigüedad colgados en el clóset. Pagó una fortuna por el famoso happi rojo de MIKU EXPO 2019 ASIA. A cada recién llegado le pregunta «¿Y a ti en qué zona te tocó esa vez?».",
     "[[A]] recuerda que llovió al salir. Él se toca el puño. «Con razón tiene esta mancha de agua». [[A]] aclara «Hablaba de otro concierto».",
     "Lo que más teme es encontrarse con el dueño anterior. En una foto de grupo de hace seis años rodea un happi rojo de la última fila. «¡Ahí estoy!». Treinta segundos después, el antiguo dueño rodea a la misma persona.",
-    "¿Vendes juntos el talón de la entrada, la pulsera y el programa de ese día?",
+    "¿Vendes juntos el talón del boleto, la pulsera y el programa de ese día?",
     "¿Tienes una foto de la prenda en el concierto? Mejor si no se ve la cara.",
     "[[U]] lo comprobó. La prenda es auténtica.",
     "Cuando llegaste, tu happi ya era veterano."
@@ -7515,31 +7515,31 @@ const locales = {
    "随机一位": "隨機一位",
    "我的成分": "我的成分",
    "测测我的成分": "測測我的成分",
-   "拉个群试试": "拉個群試試",
+   "拉个群试试": "建立群組",
    "全部": "全部",
    "入坑方式": "入坑方式",
    "音游玩家": "音遊玩家",
    "单推与声库": "單推與聲庫",
    "音乐与创作": "音樂與創作",
-   "同人与线下": "同人與線下",
+   "同人与线下": "同人與聚會",
    "圈内生态": "圈內生態",
    "隐藏角色": "隱藏角色",
    "搜字母、歌名、梗…": "搜尋字母、歌名、梗…",
    "选择分类": "選擇分類",
-   "清空搜索": "清空搜尋",
+   "清空搜索": "清除搜尋",
    "互动": "互動",
    "语言": "語言",
-   "三个小时后，群里多了729条消息。": "三個小時後，群裡多了729則訊息。",
+   "三个小时后，群里多了729条消息。": "三小時後，群組多了 729 則訊息。",
    "所以那首歌到底叫什么？": "所以那首歌到底叫什麼？",
    "围观群聊": "圍觀群聊",
-   "同好玩梗，测试结果仅供娱乐。": "同好玩梗，測試結果僅供娛樂。",
+   "同好玩梗，测试结果仅供娱乐。": "同好間的玩笑，測驗結果僅供娛樂。",
    "回到开头": "回到開頭",
    "你是第{n}位访问本站的用户": "你是第{n}位造訪本站的使用者",
-   "正在获取访客编号…": "正在獲取訪客編號…",
-   "计数暂不可用": "計數暫不可用",
+   "正在获取访客编号…": "正在取得訪客編號…",
+   "计数暂不可用": "暫時無法取得人數",
    "离线版不计数": "離線版不計數",
    "重试": "重試",
-   "按浏览器首次访问计数，刷新保留原编号。": "按瀏覽器首次造訪計數，重新整理保留原編號。",
+   "按浏览器首次访问计数，刷新保留原编号。": "同一個瀏覽器只在首次造訪時計數，重新整理後編號不變。",
    "这不就是我吗": "這不就是我嗎",
    "查看全部": "查看全部",
    "找到 {n} 位群友": "找到 {n} 位群友",
@@ -7547,8 +7547,8 @@ const locales = {
    "查看": "查看",
    "读全文": "讀全文",
    "这个群里暂时没找到。": "這個群裡暫時沒找到。",
-   "试试在全部群友里找找。": "試著搜尋所有群友。",
-   "换个关键词，也可以输入群友的字母。": "換個關鍵詞，也可以輸入群友的字母。",
+   "试试在全部群友里找找。": "試試看搜尋全部分類。",
+   "换个关键词，也可以输入群友的字母。": "換個關鍵字，也可以輸入群友的字母。",
    "搜索全部分类": "搜尋全部分類",
    "回到全部群友": "回到全部群友",
    "关闭": "關閉",
@@ -7566,7 +7566,7 @@ const locales = {
    "移除": "移除",
    "你是哪种V家厨？": "你是哪種V家廚？",
    "点一下卡片右上角的爱心。": "點一下卡片右上角的愛心。",
-   "可以多选，成分复杂很正常。": "可以多選，成分複雜很正常。",
+   "可以多选，成分复杂很正常。": "可以多選，誰說只能喜歡一種？",
    "先测一测": "先測一測",
    "仅保存在当前浏览器。": "僅儲存在目前使用的瀏覽器。",
    "当前浏览器未开启本地保存，刷新后选择将清空。": "目前瀏覽器未開啟本機儲存，重新整理後選擇將清空。",
@@ -7579,15 +7579,15 @@ const locales = {
    "三小时后 · 729 条新消息": "三小時後 · 729 則新訊息",
    "依然没有人告诉AE这首歌叫什么名字。": "依然沒有人告訴[[AE]]這首歌叫什麼名字。",
    "最后谁找到了？": "最後誰找到了？",
-   "最后，F通过听歌识曲找到了答案。": "最後，[[F]]通過聽歌識曲找到了答案。",
-   "F是谁来着？": "F是誰來著？",
-   "成分测试": "成分測試",
+   "最后，F通过听歌识曲找到了答案。": "最後，[[F]]用辨識歌曲的應用程式找到了答案。",
+   "F是谁来着？": "F 是誰？",
+   "成分测试": "成分測驗",
    "上一题": "上一題",
-   "单选，选最像你的一句": "單選，選最像你的一句",
+   "单选，选最像你的一句": "每題選一句最像你的話",
    "分": "分",
    "最像你的群友": "最像你的群友",
    "这三位怎么算出来的？": "這三位怎麼算出來的？",
-   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "每題給三個相關類型依次加 3、2、1 分。總分相同時，先比拿到 3 分的次數，再看更靠後的命中題目和選項權重。取前三位，只圖一樂。點字母可看完整介紹。",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "每題給三個相關類型依次加 3、2、1 分。總分相同時，先比拿到 3 分的次數，再看更靠後的命中題目和選項權重。列出前三名，僅供娛樂。點字母可看完整介紹。",
    "加入我的成分": "加入我的成分",
    "让这三位聊聊": "讓這三位聊聊",
    "你的V家厨成分": "你的V家廚成分",
@@ -7598,21 +7598,21 @@ const locales = {
    "仅供娱乐": "僅供娛樂",
    "图片还没加载好，请返回结果页再试。": "圖片尚未載入，請返回結果頁再試。",
    "结果卡": "結果卡",
-   "正在生成图片…": "正在生成圖片…",
+   "正在生成图片…": "正在製作圖片…",
    "V家厨前三项成分及分数": "V家廚前三項成分及分數",
-   "点字母看介绍，手机上可长按图片保存。": "點字母看介紹，手機上可長按圖片保存。",
+   "点字母看介绍，手机上可长按图片保存。": "點選字母查看介紹，使用手機時可長按圖片儲存。",
    "下载 PNG": "下載 PNG",
    "清空": "清空",
-   "随机组局": "隨機組局",
+   "随机组局": "隨機建立群組",
    "选 3–5 位，点字母看介绍": "選 3–5 位，點字母看介紹",
    "还差 {n} 位": "還差 {n} 位",
-   "开聊 · {n} 人": "開聊 · {n} 人",
+   "开聊 · {n} 人": "開始聊天 · {n} 人",
    "临时群聊 · {n} 人": "臨時群聊 · {n} 人",
    "换群友": "換群友",
-   "随机换一桌": "隨機換一桌",
+   "随机换一桌": "隨機換一組",
    "已满 5 位，先取消一位。": "已滿 5 位，先取消一位。",
-   "已满 5 位。点亮着的名字可以取消选择。": "已滿 5 位。點亮著的名字可以取消選擇。",
-   "已满 5 位 · 开聊": "已滿 5 位 · 開聊",
+   "已满 5 位。点亮着的名字可以取消选择。": "已選好 5 位。點選已選取的名字即可取消。",
+   "已满 5 位 · 开聊": "已滿 5 位 · 開始聊天",
    "群聊番外": "群聊番外",
    "空耳揭晓": "空耳揭曉",
    "《六兆年与一夜物语》": "《六兆年與一夜物語》",
@@ -7727,7 +7727,7 @@ const locales = {
    "M": "群裡聊起第一首會背的中文虛擬歌手歌曲。[[M]]剛在語音裡哼了個開頭，廚房就有人把整段副歌接完了。大家請阿姨講講是怎麼入坑的。媽媽擦著手走過來，「他上初中那三年，拿這首歌當鬧鐘，一次都沒把他自己叫醒過。」",
    "N": "群裡吵了兩晚，還是沒弄清楚哪幾種歌聲合成引擎算一家。[[N]]乾脆讓四種引擎輪流唱一句，傳到群裡盲選。票數最高的是開頭數「一、二、三、四」的男聲。有人問聲庫在哪裡買。「他睡我上鋪，等他醒了我問問。」",
    "O": "[[O]]管著一個作曲人粉絲群，群規是連續三個月不說話就請出去。清完人，他最喜歡的作曲人送來好友申請。「不好意思，最近在趕新專輯。」當天群規多了一行小字。發一首新歌，按發言九十天算。",
-   "P": "群裡流行一張打瞌睡的貓，配字「等原作連結」。[[P]]嫌大家轉來轉去畫質太差，翻了六年的聊天記錄，終於找到原圖。群主問原作者是誰。「我。」又問貓呢。[[P]]開了視訊，貓還在同一個位置睡覺。",
+   "P": "群裡流行一張打瞌睡的貓，配字「等原作連結」。[[P]]嫌大家轉來轉去畫質太差，翻了六年的聊天紀錄，終於找到原圖。群主問原作者是誰。「我。」又問貓呢。[[P]]開了視訊，貓還在同一個位置睡覺。",
    "Q": "觀影會放到一半突然沒聲音，後排有個女生把整段高音接了過去。散場後[[Q]]在群裡到處打聽這位翻唱歌手在哪裡直播。半夜終於等到本人回覆。「通常晚上十點，浴室。我媽一敲門就結束直播。」",
    "R": "社歌拖了一個月，[[R]]終於在群裡放出試聽。副歌有八個人輪流唱「好了嗎」，一人一拍，連語氣都不一樣。社長感嘆這得調多少遍啊。「前七個沒動，都是你們催稿的語音。最後那個是我媽問我洗好澡沒，稍微剪了一下。」",
    "S": "觀影會剛開場，[[S]]就在群裡說右邊有回聲，慢了整整兩拍。負責音響的拔掉右邊的線，回聲還在。兩個人貼著牆聽了半首歌，敲開隔壁廳的門。「你們也放這場啊？能不能快轉兩拍？」",
@@ -7741,9 +7741,9 @@ const locales = {
    "AA": "[[AA]]修好了第一次放映會的錄音。樓下炒菜的聲音、旁邊挪椅子的聲音、最後一排那聲走音的安可，全去掉了。群組裡聽完，沒一個人肯收。只好再發一次原始檔。有人把進度拉到菜下鍋的那一秒，說，聽，我們幾個這時候剛到。",
    "AB": "[[AB]]辦同好會，售票處冷清得直打呵欠。拍大合照時，拿贈票來的痛車車主和扮裝的同好倒把畫面擠滿了。群裡有人問怎麼沒看到主辦。攝影師傳來沒裁過的原圖，大家才在角落裡找到他，正蹲著把裝滿周邊的紙箱往畫面外推。",
    "AC": "[[AC]]想把吵翻的各派約出來當面和解。光是約在哪裡，群組裡就又吵翻了。捷運漲價的消息傳來，各派終於開始互相按讚：「所以我還得買門票去聽你罵我？」[[AC]]趁熱發起投票。群組史上頭一回全票通過的決議是，改在線上吵。",
-   "AD": "[[AD]]往隔壁群組丟了張只剩邊角的慶祝海報。群友頭貼裡那位過生日，他沒吭聲，海報上陪他切蛋糕的卻是新推。為了他到底在幫誰慶生，隔壁吵得連繪師都來了。[[AD]]這才把中間那塊拼回去。蛋糕上印著群友本人的員工證。他在幫自己的年資過生日。",
+   "AD": "[[AD]]把一張慶祝海報的四個角貼到隔壁群組。頭像裡的女孩過生日，那位群友一句話也沒說。現在陪他切蛋糕的，卻是他最近才喜歡上的角色。大家為了他到底在替誰慶生，吵到連畫海報的人都出來了。[[AD]]這才把海報中間那一塊補回去。蛋糕上印著群友本人的員工證。原來他是在慶祝自己到職滿一年。",
    "AE": "群組裡為了哪一版才適合當入門曲，吵到凌晨一點。[[AE]]總算回了句，都聽完了。大家屏息等他選。他問，第二首後面接第三首是誰排的？中間那口氣接得真好。管理員往回翻了五個小時的聊天紀錄。原來是按檔案大小排序的。",
-   "AF": "[[AF]]在群裡秀出花大錢收來的紅法被，特地把背後的圖案放大，提議聚餐按入坑先後排座位。原主人入坑早，報完名順口問了句，衣服也算嗎？管理員說算。座位表剛公布，[[AF]]就急著私訊管理員，能不能把我跟衣服調到同桌？"
+   "AF": "[[AF]]在群裡秀出花大錢收來的紅法被，特地把背後的圖案放大，提議聚餐按入坑先後排座位。原主人入坑早，報完名順口問了句，衣服也算嗎？管理員說算。座位表剛公布，[[AF]]就急著私訊管理員，請問能不能安排我跟我的衣服坐同一桌？"
   },
   "data": {
    "A": [
@@ -7798,7 +7798,7 @@ const locales = {
    "F": [
     "虛擬主播觀眾",
     "「我主推三期生，給你看看我昨天收的周邊！」",
-    "他在這個群裡待了兩個禮拜，始終沒等到有人發切片。大家都在慶祝出道紀念日，問一句今晚是不是有新衣回，倒是一下子來了六張衣服不同的圖。",
+    "他在這個群裡待了兩個星期，始終沒等到有人發切片。大家都在慶祝出道紀念日，問一句今晚是不是有新衣回，倒是一下子來了六張衣服不同的圖。",
     "[[G]]告訴他換衣服得先解鎖。[[F]]問要送多少禮物，[[G]]說普通難度過一遍就行。兩個人對著這段對話研究了半天，同時得出結論，對方那邊的營運團隊真會玩。",
     "你們怎麼都不看直播？",
     "初音未來多久沒開播了？",
@@ -7819,7 +7819,7 @@ const locales = {
    "H": [
     "街機音遊狂",
     "透過maimai DX、CHUNITHM、オンゲキ、太鼓達人、SOUND VOLTEX接觸V曲。記一首歌主要靠BPM、定數、配置、譜師、難點和達成率。",
-    "你在烤肉店哼了半天，他說沒聽過。你放下筷子，在桌沿由左往右搓了一圈。他突然抬頭，「喔喔喔！我昨天就差這裡沒鳥加！」",
+    "你在烤肉店哼了半天，他說沒聽過。你放下筷子，沿著烤盤邊緣從左往右劃了一圈。他突然抬頭說，「啊！昨天就是這裡害我沒拿到 SSS+！」",
     "第二天約你出來聽新歌。到地方，先去櫃檯買了副手套。兩個人站在洗衣機前面等了四十分鐘，總算輪到你們了。他選了首你聽了八年的歌。今天剛收錄，紫譜大家都還沒摸過。\n\n排隊等著玩 maimai 時，他拿出手機玩了一局 PJSK。你問他，約好一起來的[[J]]去哪了？他抬頭看了你一眼。「你加的是我哪個帳號？」",
     "你最喜歡哪首V曲？",
     "《初音未來的消失》。",
@@ -7940,7 +7940,7 @@ const locales = {
    ],
    "S": [
     "Hi-Fi音樂鑑賞派",
-    "買黑膠、CD、高規格數位專輯、播放器、耳機、音響和解碼器。對母帶動態、編曲層次、空間感和錄音品質有近乎病態的要求。尤其受不了音遊機廳的聽歌環境。",
+    "買黑膠、CD、高規格數位專輯、播放器、耳機、音響和解碼器。對母帶動態、編曲層次、空間感和錄音品質有近乎病態的要求。尤其受不了遊戲中心的聽歌環境。",
     "帶朋友去試聽耳機，進店先放一首九十秒的老V曲。店員很緊張，因為每到第二段左邊就有一聲滋啦。[[S]]很滿意，「對，就是這裡，原始檔裡有，剛才那副沒聽見。」",
     "他在店裡待到快打烊，終於選中了最能還原原音的那副。回家第一件事是打開等化器，把自己花了一個下午找回來的那聲滋啦壓下去。",
     "你們就用手機喇叭聽這個？",
@@ -7980,8 +7980,8 @@ const locales = {
     "你抽到SS了嗎？",
     "誰有多的一張票？",
     "這次住哪間旅館？",
-    "散場後一起去吃宵夜嗎？",
-    "手機相簿裡全是和群友在場館外的合影。[[A]]認為他太商業化。[[V]]認為[[A]]連現場都不去，整天在網上裝什麼老資歷。",
+    "散場後要不要一起去吃碗麵？",
+    "手機相簿裡全是和群友在場館外的合影。[[A]]認為他太商業化。[[V]]認為[[A]]連現場都不去，整天在網路上裝什麼老資歷。",
     "演唱會售票前，散場吃哪家你都訂好了。"
    ],
    "W": [
@@ -8012,7 +8012,7 @@ const locales = {
    "Y": [
     "Crypton公司廚及伊藤博之廚",
     "熟悉Crypton Future Media的發展歷史、商業模式、授權制度、創作生態，以及相關負責人歷年來的發言。",
-    "群裡有人問週五幾點售票，他發了一場九十分鐘的產業講座，並提醒大家重點看後半段。有人說沒有中文字幕，[[Y]]當即從自己寫的聽譯稿裡截了四張圖。",
+    "群裡有人問週五幾點售票，他發了一場九十分鐘的產業講座，並提醒大家重點看後半段。有人說沒有中文字幕，[[Y]]立刻從自己寫的聽譯稿裡截了四張圖。",
     "和[[K]]一起逛展，[[K]]在等身立牌前蹲了十分鐘找角度，[[Y]]在隔壁把沿革展板從左到右拍了個遍。兩人回來都說終於見到偶像了。",
     "你根本不了解Crypton。",
     "你知道伊藤博之為創作者做了多少事情嗎？",
@@ -8025,13 +8025,13 @@ const locales = {
     "術力口婆羅門",
     "不一定會作曲、調教、畫畫、彈樂器，也不一定買過正版軟體。唯獨有一件事他非常清楚，誰有資格喜歡VOCALOID。主要研究入坑年份、冷門曲、本家和文化純度。",
     "新人報了三首歌，他嫌全是殿堂曲。新人請他推薦幾首冷門的，他說最喜歡的那首不希望被太多人知道。等新人自己找到了，他又來問你從哪裡知道的。",
-    "最怕有人把十年前的留言翻出來。那年他頂著一張預設頭像，在熱門翻唱下面連發三條「求歌名」，最後一條還帶著一長串哭臉。",
+    "最怕有人把十年前的留言翻出來。那年他頂著一張預設頭像，在熱門翻唱下面連發三則「求歌名」，最後一條還帶著一長串哭臉。",
     "這個都不知道？",
     "你哪年入坑的？",
     "現在什麼人都敢自稱V廚了。",
     "術力口就是被你們這群人毀掉的。",
     "[[Z]]可以同時存在於[[A]]到[[Y]]的幾乎任何一種群體中。\n\n除了[[F]]。\n[[F]]還沒搞清楚發生了什麼。",
-    "你的入群題太難，小號已經第三次被自己拒了。"
+    "你的入群題太難，分身帳號已經第三次被自己拒了。"
    ],
    "AA": [
     "歷史檔案管理員",
@@ -8054,7 +8054,7 @@ const locales = {
     "現場還有限定周邊。",
     "有沒有人認識場地負責人？",
     "問他喜歡初音未來還是PJSK。\n「都喜歡。」\n\n你問他贏了還是輸了，他說：「我賺了。」",
-    "吵架的兩撥人，都在你的早鳥票名單裡。"
+    "吵架的兩派人，都在你的早鳥票名單裡。"
    ],
    "AC": [
     "圈內政治家",
@@ -8124,7 +8124,7 @@ const locales = {
     "發了一張自己痛車的照片。"
    ],
    "end12": [
-    "在問有沒有人留著舊版用戶端。"
+    "在問有沒有人留著舊版應用程式。"
    ],
    "end13": [
     "發了一篇伊藤博之的訪談。"
@@ -8207,7 +8207,7 @@ const locales = {
     "《magnet》雙人合唱那段。你們管鈴，我去畫廣播站招募海報。"
    ],
    "say0U": [
-    "點歌單交上去之前拍給我，想看看校徽下面印初音的效果，做校園限定徽章有搞頭。"
+    "點歌單交出去以前拍給我。我想看看把初音放在校徽下面的效果，說不定能做一批校園限定徽章。"
    ],
    "say0V": [
     "《39》吧，操場那排窗戶一開，樓上樓下剛好能對喊。"
@@ -8260,13 +8260,13 @@ const locales = {
     "她週六晚上在這邊，怎麼隔壁城市同一時間也有她？哪邊那個是真的？"
    ],
    "say1F": [
-    "五分鐘夠我續個艦長嗎？我看簡介怎麼沒寫會員先行。"
+    "現在續訂頻道會員還來得及嗎？怎麼沒看到會員優先購票的說明？"
    ],
    "say1G": [
     "一聽《裏表ラバーズ》我就想按鍵。能不能給我安排個手肘碰不到別人的位置？"
    ],
    "say1H": [
-    "場館附近那家店只有一台舞萌，誰再把散場時間貼到機廳群，我就跟誰翻臉。"
+    "場館附近的遊戲中心只有一台 maimai。誰再把散場時間貼進玩家群組，我就跟誰翻臉。"
    ],
    "say1I": [
     "我看上次歌單寫六子全員出演，算上謝幕鞠躬，我推在台上待了四分零八秒。"
@@ -8308,13 +8308,13 @@ const locales = {
     "誰跟我去排物販？我缺一個能在我說「來一箱」之前把我嘴捂住的人。"
    ],
    "say1V": [
-    "車訂了，房訂了，餐廳也訂了。現在就差一個很小的東西，入場資格。"
+    "車票、住宿、宵夜的地點都安排好了。就差一件小事，還沒有門票。"
    ],
    "say1W": [
     "我這車還能塞下兩個人。副駕那位頭髮有點長，我說的是娃，你們兩個坐後排。"
    ],
    "say1X": [
-    "你們怎麼都在排隊了？我還在給那台收驗證碼的老手機騰出空間更新用戶端。"
+    "你們怎麼都在排隊了？我還在給那台收驗證碼的老手機騰出空間更新應用程式。"
    ],
    "say1Y": [
     "同一天還有場製作人座談會。誰替我去前排佔個位置，演唱會那邊我自己會跑。"
@@ -8326,7 +8326,7 @@ const locales = {
     "上回座位圖我有，連哪幾排會被柱子擋著都畫了圈。等下，這次怎麼把那根柱子劃進了VIP？"
    ],
    "say1AB": [
-    "哪位認識附近能坐四十個人的店？有票的去看演出，沒票的來我這裡開反省會。"
+    "誰知道附近哪家宵夜店能坐四十人？有票的去看演出，沒票的來跟我開檢討會。"
    ],
    "say1AC": [
     "能去的打1，沒搶到的打2，別發語音，我剛才把一段八秒的尖叫統計成了八個人。"
@@ -8355,7 +8355,7 @@ const locales = {
     "我投空無一人的世界裡那個初音。投票選項上能不能別再寫「白色的那個」？"
    ],
    "say2E": [
-    "用那根蔥不就行了？喔，跟我媽買菜的群撞圖了。"
+    "用那根蔥就好了吧？等等，這樣就跟我媽買菜的群組用同一張圖了。"
    ],
    "say2F": [
     "我就問一下，你們這個箱到底有幾期生，怎麼每個人發的出道圖都不一樣？"
@@ -8364,7 +8364,7 @@ const locales = {
     "用Project DIVA的暫停畫面。左上角再加個SAFE，保證群友每看一眼都心跳加速。"
    ],
    "say2H": [
-    "畫個圓，中間寫個歌名，外面八個鍵。糟了，我畫完怎麼又是舞萌？"
+    "畫個圓，中間寫歌名，外面加八個按鍵。糟糕，怎麼又畫成 maimai 了？"
    ],
    "say2I": [
     "我量過了，這張六人圖裁成圓以後，鏡音連只剩頭上那一撮。算出場嗎？"
@@ -8403,7 +8403,7 @@ const locales = {
     "稿子畫完了，頭像裡她們兩個得貼這麼近才能不被切掉。你問我是不是故意的？是。"
    ],
    "say2U": [
-    "你們先別壓畫質，圓的正好能出58公釐徽章。怎麼已經有人問能不能單吃左邊那位了？"
+    "先別降低畫質，圓形剛好可以做成 58 公釐的徽章。怎麼已經有人問能不能只買左邊那位了？"
    ],
    "say2V": [
     "用散場大合照吧，放大以後那片綠光裡，有根忘換電池的就是我。"
@@ -8424,7 +8424,7 @@ const locales = {
     "本群歷代頭像都在我這，按年份分好了。那個叫「這回真不換了」的資料夾裡還有十九張。"
    ],
    "say2AB": [
-    "圓圈底下空出來的地方能不能留給贊助？就六個字，點擊此處購票。"
+    "圓圈底下空出來的地方能不能留給贊助？就六個字，按此購買門票。"
    ],
    "say2AC": [
     "請畫師先把讚數最高的三張合成一張。三邊都沒贏，也就不用再發三份聲明了。"
@@ -8458,7 +8458,7 @@ const locales = {
     "聽隔壁試音，判斷我的座位會不會全是低頻。",
     "逐一問群友幾點到，順便把散場後的餐廳訂好。",
     "跟前面的人換徽章。現在就差一款了。",
-    "問前面那位的老法披出不出，票根還在不在。"
+    "問前面那位願不願意割愛，順便確認當年的票根還在不在。"
    ],
    "q3": [
     "通勤路上又刷到同一首歌的五個版本。留哪個？",
@@ -8474,7 +8474,7 @@ const locales = {
     "看看那個投稿兩小時就刪了的PV還在不在。",
     "找找當年群裡誰說過「這遊戲肯定活不過半年」。",
     "把還沒完成的專案打開。好，還是卡在這個輔音。",
-    "研究老用戶端還能不能進選曲介面。",
+    "研究老應用程式還能不能進選曲介面。",
     "找回那份DIVA存檔，我搭了三天的模組啊。",
     "把昨天買的老票根掃進去，按演出年份建資料夾。"
    ],
@@ -8514,10 +8514,10 @@ const locales = {
    "q9": [
     "週末實體聚會，報名表最後一欄寫著「其他需求」。你填了……",
     "能不能給MEIKO留一首完整的獨唱？",
-    "離機廳遠嗎？散場差不多正好排到我。",
-    "我要跟同桌換本，攤位能排在一起嗎？",
-    "有人拼房嗎？我帶了兩套應援棒。",
-    "現場畫無料，誰能借我兩支筆？",
+    "離遊戲中心遠嗎？散場差不多正好排到我。",
+    "我和同學要交換同人誌，能把我們的攤位排在一起嗎？",
+    "有人要合住嗎？我帶了兩套應援棒。",
+    "我會在現場畫圖送人，誰能借我兩支筆？",
     "拍合影時讓我站在老群友那排。"
    ],
    "q10": [
@@ -8538,13 +8538,13 @@ const locales = {
    ],
    "AF": [
     "花大錢裝資歷的小資歷",
-    "入坑三個月，衣櫃裡的資歷加起來有四十年。高價買了件 MIKU EXPO 2019 ASIA 的「大紅袍」法披。每逢新人進群，總要問一句：「你們那時候坐哪一區？」",
+    "入坑三個月，衣櫃裡的資歷加起來有四十年。花了一大筆錢買下 MIKU EXPO 2019 ASIA 的「大紅袍」法被。每逢新人進群，總要問一句：「你們那時候坐哪一區？」",
     "[[A]]說當年散場下了雨。他低頭摸了摸袖口，說難怪這裡有塊水印。[[A]]說，我說的是另一場。",
-    "最怕碰到原持有人。有天群裡有人發了張六年前的合影，他圈出後排一件紅法披：「找到了，這是我。」過了半分鐘，原持有人也圈了同一個人。",
+    "最怕遇到原本的主人。有天群裡有人發了張六年前的合影，他圈出後排一件紅法被：「找到了，這是我。」過了半分鐘，原本的主人也圈了同一個人。",
     "票根、手環、當日場刊，能一起出售嗎？",
     "你這件有當年的現場照嗎？最好沒露臉。",
     "[[U]]幫他鑑定過了。衣服是真的。",
-    "你入坑那天，法披已經是資深粉絲了。"
+    "你入坑那天，法被已經是資深粉絲了。"
    ],
    "say0AF": [
     "放我那年去現場聽的那首。等一下，我問問賣家。"
@@ -8584,21 +8584,21 @@ const locales = {
    "无法成为朋友。": "เป็นเพื่อนกันไม่ได้",
    "群聊现场": "ในห้องแชต",
    "随机一位": "สุ่มสักคน",
-   "我的成分": "ส่วนผสมของฉัน",
-   "测测我的成分": "ลองทำแบบทดสอบ",
+   "我的成分": "สายที่ใช่สำหรับฉัน",
+   "测测我的成分": "เช็กหน่อยว่าอยู่สายไหน",
    "拉个群试试": "ลองตั้งกลุ่ม",
    "全部": "ทั้งหมด",
-   "入坑方式": "จุดเริ่มเข้าด้อม",
+   "入坑方式": "จุดเริ่มต้นที่เข้าด้อม",
    "音游玩家": "สายเกมดนตรี",
-   "单推与声库": "คนโปรดและคลังเสียง",
+   "单推与声库": "เมนเดี่ยวและคลังเสียง",
    "音乐与创作": "ดนตรีและงานสร้างสรรค์",
    "同人与线下": "งานแฟนเมดและนัดเจอ",
    "圈内生态": "ชีวิตในด้อม",
    "隐藏角色": "ตัวละครลับ",
-   "搜字母、歌名、梗…": "ค้นหาอักษร ชื่อเพลง มีม…",
+   "搜字母、歌名、梗…": "ค้นหาด้วยตัวอักษร ชื่อเพลง มีม…",
    "选择分类": "เลือกหมวด",
    "清空搜索": "ล้างคำค้น",
-   "互动": "กิจกรรม",
+   "互动": "มุมเล่นสนุก",
    "语言": "ภาษา",
    "三个小时后，群里多了729条消息。": "สามชั่วโมงผ่านไป มีข้อความใหม่ 729 ข้อความ",
    "所以那首歌到底叫什么？": "สรุปเพลงนั้นชื่ออะไรกันแน่?",
@@ -8627,22 +8627,22 @@ const locales = {
    "返回结果": "กลับไปดูผล",
    "回到群聊": "กลับเข้าแชต",
    "再抽一位": "สุ่มอีกคน",
-   "回到成分": "กลับไปดูส่วนผสม",
+   "回到成分": "กลับไปดูสายที่เลือก",
    "上一位": "คนก่อน",
    "下一位": "คนถัดไป",
    "已加入成分": "เพิ่มแล้ว",
    "这不就是我": "นี่แหละฉัน",
-   "已加入我的成分": "เพิ่มในส่วนผสมของฉันแล้ว",
+   "已加入我的成分": "เพิ่มในสายที่ใช่สำหรับฉันแล้ว",
    "已移除": "เอาออกแล้ว",
    "移除": "เอาออก",
    "你是哪种V家厨？": "คุณเป็นแฟนโวคาลอยด์สายไหน?",
    "点一下卡片右上角的爱心。": "แตะหัวใจมุมขวาบนของการ์ด",
-   "可以多选，成分复杂很正常。": "เลือกได้หลายใบ คนเรามีหลายส่วนผสมเป็นเรื่องธรรมดา",
+   "可以多选，成分复杂很正常。": "เลือกได้หลายใบ ชอบหลายสายก็ไม่แปลก!",
    "先测一测": "ทำแบบทดสอบก่อน",
    "仅保存在当前浏览器。": "บันทึกเฉพาะในเบราว์เซอร์นี้",
    "当前浏览器未开启本地保存，刷新后选择将清空。": "เบราว์เซอร์ปิดการบันทึกในเครื่อง รีเฟรชแล้วรายการที่เลือกจะหายไป",
-   "复制成分": "คัดลอกส่วนผสม",
-   "我的V家厨成分": "ส่วนผสมแฟนโวคาลอยด์ของฉัน",
+   "复制成分": "คัดลอกสายที่เลือก",
+   "我的V家厨成分": "ฉันเป็นแฟนโวคาลอยด์สายไหนบ้าง",
    "已复制": "คัดลอกแล้ว",
    "选中文字手动复制": "เลือกข้อความแล้วคัดลอกเอง",
    "请长按复制": "กดค้างเพื่อคัดลอก",
@@ -8652,19 +8652,19 @@ const locales = {
    "最后谁找到了？": "แล้วใครหาเจอ?",
    "最后，F通过听歌识曲找到了答案。": "สุดท้าย [[F]] ใช้แอปฟังเสียงหาชื่อเพลงจนเจอ",
    "F是谁来着？": "F คือใครนะ?",
-   "成分测试": "แบบทดสอบสายแฟน",
+   "成分测试": "แบบทดสอบสายแฟนคลับ",
    "上一题": "ข้อก่อน",
    "单选，选最像你的一句": "เลือกคำตอบเดียวที่ตรงกับคุณที่สุด",
    "分": "คะแนน",
    "最像你的群友": "สมาชิกที่เหมือนคุณที่สุด",
    "这三位怎么算出来的？": "สามคนนี้คิดคะแนนยังไง?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "แต่ละคำตอบให้คะแนนสามสายที่เกี่ยวข้อง 3, 2 และ 1 ตามลำดับ ถ้าคะแนนเสมอ ดูจำนวนครั้งที่ได้ 3 คะแนนก่อน แล้วดูข้อที่ตรงล่าสุดและน้ำหนักของตัวเลือกนั้น เอาสามอันดับแรกไว้ดูขำ ๆ แตะอักษรเพื่ออ่านประวัติเต็ม",
-   "加入我的成分": "เพิ่มในส่วนผสมของฉัน",
+   "加入我的成分": "เพิ่มในสายที่ใช่สำหรับฉัน",
    "让这三位聊聊": "ให้สามคนนี้คุยกัน",
-   "你的V家厨成分": "ส่วนผสมแฟนโวคาลอยด์ของคุณ",
+   "你的V家厨成分": "คุณเป็นแฟนโวคาลอยด์สายไหนบ้าง",
    "重新测": "ทำใหม่",
    "保存结果卡": "บันทึกการ์ดผล",
-   "我的成分  /  TOP 3": "ส่วนผสมของฉัน / 3 อันดับแรก",
+   "我的成分  /  TOP 3": "สายที่ใช่สำหรับฉัน / 3 อันดับแรก",
    "V家图鉴    /    12 道题  ·  32 种群友": "คู่มือแฟนโวคาลอยด์ / 12 ข้อ · 32 สาย",
    "仅供娱乐": "เพื่อความบันเทิง",
    "图片还没加载好，请返回结果页再试。": "ภาพยังโหลดไม่เสร็จ กลับไปหน้าผลแล้วลองใหม่",
@@ -8680,12 +8680,12 @@ const locales = {
    "开聊 · {n} 人": "เริ่มคุย · {n} คน",
    "临时群聊 · {n} 人": "กลุ่มชั่วคราว · {n} คน",
    "换群友": "เปลี่ยนคน",
-   "随机换一桌": "สุ่มโต๊ะใหม่",
+   "随机换一桌": "สุ่มเพื่อนกลุ่มใหม่",
    "已满 5 位，先取消一位。": "ครบ 5 คนแล้ว เอาออกก่อนหนึ่งคน",
    "已满 5 位。点亮着的名字可以取消选择。": "ครบ 5 คนแล้ว แตะชื่อที่ไฮไลต์เพื่อยกเลิก",
    "已满 5 位 · 开聊": "ครบ 5 คน · เริ่มคุย",
    "群聊番外": "แชตตอนพิเศษ",
-   "空耳揭晓": "เฉลยเนื้อที่ฟังเพี้ยน",
+   "空耳揭晓": "เฉลยเนื้อเพลงที่ฟังเพี้ยน",
    "《六兆年与一夜物语》": "เรื่องราวหกล้านล้านปีกับหนึ่งราตรี",
    "五位虚拟歌手围在一起看手机。": "นักร้องเสมือนห้าคนล้อมวงดูมือถือ",
    "阅读番外": "อ่านตอนพิเศษ",
@@ -8707,7 +8707,7 @@ const locales = {
    "หน้าถัดไป",
    "แหล่งที่มา",
    "หมายเหตุบรรณาธิการ",
-   "หนังสือล้อเลียนฝีมือแฟน ๆ ชื่อเรื่องและหมายเหตุเขียนโดย Y เรื่องเล่าถอดความจากข้อมูลสาธารณะ คำพูดมีต้นฉบับภาษาญี่ปุ่นกำกับ คำแปลใช้ประกอบการอ่าน",
+   "หนังสือล้อเลียนฝีมือแฟน ๆ ชื่อบทและหมายเหตุเขียนโดย Y เรื่องเล่าเรียบเรียงจากข้อมูลสาธารณะ ข้อความที่ยกมามีต้นฉบับภาษาญี่ปุ่นกำกับ คำแปลนี้ไม่ใช่คำแปลทางการ",
    "ว่าด้วยปัญหาความไวนิ้ว",
    "สมัยมัธยมปลาย อิโตะนั่งรถไฟไปโรงเรียนชั่วโมงครึ่ง เลิกเรียนก็กลับบ้านซ้อมกีตาร์เอง เด็กขาร็อกยุคนั้นแข่งกันอย่างกับนักกีฬา ต้องทั้งเล่นเร็วทั้งโชว์ท่ายาก พอเริ่มล้า เขาก็ถูกใจแนวคิดที่ว่าเขียนโปรแกรมให้คอมพิวเตอร์เล่นแทนได้ หลายปีต่อมา พิธีกรวิทยุเห็นกีตาร์ข้างหลังเขาจึงถามว่ายังเล่นอยู่ไหม",
    "ก็จับบ้างพอทำกายภาพบำบัดนิ้วครับ",
@@ -8790,7 +8790,7 @@ const locales = {
    "E": "ใบสมัครชมรมดนตรีของ [[E]] เว้นช่องเพลงโปรดไว้ [[Z]] ถามในกลุ่มว่าบอกชื่อไม่ได้สักเพลงเหรอ [[E]] ตอบ “ถ้ารู้ชื่อก็หาเองได้สิ เพลงโปรดที่ร้องว่า ‘ชี้ร้านไหน’ น่ะหามาเจ็ดปีแล้ว ที่นี่ฮัมให้ฟังได้ไหม?” สิบนาทีต่อมาใบสมัครมีปุ่มอัปโหลดเสียง",
    "F": "ปฐมนิเทศสองชั่วโมง คืนนั้น [[F]] ลงสารบัญคลิปย้อนหลัง นาทีที่แปด ไลฟ์เปิดตัว นาทีที่สามสิบหก ดราม่า อีกครึ่งนาที ขอโทษ สองนาทีสุดท้าย จบการศึกษา [[AC]] ถามว่าใครจบ [[F]] ส่งคลิปประธานชมรมเร่งเลิกประชุม พรุ่งนี้เช้าต้องสอบป้องกันวิทยานิพนธ์",
    "G": "คืนก่อนยกตู้เก่าออก [[G]] เปลี่ยนชุดตามที่ขาประจำสมัยก่อนชอบทีละชุด [[H]] ถ่ายลงกลุ่ม ผ่านมาสิบปียังจำได้ว่าชุดไหนของใคร พอเป็นกางเกงว่ายน้ำ ผ้าพันคอ หมวกเชฟ บัญชีที่เงียบมาแปดปีก็โผล่มา “หมวกผิดใบ”",
-   "H": "มอเตอร์ไซค์ [[H]] สตาร์ตไม่ติด เลยรับปากไปสอนเกมดนตรีที่ร้านเก็บเงินซ่อม [[G]] บอกมีงานได้เงินเร็วกว่า ขี่รถส่งของ จบงานรับเงิน [[H]] ถือหมวกกันน็อกไปเอากุญแจรถสำรอง [[G]] ยื่นจอยเกมให้ คืนนั้นเงินครบ ช่างถามว่าถอนออกจากเกมได้ไหม",
+   "H": "มอเตอร์ไซค์ [[H]] สตาร์ตไม่ติด เลยรับปากไปสอนเกมดนตรีที่ร้านเกมเพื่อเก็บเงินซ่อมรถ [[G]] บอกมีงานได้เงินเร็วกว่า ขี่รถส่งของ จบงานรับเงิน [[H]] ถือหมวกกันน็อกไปเอากุญแจรถสำรอง [[G]] ยื่นจอยเกมให้ คืนนั้นเงินครบ ช่างถามว่าถอนออกจากเกมได้ไหม",
    "I": "หลังงานฉาย [[I]] ส่งตารางจับเวลาร้องของนักร้องเสมือนทั้งหกลงกลุ่มตามเคย [[L]] ท้วงว่าเจ๊ยังมีอีกทั้งท่อน พอย้อนดู บนเวทีเจ๊ยื่นไมค์ให้คนดู ในโรงมี [[L]] คนเดียวที่ร้องต่อได้ ตารางเลยเพิ่มแถวที่เจ็ด",
    "J": "[[J]] ชวนกลุ่มเกมตู้กับกลุ่ม PJSK มานัดเจอกัน [[D]] อยากคุยเนื้อเรื่องต่อหน้า [[I]] พกการ์ดนักร้องเสมือนมาแลก พนักงานถามจะให้เตรียมกี่ที่ [[J]] กางรายชื่อสองกลุ่ม นับรูปโปรไฟล์ ให้แต่ละคนบอกชื่อในอีกกลุ่ม สุดท้ายยกเลิกที่จองไปครึ่งห้อง",
    "K": "[[K]] ฝันว่าแบกนักร้องนำหนีออกมา เฝ้าประตูจนมือที่กำผ้าห่มของเธอค่อย ๆ คลาย ได้ยินชื่อชัดตอนใกล้ตื่น ตอนกลางวันคนที่เถียงในกลุ่มว่าเธอแย่งที่นักร้องคนโปรดบนโปสเตอร์ก็คือตัวเอง [[K]] ลบข้อความยาวที่ยังพิมพ์ไม่จบ แล้วถามว่าใครมีเพลงเดี่ยวเธอบ้าง",
@@ -8812,7 +8812,7 @@ const locales = {
    "AA": "[[AA]] ซ่อมเสียงงานฉายครั้งแรก ตัดเสียงผัดกับข้าวชั้นล่าง เสียงเลื่อนเก้าอี้ข้าง ๆ เสียงอังกอร์หลงคีย์แถวหลังออกหมด กลุ่มฟังแล้วไม่มีใครยอมรับไฟล์ ต้องส่งต้นฉบับอีกรอบ มีคนเลื่อนไปตอนของลงกระทะ “ฟังสิ ตรงนี้พวกเราเพิ่งมาถึง”",
    "AB": "งานรวมแฟนที่ [[AB]] จัด เคาน์เตอร์ขายบัตรเงียบจนคนขายหาว แต่ตอนถ่ายรูปหมู่ เจ้าของรถอิตาฉะกับคอสเพลเยอร์ที่ได้บัตรฟรีเบียดกันเต็มเฟรม กลุ่มถามผู้จัดหายไปไหน ช่างภาพส่งต้นฉบับก่อนครอปมา ถึงเห็นเขานั่งยอง ๆ มุมภาพ ดันลังสินค้าที่เต็มปรี่ออกนอกเฟรม",
    "AC": "[[AC]] อยากนัดทุกฝ่ายมาเคลียร์ใจ แค่เลือกที่นัดก็ทะเลาะกันอีกรอบ พอข่าวรถไฟใต้ดินขึ้นราคา ทุกฝ่ายกดถูกใจให้กัน “สรุปฉันต้องซื้อตั๋วไปฟังแกด่าด้วยเหรอ?” [[AC]] รีบเปิดโหวต มติเอกฉันท์ครั้งแรกในประวัติกลุ่มคือ กลับมาทะเลาะออนไลน์",
-   "AD": "[[AD]] ส่งโปสเตอร์ฉลองที่เหลือแค่ขอบไปกลุ่มข้าง ๆ วันนี้วันเกิดคนในรูปโปรไฟล์เพื่อนแต่เจ้าตัวเงียบ คนข้างเขาตอนตัดเค้กในรูปกลับเป็นเมนใหม่ เถียงกันว่าฉลองให้ใครจนนักวาดมาเอง [[AD]] ถึงใส่ตรงกลางคืน บนเค้กพิมพ์บัตรพนักงานของเพื่อน เขาฉลองวันเกิดให้อายุงานตัวเอง",
+   "AD": "[[AD]] ส่งโปสเตอร์ฉลองที่เหลือแค่ขอบไปกลุ่มข้าง ๆ วันนี้วันเกิดคนในรูปโปรไฟล์เพื่อนแต่เจ้าตัวเงียบ คนข้างเขาตอนตัดเค้กในรูปกลับเป็นเมนใหม่ เถียงกันว่าฉลองให้ใครจนนักวาดมาเอง [[AD]] ถึงใส่ตรงกลางคืน บนเค้กพิมพ์บัตรพนักงานของเพื่อน ที่แท้ก็ฉลองวันครบรอบเข้าทำงานของตัวเอง",
    "AE": "เถียงกันถึงตีหนึ่งว่าควรแนะนำเวอร์ชันไหนให้มือใหม่ [[AE]] บอกว่าฟังครบแล้ว ทุกคนกลั้นหายใจรอ เขาถามว่าใครจัดเพลงสามต่อจากเพลงสอง ช่วงหายใจต่อกันสวยมาก แอดมินเลื่อนแชตย้อนห้าชั่วโมง เพลงเรียงตามขนาดไฟล์",
    "AF": "[[AF]] โชว์เสื้อฮัปปิแดงที่ซื้อมาแพงลิ่ว ซูมลายหลังแล้วชวนจัดโต๊ะตามลำดับเข้าด้อม เจ้าของเดิมอยู่มานานถามว่ารวมอายุเสื้อด้วยไหม แอดมินบอกรวม พอผังที่นั่งออก [[AF]] รีบทักแอดมินส่วนตัว “ย้ายผมกับเสื้อไปโต๊ะเดียวกันได้ไหม?”"
   },
@@ -8857,9 +8857,9 @@ const locales = {
     "ได้ยินประสานเสียงทีเดียว คุณจับคำใบ้จากยี่สิบบทก่อนได้ครบ"
    ],
    "E": [
-    "แฟนมิกุผ่านเน็ต",
+    "แฟนมิกุสายจำเขามา",
     "แทบรู้จักแค่ฮัตสึเนะ มิกุ เคยฟัง “Senbonzakura” เพลงหมุนต้นหอมกับ “KING” คิดว่า “มิกุเป็นซอฟต์แวร์” คือความรู้ขั้นสูง ใครคุยเรื่องตัวละครต้องโผล่มาสอน",
-    "สุ่มเกิดตามช่องคอมเมนต์ เห็นหางคู่เขียวอมฟ้าก็พิมพ์ “รักแรกวัยเด็ก” มีคนบอกว่าคนละตัวก็รับได้ทันที “แต่เหมือนอยู่นะ”",
+    "โผล่ตามคอมเมนต์แบบสุ่ม เห็นผมแกละสีเขียวอมฟ้าทีไรก็พิมพ์ “นางฟ้าในวัยเด็กของเรา” พอมีคนทักว่าคนละตัวก็เนียนต่อทันที “แต่หน้าเหมือนกันอยู่นะ”",
     "ถามเพลงโปรดก็ฮัมสิบกว่าวินาที [[A]] ว่าผิดคีย์ [[B]] ว่าผิดความเร็ว [[Q]] ยืนยันว่าเหมือนคัฟเวอร์หนึ่ง สุดท้าย [[E]] หาเจอในอัลบั้มมือถือ เป็นคลิปเปิดร้านทำผม มุมขวาล่างมีลุงประกาศโปรดัดย้อม",
     "อ๋อ มิกุ! เคยฟังอันที่ร้องว่า “ชี้ร้านไหน”",
     "มิกุก็แค่ซอฟต์แวร์ไม่ใช่เหรอ?",
@@ -8888,7 +8888,7 @@ const locales = {
     "ภาคใหม่ยังไม่มา เพื่อนที่เคยเล่นด้วยกันมีครอบครัวแล้ว"
    ],
    "H": [
-    "สายติดเกมตู้ดนตรี",
+    "สายติดเกมดนตรีตู้",
     "เจอเพลงโวคาลอยด์ผ่าน maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin หรือ SOUND VOLTEX จำเพลงด้วย BPM ค่าความยากจริง แพตเทิร์น คนทำชาร์ต จุดพลาดและเปอร์เซ็นต์",
     "ที่ร้านปิ้งย่าง คุณฮัมครึ่งเพลงเขาบอกไม่เคยฟัง วางตะเกียบแล้วลูบขอบโต๊ะเป็นวงจากซ้ายไปขวา เขาเงยหน้าพรวด “อ๋อ! ตรงนี้แหละที่ทำหลุด SSS+ เมื่อวาน!”",
     "วันถัดมาชวนไปฟังเพลงใหม่ ถึงร้านซื้อถุงมือก่อน ยืนรอหน้าเครื่องซักผ้าสี่สิบนาที พอถึงคิวเลือกเพลงที่คุณฟังมาแปดปี วันนี้เพิ่งเข้าเกม ชาร์ตม่วงยังไม่มีใครลอง\n\nรอคิว maimai อยู่ก็หยิบมือถือเล่น PJSK หนึ่งตา คุณถามว่า [[J]] ที่นัดไว้ด้วยกันไปไหน เขาเงยหน้า “แอดผมบัญชีไหนไว้นะ?”",
@@ -8898,7 +8898,7 @@ const locales = {
     "เพราะตียาก",
     "แล้วเนื้อเพลงล่ะ?",
     "เพิ่งอ่านทีหลัง",
-    "ฟังเพลงแล้วมือนิ่งไม่ได้ โต๊ะกินข้าวโดนฟูลคอมโบไปแล้ว"
+    "พอเพลงขึ้น มือก็อยู่นิ่งไม่ได้ ขนาดโต๊ะกินข้าวยังตีได้ฟูลคอมโบแล้ว"
    ],
    "I": [
     "สาย Virtual Singer ใน PJSK",
@@ -8935,7 +8935,7 @@ const locales = {
     "เงื่อนไขจัดภาพมีข้อเดียว ต้นหอมต้องอยู่ตรงกลาง"
    ],
    "L": [
-    "สายเมนเดี่ยวอีกห้าคนของ Crypton",
+    "สายเมนเดี่ยว หนึ่งในห้าคนที่เหลือของ Crypton",
     "เมนริน เลน ลูกะ MEIKO หรือ KAITO สักคน มีเรื่องคาใจกับ [[K]] มานาน พอรูปฉลองรวมตัวออก สิ่งแรกคือซูมหาเมน",
     "หน้าชั้นกล่องสุ่ม ใครเปิดได้ตัวไม่ต้องการจะหันมาหาเขาก่อน นานเข้าชื่อที่ใช้เรียกในกลุ่มได้ผลกว่าชื่อบัญชีคือ “คนที่รับเจ๊คราวก่อนยังอยู่ไหม?”",
     "เจ็บสุดตอนจบคอน เพื่อนคุยถึงอังกอร์กันตลอดทาง เขานั่งยองหน้าฮอลล์เทียบเซ็ตลิสต์เสาร์อาทิตย์ ข่าวดี มีเพลงเดี่ยว ข่าวร้าย มีเมื่อวาน",
@@ -8947,7 +8947,7 @@ const locales = {
    ],
    "M": [
     "สายโวคาลอยด์ภาษาอื่น",
-    "ชอบขุดเพลงนอกวงการภาษาญี่ปุ่น กดสุ่มก็เจอลั่วเทียนอีร้องจีน SeeU ร้องเกาหลี MAIKA ร้องสเปน AVANNA ร้องอังกฤษ ขอคำแปลเขาส่งลิงก์ทันที ขอให้แปลเองเขาส่งลิงก์เดิมอีกรอบ",
+    "ชอบขุดเพลงโวคาลอยด์ที่ร้องเป็นภาษาอื่นนอกจากภาษาญี่ปุ่น กดสุ่มก็เจอลั่วเทียนอีร้องจีน SeeU ร้องเกาหลี MAIKA ร้องสเปน AVANNA ร้องอังกฤษ ขอคำแปลเขาส่งลิงก์ทันที ขอให้แปลเองเขาส่งลิงก์เดิมอีกรอบ",
     "คาราโอเกะเลือกเพลงที่ท่องเนื้อสเปนได้ทั้งเพลง อินโทรจบ จอขึ้นภาษาญี่ปุ่น “ข้ามไหม?” “ไม่ต้อง เอาอยู่” ร้องสเปนจนจบ ตรงกับจอสองคำ “Oh yeah”",
     "กลับมาเจอกลุ่มโหวตสิบเพลงโวคาลอยด์ในดวงใจ เปลี่ยนภาษาแป้นพิมพ์สามรอบกรอกครบสิบชื่อ มีข้อความส่วนตัวเข้า “โทษที ลืมเขียนว่ารับแต่เพลงภาษาญี่ปุ่น”",
     "พอ MAIKA ร้องสเปนก็เลิกเป็นโวคาลอยด์เหรอ?",
@@ -8979,7 +8979,7 @@ const locales = {
    "P": [
     "สายต้นฉบับต้องมาก่อน",
     "จริงจังกับเพลงต้นฉบับ คนร้องคนแรก เวลาลงและเครดิต เห็น “คัฟเวอร์ดีกว่าต้นฉบับ” โผล่ทันที รับไม่ได้ที่สุดเมื่อคนจำคัฟเวอร์เป็นต้นฉบับ",
-    "โฟลเดอร์บุ๊กมาร์กชื่อ “เผื่อมีคนถามอีก” เก็บต้นฉบับ ฉบับลงซ้ำที่ขออนุญาตแล้ว คนแต่งร้องเอง และซับจีนของเพลงเดียวกัน มีลิงก์ตรงถึงคอมเมนต์ที่เคยเถียงกัน",
+    "โฟลเดอร์บุ๊กมาร์กชื่อ “เผื่อมีคนถามอีก” เก็บต้นฉบับ ฉบับลงซ้ำที่ขออนุญาตแล้ว คนแต่งร้องเอง และเวอร์ชันซับไทยของเพลงเดียวกัน มีลิงก์ตรงถึงคอมเมนต์ที่เคยเถียงกัน",
     "วันหนึ่งขุดเจอคนใช้รูปเริ่มต้นเมื่อแปดปีก่อน ถามใต้คลิปต้นฉบับว่าทำไมไม่เพราะเท่าคนจริงร้อง กำลังจะตอบแล้วเห็นปุ่มลบข้างคอมเมนต์",
     "ลิงก์ต้นฉบับล่ะ?",
     "เคารพเจ้าของงานด้วย",
@@ -9023,12 +9023,12 @@ const locales = {
    "T": [
     "สายวาดแฟนอาร์ตและคู่จิ้น",
     "คล่อง Pixiv, X, LOFTER, AO3 ติดตามความสัมพันธ์ตัวละคร ทำนิยาย วาดรูป จ้างวาดและชิปคู่ เชื่อว่านักร้องเสมือนตีความได้อิสระ",
-    "เพื่อนบ่นว่าเรือเล็กไม่มีอาหารมาปีหนึ่ง [[T]] บอกใจเย็น พรุ่งนี้ส่งเก้ารูป สามรูปแรกคบกัน สามรูปกลางเลิกกัน สามรูปท้ายคบกันชาติที่แล้ว ทั้งเรือสี่คน เย็นนั้นแตกเป็นสองฝ่าย",
+    "เพื่อนบ่นว่าไม่มีใครวาดคู่จิ้นเรือผีคู่นี้มาทั้งปี [[T]] บอก “เดี๋ยวจัดให้” วันรุ่งขึ้นส่งมาเก้ารูป สามรูปแรกเป็นแฟนกัน สามรูปกลางเลิกกัน สามรูปสุดท้ายเป็นแฟนกันในชาติที่แล้ว ทั้งเรือมีกันสี่คน เย็นนั้นแตกเป็นสองฝ่าย",
     "[[D]] ถามว่าในต้นฉบับคู่นี้เคยคุยกันไหม [[T]] เติม “ไง” ในบอลลูนคำพูด ตอนนี้เคยแล้ว",
     "ทำไมต้องมีหลักฐานจากทางการ?",
     "ก็อยากวาด",
-    "ไม่มีอาหารก็ทำกินเอง",
-    "ครัวเรือเล็กมีคุณคนเดียวจุดเตาเลี้ยงทุกคน"
+    "ไม่มีใครพายเรือก็พายเองสิ",
+    "ทั้งเรือมีคุณพายอยู่คนเดียว แต่เพื่อนร่วมเรือทุกคนก็ยังมีรูปคู่จิ้นไว้ดู"
    ],
    "U": [
     "นักเศรษฐศาสตร์สายของสะสม",
@@ -9043,16 +9043,16 @@ const locales = {
     "ราคาป้าย ราคาจริง ราคาที่บ้านรู้ คุณมีสามบัญชี"
    ],
    "V": [
-    "สายคอนและเชียร์สด",
+    "สายลุยคอน ยืนเชียร์ติดเวที",
     "งานใหญ่ประจำปีคือ Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony รวมถึงมีตติ้งและงานฉาย รู้ทั้งจับสลาก ระดับบัตร ที่นั่ง การเดินทาง แท่งไฟ ฮัปปิและคำเชียร์",
     "ศึกษาทางออกล่วงหน้าครึ่งปี ดูผังแล้วบอกได้ว่าเสาไหนบังจอไหน ถามครั้งก่อนนั่งตรงไหน เปิดรูปมืดสนิท ชี้แท่งไฟสามแท่งซ้ายล่าง “พวกเราทั้งนั้น”",
-    "จบงานเสียงแหบ สิบกว่าคนใช้มือใบ้ร้านข้าว ฝั่งตรงข้ามฮัมอินโทร คนที่เมื่อกี้ยังสั่งข้าวไม่ไหวตะโกนเชียร์ข้ามสองเลนจบทั้งท่อน",
+    "คอนเลิกแล้วเสียงแหบกันหมด สิบกว่าคนเดินไปใช้ภาษามือคุยกันไปว่าจะไปกินอะไรดี พอมีคนฝั่งตรงข้ามฮัมอินโทร คนที่เมื่อกี้ยังพูดคำว่า “หมูกระทะ” ไม่ไหวก็ตะโกนแฟนชานต์ดังข้ามถนนสองเลนจนจบท่อน",
     "ปีนี้ไปงานไหน?",
-    "สุ่มได้ SS ไหม?",
-    "ใครมีบัตรเกินใบหนึ่ง?",
+    "จับสลากได้โซน SS ไหม?",
+    "ใครมีบัตรเหลือสักใบไหม?",
     "พักโรงแรมไหน?",
     "คอนจบแล้วไปกินหมูกระทะกันไหม?",
-    "อัลบั้มเต็มไปด้วยรูปหมู่หน้าฮอลล์ [[A]] ว่าติดเชิงพาณิชย์เกินไป [[V]] สงสัยว่า [[A]] ไม่เคยไปดูสดแล้วอวดเก๋าในเน็ตทำไม",
+    "ในมือถือมีแต่รูปหมู่กับเพื่อนในกลุ่มหน้าฮอลล์ [[A]] บอกว่าตามกระแสการตลาดเกินไป ส่วน [[V]] สงสัยว่า [[A]] ไม่เคยมาดูสดสักทีแล้วจะอวดเก๋าในเน็ตไปทำไม",
     "คอนยังไม่เปิดขายบัตร คุณจองร้านหลังงานแล้ว"
    ],
    "W": [
@@ -9083,7 +9083,7 @@ const locales = {
    "Y": [
     "แฟน Crypton และฮิโรยูกิ อิโตะ",
     "รู้ประวัติ Crypton Future Media โมเดลธุรกิจ ระบบอนุญาตใช้สิทธิ์ ชุมชนผู้สร้างสรรค์ และคำพูดผู้บริหารตลอดหลายปี",
-    "มีคนถามวันศุกร์เปิดขายบัตรกี่โมง เขาส่งเสวนาวงการเก้าสิบนาที เน้นดูครึ่งหลัง พอบ่นว่าไม่มีซับจีน [[Y]] แคปบทแปลที่แกะเองจากเสียงมาสี่จอ",
+    "มีคนถามในกลุ่มว่าวันศุกร์เปิดขายบัตรกี่โมง เขาส่งคลิปงานเสวนาวงการเพลงยาวเก้าสิบนาทีมาให้ ย้ำว่าห้ามพลาดครึ่งหลัง พอมีคนทักว่าไม่มีซับไทย [[Y]] ก็แคปบทที่ตัวเองถอดเสียงแล้วแปลไว้ส่งมารวดเดียวสี่รูป",
     "ไปนิทรรศการกับ [[K]] ระหว่าง [[K]] นั่งยองหามุมถ่ายสแตนดี้เท่าตัวจริงสิบนาที [[Y]] ถ่ายบอร์ดประวัติบริษัทข้าง ๆ ครบซ้ายจรดขวา กลับมาทั้งคู่บอกในที่สุดก็เจอไอดอล",
     "คุณไม่เข้าใจ Crypton เลย",
     "รู้ไหมอิโตะทำเพื่อครีเอเตอร์แค่ไหน?",
@@ -9118,10 +9118,10 @@ const locales = {
    "AB": [
     "ผู้จัดงานเชิงพาณิชย์",
     "ตั้งแต่ [[A]] ถึง [[Z]] มางานเขาได้หมด ขอแค่ซื้อบัตร",
-    "คนอื่นดูรูปสถานที่แล้วคุยเรื่องไฟ เขานั่งนับปลั๊ก ทุกคนโหวตเอกฉันท์ให้เข้าฟรี แจกของ เชิญแขก เลี้ยงเครื่องดื่ม เขาเปิดโหวตใหม่ คนข้างบนใครจะจ่าย?",
+    "คนอื่นดูรูปสถานที่แล้วคุยกันเรื่องแสงไฟ ส่วนเขานั่งนับปลั๊กไฟหน้าคอม ทุกคนโหวตเป็นเอกฉันท์ให้เข้าฟรี แจกของแถม เชิญแขกพิเศษ เลี้ยงเครื่องดื่ม เขาเลยเปิดโหวตใหม่ “ที่โหวตกันมาเมื่อกี้ มีใครอาสาจ่ายบ้างครับ?”",
     "บอกเสมอว่าบรรยากาศสำคัญที่สุด ครึ่งชั่วโมงก่อนเปิดประตู คนโทรมาร้อนใจที่สุดคือเพื่อนที่ดูแลบรรยากาศ ยืนในร้านเครื่องเขียนถามเทปสองหน้าเอาแคบหรือกว้าง",
     "อย่าเพิ่งเถียง",
-    "บัตรราคาพิเศษหมดวันนี้",
+    "บัตรเออร์ลีเบิร์ดเปิดขายถึงวันนี้นะครับ",
     "หน้างานมีของลิมิเต็ด",
     "ใครรู้จักเจ้าของสถานที่?",
     "ถามว่าชอบมิกุหรือ PJSK\n“ชอบทั้งคู่”\n\nถามว่าชนะหรือแพ้ เขาตอบ “ผมได้กำไร”",
@@ -9331,7 +9331,7 @@ const locales = {
     "ถ้าเธออยู่ที่นี่คืนวันเสาร์ แล้วอยู่เมืองข้าง ๆ เวลาเดียวกันได้ไง? คนไหนตัวจริง?"
    ],
    "say1F": [
-    "ห้านาทีทันต่อสมาชิกกัปตันไหม? ทำไมรายละเอียดไม่เขียนเรื่องสมาชิกซื้อก่อน"
+    "เหลืออีกห้านาที ต่อสมาชิกช่องตอนนี้ทันไหม ทำไมในคำอธิบายคลิปไม่มีลิงก์กดบัตรรอบสมาชิกเลยล่ะ"
    ],
    "say1G": [
     "ได้ยิน “Two-Faced Lovers” แล้วอยากกดปุ่ม ขอนั่งที่ที่ศอกไม่โดนคนอื่นได้ไหม?"
@@ -9379,7 +9379,7 @@ const locales = {
     "ใครไปต่อคิวซื้อของด้วย? ต้องการคนอุดปากก่อนหลุดคำว่า “เอายกลัง”"
    ],
    "say1V": [
-    "รถจองแล้ว ห้องจองแล้ว ร้านข้าวก็จองแล้ว ขาดของเล็กน้อยชิ้นเดียว สิทธิ์เข้างาน"
+    "จองรถแล้ว จองที่พักแล้ว โต๊ะหมูกระทะก็จองแล้ว เหลือของเล็ก ๆ น้อย ๆ อีกอย่างเดียว บัตรคอน"
    ],
    "say1W": [
     "รถผมยัดได้อีกสองคน คนข้างคนขับผมยาวหน่อย หมายถึงตุ๊กตา พวกคุณนั่งหลังนะ"
@@ -9397,7 +9397,7 @@ const locales = {
     "มีผังคราวก่อน วงแถวที่โดนเสาบังไว้ด้วย เดี๋ยว ทำไมรอบนี้เสาต้นนั้นอยู่โซน VIP?"
    ],
    "say1AB": [
-    "ใครรู้จักร้านใกล้ ๆ จุสี่สิบคน? มีบัตรไปดูคอน ไม่มีบัตรมาประชุมทบทวนความผิดพลาดกับผม"
+    "ใครรู้จักร้านหมูกระทะแถวนี้ที่รับได้สี่สิบคนบ้าง? ใครกดบัตรได้ไปดูคอน ใครกดไม่ทันมานั่งทบทวนข้อผิดพลาดกับผม"
    ],
    "say1AC": [
     "ได้ไปพิมพ์ 1 กดไม่ทันพิมพ์ 2 อย่าส่งเสียง เมื่อกี้นับคลิปกรี๊ดแปดวินาทีเป็นแปดคน"
@@ -9523,11 +9523,11 @@ const locales = {
     "หาที่ว่าง วาดคู่เมนเติมลงไป"
    ],
    "q2": [
-    "แถวหน้าฮอลล์คอนเสิร์ตเลี้ยวไปสามมุม คุณกำลัง…",
+    "แถวหน้าฮอลล์ยาวเลี้ยวไปสามหัวมุมแล้ว คุณกำลัง…",
     "ถามทีมงานว่าที่ว่างตรงนี้ตั้งได้กี่บูธ",
     "หวีผมลูกสาว ลมพัดวิกสูงกว่าตัวแล้ว",
     "ฟังซาวด์เช็กข้าง ๆ ว่าที่นั่งตัวเองจะมีแต่เบสไหม",
-    "ถามเพื่อนทีละคนว่าถึงกี่โมง จองโต๊ะหลังงานด้วย",
+    "ไล่ถามเพื่อนในกลุ่มว่าถึงกี่โมง ไหน ๆ ก็ถามแล้ว จองโต๊ะหมูกระทะหลังคอนให้ด้วยเลย",
     "แลกเข็มกลัดกับคนข้างหน้า ขาดลายเดียวแล้ว",
     "ถามคนข้างหน้าว่าขายฮัปปิเก่าไหม หางบัตรยังอยู่หรือเปล่า"
    ],
@@ -9583,9 +9583,9 @@ const locales = {
     "สองนักร้องคัฟเวอร์ที่ไม่ได้ร้องคู่กันนานกลับมาลงเพลงด้วยกัน"
    ],
    "q9": [
-    "นัดเจอสุดสัปดาห์ ช่องท้ายใบสมัครเขียนว่า “ความต้องการอื่น ๆ” คุณกรอก…",
+    "ลงชื่อไปมีตติ้งสุดสัปดาห์นี้ ช่องสุดท้ายเขียนว่า “คำขอเพิ่มเติม” คุณกรอกว่า…",
     "ขอเพลงเดี่ยวเต็มเพลงให้ MEIKO สักเพลงได้ไหม?",
-    "ไกลร้านเกมตู้ไหม? งานเลิกน่าจะถึงคิวพอดี",
+    "ไกลจากร้านเกมตู้ไหม? งานเลิกน่าจะถึงคิวเล่นพอดี",
     "จะแลกโดจินกับเพื่อนร่วมโต๊ะ ขอบูธติดกันได้ไหม?",
     "ใครหารห้องไหม? เอาแท่งไฟมาสองชุด",
     "จะวาดของแจกหน้างาน ใครให้ยืมปากกาสองด้ามได้บ้าง?",
@@ -9600,16 +9600,16 @@ const locales = {
     "ขอ UTAU ได้ไหม? ตกลงก่อน จะได้ไม่เถียงกันอีกสามวัน"
    ],
    "q11": [
-    "หัวหน้ากลุ่มตัดสินใจยุบกลุ่ม วินาทีสุดท้ายคุณทำอะไรทัน?",
+    "แอดมินตัดสินใจยุบกลุ่ม คุณทำอะไรทันในวินาทีสุดท้าย?",
     "แคปจอสุดท้าย อีกเจ็ดกลุ่มรอดูตอนจบ",
-    "สำรองไฟล์กลุ่ม แล้วพบว่าลิงก์สำรองที่ปักไว้ก็ต้องกู้",
+    "สำรองไฟล์ในกลุ่ม แล้วพบว่าลิงก์กู้ไฟล์ที่ปักหมุดไว้ก็ต้องกู้เหมือนกัน",
     "ส่งบทสัมภาษณ์เรื่องสิทธิ์ใช้งานของ Crypton ให้จบ",
     "ถามครั้งสุดท้าย พรุ่งนี้เช้าใครมาผลัดปั่นอันดับกับฉันได้?",
     "เปิดกลุ่มใหม่รับเฉพาะคนรู้จักโวคาลอยด์จริง เตรียมข้อสอบเข้าไว้แล้ว"
    ],
    "AF": [
     "มือใหม่ทุ่มเงินซื้อความเก๋า",
-    "เข้าด้อมสามเดือน รวมอายุของในตู้เสื้อผ้าได้สี่สิบปี ทุ่มซื้อฮัปปิแดง “เสื้อคลุมแดงใหญ่” จาก MIKU EXPO 2019 ASIA เจอน้องใหม่ทีไรถาม “ตอนนั้นนั่งโซนไหนกัน?”",
+    "เข้าด้อมได้สามเดือน แต่รวมอายุของสะสมในตู้เสื้อผ้าได้สี่สิบปี ทุ่มซื้อเสื้อฮัปปิแดงฉายา “ต้าหงเผา” จาก MIKU EXPO 2019 ASIA เจอแฟนหน้าใหม่ทีไรก็ถาม “ตอนนั้นนั่งโซนไหนกัน?”",
     "[[A]] เล่าว่าเลิกคอนแล้วฝนตก เขาก้มลูบปลายแขนเสื้อ “มิน่าตรงนี้มีคราบน้ำ” [[A]] บอก “พูดถึงอีกงานต่างหาก”",
     "กลัวเจอเจ้าของเดิมที่สุด วันหนึ่งมีคนส่งรูปหมู่หกปีก่อน เขาวงฮัปปิแดงแถวหลัง “เจอแล้ว นี่ผมเอง” ครึ่งนาทีต่อมาเจ้าของเดิมวงคนเดียวกัน",
     "หางบัตร สายรัดข้อมือ สูจิบัตรวันงาน ขายรวมได้ไหม?",
@@ -9660,7 +9660,7 @@ const locales = {
    "拉个群试试": "Mula sembang",
    "全部": "Semua",
    "入坑方式": "Cara bermula",
-   "音游玩家": "Pemain permainan irama",
+   "音游玩家": "Kaki permainan irama",
    "单推与声库": "Idola & bank suara",
    "音乐与创作": "Muzik & penciptaan",
    "同人与线下": "Karya peminat & perjumpaan",
@@ -9674,11 +9674,11 @@ const locales = {
    "三个小时后，群里多了729条消息。": "Tiga jam kemudian, 729 mesej baharu.",
    "所以那首歌到底叫什么？": "Jadi, apa tajuk lagu tadi sebenarnya?",
    "围观群聊": "Baca sembang",
-   "同好玩梗，测试结果仅供娱乐。": "Dibuat oleh peminat untuk suka-suka. Jangan ambil keputusan kuiz terlalu serius.",
+   "同好玩梗，测试结果仅供娱乐。": "Peminat buat untuk suka-suka. Jangan ambil serius sangat keputusan kuiz ni.",
    "回到开头": "Kembali ke atas",
    "你是第{n}位访问本站的用户": "Anda pelawat ke-{n}",
    "正在获取访客编号…": "Mendapatkan nombor pelawat anda…",
-   "计数暂不可用": "Kaunter tidak tersedia",
+   "计数暂不可用": "Bilangan pelawat belum tersedia",
    "离线版不计数": "Lawatan luar talian tidak dikira",
    "重试": "Cuba lagi",
    "按浏览器首次访问计数，刷新保留原编号。": "Setiap pelayar diberi satu nombor pada lawatan pertama. Muat semula pun nombornya kekal.",
@@ -9708,12 +9708,12 @@ const locales = {
    "移除": "Keluarkan",
    "你是哪种V家厨？": "Kau peminat Vocaloid jenis mana?",
    "点一下卡片右上角的爱心。": "Ketik ikon hati di penjuru kanan atas kad.",
-   "可以多选，成分复杂很正常。": "Pilihlah sebanyak mana pun. Kita semua campuran beberapa jenis.",
+   "可以多选，成分复杂很正常。": "Pilihlah berapa pun. Biasalah kalau lebih daripada satu yang kena dengan diri kau.",
    "先测一测": "Cuba kuiz",
    "仅保存在当前浏览器。": "Hanya disimpan dalam pelayar ini.",
    "当前浏览器未开启本地保存，刷新后选择将清空。": "Storan setempat dimatikan. Pilihan akan hilang jika halaman dimuat semula.",
    "复制成分": "Salin campuran aku",
-   "我的V家厨成分": "Campuran peminat Vocaloid aku",
+   "我的V家厨成分": "Aku ni peminat Vocaloid jenis apa?",
    "已复制": "Disalin",
    "选中文字手动复制": "Pilih dan salin teks",
    "请长按复制": "Tekan lama untuk menyalin",
@@ -9721,7 +9721,7 @@ const locales = {
    "三小时后 · 729 条新消息": "3 jam kemudian · 729 mesej baharu",
    "依然没有人告诉AE这首歌叫什么名字。": "Masih belum ada yang beritahu [[AE]] tajuk lagu itu.",
    "最后谁找到了？": "Siapa yang jumpa akhirnya?",
-   "最后，F通过听歌识曲找到了答案。": "Akhirnya [[F]] guna aplikasi pengecam lagu.",
+   "最后，F通过听歌识曲找到了答案。": "Akhirnya [[F]] jumpa tajuknya dengan aplikasi pengecam lagu.",
    "F是谁来着？": "Siapa F tadi?",
    "成分测试": "Kuiz peminat",
    "上一题": "Sebelumnya",
@@ -9732,7 +9732,7 @@ const locales = {
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Setiap jawapan memberi 3, 2 dan 1 mata kepada tiga jenis peminat. Jika seri, keutamaan diberi kepada jenis yang paling kerap mendapat 3 mata, kemudian padanan terkini, kemudian nilai mata padanan itu. Tiga pilihan teratas ini sekadar suka-suka. Ketik huruf untuk profil penuh.",
    "加入我的成分": "Simpan dalam campuran aku",
    "让这三位聊聊": "Biar mereka bertiga sembang",
-   "你的V家厨成分": "Campuran peminat Vocaloid kau",
+   "你的V家厨成分": "Kau ni peminat Vocaloid jenis apa?",
    "重新测": "Cuba lagi",
    "保存结果卡": "Simpan kad keputusan",
    "我的成分  /  TOP 3": "Campuran aku  /  3 TERATAS",
@@ -9755,7 +9755,7 @@ const locales = {
    "已满 5 位，先取消一位。": "Dah lima. Keluarkan seorang dulu.",
    "已满 5 位。点亮着的名字可以取消选择。": "Kelima-lima tempat dah penuh. Ketik nama yang diserlahkan untuk membatalkan pilihan.",
    "已满 5 位 · 开聊": "Mula sembang · 5",
-   "群聊番外": "Cerita sampingan",
+   "群聊番外": "Cerita dari grup",
    "空耳揭晓": "Apa lirik tadi?",
    "《六兆年与一夜物语》": "Kisah Enam Trilion Tahun dan Satu Malam",
    "五位虚拟歌手围在一起看手机。": "Lima penyanyi maya mengerumuni sebuah telefon.",
@@ -9872,7 +9872,7 @@ const locales = {
    "P": "Gambar kucing mengantuk berkapsyen “Menunggu pautan asal” popular dalam kumpulan. [[P]] tak tahan kualitinya makin teruk setiap kali dikongsi. Dia selak enam tahun mesej dan jumpa gambar asal. Ketua tanya siapa jurugambarnya. “Aku.” Kucingnya? [[P]] buka kamera. Masih tidur di tempat sama.",
    "Q": "Separuh jalan tayangan, bunyi terputus. Seorang gadis di belakang sambung semua nada tinggi. Selepas tamat, [[Q]] sibuk bertanya dalam kumpulan di mana penyanyi lagu saduran itu bersiaran. Tengah malam baru tuan punya suara membalas. “Biasanya pukul sepuluh malam, dalam bilik air. Mak ketuk pintu, habislah siaran.”",
    "R": "Lagu kelab lewat sebulan. Akhirnya [[R]] hantar demo. Lapan orang bergilir menyanyi “Dah siap?” dalam korus, seorang satu detik, nafas pun berlainan. Presiden kagum, berapa kali kena tala? “Tujuh yang awal tu mesej suara korang kejar aku, tak usik pun. Yang akhir mak tanya dah siap mandi ke. Yang tu potong sikit.”",
-   "S": "Baru mula tayangan, [[S]] mesej kumpulan, di kanan ada gema lewat dua detik. Jurubunyi cabut wayar kanan. Gema masih ada. Mereka lekap telinga ke dinding selama separuh lagu sebelum mengetuk pintu dewan sebelah. “Korang pun tayang konsert ni? Boleh cepatkan dua detik?”",
+   "S": "Tayangan baru mula, [[S]] dah tulis dalam grup yang bunyi di sebelah kanan bergema dua ketuk lewat. Juruteknik bunyi cabut kabel pembesar suara kanan. Masih bergema. Selepas setengah lagu melekapkan telinga ke dinding, mereka berdua ketuk pintu dewan sebelah. “Korang pun tengah tengok konsert ni? Boleh lajukan dua ketuk tak?”",
    "T": "[[T]] kongsi lukisan panjang bertandatangan. Pasangan kesayangan terpisah di kedua-dua hujung. Semua tanya dah putus ke? Hari pameran, lukisan dililit pada tiang bulat di lobi. Tangan mereka bertemu. Kumpulan minta gambar depan berdua. [[T]] hantar gambar dekat sambungan kertas. Sepuluh jari bertaut.",
    "U": "Ada satu lencana belian berkumpulan tak dituntut. [[U]] simpan untuk menindih pembalut gelembung yang asyik bergulung. Dalam empat puluh gambar bungkusan yang dikongsi, semuanya ada lencana itu. Malamnya tiga orang tawar harga tinggi. [[U]] tanya kenapa tiba-tiba suka. “Lencana aku sempat bergambar dengan dia sebelum bertolak.”",
    "V": "Sepuluh minit selepas tayangan konsert, [[V]] masih suruh semua tunggu. Sebelah masih jerit minta tambah, mesti ada kejutan. [[AB]] jenguk. Kedua-dua layar dah gelap. Kiri habis jerit, kanan sambung. Kanan habis, kiri sambung. Akhirnya kumpulan sebelah mesej, “Dah berapa kali dia naik semula pentas kat sana?”",
@@ -9961,8 +9961,8 @@ const locales = {
    "H": [
     "Kaki permainan irama arked",
     "Kenal Vocaloid melalui maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin atau SOUND VOLTEX. Ingat lagu ikut BPM, nilai kesukaran dalaman, pola nota, pereka carta, bahagian susah dan peratus pencapaian.",
-    "Makan barbeku, kau senandungkan separuh lagu dia tak kenal. Kau letak penyepit dan sapu bulatan di tepi meja dari kiri ke kanan. Terus dia angkat muka. “OH! Semalam kat situlah aku terlepas SSS+!”",
-    "Esoknya dia ajak dengar lagu baharu. Singgah kaunter beli sarung tangan dulu. Beratur empat puluh minit depan mesin basuh, baru sampai giliran. Lagu pilihannya dah lapan tahun kau dengar. Baru masuk permainan hari ini. Carta ungu belum siapa cuba.\n\nSambil beratur tunggu maimai, dia main PJSK di telefon. Kau tanya mana [[J]], katanya nak datang juga? Dia angkat muka. “Kau tambah akaun aku yang mana?”",
+    "Tengah makan satay, separuh lagu kau dah senandungkan pun dia tak cam. Kau letak lidi dan gerakkan tangan melengkung ikut tepi meja dari kiri ke kanan. Terus dia angkat muka. “Hah! Kat sinilah aku terlepas SSS+ semalam!”",
+    "Esoknya dia ajak kau dengar lagu baharu. Singgah kaunter beli sarung tangan dulu. Empat puluh minit beratur depan “mesin basuh”, akhirnya sampai giliran. Lagu yang dia pilih tu dah lapan tahun kau dengar. Baru hari ini masuk arked. Belum ada siapa cuba tahap ungu.\n\nSambil beratur tunggu maimai, dia main PJSK di telefon. Kau tanya mana [[J]], katanya nak datang juga? Dia angkat muka. “Kau tambah akaun aku yang mana?”",
     "Lagu Vocaloid kegemaran kau?",
     "“The Disappearance of Hatsune Miku”.",
     "Kenapa?",
@@ -10029,7 +10029,7 @@ const locales = {
     "Peminat segala suara sintetik",
     "Dengar VOCALOID, UTAU, Synthesizer V dan CeVIO. Suka Kasane Teto, KAFU, Stardust dan Hanakuma Chifuyu. Tukar enjin pun dengar juga.",
     "Ada dua versi lagu ditala semula dengan Teto dalam cakera kerasnya. Satu serak macam radio lama, satu lagi halus sampai terasa nafas di telinga. Dia suka kedua-duanya. Bila orang kata versi baharu boleh gantikan yang lama, malam itu juga dia sunting kompilasi empat puluh minit versi lama.",
-    "Ketua minta kelaskan senarai lagu baharu. Setiap lagu ditanda bank suara, enjin dan penala vokal. Ketua balas, “Aku nak asingkan lagu Cina dengan lagu Jepun je.”",
+    "Admin minta dia susun senarai lagu baharu ikut kategori. Siap ditulis nama bank suara, enjin dan orang yang tala vokal untuk setiap lagu. Admin balas, “Aku cuma nak asingkan lagu bahasa Melayu dengan lagu bahasa Jepun.”",
     "Aku memang suka suara ni.",
     "Kenapa mesti VOCALOID?",
     "UTAU termasuk dalam keluarga V korang tak?",
@@ -10050,7 +10050,7 @@ const locales = {
    "P": [
     "Pejuang muat naik asal",
     "Ambil berat lagu asal, penyanyi asal, tarikh siaran dan kredit pencipta. Nampak komen “versi asal kalah dengan yang ini” bawah nyanyian semula, terus sampai. Paling tak tahan nyanyian semula disangka lagu asal.",
-    "Dalam pelayar ada folder “Kalau ada yang tanya lagi”. Lagu asal, salinan berizin, versi nyanyian pencipta, sari kata Cina, malah pautan terus ke komen tempat orang bergaduh, semuanya ada.",
+    "Dalam pelayar dia ada satu folder penanda buku, “Kalau ada yang tanya lagi”. Lagu yang sama siap ada versi asal, versi yang dimuat naik semula dengan izin, versi nyanyian penciptanya sendiri dan versi bersari kata bahasa Melayu. Pautan terus ke komen yang mula-mula cetuskan gaduh tu pun ada.",
     "Terjumpa komen lapan tahun lalu. Si dungu beravatar lalai bertanya kenapa lagu asal tak sesedap versi nyanyian manusia. Baru nak balas, perasan ada butang padam di sebelah komen itu.",
     "Mana pautan asal?",
     "Hormati pencipta asal.",
@@ -10092,14 +10092,14 @@ const locales = {
     "Orang datang dengar lagu, kau datang hapuskan hingar pendingin hawa paling bising."
    ],
    "T": [
-    "Pelukis peminat dan penyokong pasangan",
+    "Pelukis fanart yang suka jodohkan watak",
     "Biasa di pixiv, X, LOFTER dan AO3. Ikut hubungan watak, hasilkan karya, tempah lukisan dan padankan watak. Baginya penyanyi maya bebas ditafsirkan.",
-    "Kawan mengeluh dah setahun tiada santapan untuk peminat pasangan terpencil. [[T]] suruh bertenang. Esoknya siap sembilan lukisan, tiga bercinta, tiga berpisah, tiga bercinta dalam kehidupan lampau. Peminat cuma empat orang, malam itu berpecah dua puak.",
+    "Kawan mengadu dah setahun tak ada orang lukis pasangan yang mereka minat. [[T]] kata sabar dulu. Esoknya terus dapat sembilan lukisan. Tiga tengah bercinta, tiga putus cinta, tiga lagi bercinta dalam kehidupan lampau. Peminat cuma empat orang. Malam tu juga dah berpecah jadi dua puak.",
     "[[D]] tanya dua watak itu pernah bercakap dalam cerita asal tak? [[T]] berhenti sekejap dan tambah “Hai” dalam belon dialog. Sekarang dah pernah.",
     "Kenapa mesti ada bukti rasmi?",
     "Sebab aku nak lukis.",
     "Tak ada santapan, aku masak sendiri.",
-    "Seluruh geng pasangan terpencil bergantung pada dapur kau seorang."
+    "Kalau kau tak melukis, memang kebulurlah geng yang minat pasangan ni."
    ],
    "U": [
     "Ahli ekonomi barangan peminat",
@@ -10115,22 +10115,22 @@ const locales = {
    ],
    "V": [
     "Kaki konsert dan sorakan",
-    "Tahun berputar mengelilingi Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, perjumpaan dan tayangan tempatan. Arif cabutan tiket, kategori harga, tempat duduk, perjalanan, batang cahaya, happi dan sorakan.",
+    "Kalendar dia penuh dengan Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, perjumpaan peminat dan tayangan tempatan. Daripada cabutan tiket dan pelan tempat duduk sampailah ke harga, perjalanan, lightstick, happi dan sorakan, semua dia tahu.",
     "Enam bulan awal dah kaji pintu keluar. Dari pelan tempat duduk boleh tunjuk tiang mana halang skrin mana. Tanya dulu duduk di mana, dia tunjuk tiga batang cahaya di kiri bawah gambar gelap. “Itu geng kita.”",
-    "Habis konsert semua serak. Belasan orang guna isyarat tangan nak pilih tempat makan. Ada yang mulakan intro di seberang jalan. Orang yang tak larat sebut nama lauk tadi jerit seluruh sorakan merentasi dua lorong.",
+    "Habis konsert, semua dah serak. Belasan orang pakai bahasa isyarat nak pilih tempat makan. Tiba-tiba ada orang di seberang jalan senandungkan intro lagu. Yang tadi nak sebut “roti telur” pun tak lepas tu boleh pula jerit sorakan dari awal sampai habis, dua lorong jauhnya orang boleh dengar.",
     "Tahun ni pergi yang mana?",
     "Dapat SS masa cabutan?",
     "Ada sesiapa terlebih satu tiket?",
     "Kali ni menginap di hotel mana?",
     "Lepas konsert, jom lepak kat mamak?",
     "Galeri penuh gambar dengan kawan kumpulan di luar dewan. [[A]] kata dia terlalu komersial. [[V]] kata [[A]] tak pergi konsert pun, sibuk berlagak otai dalam talian.",
-    "Tiket belum dijual, restoran lepas konsert dah kau tempah."
+    "Tiket konsert belum mula dijual, kau dah tempah meja untuk lepas konsert."
    ],
    "W": [
     "Peminat cosplay, itasha, fotografi dan anak patung",
     "Suka membawa watak ke dunia nyata. Mungkin ada kostum dan rambut palsu Miku, kamera, kereta itasha atau anak patung DD yang perlu baju dan aksesori sendiri. Belanjanya buat pendengar biasa persoalkan hidup.",
     "Jurugambar kata kiri lima sentimeter. Pelakon kostum bergerak, pemilik patung dukung patungnya ke kiri, pemilik kereta serba salah ambil kunci. Rupanya yang halang kamera ialah orang mencangkung pegang dua ikat rambut palsu.",
-    "Bergambar dari petang sampai gelap, dapat lebih sembilan ratus fail asal. Esoknya paling banyak dikongsi gambar spontan orang lalu. Lima Miku beratur depan kedai serbaneka menunggu satu ketuhar gelombang mikro.",
+    "Dari petang sampai gelap bergambar, dapat lebih sembilan ratus gambar asal. Esoknya yang paling banyak orang kongsi, gambar yang orang lalu ambil sambil lewa. Lima Miku beratur di kedai serbaneka, semua nak guna satu ketuhar gelombang mikro yang sama.",
     "Warna rambut palsu ni tak betul.",
     "Kereta boleh masuk sini?",
     "Ada bawa pemantul cahaya?",
@@ -10154,7 +10154,7 @@ const locales = {
    "Y": [
     "Peminat tegar Crypton dan Hiroyuki Itoh",
     "Hafal sejarah Crypton Future Media, model perniagaan, sistem pelesenan, ekosistem pencipta dan kenyataan pengurusan sejak dulu.",
-    "Orang tanya tiket mula dijual pukul berapa Jumaat ini. Dia hantar syarahan industri sembilan puluh minit dan pesan tumpu pada separuh kedua. Orang kata tiada sari kata Cina, [[Y]] terus hantar empat tangkap layar terjemahannya sendiri.",
+    "Orang dalam grup tanya pukul berapa tiket mula dijual hari Jumaat. Dia hantar rakaman ceramah industri sepanjang sejam setengah dan pesan supaya tengok betul-betul separuh yang akhir. Ada yang kata tak ada sari kata bahasa Melayu. [[Y]] terus hantar empat tangkap layar teks yang dia sendiri terjemah sambil dengar.",
     "Pergi pameran bersama [[K]]. [[K]] mencangkung sepuluh minit cari sudut depan papan watak saiz sebenar. [[Y]] ambil gambar setiap inci papan sejarah syarikat sebelahnya. Dua-dua balik kata akhirnya jumpa idola.",
     "Kau langsung tak faham Crypton.",
     "Kau tahu berapa banyak jasa Hiroyuki Itoh kepada pencipta?",
@@ -10189,13 +10189,13 @@ const locales = {
    "AB": [
     "Penganjur acara komersial",
     "Semua dari [[A]] hingga [[Z]] boleh datang. Asalkan beli tiket.",
-    "Orang tengok gambar tempat acara bincang lampu, dia membongkok kira soket. Semua sebulat suara mahu masuk percuma, bonus, tetamu khas dan minuman. Dia buka undian baharu. Siapa antara tadi sanggup bayar?",
+    "Orang lain tengok gambar dewan, sibuk bincang pasal lampu. Dia pula kira soket. Semua sebulat suara nak masuk percuma, dapat hadiah, jemput tetamu khas dan sediakan minuman percuma. Dia buka undian baharu. Antara yang undi tadi, siapa nak tanggung kos?",
     "Selalu kata suasana paling penting. Setengah jam sebelum pintu dibuka, panggilan paling cemas datang daripada kawan yang urus suasana. Dia di kedai alat tulis, nak beli pita dua muka lebar atau sempit?",
     "Jangan gaduh dulu.",
-    "Tiket harga awal tamat hari ini.",
+    "Hari ni hari terakhir dapat harga promosi awal!",
     "Ada barang edisi terhad di lokasi juga.",
     "Ada kenal orang yang urus tempat?",
-    "Tanya dia suka Hatsune Miku atau PJSK.\n“Dua-dua.”\n\nTanya dia menang atau kalah. Jawabnya, “Aku untung.”",
+    "“Kau lagi minat Hatsune Miku ke PJSK?”\n“Dua-dua.”\n\nKau tanya dia menang ke kalah. Dia jawab, “Aku untung.”",
     "Kedua-dua puak yang bergaduh ada dalam senarai pembeli tiket awal kau."
    ],
    "AC": [
@@ -10402,7 +10402,7 @@ const locales = {
     "Kalau dia di sini malam Sabtu, macam mana di bandar sebelah pun ada serentak? Mana satu yang betul?"
    ],
    "say1F": [
-    "Lima minit cukup nak sambung keahlian Kapten? Tak nampak pun prajualan ahli dalam keterangan."
+    "Tinggal lima minit, sempat tak nak sambung keahlian saluran? Mana pautan prajualan khas untuk ahli?"
    ],
    "say1G": [
     "Dengar “Two-Faced Lovers” terus gatal jari nak tekan butang. Boleh bagi tempat siku aku tak kena orang?"
@@ -10441,7 +10441,7 @@ const locales = {
     "Aku pergi. Dulu gitar yang puas aku cuba tiru tu dimainkan berasingan empat bar."
    ],
    "say1S": [
-    "Aku nak betul-betul di depan meja adunan. Korang rebut barisan depanlah. Konsert lepas telinga kiri aku dengar satu set dram."
+    "Aku nak duduk betul-betul depan konsol bunyi. Korang berebutlah baris depan. Konsert lepas, bunyi satu set dram masuk telinga kiri aku saja."
    ],
    "say1T": [
     "Aku buat hadiah percuma dua bahagian. Seorang dapat separuh, kena cari pasangan untuk lengkapkan. Dulu jadi dua pasangan. Pasangan kongsi bilik."
@@ -10450,13 +10450,13 @@ const locales = {
     "Siapa nak beratur beli barangan sekali? Aku perlukan orang tutup mulut aku sebelum terkeluar “satu kotak besar”."
    ],
    "say1V": [
-    "Kenderaan, bilik, restoran dah tempah. Tinggal satu benda kecil. Kebenaran masuk."
+    "Kereta dah sewa, bilik dah tempah, meja kat kedai makan pun dah tempah. Tinggal satu benda kecil je. Tiket masuk."
    ],
    "say1W": [
     "Kereta aku muat dua lagi. Rambut penumpang depan panjang sikit. Anak patung maksud aku. Korang berdua duduk belakang."
    ],
    "say1X": [
-    "Macam mana korang dah beratur? Aku masih kosongkan ruang telefon lama penerima kod pengesahan untuk kemas kini aplikasi."
+    "Macam mana korang dah beratur? Kod pengesahan masuk telefon lama aku. Aku tengah padam gambar nak bagi cukup ruang untuk kemas kini aplikasi."
    ],
    "say1Y": [
     "Hari tu ada forum penerbit juga. Siapa boleh simpan tempat depan untuk aku? Bab lari ke konsert aku urus sendiri."
@@ -10623,7 +10623,7 @@ const locales = {
    "q5": [
     "Pentadbir bangun tidur, ada 729 mesej baharu. Mana satu kau hantar?",
     "Jangan keluar dulu, biar aku kumpulkan pentadbir.",
-    "Ada tahu ambang 1,000 teratas acara ni dah naik berapa?",
+    "Ada sesiapa tahu dah kena kumpul berapa mata nak masuk 1,000 teratas kali ni?",
     "Jangan potong separuh ayat. Aku jumpa wawancara Hiroyuki Itoh tu.",
     "Ini pautan asal. Tolong betulkan “penyanyi asal” di tajuk.",
     "Salah kira tadi. Harmoni Miku dah aku tambah ke jadual."
@@ -10641,7 +10641,7 @@ const locales = {
     "Kumpulan nak hasilkan CD peminat, kurang seorang lagi. Kau buat bahagian mana?",
     "Fotografi kulit album. Kereta aku ada. Siapa pegang pemantul cahaya?",
     "Biar aku dengar trek berasingan sebelum diadun. Nak tala semula satu baris.",
-    "Tempah lagu. Aku dengar karya dia sejak nama samaran dulu.",
+    "Tempah lagu daripada penerbit tu. Sejak dia pakai nama lama lagi aku dah dengar lagu dia.",
     "Kira harga bonus berasingan. Siapa nak papan ilustrasi ni?",
     "Bawa tiga pasang fon kepala untuk uji dengar. Ya, aku samakan aras bunyi dulu."
    ],
@@ -10657,7 +10657,7 @@ const locales = {
     "Perjumpaan hujung minggu. Ruangan akhir borang, “Permintaan lain”. Kau tulis…",
     "Boleh simpan satu lagu solo penuh untuk MEIKO?",
     "Jauh dari arked tak? Habis nanti agak-agak sampai giliran aku.",
-    "Nak tukar doujin dengan kawan semeja. Boleh gerai kami bersebelahan?",
+    "Nak bertukar doujin dengan kawan. Boleh letak gerai kami sebelah-menyebelah?",
     "Siapa nak kongsi bilik? Aku bawa dua set batang cahaya.",
     "Nak lukis hadiah percuma di lokasi. Siapa boleh pinjamkan dua pen?",
     "Masa gambar berkumpulan letak aku sebaris dengan otai."
@@ -10679,8 +10679,8 @@ const locales = {
     "Buka kumpulan khas untuk orang yang betul-betul faham Vocaloid dan siapkan soalan kelayakan."
    ],
    "AF": [
-    "Orang baharu yang beli status otai",
-    "Baru tiga bulan, tapi almari berisi empat puluh tahun sejarah peminat. Beli mahal kot happi “Jubah Merah Besar” MIKU EXPO 2019 ASIA. Setiap pendatang disambut dengan “Dulu kau duduk bahagian mana?”",
+    "Budak baharu yang beli gelaran otai",
+    "Baru tiga bulan jadi peminat, tapi campur semua baju dalam almari dah cukup empat puluh tahun pengalaman. Sanggup bayar mahal untuk happi MIKU EXPO 2019 ASIA yang digelar “Jubah Merah Besar”. Setiap kali orang baharu masuk grup, mesti dia tanya, “Dulu korang duduk bahagian mana?”",
     "[[A]] teringat hujan lepas konsert. Dia pegang hujung lengan. “Patutlah ada kesan air.” Kata [[A]], “Aku cerita konsert lain.”",
     "Paling takut terserempak dengan penjual. Orang kongsi gambar berkumpulan enam tahun lalu. Dia bulatkan satu happi merah di belakang. “Jumpa aku!” Tiga puluh saat kemudian pemilik asal bulatkan orang sama.",
     "Keratan tiket, gelang dan buku program boleh beli satu set?",
@@ -10779,12 +10779,12 @@ const locales = {
    "移除": "Hapus",
    "你是哪种V家厨？": "Kamu tipe penggemar Vocaloid yang mana?",
    "点一下卡片右上角的爱心。": "Ketuk hati di pojok kanan atas kartu.",
-   "可以多选，成分复杂很正常。": "Pilih sebanyak yang kamu mau. Kita semua campuran beberapa tipe.",
+   "可以多选，成分复杂很正常。": "Pilih sebanyak yang kamu mau. Wajar kok kalau kamu cocok sama beberapa tipe sekaligus.",
    "先测一测": "Ikut kuis",
    "仅保存在当前浏览器。": "Hanya tersimpan di peramban ini.",
    "当前浏览器未开启本地保存，刷新后选择将清空。": "Penyimpanan lokal nonaktif. Pilihanmu hilang kalau halaman dimuat ulang.",
    "复制成分": "Salin racikanku",
-   "我的V家厨成分": "Racikan tipe penggemar Vocaloid-ku",
+   "我的V家厨成分": "Tipeku sebagai penggemar Vocaloid",
    "已复制": "Disalin",
    "选中文字手动复制": "Pilih dan salin teks",
    "请长按复制": "Tekan lama untuk menyalin",
@@ -10792,7 +10792,7 @@ const locales = {
    "三小时后 · 729 条新消息": "3 jam kemudian · 729 pesan baru",
    "依然没有人告诉AE这首歌叫什么名字。": "Masih belum ada yang kasih tahu [[AE]] judul lagunya.",
    "最后谁找到了？": "Akhirnya siapa yang nemu?",
-   "最后，F通过听歌识曲找到了答案。": "Ujung-ujungnya [[F]] pakai aplikasi pengenal lagu.",
+   "最后，F通过听歌识曲找到了答案。": "Ujung-ujungnya [[F]] nemu judulnya lewat aplikasi pengenal lagu.",
    "F是谁来着？": "F siapa tadi?",
    "成分测试": "Kuis penggemar",
    "上一题": "Sebelumnya",
@@ -10803,7 +10803,7 @@ const locales = {
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Setiap jawaban memberi tiga tipe masing-masing 3, 2, dan 1 poin. Kalau seri, yang lebih sering dapat 3 poin diutamakan, lalu yang cocok paling akhir, lalu yang bobot kecocokan terakhirnya lebih tinggi. Tiga besar ini cuma buat seru-seruan. Ketuk huruf untuk melihat profil lengkap.",
    "加入我的成分": "Simpan ke racikanku",
    "让这三位聊聊": "Ajak ketiganya ngobrol",
-   "你的V家厨成分": "Racikan tipe penggemar Vocaloid-mu",
+   "你的V家厨成分": "Tipemu sebagai penggemar Vocaloid",
    "重新测": "Ulangi",
    "保存结果卡": "Simpan kartu hasil",
    "我的成分  /  TOP 3": "Racikanku  /  3 BESAR",
@@ -10826,7 +10826,7 @@ const locales = {
    "已满 5 位，先取消一位。": "Sudah lima. Keluarkan satu dulu.",
    "已满 5 位。点亮着的名字可以取消选择。": "Kelima tempat sudah terisi. Ketuk nama yang disorot untuk membatalkan pilihan.",
    "已满 5 位 · 开聊": "Mulai obrolan · 5",
-   "群聊番外": "Cerita sampingan",
+   "群聊番外": "Cerita dari grup",
    "空耳揭晓": "Tadi liriknya apa?",
    "《六兆年与一夜物语》": "Kisah Enam Triliun Tahun dan Satu Malam",
    "五位虚拟歌手围在一起看手机。": "Lima penyanyi virtual mengerubungi sebuah ponsel.",
@@ -10943,7 +10943,7 @@ const locales = {
    "P": "Di grup lagi ramai gambar kucing mengantuk bertuliskan “Menunggu tautan asli”. [[P]] nggak tahan gambarnya makin buram setiap dibagikan. Enam tahun riwayat obrolan dia sisir sampai ketemu aslinya. Ketua tanya siapa fotografernya. “Aku.” Kucingnya? [[P]] menyalakan kamera. Masih tidur di tempat yang sama.",
    "Q": "Di tengah nobar, suara mendadak mati. Seorang cewek di belakang menyambung semua nada tingginya. Sepulang acara, [[Q]] keliling grup mencari tahu penyanyi cover itu biasa siaran di mana. Tengah malam orangnya baru membalas. “Biasanya jam sepuluh malam di kamar mandi. Begitu Ibu ketuk pintu, siaran selesai.”",
    "R": "Lagu klub molor sebulan. Akhirnya [[R]] mengirim demo. Di refrein, delapan orang bergantian menyanyikan “Udah belum?” satu orang satu ketuk, tarikan napas pun beda-beda. Ketua kagum, berapa kali nyetel vokalnya? “Tujuh pertama nggak kuapa-apain, itu pesan suara kalian nagih lagu. Yang terakhir Ibu nanya aku udah selesai mandi belum. Kupotong dikit.”",
-   "S": "Nobar baru mulai, [[S]] bilang di grup sebelah kanan ada gema terlambat dua ketuk. Petugas audio mencabut kabel kanan. Gema tetap ada. Keduanya menempelkan telinga ke dinding selama setengah lagu lalu mengetuk pintu ruang sebelah. “Kalian juga muter konser ini? Boleh majuin dua ketuk?”",
+   "S": "Nobar baru mulai, [[S]] sudah protes di grup. Di sebelah kanan ada gema yang telat dua ketuk. Teknisi mencabut kabel speaker kanan. Gemanya masih ada. Mereka berdua menempelkan telinga ke dinding selama setengah lagu, lalu mengetuk pintu ruangan sebelah. “Kalian juga muter konser ini? Bisa majuin dua ketuk, nggak?”",
    "T": "[[T]] mengirim gambar gulung bertanda tangan ke grup. Pasangan favoritnya ditempatkan di kedua ujung. Semua tanya apa sudah putus. Saat pameran, gulungan itu dililitkan ke pilar bundar di lobi. Tangan keduanya pas bertemu. Grup minta foto berdua dari depan. [[T]] mengirim foto jarak dekat sambungan kertas. Sepuluh jari bertaut.",
    "U": "Sisa satu pin pesanan kolektif nggak ada yang mau. [[U]] menyimpannya buat menindih plastik gelembung yang menggulung terus. Di empat puluh foto paket yang diunggah, pin itu selalu ikut. Malamnya tiga orang menawar mahal. [[U]] tanya kok mendadak suka? “Punyaku sebelum berangkat sempat foto bareng dia.”",
    "V": "Sepuluh menit setelah nobar konser selesai, [[V]] masih melarang orang pulang. Sebelah masih teriak minta encore, pasti ada kejutan. [[AB]] mengintip. Kedua layar sudah hitam. Kiri selesai teriak, kanan menyambung. Kanan selesai, kiri menyambung. Akhirnya grup sebelah kirim pesan. “Di sana udah berapa kali mereka balik ke panggung, sih?”",
@@ -11019,8 +11019,8 @@ const locales = {
     "Salah grup, tapi cuma kamu yang ingat bantu carikan lagu."
    ],
    "G": [
-    "Veteran setia Project DIVA",
-    "Masuk lewat Project DIVA di PSP, PS Vita, PS3, PS4 atau arkade. Hafal modul, video, bagan not dan pengaturan tombol. Bisa semalaman menjelaskan beda Future Tone dan Mega39’s.",
+    "Veteran Project DIVA",
+    "Masuk lewat Project DIVA di PSP, PS Vita, PS3, PS4 atau arkade. Hafal modul, video, chart dan pengaturan tombol. Bisa semalaman menjelaskan beda Future Tone dan Mega39’s.",
     "Mau pamer sebebas apa gim ini. “Romeo and Cinderella” dipasangi kostum maskot daun bawang. Bintang “World Is Mine” diganti KAITO bercelana renang. Kamu tertawa. Tunggu dulu, katanya, kacamata hitamnya belum dipasang.",
     "PSP di laci sudah lama mati. Begitu ditekan, empat tombol kanan rasanya beda semua. Ditanya mana yang rusak, dia bilang tombol arah juga bisa dipakai, tinggal selang-seling dua tangan.",
     "Kapan SEGA rilis Project DIVA baru?",
@@ -11031,9 +11031,9 @@ const locales = {
    ],
    "H": [
     "Pecandu gim ritme arkade",
-    "Kenal Vocaloid lewat maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin atau SOUND VOLTEX. Ingat lagu dari BPM, nilai kesulitan internal, pola not, pembuat bagan, bagian susah dan persentase pencapaian.",
-    "Di tempat bakaran kamu senandungkan setengah lagu, dia belum pernah dengar. Kamu taruh sumpit dan sapu melingkar sepanjang tepi meja dari kiri ke kanan. Kepalanya langsung terangkat. “OH! Bagian itu yang bikin aku gagal SSS+ kemarin!”",
-    "Besoknya dia ajak dengar lagu baru. Mampir dulu ke kasir beli sarung tangan. Antre empat puluh menit di depan mesin cuci baru kebagian giliran. Dia pilih lagu yang sudah delapan tahun kamu dengar. Hari ini baru masuk gim. Belum ada yang coba bagan ungunya.\n\nSambil antre maimai dia main PJSK di ponsel. Kamu tanya [[J]] mana, katanya mau ikut? Dia mendongak. “Kamu nambahin akun aku yang mana?”",
+    "Kenal Vocaloid lewat maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin atau SOUND VOLTEX. Ingat lagu dari BPM, nilai kesulitan internal, pola not, pembuat chart, bagian susah dan persentase pencapaian.",
+    "Lagi makan di warung sate, kamu bersenandung sampai separuh lagu. Dia nggak kenal. Begitu kamu taruh tusuk sate dan mengusap tepi meja melengkung dari kiri ke kanan, dia langsung mendongak. “OH! Gara-gara bagian itu aku gagal SSS+ kemarin!”",
+    "Besoknya dia ajak kamu dengar lagu baru. Mampir ke kasir dulu buat beli sarung tangan. Empat puluh menit antre di depan “mesin cuci”, akhirnya kebagian giliran. Dia pilih lagu yang sudah delapan tahun kamu dengar. Katanya baru masuk gim hari ini. Belum ada yang coba chart ungunya.\n\nSambil antre maimai dia main PJSK di ponsel. Kamu tanya [[J]] mana, katanya mau ikut? Dia mendongak. “Kamu nambahin akun aku yang mana?”",
     "Lagu Vocaloid favoritmu?",
     "“The Disappearance of Hatsune Miku”.",
     "Kenapa?",
@@ -11067,7 +11067,7 @@ const locales = {
     "Cerita acara dilewati sekali ketuk. Gelarnya dipakai tiga tahun."
    ],
    "K": [
-    "Pemuja murni Hatsune Miku",
+    "Penggemar garis keras Hatsune Miku",
     "Miku dan hanya Miku. Penyanyi virtual lain boleh ada, tapi Miku harus paling menonjol di poster, konser, gim dan promosi. Semua penampilan Miku beserta asalnya di luar kepala.",
     "“Kamu suka Miku zaman kapan?” Jangan tanya menjelang bubar. Begitu dia selesai menunjukkan semua calon desain Snow Miku dari tahun ke tahun, pegawai toko sudah membalik semua kursi ke atas meja.",
     "Grup mengadakan pemilihan penyanyi virtual favorit. Kurang puas dengan pilihannya, dia bikin jajak pendapat sendiri. Hatsune Miku, Snow Miku, Sakura Miku, Racing Miku, lainnya. [[L]] buka, lihat, keluar.",
@@ -11100,7 +11100,7 @@ const locales = {
     "Penggemar segala suara sintetis",
     "Selain VOCALOID juga dengar UTAU, Synthesizer V dan CeVIO. Suka Kasane Teto, KAFU, Stardust dan Hanakuma Chifuyu. Ganti mesin tetap didengar.",
     "Di diska kerasnya ada dua versi lagu yang disetel ulang memakai Teto. Satu serak seperti lewat radio tua, satu lagi lembut seolah bernapas di telinga. Dua-duanya dia suka. Ada yang bilang versi baru bisa menggantikan yang lama. Malam itu juga dia bikin kompilasi empat puluh menit versi lama.",
-    "Ketua minta daftar lagu baru dikelompokkan. Tiap lagu ditandai bank suara, mesin dan penyetel vokal. Ketua membalas, “Aku cuma mau misahin lagu Mandarin sama Jepang.”",
+    "Admin minta dia mengelompokkan lagu di playlist baru. Tiap judul dikasih keterangan lengkap, dari bank suara dan mesin yang dipakai sampai siapa yang mengatur vokal. Admin membalas, “Aku cuma mau misahin lagu bahasa Indonesia sama lagu bahasa Jepang.”",
     "Aku memang suka suara ini.",
     "Kenapa harus VOCALOID?",
     "Keluarga V yang kalian maksud termasuk UTAU nggak?",
@@ -11121,7 +11121,7 @@ const locales = {
    "P": [
     "Pembela mutlak unggahan asli",
     "Serius soal lagu asli, penyanyi pertama, tanggal unggah dan kredit pencipta. Lihat komentar “versi asli kalah sama cover ini” langsung datang. Paling nggak tahan cover dikira versi asli.",
-    "Punya folder markah “Kalau ada yang tanya lagi”. Unggahan asli, unggahan ulang berizin, versi nyanyian pencipta, takarir Mandarin, sampai tautan langsung ke komentar tempat orang pernah ribut, semua ada.",
+    "Di browser-nya ada folder bookmark bernama “Kalau ada yang tanya lagi”. Buat satu lagu saja, dia simpan unggahan asli, unggahan ulang yang sudah dapat izin, versi yang dinyanyikan sendiri oleh penciptanya, dan versi dengan subtitel bahasa Indonesia. Komentar yang dulu jadi awal keributan pun ada tautan langsungnya.",
     "Suatu hari menemukan komentar delapan tahun lalu. Ada orang beravatar bawaan bertanya di unggahan asli kenapa kalah enak dari versi manusia. Baru mau membalas, terlihat tombol hapus di samping komentar itu.",
     "Mana tautan aslinya?",
     "Tolong hormati pencipta asli.",
@@ -11163,14 +11163,14 @@ const locales = {
     "Orang datang dengar musik, kamu datang meredam dengung AC paling berisik."
    ],
    "T": [
-    "Ilustrator fanart dan penjodoh karakter",
+    "Ilustrator fanart sekaligus tukang jodohin karakter",
     "Akrab dengan pixiv, X, LOFTER dan AO3. Mengikuti hubungan karakter, membuat karya, memesan ilustrasi dan memasangkan tokoh. Menurutnya penyanyi virtual bebas ditafsirkan.",
     "Teman sesama penggemar mengeluh setahun nggak dapat asupan untuk pasangan sepi peminat. [[T]] bilang tenang. Besoknya jadi sembilan gambar, tiga pacaran, tiga putus, tiga pacaran di kehidupan lampau. Penggemarnya cuma empat orang, malam itu pecah dua kubu.",
     "[[D]] tanya apa keduanya pernah ngobrol di cerita asli. [[T]] berhenti menggambar sebentar, menambahkan “Hai” di balon dialog. Sekarang pernah.",
     "Kenapa harus ada bukti resmi?",
     "Karena aku mau gambar.",
     "Nggak ada asupan, aku masak sendiri.",
-    "Satu fandom pasangan langka bergantung pada dapurmu seorang."
+    "Kalau kamu berhenti gambar, habis sudah asupan buat penggemar pasangan langka ini."
    ],
    "U": [
     "Ekonom pernak-pernik fandom",
@@ -11185,17 +11185,17 @@ const locales = {
     "Harga resmi, harga transaksi, harga buat keluarga. Tiga pembukuan berbeda."
    ],
    "V": [
-    "Langganan konser dan pemandu sorak",
-    "Setahun berputar di sekitar Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, temu penggemar dan nobar lokal. Paham undian tiket, kategori harga, kursi, perjalanan, tongkat cahaya, happi dan seruan penyemangat.",
+    "Langganan konser dan jagoan yel-yel",
+    "Setahun penuh dia sibuk dengan Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, kopdar, dan nobar. Dari undian tiket, kategori harga, denah kursi, dan urusan perjalanan sampai lightstick, happi, dan yel-yel, semua dia hafal.",
     "Enam bulan sebelumnya sudah meneliti pintu keluar. Dari denah bisa tunjuk tiang mana menghalangi layar mana. Ditanya terakhir duduk di mana, dia buka foto gelap gulita dan menunjuk tiga tongkat cahaya di kiri bawah. “Itu geng kita.”",
-    "Konser usai suara serak. Belasan orang pakai isyarat tangan untuk menentukan tempat makan. Seseorang di seberang jalan memulai intro. Yang tadi tak sanggup menyebut menu mendadak meneriakkan seluruh yel-yel melintasi dua lajur.",
+    "Begitu konser bubar, suara semua orang sudah serak. Belasan orang pakai bahasa isyarat buat menentukan mau makan di mana. Seseorang di seberang jalan bersenandung menirukan intro lagu. Yang tadi bilang “nasi goreng” saja nggak sanggup, mendadak bisa teriak satu yel-yel penuh sampai kedengaran di seberang dua lajur.",
     "Tahun ini nonton yang mana?",
     "Dapat SS di undian?",
     "Ada yang punya satu tiket lebih?",
     "Kali ini nginep di hotel mana?",
     "Habis konser, makan nasi goreng di kaki lima, yuk?",
     "Galeri penuh foto bareng teman grup di luar gedung. [[A]] bilang dia terlalu komersial. [[V]] bilang [[A]] ke konser saja nggak pernah, di internet sok senior.",
-    "Tiket belum dijual, restoran sepulang konser sudah kamu pesan."
+    "Tiket konser belum dijual, meja buat makan sehabis konser sudah kamu pesan."
    ],
    "W": [
     "Cosplayer, pemilik itasha, fotografer dan kolektor boneka",
@@ -11225,7 +11225,7 @@ const locales = {
    "Y": [
     "Penggemar berat Crypton dan Hiroyuki Itoh",
     "Hafal sejarah Crypton Future Media, model bisnis, sistem lisensi, ekosistem kreator dan pernyataan pimpinan dari tahun ke tahun.",
-    "Ada yang tanya penjualan tiket Jumat mulai jam berapa. Dia kirim ceramah industri sembilan puluh menit dan minta perhatikan paruh kedua. Begitu ada yang bilang nggak ada takarir Mandarin, [[Y]] langsung kirim empat tangkapan layar transkrip terjemahannya sendiri.",
+    "Ada yang tanya tiket mulai dijual jam berapa hari Jumat. Dia kirim rekaman seminar industri berdurasi satu setengah jam dan bilang bagian terpenting ada di paruh kedua. Begitu ada yang bilang nggak ada subtitel bahasa Indonesia, [[Y]] langsung kirim empat tangkapan layar hasil terjemahannya sendiri sambil menyimak rekaman.",
     "Ke pameran bareng [[K]]. [[K]] jongkok sepuluh menit mencari sudut foto di depan pajangan karakter seukuran manusia. [[Y]] memotret seluruh panel sejarah perusahaan di sampingnya. Sepulangnya keduanya bilang akhirnya ketemu idola.",
     "Kamu sama sekali nggak paham Crypton.",
     "Tahu seberapa besar jasa Hiroyuki Itoh bagi kreator?",
@@ -11260,13 +11260,13 @@ const locales = {
    "AB": [
     "Penyelenggara acara komersial",
     "Semua dari [[A]] sampai [[Z]] boleh datang. Asal beli tiket.",
-    "Yang lain melihat foto lokasi membahas pencahayaan, dia membungkuk menghitung stopkontak. Semua sepakat masuk gratis, dapat bonus, undang bintang tamu dan minuman ditanggung. Dia buka jajak pendapat baru. Siapa dari kalian yang mau bayar?",
+    "Yang lain sibuk membahas tata lampu dari foto lokasi acara. Dia malah menghitung stopkontak. Hasil jajak pendapat bulat. Masuk gratis, semua dapat bonus, ada bintang tamu, minuman ditanggung panitia. Dia bikin jajak pendapat baru. Dari yang setuju tadi, siapa yang mau bayar?",
     "Katanya yang terpenting suasana. Setengah jam sebelum pintu dibuka, telepon paling panik datang dari teman penanggung jawab suasana. Dia di toko alat tulis, selotip bolak-baliknya mau yang lebar atau sempit?",
     "Jangan ribut dulu.",
-    "Hari terakhir tiket harga perkenalan.",
+    "Hari terakhir tiket harga early bird!",
     "Ada pernak-pernik eksklusif di lokasi juga.",
     "Ada kenalan pengelola tempat?",
-    "Tanya dia suka Hatsune Miku atau PJSK.\n“Dua-duanya.”\n\nTanya dia menang atau kalah. Jawabnya, “Aku untung.”",
+    "“Kamu lebih suka Hatsune Miku atau PJSK?”\n“Dua-duanya.”\n\nKamu tanya dia menang atau kalah. Jawabnya, “Aku untung.”",
     "Dua kubu yang ribut sama-sama masuk daftar pembeli tiket awalmu."
    ],
    "AC": [
@@ -11387,7 +11387,7 @@ const locales = {
     "Cantumkan versi dulu. Angkatan sebelumnya minta duet Miku, radio sekolah malah pilih tiga puluh detik pas dia nggak nyanyi."
    ],
    "say0J": [
-    "“Hitorinbo Envy”. Merem pun tahu bagannya sampai mana. Eh, versi lengkap masih ada satu bait lagi?"
+    "“Hitorinbo Envy”. Merem pun tahu chart-nya sudah sampai mana. Eh, versi lengkapnya masih ada satu bait lagi?"
    ],
    "say0K": [
     "“World Is Mine”. Delapan kali sehari satu sekolah diingatkan siapa putri nomor satu dunia."
@@ -11473,7 +11473,7 @@ const locales = {
     "Kalau Sabtu malam dia di sini, kok di kota sebelah ada juga di waktu yang sama? Yang asli mana?"
    ],
    "say1F": [
-    "Lima menit cukup buat perpanjang langganan Kapten? Kok di deskripsi nggak ada prajualan anggota?"
+    "Lima menit lagi? Masih keburu perpanjang membership channel, nggak? Kok di deskripsi nggak ada link presale khusus member?"
    ],
    "say1G": [
     "Dengar “Two-Faced Lovers” jari langsung gatal mau pencet tombol. Bisa dapat tempat yang sikuku nggak nyenggol orang?"
@@ -11521,13 +11521,13 @@ const locales = {
     "Siapa mau antre beli pernak-pernik bareng? Butuh orang yang bisa membekap mulutku sebelum aku bilang “sekardus”."
    ],
    "say1V": [
-    "Kendaraan sudah dipesan, kamar sudah, restoran juga. Tinggal satu hal kecil. Hak masuk."
+    "Mobil sudah sewa, kamar sudah pesan, tempat makan juga sudah reservasi. Tinggal satu hal kecil. Tiket masuk."
    ],
    "say1W": [
     "Mobilku muat dua orang lagi. Penumpang depan rambutnya agak panjang. Maksudku bonekanya. Kalian berdua di belakang."
    ],
    "say1X": [
-    "Kok kalian sudah antre? Aku masih mengosongkan ruang ponsel lama penerima kode verifikasi buat memperbarui aplikasi."
+    "Kok kalian sudah antre? Kode verifikasinya masuk ke HP lamaku. Aku masih sibuk ngosongin memori biar aplikasinya bisa diperbarui."
    ],
    "say1Y": [
     "Hari itu juga ada diskusi panel produser. Tolong amankan kursi depan buatku, urusan lari ke konser bisa sendiri."
@@ -11539,7 +11539,7 @@ const locales = {
     "Aku punya denah lama lengkap dengan baris yang terhalang tiang dilingkari. Eh, kali ini tiangnya masuk area VIP?"
    ],
    "say1AB": [
-    "Siapa tahu restoran dekat sini yang muat empat puluh orang? Pemegang tiket nonton konser, yang nggak dapat ikut sesi introspeksi denganku."
+    "Ada yang tahu tempat makan dekat sini yang muat empat puluh orang? Yang kebagian tiket silakan nonton konser. Yang kehabisan, ikut sesi curhat bareng aku."
    ],
    "say1AC": [
     "Ketik 1 kalau jadi pergi, 2 kalau kehabisan. Jangan kirim suara. Jeritan delapan detik tadi kuhitung delapan orang."
@@ -11680,7 +11680,7 @@ const locales = {
     "Cover bahasa Spanyol MAIKA. Tiap putar versi Jepang aku tetap nyanyi lirik itu.",
     "Yang utaite-nya ketawa di bait kedua. Di album sudah dipotong.",
     "Versi empat bank suara bergiliran. Lagi menebak siapa yang ambil nada panjang terakhir.",
-    "Gabungan potongan maimai dan PJSK. Jariku hafal harus ganti bagan di mana."
+    "Medley maimai dan PJSK. Jariku hafal persis kapan harus ganti chart."
    ],
    "q4": [
     "Kamu menemukan komputer sepuluh tahun lalu. Begitu menyala, apa yang dilakukan dulu?",
@@ -11694,7 +11694,7 @@ const locales = {
    "q5": [
     "Admin bangun dan menemukan 729 pesan baru. Mana yang kamu kirim?",
     "Jangan ada yang keluar dulu, kubikin grup admin sebentar.",
-    "Ada yang tahu batas 1.000 besar acara ini sudah naik sampai mana?",
+    "Ada yang tahu butuh berapa poin buat masuk 1.000 besar di event kali ini?",
     "Jangan potong separuh kalimat. Wawancara Hiroyuki Itoh itu ketemu.",
     "Ini unggahan asli. Tolong koreksi “penyanyi asli” di judul.",
     "Salah hitung tadi. Harmoni Miku sudah kutambahkan ke tabel."
@@ -11712,7 +11712,7 @@ const locales = {
     "Grup mau bikin CD bersama, kurang satu orang. Kamu pegang bagian apa?",
     "Pemotretan sampul. Mobil ada. Siapa pegang reflektor?",
     "Sebelum mixing biar aku dengar tiap trek. Mau setel ulang satu baris.",
-    "Pesan lagu. Aku sudah dengar karyanya sejak nama samaran lama.",
+    "Pesan lagu ke produser itu. Aku sudah dengerin lagunya sejak dia masih pakai nama lama.",
     "Hitung harga tiap bonus terpisah. Siapa mau shikishi ini?",
     "Bawa tiga headphone buat uji dengar. Iya, volumenya kusamakan dulu."
    ],
@@ -11728,7 +11728,7 @@ const locales = {
     "Kopdar akhir pekan. Kolom terakhir formulir berbunyi “Permintaan lain”. Kamu menulis…",
     "Bisa sisakan satu lagu solo utuh untuk MEIKO?",
     "Jauh dari arkade nggak? Pas bubar harusnya pas giliranku.",
-    "Mau tukar doujin dengan teman sebangku. Bisa dapat stan bersebelahan?",
+    "Mau tukeran doujin sama teman. Boleh minta stan kami sebelahan?",
     "Ada yang mau patungan kamar? Aku bawa dua set tongkat cahaya.",
     "Mau gambar suvenir gratis di lokasi. Siapa bisa pinjamkan dua pulpen?",
     "Pas foto bersama, taruh aku di barisan anggota lama."
@@ -11750,8 +11750,8 @@ const locales = {
     "Bikin grup khusus yang benar-benar paham Vocaloid dan siapkan ujian masuk."
    ],
    "AF": [
-    "Anak baru yang membeli senioritas",
-    "Baru tiga bulan masuk, isi lemari sudah empat puluh tahun sejarah fandom. Bayar mahal untuk happi “Jubah Merah Besar” MIKU EXPO 2019 ASIA. Menyapa setiap pendatang dengan “Waktu itu kamu duduk di bagian mana?”",
+    "Anak baru yang beli gelar sesepuh",
+    "Baru tiga bulan jadi penggemar, tapi kalau dijumlahkan, isi lemarinya punya pengalaman empat puluh tahun. Rela bayar mahal demi happi MIKU EXPO 2019 ASIA yang dijuluki “Jubah Merah Besar”. Tiap ada anggota baru masuk grup, pasti dia tanya, “Dulu kalian duduk di sektor mana?”",
     "[[A]] mengenang hujan sepulang konser. Dia meraba ujung lengan. “Pantas ada noda air.” Kata [[A]], “Maksudku konser lain.”",
     "Paling takut ketemu penjualnya. Ada yang mengunggah foto bersama enam tahun lalu. Dia melingkari happi merah di belakang. “Ketemu aku!” Tiga puluh detik kemudian pemilik asli melingkari orang yang sama.",
     "Sobekan tiket, gelang dan buku acara bisa dibeli sepaket?",
@@ -11784,7 +11784,7 @@ const locales = {
  },
  "pt": {
   "ui": {
-   "V家图鉴": "Guia de fãs de V",
+   "V家图鉴": "Guia de fãs de Vocaloid",
    "我们都是": "Somos todos ",
    "V家厨": "fãs de Vocaloid",
    "我们都是V家厨": "Somos todos fãs de Vocaloid",
@@ -11796,16 +11796,16 @@ const locales = {
    "然而，这五个人却": "E mesmo assim esses cinco ",
    "无法成为朋友。": "nunca virariam amigos.",
    "群聊现场": "Conversa do grupo",
-   "随机一位": "Sortear fã",
+   "随机一位": "Sortear um fã",
    "我的成分": "Meu mix",
    "测测我的成分": "Fazer o teste",
    "拉个群试试": "Criar grupo",
    "全部": "Todos",
    "入坑方式": "Primeiros passos",
    "音游玩家": "Jogos de ritmo",
-   "单推与声库": "Favoritos e vozes",
+   "单推与声库": "Favoritos e bancos de voz",
    "音乐与创作": "Música e criação",
-   "同人与线下": "Arte e encontros",
+   "同人与线下": "Arte de fãs e encontros",
    "圈内生态": "Vida de fã",
    "隐藏角色": "Perfis secretos",
    "搜字母、歌名、梗…": "Letra, música, meme…",
@@ -11815,10 +11815,10 @@ const locales = {
    "语言": "Idioma",
    "三个小时后，群里多了729条消息。": "Três horas depois, 729 mensagens novas.",
    "所以那首歌到底叫什么？": "Afinal, como se chama a música?",
-   "围观群聊": "Ler conversa",
+   "围观群聊": "Espiar a conversa",
    "同好玩梗，测试结果仅供娱乐。": "De fã para fã, só por diversão. Não leve o teste tão a sério.",
    "回到开头": "Voltar ao topo",
-   "你是第{n}位访问本站的用户": "Seu número de visitante é {n}",
+   "你是第{n}位访问本站的用户": "Você é o visitante nº {n}",
    "正在获取访客编号…": "Buscando seu número…",
    "计数暂不可用": "Contador indisponível",
    "离线版不计数": "A versão offline não conta visitas",
@@ -11827,7 +11827,7 @@ const locales = {
    "这不就是我吗": "Sou eu!",
    "查看全部": "Ver todos",
    "找到 {n} 位群友": "Resultados · {n}",
-   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Acabaram as letras, mas ainda tem gente que merece um perfil.",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Já usamos as 26 letras, mas ainda tem gente que merece uma ficha só sua.",
    "查看": "Ver",
    "读全文": "Ler mais",
    "这个群里暂时没找到。": "Nada por aqui.",
@@ -11843,7 +11843,7 @@ const locales = {
    "回到成分": "Voltar ao meu mix",
    "上一位": "Anterior",
    "下一位": "Próximo",
-   "已加入成分": "Salvo",
+   "已加入成分": "No meu mix",
    "这不就是我": "Sou eu",
    "已加入我的成分": "Adicionado ao meu mix",
    "已移除": "Removido",
@@ -11869,9 +11869,9 @@ const locales = {
    "上一题": "Anterior",
    "单选，选最像你的一句": "Escolha o que mais parece com você.",
    "分": "pts",
-   "最像你的群友": "Seu perfil mais próximo",
-   "这三位怎么算出来的？": "Por que esses três?",
-   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Cada resposta dá 3, 2 e 1 ponto a três perfis, nessa ordem. Em caso de empate, vale quem recebeu 3 pontos mais vezes, depois o acerto mais recente e seu peso. É só diversão. Toque nas letras para conhecer os três perfis.",
+   "最像你的群友": "Quem mais se parece com você",
+   "这三位怎么算出来的？": "Como chegamos a esses três?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Cada resposta dá 3 pontos a um perfil, 2 a outro e 1 a um terceiro. Em caso de empate, ganha quem recebeu 3 pontos mais vezes. Depois, vale a última pergunta que rendeu pontos e, por fim, quantos pontos ela rendeu. O pódio é só pra brincar. Toque numa letra para abrir o perfil completo.",
    "加入我的成分": "Salvar no meu mix",
    "让这三位聊聊": "Pôr os três para conversar",
    "你的V家厨成分": "Seu mix de fã de Vocaloid",
@@ -12000,8 +12000,8 @@ const locales = {
    "B": "Cobraram de [[B]] o vídeo de recrutamento. Quinze segundos, uma volta das cantoras azul e vermelha e o fim emendava no começo. [[A]] achou os primeiros dois minutos criativos, o resto repetitivo. Sugeriu encurtar. [[B]] anexou o print ao relatório, no campo “Tempo médio de visualização”.",
    "C": "O grupo pediu capas para o fanzine. [[C]] mandou “Exercícios de Cálculo”. [[T]] perguntou se tinha errado de grupo. [[C]] pediu que ampliassem. Era uma sobrecapa reversível, com a cantora do outro lado. Sete pessoas perguntaram no privado se dava para comprar só a sobrecapa. Sete tamanhos diferentes.",
    "D": "[[D]] legendou um dueto do jogo para o grupo. As meninas tinham brigado. Cada letra ficava de um lado, na cor de quem cantava. [[Q]] perguntou por que as duas últimas falas ficavam juntinhas. [[D]] suspirou. “Pulou a cena da reconciliação de novo? Elas já estão se abraçando e as legendas têm que morar separadas?”",
-   "E": "Na inscrição do clube, [[E]] deixou a música favorita em branco. [[Z]] perguntou no grupo se não sabia o nome de nenhuma. “As que sei eu acho sozinho”, disse [[E]]. “Faz sete anos que procuro a favorita. Posso cantarolar aqui?” Dez minutos depois, o formulário ganhou um botão para anexar áudio.",
-   "F": "A apresentação para calouros durou duas horas. [[F]] indexou a gravação naquela noite. Aos oito minutos, estreia ao vivo. Aos 36, polêmica. Trinta segundos depois, pedido de desculpas. Nos dois minutos finais, despedida dos palcos. [[AC]] perguntou quem tinha encerrado a carreira. [[F]] mandou o corte do presidente pedindo para encerrar a reunião porque defendia a tese de manhã.",
+   "E": "Na ficha de inscrição do clube de música, [[E]] deixou em branco o campo “Música favorita”. “Não sabe o nome de nenhuma?”, perguntou [[Z]] no grupo. “Se eu sei o nome, acho sozinho”, disse [[E]]. “Faz sete anos que eu procuro a minha favorita. Posso mandar um áudio cantarolando?” Dez minutos depois, a ficha ganhou um botão pra anexar áudio.",
+   "F": "A recepção dos calouros durou duas horas. Naquela noite, [[F]] postou no grupo os destaques da gravação. Aos oito minutos, estreia ao vivo. Aos 36, polêmica. Trinta segundos depois, pedido público de desculpas. Nos dois minutos finais, formatura. “Quem é que tá se formando?”, perguntou [[AC]]. [[F]] mandou o corte do presidente do clube implorando pra encerrar a reunião. “Gente, amanhã cedo eu apresento meu TCC.”",
    "G": "Na véspera de retirarem a máquina, [[G]] foi escolhendo os figurinos favoritos de cada veterano. [[H]] filmou para o grupo. Mesmo dez anos depois, todos reconheciam de quem era cada combinação. Quando surgiu a sunga com cachecol e chapéu de chef, um perfil calado havia oito anos reapareceu. “O chapéu tá errado.”",
    "H": "A moto de [[H]] não pegava. Ia dar aulas de ritmo no fliperama para pagar o conserto. [[G]] sugeriu um bico mais rápido, fazer entregas de moto e receber na hora. [[H]] chegou de capacete para pegar a chave da reserva. [[G]] lhe deu um controle. À noite já tinha a quantia. O mecânico perguntou se dava para sacar o dinheiro do jogo.",
    "I": "Após a exibição, [[I]] mandou a planilha habitual com os segundos cantados por cada um dos seis cantores virtuais. [[L]] reclamou que faltava um trecho inteiro da diva mais velha. Voltaram a gravação. Ela estendeu o microfone à plateia. Na sala de cinema, só [[L]] respondeu. A planilha ganhou uma sétima linha.",
@@ -12022,7 +12022,7 @@ const locales = {
    "X": "Oito anos depois do fim do serviço, [[X]] conseguiu rodar o modo de treino do velho jogo de ritmo. Pediram vídeo. Ele quis saber se a máquina travava um pouco ao escolher a música. [[G]] achou uma gravação. Travava. Meia hora depois, [[X]] publicou a atualização. “Corrigido o erro que fazia a partida começar imediatamente após a seleção.”",
    "Y": "[[Y]] reuniu entrevistas do presidente num livro e pediu opiniões. [[R]] disse que o presidente talvez preferisse que ele usasse o tempo para compor. Às duas da manhã, [[Y]] postou sua primeira música autoral. Pediram a letra. Depois de hesitar bastante, perguntou se alguém podia ensinar primeiro como citar o capítulo dezessete.",
    "Z": "Um novato perguntou quem era a menina girando o alho-poró no vídeo. “Use a busca”, disse [[Z]]. [[AA]] usou. Achou a mesma pergunta feita mais de dez anos antes por um avatar familiar. [[Z]] ficou olhando o print e foi buscar a playlist de iniciação que alguém lhe mandara naquele dia.",
-   "AA": "[[AA]] limpou o áudio da primeira sessão do grupo. Tirou a fritura do restaurante de baixo, a cadeira arrastada e o bis desafinado da última fila. Ninguém quis uma cópia. Mandou o original. Alguém voltou até o chiado da frigideira. “Ouçam. Foi bem aí que a gente chegou.”",
+   "AA": "[[AA]] limpou o áudio da primeira sessão do grupo. Tirou o chiado da chapa da lanchonete de baixo, a cadeira arrastando e o pedido de bis desafinado lá do fundo. Ninguém quis uma cópia. Mandou o original. Alguém voltou até o barulho da carne batendo na chapa. “Escuta. Foi bem aí que a gente chegou.”",
    "AB": "[[AB]] organizou um encontro. A bilheteria dava sono, mas a foto mal comportava os cosplayers e donos de carros decorados que ganharam convites. Cadê o organizador? Só na foto sem corte acharam o coitado num canto, agachado, empurrando para fora do quadro caixas cheias de produtos.",
    "AC": "[[AC]] chamou as facções para fazer as pazes pessoalmente. Só para decidir o lugar, brigaram de novo. Quando subiu a tarifa do metrô, todos começaram a curtir a mesma mensagem. “Ainda tenho que pagar ingresso pra ouvir você me xingar?” [[AC]] abriu uma votação. Pela primeira vez houve unanimidade. A briga seria online.",
    "AD": "[[AD]] soltou no grupo vizinho só as bordas de um cartaz de aniversário. Nada sobre a aniversariante do avatar do colega. Quem cortava o bolo com ele era a nova favorita. A briga atraiu até o ilustrador. Só então [[AD]] devolveu o meio do cartaz. No bolo estava impresso o crachá do rapaz. Ele comemorava o próprio aniversário de empresa.",
@@ -12101,10 +12101,10 @@ const locales = {
     "Enquanto você esperava o próximo DIVA, seus parceiros de jogo formaram família."
    ],
    "H": [
-    "Viciado em ritmo no fliperama",
+    "Viciado em jogos de ritmo no fliperama",
     "Conheceu Vocaloid no maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin e SOUND VOLTEX. Decora músicas por BPM, dificuldade real, padrões, autor do mapa, trecho difícil e porcentagem.",
-    "Na churrascaria você cantarola sem sucesso. Larga os hashis e desliza as mãos pela borda da mesa num círculo. Ele levanta a cabeça. “Ah! Foi justamente aí que perdi o SSS+ ontem!”",
-    "Chama você para ouvir uma novidade. Compra luvas no balcão. Quarenta minutos de fila na máquina de lavar depois, escolhe uma música que você ouve há oito anos. Entrou hoje. Ninguém tocou o mapa roxo ainda.\n\nNa fila do maimai, joga PJSK no celular. Você pergunta por que [[J]] não chegou para o encontro. “Qual das minhas contas você adicionou?”",
+    "Na churrascaria, você cantarola metade da música e ele jura que nunca ouviu. Aí você larga o garfo e faz um arco com a mão na beira da mesa, da esquerda pra direita. Ele levanta a cabeça na hora. “Ah! Foi bem aí que eu perdi o SSS+ ontem!”",
+    "Ele te chama pra ouvir uma novidade. Chegando lá, passa no balcão pra comprar luvas. Depois de quarenta minutos na fila da “máquina de lavar”, chega a vez de vocês. Ele escolhe uma música que você ouve há oito anos. Entrou no jogo hoje e ninguém testou o mapa roxo ainda.\n\nEnquanto espera pra jogar maimai, abre o PJSK no celular. Você pergunta cadê o [[J]], que também ficou de vir. Ele olha pra cima. “Qual das minhas contas você adicionou?”",
     "Qual sua música favorita de Vocaloid?",
     "The Disappearance of Hatsune Miku.",
     "Por quê?",
@@ -12171,7 +12171,7 @@ const locales = {
     "Fã de síntese vocal em geral",
     "Além de VOCALOID, ouve UTAU, Synthesizer V e CeVIO. Adora Kasane Teto, KAFU, Stardust e Hanakuma Chifuyu. Segue a voz até quando muda de motor.",
     "Guarda duas versões com Teto. Uma rouca como rádio antigo, outra tão suave que se sente a respiração na orelha. Adora as duas. Alguém diz que a nova aposentou a antiga. Naquela noite monta uma seleção de quarenta minutos da antiga.",
-    "Pedem que classifique a playlist. Devolve cada música com banco de voz, motor e responsável pelo ajuste. “Eu só queria separar chinês e japonês.”",
+    "Pedem pra ele organizar a playlist. Pra cada faixa, ele anota o banco de voz, o motor e quem fez os ajustes. “Eu só queria separar as músicas em português das que estão em japonês.”",
     "Eu só gosto dessa voz.",
     "Por que precisa ser VOCALOID?",
     "Quando falam em V, inclui UTAU?",
@@ -12192,7 +12192,7 @@ const locales = {
    "P": [
     "Defensor do original",
     "Leva a sério a primeira versão, a voz original, data e autoria. Diga que o cover é melhor e ele aparece. Confundir cover e original é imperdoável.",
-    "Pasta de favoritos “Para a próxima vez que perguntarem”. Original, republicação autorizada, versão na voz do autor, legendas em chinês e até o link direto para a discussão nos comentários.",
+    "Pasta de favoritos “Para a próxima vez que perguntarem”. Original, republicação autorizada, versão na voz do autor, legendas em português e até o link direto para a discussão nos comentários.",
     "Revendo uma página antiga, acha um idiota de avatar padrão perguntando há oito anos por que a versão humana é mais bonita. Vai responder e nota o botão “Excluir” ao lado do comentário.",
     "Cadê o link do original?",
     "Respeitem a autoria.",
@@ -12234,7 +12234,7 @@ const locales = {
     "Os outros ouvem a música. Você tenta cancelar o ruído do ar-condicionado mais barulhento da sala."
    ],
    "T": [
-    "Artista de fãs e fã de casais",
+    "Artista de fanart e fã de ships",
     "Vive entre Pixiv, X, LOFTER e AO3. Acompanha relações, produz fanart, aceita encomendas e torce por casais. Para ele, cada um imagina os cantores virtuais como quiser.",
     "Alguém reclama que esse casal obscuro está há um ano sem novidades. [[T]] pede calma. No dia seguinte entrega nove desenhos. Três de namoro, três de separação, três de namoro na vida passada. Os quatro fãs se dividem em duas facções na mesma noite.",
     "[[D]] pergunta se os dois chegaram a se falar na obra original. [[T]] para, acrescenta um balão com “oi”. Agora já falaram.",
@@ -12256,7 +12256,7 @@ const locales = {
     "Preço oficial, de venda e o que a família sabe. Três contabilidades."
    ],
    "V": [
-    "Fã de shows e torcida",
+    "Quem puxa o coro nos shows",
     "O ano gira em torno de Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, encontros e exibições. Conhece sorteios, setores, viagens, bastões de luz, happis e gritos da plateia.",
     "Seis meses antes já sabe as saídas e que coluna tapa qual tela. Você pergunta onde sentou no último show. Ele abre uma foto escura e aponta três luzes no canto inferior esquerdo. “Aí está a nossa turma.”",
     "Sai rouco. Mais de dez pessoas tentam combinar o jantar por gestos. Do outro lado da rua alguém cantarola a introdução. Aquele que não conseguia nem pedir comida grita a resposta inteira da torcida por cima de duas faixas de trânsito.",
@@ -12266,7 +12266,7 @@ const locales = {
     "Qual hotel desta vez?",
     "Bora comer um lanche na chapa depois do show?",
     "Só tem fotos com a turma na porta do evento. [[A]] acha comercial demais. [[V]] quer saber como [[A]] posa de veterano sem nunca ir a um show.",
-    "Você reservou o restaurante da saída antes da venda de ingressos."
+    "Você já tinha reservado mesa pra depois do show antes mesmo de abrirem as vendas."
    ],
    "W": [
     "Cosplay, carros decorados, fotos e bonecas",
@@ -12296,7 +12296,7 @@ const locales = {
    "Y": [
     "Fã da Crypton e de Hiroyuki Itoh",
     "Conhece a trajetória da Crypton Future Media, o modelo de negócios, as licenças, a comunidade de criação e anos de pronunciamentos da direção.",
-    "Perguntam a que horas abrem as vendas na sexta. Ele posta uma palestra de noventa minutos e recomenda a segunda metade. Reclamam que não tem legenda. [[Y]] manda quatro telas da tradução que fez de ouvido.",
+    "Perguntam a que horas começa a venda de ingressos na sexta. Ele manda uma palestra de uma hora e meia e recomenda prestar atenção na segunda metade. Alguém reclama que não tem legenda em português. Na hora, [[Y]] manda quatro prints da tradução que fez de ouvido.",
     "Vai à exposição com [[K]]. Enquanto [[K]] procura dez minutos pelo melhor ângulo do painel da Miku em tamanho real, [[Y]] fotografa a cronologia da empresa de ponta a ponta. Os dois voltam dizendo que finalmente viram seu ídolo.",
     "Você não conhece a Crypton.",
     "Sabe o que Hiroyuki Itoh já fez por quem cria?",
@@ -12318,7 +12318,7 @@ const locales = {
     "Sua prova de entrada é tão difícil que você já recusou a própria conta alternativa três vezes."
    ],
    "AA": [
-    "Arquivista da história",
+    "Arquivista do fandom",
     "Guarda postagens apagadas, discos esgotados, clipes antigos, blogs, capturas de sites e vídeos de shows. Alguém manda dois borrões de cor e pergunta se alguém lembra daquela música.",
     "A pasta “Temporário” é mais velha do que parte do grupo. Quando ele diz que precisa procurar, ninguém dorme. Sempre tem outra versão, uma prévia e a capa substituída.",
     "Uma vez perguntou se alguém tinha uma imagem antiga. Silêncio absoluto. “A minha tem o cursor do mouse no canto superior direito. Queria uma limpa.” Suspiro coletivo.",
@@ -12337,7 +12337,7 @@ const locales = {
     "O primeiro lote acaba hoje.",
     "Tem produtos exclusivos no local.",
     "Alguém conhece o pessoal do espaço?",
-    "Prefere Miku ou PJSK?\n“Gosto dos dois.”\n\nPergunte se ganhou ou perdeu. Ele responde “Lucrei.”",
+    "Você pergunta se ele prefere a Miku ou o PJSK.\n“Gosto dos dois.”\n\nPergunta se ele ganhou ou perdeu. “Eu lucrei.”",
     "Os dois lados da briga estão na lista do primeiro lote."
    ],
    "AC": [
@@ -12544,7 +12544,7 @@ const locales = {
     "Se ela está aqui sábado à noite e na cidade ao lado na mesma hora, qual é a verdadeira?"
    ],
    "say1F": [
-    "Dá tempo de renovar minha assinatura em cinco minutos? Não vi a pré-venda de membros."
+    "Dá tempo de renovar a assinatura do canal em cinco minutos? Cadê o link da pré-venda exclusiva pra membros?"
    ],
    "say1G": [
     "Quando toca “Two-Faced Lovers”, começo a apertar botões. Tem lugar onde meus cotovelos não acertem ninguém?"
@@ -12592,7 +12592,7 @@ const locales = {
     "Quem vai à fila da lojinha comigo? Preciso que tapem minha boca antes que eu peça uma caixa inteira."
    ],
    "say1V": [
-    "Transporte, quarto e restaurante reservados. Só falta um pequeno detalhe. Poder entrar."
+    "Passagem comprada, hotel e mesa reservados. Só falta um detalhezinho. O ingresso."
    ],
    "say1W": [
     "Cabem mais dois no carro. Quem vai na frente tem o cabelo comprido. É a boneca. Vocês vão atrás."
@@ -12687,7 +12687,7 @@ const locales = {
     "Terminei o desenho. As duas precisam ficar coladinhas para caber. Se fiz de propósito? Fiz."
    ],
    "say2U": [
-    "Não comprimam ainda. Esse círculo dá um broche de 58 mm. Já querem comprar só a da esquerda?"
+    "Não comprimam a imagem ainda. Redondinha desse jeito, dá um belo bóton de 58 mm. Como assim já querem reservar só o personagem da esquerda?"
    ],
    "say2V": [
     "A foto da saída. Ampliem a mancha verde. O bastão que ficou sem pilha é o meu."
@@ -12723,7 +12723,7 @@ const locales = {
     "Um amigo manda quinze segundos de áudio e pergunta se você conhece. O que responde?",
     "Sim! Aquela do “tira daí”!",
     "Espera, a Teto vira a cabeça logo depois.",
-    "Cantarolando não reconheci. Empresta a mesa para eu bater o ritmo.",
+    "Do jeito que você tá cantarolando não dá. Me empresta a mesa pra eu bater o ritmo.",
     "Essa é antiga. Já vejo uma fileira de comentários passando na tela.",
     "Qual live de canto? Manda o minuto."
    ],
@@ -12796,7 +12796,7 @@ const locales = {
     "A dupla que não gravava junta há séculos lançou um cover."
    ],
    "q9": [
-    "A inscrição do encontro de sábado termina com “Outros pedidos”. Você escreve…",
+    "O grupo marcou um encontro pro fim de semana. O último campo da inscrição é “Pedidos especiais”. O que você escreve?",
     "Dá para deixar a MEIKO cantar um solo inteiro?",
     "É longe do fliperama? Na hora da saída já deve ser a minha vez.",
     "Vou trocar fanzines. Podemos ficar em mesas vizinhas?",
@@ -12813,7 +12813,7 @@ const locales = {
     "Pode pedir UTAU? Melhor decidir antes de brigar três dias."
    ],
    "q11": [
-    "O grupo vai acabar. O que você faz no último segundo?",
+    "O admin vai apagar o grupo. O que você faz no último segundo?",
     "Print da última tela. Sete grupos esperam o desfecho.",
     "Backup dos arquivos. Descubro que até o link de recuperação precisa ser recuperado.",
     "Termino de postar a entrevista sobre as licenças da Crypton.",
@@ -12885,20 +12885,20 @@ const locales = {
    "互动": "Развлечения",
    "语言": "Язык",
    "三个小时后，群里多了729条消息。": "Через три часа в чате 729 новых сообщений.",
-   "所以那首歌到底叫什么？": "Так как всё-таки зовётся эта песня?",
+   "所以那首歌到底叫什么？": "Так как всё-таки называется эта песня?",
    "围观群聊": "Заглянуть в чат",
    "同好玩梗，测试结果仅供娱乐。": "Шутки для своих. Не принимайте тест всерьёз.",
    "回到开头": "Наверх",
-   "你是第{n}位访问本站的用户": "Вы посетитель № {n}",
+   "你是第{n}位访问本站的用户": "Вы — посетитель № {n}",
    "正在获取访客编号…": "Получаем ваш номер…",
    "计数暂不可用": "Счётчик недоступен",
-   "离线版不计数": "Вне сети визиты не считаются",
+   "离线版不计数": "В офлайн-версии счётчик отключён",
    "重试": "Повторить",
    "按浏览器首次访问计数，刷新保留原编号。": "При первом визите браузер получает номер. При обновлении он сохраняется.",
    "这不就是我吗": "Так это же я!",
    "查看全部": "Показать всех",
    "找到 {n} 位群友": "Найдено · {n}",
-   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Все 26 букв кончились, а ещё несколько фанатов заслуживают отдельной статьи.",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Все 26 букв латиницы закончились, а кое-кто всё ещё заслуживает отдельной статьи.",
    "查看": "Открыть",
    "读全文": "Читать дальше",
    "这个群里暂时没找到。": "Здесь никого не нашли.",
@@ -12921,7 +12921,7 @@ const locales = {
    "移除": "Убрать",
    "你是哪种V家厨？": "А вы какой фанат вокалоидов?",
    "点一下卡片右上角的爱心。": "Нажмите на сердечко в правом верхнем углу карточки.",
-   "可以多选，成分复杂很正常。": "Выбирайте хоть несколько. Мы все понемногу сборная солянка.",
+   "可以多选，成分复杂很正常。": "Можно выбрать сразу несколько вариантов. В каждом из нас намешано всякого.",
    "先测一测": "Пройти тест",
    "仅保存在当前浏览器。": "Сохраняется только в этом браузере.",
    "当前浏览器未开启本地保存，刷新后选择将清空。": "Локальное хранилище отключено. При обновлении выбор пропадёт.",
@@ -12939,12 +12939,12 @@ const locales = {
    "成分测试": "Тест для фанатов",
    "上一题": "Назад",
    "单选，选最像你的一句": "Выберите одну фразу, которая вам ближе всего.",
-   "分": "балл.",
+   "分": "б.",
    "最像你的群友": "На кого вы похожи",
    "这三位怎么算出来的？": "Как выбрали эту тройку?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Каждый ответ даёт трём типам по 3, 2 и 1 баллу. При равенстве важнее число трёхбалльных ответов, затем последнее совпадение и его вес. Тройка лидеров просто для забавы. Нажмите на букву, чтобы прочитать описание.",
    "加入我的成分": "Добавить в микс",
-   "让这三位聊聊": "Познакомить троих",
+   "让这三位聊聊": "Собрать троих в чате",
    "你的V家厨成分": "Ваш фанатский микс",
    "重新测": "Пройти ещё раз",
    "保存结果卡": "Сохранить карточку",
@@ -13076,7 +13076,7 @@ const locales = {
    "G": "Вечером перед вывозом старого автомата [[G]] перебрал любимые наряды завсегдатаев. [[H]] снял и выложил. Даже десять лет спустя узнавали, где чей. На плавках с шарфом и поварским колпаком ожила молчавшая восемь лет аватарка. «Колпак не тот».",
    "H": "У [[H]] не заводился мотоцикл. Решил подзаработать на ремонт, обучая ритм-играм в зале автоматов. [[G]] предложил быстрее, развозить заказы на мотоцикле, платят сразу. [[H]] пришёл со шлемом за ключами от запасного. [[G]] вручил ему геймпад. Уже вечером денег хватало. Механик спросил, можно ли их вывести из игры.",
    "I": "После показа [[I]] выложил привычную таблицу, сколько секунд пел каждый из шести виртуальных певцов. [[L]] заметил, что у старшей ещё целый куплет. Перемотали. На сцене она протянула микрофон залу. В кинотеатре подхватил один [[L]]. В таблице появилась седьмая строка.",
-   "J": "[[J]] решил свести чат игровых автоматов с чатом PJSK. [[D]] хотел обсудить сюжет вживую, [[I]] принёс карточки виртуальных певцов на обмен. Сколько оставить стульев? [[J]] разложил оба списка, сверил аватарки, попросил назвать ники в другом чате. Половину зала сняли с брони.",
+   "J": "[[J]] решил устроить совместную встречу двух чатов — любителей аркад и игроков PJSK. [[D]] хотел вживую обсудить сюжет, [[I]] принёс на обмен карточки виртуальных певцов. Сколько поставить стульев? [[J]] разложил перед собой оба списка, сверил аватарки и попросил всех назвать свои ники в другом чате. Бронь на половину зала отменили.",
    "K": "Во сне [[K]] вынес на спине пленную солистку и сторожил дверь, пока она понемногу разжимала вцепившиеся в одеяло пальцы. Лишь перед пробуждением расслышал её имя. Это же он днём спорил в чате, что она потеснила его любимицу на афише. [[K]] стёр недописанную простыню и спросил, у кого есть её соло.",
    "L": "Для памятных билетов на показ попросили фото любимого героя. [[L]] прислал общее фото шестерых. Дважды вернули. На третий раз то же фото. «А сольного нет?» «Есть, специально снимал, пока он пел один». Следом пришло фото шести затылков в первом ряду.",
    "M": "Вспоминали первую выученную наизусть песню виртуального певца на другом языке. [[M]] напел в голосовом чате начало на китайском. Из кухни подхватили весь припев. Маму попросили рассказать, как она стала фанаткой. Подошла, вытирая руки. «Три года в средней школе у него это на будильнике стояло. Сам ни разу не проснулся».",
@@ -13094,7 +13094,7 @@ const locales = {
    "Y": "[[Y]] собрал интервью директора в книгу и попросил отзывов. [[R]] заметил, что директор наверняка предпочёл бы, чтобы тот за это время сам сочинил песню. В два ночи [[Y]] выложил первую собственную песню. Попросили слова. Долго мялся. «А можно сперва объяснить, как оформить цитату из семнадцатой статьи?»",
    "Z": "Новичок спросил, кто та девушка, что крутит луком в клипе. [[Z]] ответил «Поиск в помощь». [[AA]] и правда поискал. Нашёл тот же вопрос десятилетней давности, аватар знакомый. [[Z]] поглядел на скрин и откопал тот самый плейлист для начинающих, что ему тогда прислали.",
    "AA": "[[AA]] почистил запись первого показа. Убрал шипение сковородки снизу, скрип стула рядом, фальшивое «На бис!» с заднего ряда. Послушали в чате. Никому не надо. Пришлось снова выложить оригинал. Кто-то перемотал на первый шкворчащий звук. «Слышите? Тут мы как раз вошли».",
-   "AB": "На встрече, которую устроил [[AB]], кассиры зевали от скуки. Зато кадр заполнили владельцы итася и косплееры с бесплатными билетами. А организатор где? Фотограф прислал необрезанный оригинал. В уголке на корточках сидел виновник торжества и выталкивал из кадра полную коробку мерча.",
+   "AB": "На встрече, которую устроил [[AB]], кассиры зевали от скуки. Зато на общем фото яблоку негде было упасть — столько набежало косплееров и владельцев машин с аниме-рисунками по бесплатным билетам. А организатор где? Фотограф прислал необрезанный снимок. В дальнем углу организатор на коленках выталкивал из кадра коробки с мерчем.",
    "AC": "[[AC]] хотел собрать фракции и помирить лично. Передрались уже на выборе места. После новости о подорожании метро начали лайкать друг друга. «Мне ещё платить за то, чтобы выслушать твои оскорбления?» [[AC]] тут же устроил голосование. Первое единогласное решение в истории чата — ругаться онлайн.",
    "AD": "[[AD]] кинул соседям края праздничного постера. У девушки с аватарки участника день рождения, а он молчит. На афише торт с ним режет новая любимица. Чей праздник? Доспорились до прихода художника. [[AD]] вернул серединку. На торте красовался рабочий пропуск самого участника. Он отмечал день рождения своего трудового стажа.",
    "AE": "До часу ночи спорили, с какой версии лучше начать знакомство. Наконец [[AE]] написал, что прослушал всё. Чат замер в ожидании выбора. «Кто поставил третью сразу за второй? Как там красиво дыхание совпадает!» Админ отмотал пять часов споров. Файлы шли по размеру.",
@@ -13142,7 +13142,7 @@ const locales = {
    ],
    "E": [
     "Фанат Мику по интернету",
-    "Знает почти одну Мику. Слышал «Сэмбондзакуру», песню с луком и «KING». Уверен, что «Мику Хацунэ — программа» это тайное знание. При каждом обсуждении героев спешит просветить публику.",
+    "Из всех вокалоидов знает разве что Мику. Слышал «Сэмбондзакуру», песню с луком и «KING». Уверен, что «Мику Хацунэ — это программа» — тайное знание. Стоит кому-то заговорить о персонажах, как он уже спешит всех просветить.",
     "Случайно появляется в комментариях. Видит два бирюзовых хвоста, пишет «любовь детства». Ему объясняют, что на рисунке другая героиня. «Ну похожа же».",
     "Напел любимую песню секунд пятнадцать. [[A]] говорит, мимо нот, [[B]] спорит с темпом, [[Q]] узнаёт какой-то кавер. Наконец [[E]] нашёл в галерее видео с открытия парикмахерской. В правом нижнем углу дядька рекламирует завивку с окраской.",
     "О-о, Мику! Знаю ту, где «сыра дай»!",
@@ -13174,9 +13174,9 @@ const locales = {
    "H": [
     "Завсегдатай ритм-автоматов",
     "Открыл вокалоидов в maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin или SOUND VOLTEX. Помнит BPM, внутренний рейтинг сложности, паттерны, автора карты, подвохи и процент прохождения.",
-    "За шашлыком напеваешь полпесни. Не слышал. Откладываешь палочки, ведёшь рукой круг по кромке стола слева направо. Он вскидывает голову. «А! Тут я вчера SSS+ и слил!»",
+    "На шашлыках напеваешь ему полпесни. Не узнаёт. Откладываешь шампур и проводишь рукой по краю стола слева направо, по дуге. Он вскидывает голову. «А-а-а! Вот на этом месте я вчера SSS+ и слил!»",
     "Назавтра зовёт послушать новинку. Сперва за перчатками на стойку. Сорок минут очереди к «стиралке», и он выбирает песню, которую ты слушаешь восемь лет. В игре с сегодняшнего дня, фиолетовую карту ещё никто не пробовал.\n\nВ очереди на maimai играет в PJSK на телефоне. Спрашиваешь, куда делся [[J]], тоже обещал прийти. «А какой мой аккаунт ты добавил?»",
-    "Любимая песня вокалоидов?",
+    "Любимая песня с вокалоидами?",
     "«Исчезновение Мику Хацунэ».",
     "Почему?",
     "Трудно играть.",
@@ -13230,7 +13230,7 @@ const locales = {
     "На общем портрете ты находишь любимца быстрее, чем официалы постят сольный."
    ],
    "M": [
-    "Вокалоиды на других языках",
+    "Фанат VOCALOID на разных языках",
     "Ищет песни за пределами японской сцены. Вперемешку звучат Ло Тяньи на китайском, SeeU на корейском, MAIKA на испанском и AVANNA на английском. Попросишь перевод, даст ссылку. Попросишь перевести самому, даст ту же ссылку ещё раз.",
     "В караоке выбрал песню, которую наизусть знает по-испански. После вступления на экране японский текст. «Пропустить?» «Нет, я справлюсь». Спел целиком по-испански. С экраном совпало два слова. «Oh yeah».",
     "В чате выбирают десять любимых песен вокалоидов. Трижды переключил раскладку, вписал десять названий. В личку пришло «Прости, забыли уточнить, только на японском».",
@@ -13242,7 +13242,7 @@ const locales = {
     "Фанат всех синтезаторов пения",
     "Кроме VOCALOID слушает UTAU, Synthesizer V и CeVIO. Любит Тэто Касанэ, KAFU, Stardust и Тифую Ханакуму. Сменят движок, продолжит слушать.",
     "Два кавера с разной настройкой Тэто. Один хрипит, как старый радиоприёмник, в другом дыхание щекочет ухо. Любит оба. Кто-то сказал, что новая версия окончательно заменит старую. В тот же вечер нарезал сорок минут лучших моментов старой.",
-    "Админ попросил разбить плейлист на категории. Получил песни с подписями, где указан банк, движок и настройщик. «Я просил разделить китайские и японские».",
+    "Админ попросил разбить новый плейлист на категории. Теперь у каждой песни указаны голосовой банк, движок и автор тюнинга вокала. «Я просто хотел отдельно песни на русском и отдельно на японском».",
     "Мне нравится этот голос.",
     "Почему обязательно VOCALOID?",
     "А UTAU вы к вокалоидам относите?",
@@ -13263,7 +13263,7 @@ const locales = {
    "P": [
     "Поборник оригиналов",
     "Свято чтит исходную песню, первого исполнителя, дату публикации и подпись автора. Мгновенно возникает под комментарием «Кавер лучше оригинала». Принять кавер за оригинал — смертный грех.",
-    "В закладках папка «Когда опять спросят». Оригинал, разрешённый перезалив, авторская перепевка, китайские субтитры одной песни. Прямые ссылки на комментарии со ссорами в комплекте.",
+    "В закладках у него папка «На случай, если опять спросят». Для одной и той же песни там есть оригинал, перезалив с разрешения автора, версия в исполнении самого автора и ролик с русскими субтитрами. Даже на тот комментарий, под которым из-за этого поругались, есть прямая ссылка.",
     "Под оригиналом восемь лет назад какой-то дурак со стандартным аватаром спросил, почему звучит хуже живой версии. Уже собрался ответить, как справа от комментария заметил кнопку «Удалить».",
     "Ссылка на оригинал где?",
     "Уважайте автора.",
@@ -13305,19 +13305,19 @@ const locales = {
     "Прочие пришли слушать музыку, ты пришёл подавить шум самого громкого кондиционера в зале."
    ],
    "T": [
-    "Фанат художников и пейрингов",
+    "Фанатский художник и шиппер",
     "Свой на Pixiv, X, LOFTER и AO3. Следит за отношениями героев, фанатскими работами, заказами и пейрингами. Виртуальных певцов каждый волен трактовать как хочет.",
-    "Жалуются, что по редкой паре год ни крошки. [[T]] просит подождать. Завтра девять рисунков. На трёх встречаются, на трёх расстаются, на трёх встречаются в прошлой жизни. К вечеру все четыре фаната разбились на два лагеря.",
+    "Кто-то пожаловался, что по редкому пейрингу целый год ни одного арта. [[T]] попросил подождать. Наутро выложил девять рисунков. На первых трёх они встречаются, на следующих трёх расстаются, на последних трёх встречаются в прошлой жизни. К вечеру все четыре фаната пейринга разбились на два лагеря.",
     "[[D]] спрашивает, они хоть словом в каноне перекинулись? [[T]] вписывает в облачко «Привет». Теперь да.",
     "Зачем вам подтверждение в каноне?",
     "Потому что хочу нарисовать.",
     "Нет контента, сделаю сам.",
-    "Всю кухню редкого пейринга кормишь ты один."
+    "На твоих рисунках держится весь фандом этого редкого пейринга."
    ],
    "U": [
     "Экономист по мерчу",
     "Знает цены на значки, акрил, сикиси, бонусы, хаппи, фигурки и кукол. Навскидку назовёт исходную цену, вторичку, наценку и насколько с утра подешевел твой вчерашний значок.",
-    "С ходу называет три цены. Официальную, последнюю сделку и сколько сказал родителям. А вот траты за два года не назовёт. Таблица есть, протянуть формулу суммы до конца страшно.",
+    "С ходу назовёт три цены — сколько просили в магазине, за сколько продали в последний раз и сколько, по его словам, он заплатил, когда дома спросили. А вот сколько ушло за два года, сам не знает. Таблица есть. Протянуть формулу до последней строки страшно.",
     "Каждая совместная закупка последняя. В день рассылки клянётся над пузырчатой плёнкой больше никогда никому ничего не фасовать, а на новом анонсе уже обвёл две вещи себе.",
     "Кто заберёт эту Мику?",
     "KAITO оставляю себе.",
@@ -13330,20 +13330,20 @@ const locales = {
     "Концертный заводила",
     "Вехи года — Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, встречи и показы. Разбирается в розыгрышах билетов, категориях мест, выездах, светящихся палочках, хаппи и кричалках.",
     "За полгода изучает выходы, по плану назовёт, какая колонна закроет какой экран. Где сидел в прошлый раз? На чёрном фото показывает три огонька слева внизу. «Всё наши».",
-    "На выходе голос сел. Дюжина людей жестами выбирает, где поужинать. Через дорогу кто-то напел вступление. Тот, кто не мог выговорить название блюда, прокричал всю партию поддержки через две полосы.",
+    "После концерта все охрипли. Человек двенадцать жестами объясняют друг другу, где поесть. На другой стороне улицы кто-то напел вступление. Парень, который секунду назад не мог выдавить из себя «шаурма», проорал всю кричалку так, что за две полосы было слышно.",
     "На какой концерт в этом году?",
     "Билет SS выпал?",
     "У кого лишний билет?",
     "Где ночуем?",
     "Кто после концерта за шаурмой?",
     "В телефоне сплошные фото с друзьями у входа. Для [[A]] это сплошная коммерция. [[V]] удивляется, как [[A]] строит в сети ветерана, никуда не выезжая.",
-    "Билетов ещё нет в продаже, столик после концерта уже забронирован."
+    "Продажи билетов ещё не открыли, а ты уже заказал столик на вечер после концерта."
    ],
    "W": [
     "Косплей, итася, фото и куклы",
     "Воплощает героев в жизни. Костюм Мику, парик, камера, машина с аниме-оклейкой или кукла DD с отдельным гардеробом и аксессуарами. Суммы способны потрясти простого слушателя.",
     "Фотограф просит пять сантиметров влево. Шагает косплеер, за ним папа куклы с дочкой. Владелец итася понуро идёт за ключами. Оказалось, мешал человек, который внизу поддерживал хвостики.",
-    "Снимали до темноты, получили за девятьсот исходников. Назавтра чат разнёс случайный снимок прохожего. Пять Мику Хацунэ в ряд у магазинчика ждут одну микроволновку.",
+    "Снимали с обеда до темноты, получили больше девятисот исходников. Наутро по всем чатам разлетелся один кадр, снятый случайным прохожим. Пять Мику Хацунэ у круглосуточного магазина стоят в очереди к одной микроволновке.",
     "Цвет парика не тот.",
     "На площадку можно заехать?",
     "Отражатель кто-то взял?",
@@ -13367,7 +13367,7 @@ const locales = {
    "Y": [
     "Фанат Crypton и Хироюки Ито",
     "Назубок знает историю Crypton Future Media, бизнес-модель, лицензии, сообщество авторов и выступления руководства за все годы.",
-    "На вопрос, во сколько в пятницу стартуют продажи билетов, скидывает полуторачасовую отраслевую лекцию. Особенно важна вторая половина. Нет китайских субтитров? [[Y]] тут же шлёт четыре экрана своего перевода на слух.",
+    "В чате спросили, во сколько в пятницу начнут продавать билеты. Он скинул полуторачасовую лекцию для специалистов и посоветовал особенно внимательно посмотреть вторую половину. Как это нет русских субтитров? [[Y]] тут же прислал четыре скрина. Он уже сам всё перевёл на слух.",
     "Пошли с [[K]] на выставку. [[K]] десять минут на корточках выбирал ракурс у ростовой фигуры. [[Y]] рядом переснял весь стенд истории компании. Оба вернулись со словами «Наконец увидел кумира».",
     "Ты совсем не знаешь Crypton.",
     "Знаешь, сколько Ито сделал для авторов?",
@@ -13401,21 +13401,21 @@ const locales = {
    ],
    "AB": [
     "Организатор платных мероприятий",
-    "У него ждут всех от [[A]] до [[Z]]. С билетом.",
-    "По фото площадки обсуждают свет. Он считает розетки. Единогласно решили вход бесплатный, бонусы и напитки всем, пригласить звёзд. Новый опрос от него. Кто из проголосовавших платит?",
+    "Добро пожаловать всем от [[A]] до [[Z]]. При наличии билета.",
+    "Остальные разглядывают фото площадки и обсуждают свет. Он считает розетки. Единогласно проголосовали за свободный вход, подарки, звёздных гостей и бесплатные напитки. Он запускает новый опрос. Кто из проголосовавших готов оплатить счёт?",
     "Главное, говорит, атмосфера. За полчаса до открытия самый тревожный звонок от друга, который отвечает за атмосферу. Стоит в канцтоварах. Двусторонний скотч брать узкий или широкий?",
     "Хватит спорить.",
-    "Сегодня последний день льготных билетов.",
+    "Сегодня последний день, когда билеты можно взять со скидкой.",
     "Будет эксклюзивный мерч.",
     "Есть знакомые на площадке?",
-    "Спросишь, любит он Мику или PJSK.\n«Обоих».\n\nСпросишь, выиграл или проиграл. Он ответит «Я заработал».",
-    "Оба враждующих лагеря уже в списке купивших билеты по ранней цене."
+    "«Тебе что больше нравится, Мику или PJSK?»\n«И то и другое».\n\nСпросишь, выиграл он или проиграл, а он тебе — «Я заработал».",
+    "Оба враждующих лагеря уже успели купить у тебя билеты по акции для первых покупателей."
    ],
    "AC": [
     "Политик фандома",
     "Любит заводить чаты, назначать админов, выпускать заявления и мирить фракции. Ты только узнал о ссоре, он уже собрал админский чат специально для неё.",
     "Свой чат создал потому, что в прошлом слишком много правил. Через полгода опубликовал новую редакцию правил. В приложении разъяснения, как правильно понимать предыдущую редакцию.",
-    "За семнадцать, против шестнадцать. Спросили, как быть с остальными четырьмя сотнями. Заменил в заявлении «все участники» на «широкие круги участников» и разослал.",
+    "Семнадцать за, шестнадцать против. А как же остальные четыреста? Он поменял в последней строчке «все участники чата» на «широкие круги общественности» и разослал заявление.",
     "Товарищи, надо сплотиться.",
     "Админы, согласуйте позицию.",
     "Не ведитесь на провокации.",
@@ -13517,7 +13517,7 @@ const locales = {
     "Можно с луком. У кого есть запись без примешанного телефонного звонка?"
    ],
    "say0F": [
-    "Вчерашний песенный стрим, два часа семь минут. Посреди песни мама зовёт её есть. Идеально на обед."
+    "Вчерашний караоке-стрим, 2:07:00. Посреди песни мама заходит и зовёт её есть. Вот вам и звонок на большую перемену!"
    ],
    "say0G": [
     "«PoPiPo» с начала. Посмотрим, кто ещё сможет спуститься по лестнице по прямой."
@@ -13553,7 +13553,7 @@ const locales = {
     "Кавер на «Roki», где они друг на друга орут. Завуч решит, что забыл выключить микрофон."
    ],
    "say0R": [
-    "Пришлите, добавлю разрешение в конце. Прошлый звонок оборвался на доминантсептаккорде. Весь урок в себя приходил."
+    "Пришлите мне, я в конце разрешу аккорд. В прошлый раз звонок оборвался на доминантсептаккорде. Весь урок места себе не находил."
    ],
    "say0S": [
     "Сначала почините динамик на третьем этаже восточного корпуса. Слушал «Расплав активной зоны», думал, реально рвануло."
@@ -13615,13 +13615,13 @@ const locales = {
     "Если она в субботу вечером здесь, как она одновременно в соседнем городе? Где настоящая?"
    ],
    "say1F": [
-    "За пять минут успею продлить платную подписку? Почему про предпродажу для подписчиков ни слова?"
+    "Пять минут? Успею продлить подписку на канал? Что-то не вижу в описании ссылки на предпродажу для подписчиков."
    ],
    "say1G": [
     "Под «Ura-Omote Lovers» руки тянутся к кнопкам. Есть место, где локтями никого не задену?"
    ],
    "say1H": [
-    "В зале рядом одна maimai. Кто ещё раз скинет в чат автоматов время окончания, будет иметь дело со мной."
+    "В соседнем зале всего ОДИН автомат maimai. Ещё раз кто-нибудь напишет в аркадный чат, во сколько кончается концерт, — пеняйте на себя."
    ],
    "say1I": [
     "В прошлый раз обещали всех шестерых. Вместе с поклоном моя любимица на сцене была четыре минуты восемь секунд."
@@ -13663,7 +13663,7 @@ const locales = {
     "Кто со мной за мерчем? Нужен человек, который зажмёт мне рот до слов «целую коробку»."
    ],
    "say1V": [
-    "Машину заказал, гостиницу и ресторан забронировал. Осталась мелочь. Право войти."
+    "Машину заказал, гостиницу и столик забронировал. Осталась мелочь. Достать билет."
    ],
    "say1W": [
     "Двоих подвезу. Спереди пассажирка с длинными волосами. Я про куклу. Вы оба назад."
@@ -13764,7 +13764,7 @@ const locales = {
     "Общее фото после концерта. Приблизьте зелёное море. Палочка, где забыли сменить батарейки, моя."
    ],
    "say2W": [
-    "Десять минут, переставлю машину. На уменьшенной фотке видно только меня с камерой на корточках в зеркале."
+    "Дайте десять минут, перепаркую машину. На маленькой аватарке видно только моё отражение в боковом зеркале. Сижу на корточках с фотоаппаратом."
    ],
    "say2X": [
     "Старый значок программы узнаётся даже в 16 на 16. Сейчас найду просмотрщик, который ещё читает этот формат."
@@ -13855,7 +13855,7 @@ const locales = {
     "Съёмку обложки. Машина есть, кто подержит отражатель?",
     "Дайте послушать дорожки до сведения. Одну строчку перенастрою.",
     "Заказ песни. Слушаю автора ещё с прошлого псевдонима.",
-    "Распишу цены бонусов. Кому сикиси?",
+    "Посчитаю, сколько стоит каждый бонус по отдельности. Кто заберёт этот сикиси?",
     "Принесу три пары наушников. Громкость заранее выровняю."
    ],
    "q8": [
@@ -13870,7 +13870,7 @@ const locales = {
     "В анкете встречи на выходных есть «Другие пожелания». Что впишешь?",
     "Можно MEIKO хотя бы одно целое соло?",
     "До автоматов далеко? К концу встречи моя очередь подойдёт.",
-    "Хочу обменяться книгами. Можно стенды по соседству?",
+    "Можно нам два стенда рядом? Хотим обменяться додзинси.",
     "Кто разделит номер? Беру два комплекта палочек.",
     "Нарисую бесплатные открытки. У кого две ручки?",
     "На фото поставьте меня в ряд ветеранов."
@@ -13955,7 +13955,7 @@ const locales = {
    "清空搜索": "Suche löschen",
    "互动": "Mitmachen",
    "语言": "Sprache",
-   "三个小时后，群里多了729条消息。": "Drei Stunden später, 729 neue Nachrichten.",
+   "三个小时后，群里多了729条消息。": "Drei Stunden später hat der Chat 729 neue Nachrichten.",
    "所以那首歌到底叫什么？": "Und wie heißt jetzt eigentlich das Lied?",
    "围观群聊": "Chat lesen",
    "同好玩梗，测试结果仅供娱乐。": "Von Fans zum Spaß gemacht. Nehmt das Quiz mit Humor.",
@@ -13963,7 +13963,7 @@ const locales = {
    "你是第{n}位访问本站的用户": "Du bist Besucher Nr. {n}",
    "正在获取访客编号…": "Deine Nummer wird abgerufen …",
    "计数暂不可用": "Zähler nicht verfügbar",
-   "离线版不计数": "Offline-Besuche zählen nicht",
+   "离线版不计数": "In der Offlineversion wird nicht mitgezählt",
    "重试": "Erneut versuchen",
    "按浏览器首次访问计数，刷新保留原编号。": "Jeder Browser erhält beim ersten Besuch eine Nummer. Sie bleibt beim Neuladen gleich.",
    "这不就是我吗": "Das bin ich!",
@@ -14005,14 +14005,14 @@ const locales = {
    "三小时后 · 729 条新消息": "3 Stunden später · 729 neue Nachrichten",
    "依然没有人告诉AE这首歌叫什么名字。": "Dabei hat [[AE]] den Titel des Lieds immer noch nicht erfahren.",
    "最后谁找到了？": "Wer hat’s am Ende rausgefunden?",
-   "最后，F通过听歌识曲找到了答案。": "Am Ende hat [[F]] eine App zur Musikerkennung benutzt.",
+   "最后，F通过听歌识曲找到了答案。": "Am Ende hat [[F]] den Song mit einer Musikerkennungs-App gefunden.",
    "F是谁来着？": "Wer war noch mal F?",
    "成分测试": "Fanquiz",
    "上一题": "Zurück",
    "单选，选最像你的一句": "Was passt am besten zu dir?",
    "分": "Pkt.",
-   "最像你的群友": "Das passt am besten",
-   "这三位怎么算出来的？": "Wie kommen die drei zustande?",
+   "最像你的群友": "Diese Fans ticken wie du",
+   "这三位怎么算出来的？": "Wie wird die Top 3 ermittelt?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Jede Antwort gibt drei Typen jeweils 3, 2 und 1 Punkt. Bei Gleichstand zählen zuerst die meisten Dreier, dann der letzte Treffer, dann dessen Punktwert. Die Top 3 sind nur zum Spaß. Ein Tipp auf den Buchstaben öffnet das Profil.",
    "加入我的成分": "Im Mix speichern",
    "让这三位聊聊": "Die drei chatten lassen",
@@ -14033,7 +14033,7 @@ const locales = {
    "选 3–5 位，点字母看介绍": "Wähle 3–5 aus. Buchstaben öffnen die Profile.",
    "还差 {n} 位": "Noch {n} auswählen",
    "开聊 · {n} 人": "Chat starten · {n}",
-   "临时群聊 · {n} 人": "Spontanchat · {n}",
+   "临时群聊 · {n} 人": "Spontanchat · {n} Personen",
    "换群友": "Gruppe bearbeiten",
    "随机换一桌": "Neu mischen",
    "已满 5 位，先取消一位。": "Schon fünf. Entferne erst jemanden.",
@@ -14044,7 +14044,7 @@ const locales = {
    "《六兆年与一夜物语》": "Sechs Billionen Jahre und die Geschichte einer Nacht",
    "五位虚拟歌手围在一起看手机。": "Fünf virtuelle Sänger drängen sich um ein Handy.",
    "阅读番外": "Extra lesen",
-   "累计访问本站的用户共{n}人": "Besuche insgesamt {n}",
+   "累计访问本站的用户共{n}人": "Besucher insgesamt · {n}",
    "正在获取累计访客数…": "Gesamtzahl wird abgerufen …",
    "刷新累计访客数": "Gesamtzahl aktualisieren"
   },
@@ -14165,11 +14165,11 @@ const locales = {
    "Y": "[[Y]] stellte aus Interviews des Firmenchefs ein Buch zusammen und bat um Feedback. „Wette, ihm wär lieber, du würdest in der Zeit ein Lied schreiben“, sagte [[R]]. Um zwei Uhr nachts postete [[Y]] sein erstes eigenes Lied. Alle wollten den Text. Lange Pause. „Kann mir zuerst jemand zeigen, wie ich Kapitel siebzehn zitiere?“",
    "Z": "Ein Neuling fragte nach dem Mädchen im Video, das den Lauch schwingt. „Benutz die Suche“, sagte [[Z]]. Das tat [[AA]]. Dieselbe Frage, vor über zehn Jahren gestellt, das Profilbild verdächtig vertraut. [[Z]] starrte auf den Screenshot und kramte dann die Einsteigerplaylist hervor, die ihm damals jemand geschickt hatte.",
    "AA": "[[AA]] säuberte den Mitschnitt der ersten Vorführung. Das Brutzeln aus dem Wok unten, der scharrende Stuhl, der schiefe Ruf nach Zugabe von hinten, alles weg. Keiner wollte eine Kopie. Also das Original wieder hochgeladen. Jemand spulte genau zu dem Moment, als das Essen in die Pfanne fiel. „Hört mal. Da sind wir angekommen.“",
-   "AB": "Am Ticketschalter seines Fantreffens gähnte [[AB]] vor Langeweile. Beim Gruppenfoto füllten Itasha-Fahrer und Cosplayer mit Freikarten das Bild. Im Chat fragte jemand nach dem Veranstalter. Der Fotograf postete das unbeschnittene Bild. Hinten in der Ecke schob er auf Knien Merch-Kartons aus dem Bild.",
+   "AB": "An der Kasse seines Fantreffens gähnte [[AB]] vor Langeweile. Auf dem Gruppenfoto dagegen drängelten sich die Itasha-Fahrer und Cosplayer mit ihren Freikarten. Im Chat fragte jemand, wo denn der Veranstalter abgeblieben sei. Der Fotograf schickte das unbeschnittene Bild. Ganz hinten in der Ecke kniete der Veranstalter und versuchte, die Merch-Kartons aus dem Bild zu schieben.",
    "AC": "[[AC]] wollte die verfeindeten Lager persönlich versöhnen. Der Treffpunkt löste neuen Streit aus. Dann kam die Nachricht von höheren U-Bahn-Preisen. Plötzlich likten die Gegner einander. „Jetzt soll ich auch noch dafür zahlen, dass du mich beleidigst?“ [[AC]] ließ sofort abstimmen. Erstmals einstimmig angenommen. Weiterstreiten im Netz.",
    "AD": "[[AD]] schickte die Ränder eines Partyplakats in den Nachbarchat. Zum Geburtstag des Mädchens auf seinem Profilbild hatte der Absender geschwiegen, nun schnitt er mit seinem neuen Liebling Kuchen an. Der Streit um das Geburtstagskind rief sogar den Zeichner auf den Plan. Erst jetzt lieferte [[AD]] die Mitte nach. Auf der Torte prangte der Mitarbeiterausweis. Der Mann feierte den Geburtstag seiner Stelle.",
    "AE": "Um ein Uhr nachts stritt der Chat noch über die perfekte Einstiegsversion. „Hab alle gehört“, meldete sich endlich [[AE]]. Alle hielten den Atem an. „Wer hat Stück drei hinter Stück zwei gesetzt? Der Atemzug geht perfekt über.“ Der Admin scrollte fünf Stunden zurück. Dateien nach Größe sortiert.",
-   "AF": "[[AF]] zeigte seinen sündhaft teuren roten Happi, zoomte auf den Rücken und schlug vor, beim Essen nach Fanjahren zu sitzen. Der Vorbesitzer fragte beiläufig, ob die Jacke auch mitzähle. Der Mod bejahte. Kaum war der Sitzplan online, schrieb [[AF]] ihm privat. „Könnte ich vielleicht mit meiner Jacke an einem Tisch sitzen?“"
+   "AF": "[[AF]] zeigte im Chat seinen sündhaft teuren roten Happi, zoomte das Motiv auf dem Rücken heran und schlug für den Stammtisch eine Sitzordnung nach Fanjahren vor. Der Vorbesitzer, ein alter Hase, fragte bei der Anmeldung beiläufig, ob die Jacke auch mitzähle. Der Mod bejahte. Kaum war der Sitzplan online, schrieb [[AF]] ihm privat. „Könnte ich vielleicht mit meiner Jacke am selben Tisch sitzen?“"
   },
   "data": {
    "A": [
@@ -14245,7 +14245,7 @@ const locales = {
    "H": [
     "Spielhallen-Rhythmusjunkie",
     "Über maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin oder SOUND VOLTEX zu Vocaloid gekommen. Merkt sich BPM, interne Schwierigkeit, Muster, Chartdesigner, Problemstellen und Trefferquote.",
-    "Du summst beim Grillen ein halbes Lied. Kennt er nicht. Du legst die Stäbchen weg und ziehst mit der Hand einen Kreis von links nach rechts am Tischrand. Er fährt hoch. „Ach! Das hat mich gestern das SSS+ gekostet!“",
+    "Beim Grillen summst du ihm das halbe Lied vor. Kennt er nicht. Du legst die Gabel weg und fährst mit der Hand in einem Bogen von links nach rechts über die Tischkante. Er reißt den Kopf hoch. „Ach, DAS! Genau die Stelle hat mich gestern mein SSS+ gekostet!“",
     "Tags darauf will er dir einen neuen Song zeigen. Erst mal Handschuhe am Tresen kaufen. Vierzig Minuten an der Waschmaschine anstehen. Endlich dran. Das Lied hörst du seit acht Jahren. Heute kam’s ins Spiel, den lila Chart hat noch niemand probiert.\n\nBeim Warten auf maimai spielt er kurz PJSK am Handy. Wo bleibt eigentlich [[J]]? Der wollte doch mit. Er sieht dich an. „Welchen meiner Accounts hast du geaddet?“",
     "Dein Lieblingslied von Vocaloid?",
     "„The Disappearance of Hatsune Miku“.",
@@ -14313,7 +14313,7 @@ const locales = {
     "Fan synthetischer Stimmen aller Art",
     "Hört neben VOCALOID auch UTAU, Synthesizer V und CeVIO. Mag Kasane Teto, KAFU, Stardust und Hanakuma Chifuyu, egal auf welcher Engine.",
     "Zwei Teto-Versionen auf der Platte. Eine kratzt wie ein altes Radio, die andere haucht direkt ins Ohr. Er liebt beide. Jemand meint, die neue könne die alte endlich ablösen. Noch am Abend schneidet er der alten vierzig Minuten Best-of zusammen.",
-    "Der Admin bittet ihn, die Playlist zu sortieren. Zurück kommt jeder Song mit Stimmbank, Engine und Verantwortlichem fürs Tuning. „Ich meinte Chinesisch und Japanisch.“",
+    "Der Admin bittet ihn, die neue Playlist zu sortieren. Hinterher steht bei jedem Song, welche Stimmbank und welche Engine zum Einsatz kamen und wer fürs Tuning zuständig war. „Ich wollte doch bloß die deutschen und die japanischen Songs trennen.“",
     "Ich mag einfach die Stimme.",
     "Wieso muss es unbedingt VOCALOID sein?",
     "Zählt UTAU bei euch eigentlich mit?",
@@ -14332,9 +14332,9 @@ const locales = {
     "Der Produzent wechselte Stimme, Namen und Profilbild. Dich wurde er nie los."
    ],
    "P": [
-    "Originalverfechter",
+    "Verfechter der Originalversion",
     "Nimmt Originalversion, Erstinterpret, Uploaddatum und Urheber sehr ernst. Unter jedem „Das Cover ist besser“ sofort zur Stelle. Am schlimmsten ist es, wenn das Cover fürs Original gehalten wird.",
-    "Sein Lesezeichenordner „Wenn noch mal jemand fragt“ enthält für dasselbe Lied Original, genehmigten Repost, Eigeninterpretation des Autors und chinesische Untertitel. Sogar der Kommentarstreit ist direkt verlinkt.",
+    "In seinem Browser gibt’s einen Lesezeichenordner namens „Falls noch mal jemand fragt“. Für ein und denselben Song liegen da das Original, ein genehmigter Reupload, die vom Produzenten selbst gesungene Version und die Fassung mit deutschen Untertiteln. Sogar der Kommentar, unter dem der Streit losging, ist direkt verlinkt.",
     "Beim Stöbern findet er einen acht Jahre alten Kommentar mit Standardavatar. Welcher Idiot fragt unter dem Original, warum es schlechter klingt als die menschliche Version? Er will gerade antworten, da sieht er rechts „Löschen“.",
     "Link zum Original?",
     "Respektiert bitte die Urheber.",
@@ -14383,7 +14383,7 @@ const locales = {
     "Warum brauch ich eine offizielle Grundlage?",
     "Weil ich’s zeichnen will.",
     "Gibt’s kein Futter, mach ich’s selbst.",
-    "Für dein Nischenpaar schmeißt du die ganze Küche allein."
+    "Ohne deine Fanarts säßen die Fans deines Nischenpaars auf dem Trockenen."
    ],
    "U": [
     "Merch-Ökonom",
@@ -14398,23 +14398,23 @@ const locales = {
     "Listenpreis, Verkaufspreis, Familienpreis. Du führst drei Bücher."
    ],
    "V": [
-    "Konzert- und Anfeuerprofi",
+    "Konzertprofi und Stimmungsmacher",
     "Sein Jahr dreht sich um Magical Mirai, MIKU EXPO, Miku With You, Hatsune Miku Symphony, Fantreffen und Vorführungen. Kennt Verlosungen, Preisklassen, Sitzpläne, Reisen, Leuchtstäbe, Happi und Sprechchöre.",
     "Studiert sechs Monate vorher die Ausgänge. Zeigt auf dem Plan, welche Säule welchen Bildschirm verdeckt. Wo saß er letztes Mal? Auf einem pechschwarzen Foto zeigt er auf drei Leuchtstäbe unten links. „Alles unsere Leute.“",
-    "Danach sind alle heiser. Ein Dutzend Leute verständigt sich per Handzeichen übers Abendessen. Gegenüber summt jemand ein Intro. Eben bekam er noch kein Gericht heraus, jetzt ruft er über zwei Fahrspuren die ganze Anfeuerung.",
+    "Nach dem Konzert sind alle heiser. Zwölf Leute verständigen sich mit Händen und Füßen, wo’s jetzt was zu essen gibt. Auf der anderen Straßenseite summt jemand ein Intro. Eben hat er noch kein „Döner mit allem“ rausgekriegt, jetzt brüllt er den kompletten Fangesang über zwei Fahrspuren.",
     "Wohin dieses Jahr?",
     "SS-Platz gewonnen?",
     "Wer hat eine Karte übrig?",
     "Diesmal welches Hotel?",
-    "Wer ist nach dem Konzert noch auf ’nen Döner dabei?",
+    "Wer kommt nach dem Konzert noch auf ’nen Döner mit?",
     "Sein Handy ist voller Gruppenbilder vor Konzerthallen. [[A]] findet das zu kommerziell. [[V]] fragt sich, warum [[A]] online den Veteranen spielt, ohne je hinzugehen.",
-    "Vor dem Vorverkauf ist dein Tisch für hinterher reserviert."
+    "Noch bevor der Vorverkauf losgeht, hast du für danach schon einen Tisch reserviert."
    ],
    "W": [
     "Cosplay, Itasha, Fotografie und Puppen",
     "Holt Figuren ins echte Leben. Miku-Kostüm, Perücke, Kamera, dekoriertes Auto oder eine Dollfie Dream mit eigener Garderobe. Die Kosten lassen reine Musikhörer am Leben zweifeln.",
     "Der Fotograf bittet um fünf Zentimeter nach links. Cosplayer und Puppenpapa samt Puppe rücken, der Autobesitzer holt seufzend den Schlüssel. Im Bild war der Helfer am Boden, der die Zöpfe hielt.",
-    "Fotoshooting bis nachts, über neunhundert Rohbilder. Am nächsten Tag kursiert vor allem der Schnappschuss eines Passanten. Fünf Hatsune Mikus vor dem Laden warten auf dieselbe Mikrowelle.",
+    "Ein Fotoshooting bis in die Nacht, über neunhundert Aufnahmen. Am nächsten Tag geht ausgerechnet ein Schnappschuss von einem Passanten durch alle Chats. Fünf Hatsune Mikus in einer Schlange am Bahnhofskiosk, alle warten auf dieselbe Mikrowelle.",
     "Die Perücke hat die falsche Farbe.",
     "Darf man da reinfahren?",
     "Hat jemand einen Reflektor?",
@@ -14438,7 +14438,7 @@ const locales = {
    "Y": [
     "Crypton- und Hiroyuki-Itoh-Fan",
     "Kennt Firmengeschichte, Geschäftsmodell, Lizenzen und Kreativszene von Crypton Future Media sowie jede öffentliche Äußerung der Leitung.",
-    "Freitag, wann startet der Vorverkauf? Er postet einen neunzigminütigen Fachvortrag und empfiehlt besonders die zweite Hälfte. Keine chinesischen Untertitel? [[Y]] schickt sofort vier Screenshots seiner Übersetzung nach Gehör.",
+    "„Um wie viel Uhr startet am Freitag der Vorverkauf?“ Er schickt einen neunzigminütigen Fachvortrag und empfiehlt besonders die zweite Hälfte. Wie, keine deutschen Untertitel? [[Y]] schiebt sofort vier Screenshots hinterher. Er hat den Vortrag selbst nach Gehör übersetzt.",
     "Besucht mit [[K]] eine Ausstellung. [[K]] sucht zehn Minuten vor einem lebensgroßen Aufsteller den besten Winkel. [[Y]] fotografiert nebenan die Firmenchronik von links nach rechts. Beide haben endlich ihr Idol getroffen.",
     "Ihr versteht Crypton überhaupt nicht.",
     "Wisst ihr, was Hiroyuki Itoh für Kreative getan hat?",
@@ -14473,13 +14473,13 @@ const locales = {
    "AB": [
     "Kommerzieller Veranstalter",
     "Von [[A]] bis [[Z]] sind alle willkommen. Mit Ticket.",
-    "Andere diskutieren das Licht auf den Saalfotos, er zählt Steckdosen. Einstimmig beschlossen sind freier Eintritt, Geschenke, Ehrengäste und Freigetränke. Er startet eine neue Abstimmung. Wer davon übernimmt die Rechnung?",
+    "Die anderen diskutieren anhand der Saalfotos über die Beleuchtung. Er zählt Steckdosen. Die Abstimmung ist einstimmig ausgefallen. Freier Eintritt, Geschenke, Stargäste und Freigetränke für alle! Er startet die nächste Umfrage. Wer von euch übernimmt die Rechnung?",
     "Stimmung ist alles, sagt er. Der hektischste Anruf kommt eine halbe Stunde vor Einlass vom Stimmungsbeauftragten im Schreibwarenladen. Doppelseitiges Klebeband breit oder schmal?",
     "Hört kurz auf zu streiten.",
-    "Frühbucherfrist endet heute.",
+    "Nur noch heute zum Frühbucherpreis!",
     "Exklusiver Merch vor Ort.",
     "Kennt jemand die Saalverwaltung?",
-    "Magst du Miku oder PJSK lieber?\n„Beides.“\n\nFrag ihn, ob er gewonnen oder verloren hat. Er sagt „Ich hab Geld verdient.“",
+    "„Was ist dir lieber, Miku oder PJSK?“\n„Beides.“\n\nFrag ihn, ob er gewonnen oder verloren hat. Er sagt „Ich hab dran verdient.“",
     "Beide Streitparteien stehen auf deiner Frühbucherliste."
    ],
    "AC": [
@@ -14588,7 +14588,7 @@ const locales = {
     "Das Lauchlied. Hat’s wer ohne Handyklingelton drin?"
    ],
    "say0F": [
-    "Gestern im Gesangsstream bei 2:07:00 ruft ihre Mutter mitten im Lied zum Essen. Perfekt für die Mittagspause."
+    "Der Karaoke-Stream von gestern bei 2:07:00. Mitten im Lied ruft ihre Mutter „Essen ist fertig!“ Perfekt als Gong zur Mittagspause."
    ],
    "say0G": [
     "„PoPiPo“ von Anfang an. Mal sehen, wer noch geradeaus die Treppe runterkommt."
@@ -14686,7 +14686,7 @@ const locales = {
     "Wenn sie samstags hier ist, wie kann sie gleichzeitig in der Nachbarstadt sein? Welche ist echt?"
    ],
    "say1F": [
-    "Reichen fünf Minuten, um mein Abo zu verlängern? Wo steht denn der Mitgliedervorverkauf?"
+    "Noch fünf Minuten? Schaff ich’s noch, meine Kanalmitgliedschaft zu verlängern? Wo ist denn der Link zum Vorverkauf für Mitglieder?"
    ],
    "say1G": [
     "Bei „Two-Faced Lovers“ muss ich Tasten drücken. Kriege ich einen Platz, wo meine Ellbogen niemanden treffen?"
@@ -14734,7 +14734,7 @@ const locales = {
     "Wer kommt zum Merchstand? Jemand muss mir den Mund zuhalten, bevor ich „eine ganze Kiste“ sage."
    ],
    "say1V": [
-    "Fahrt, Zimmer und Restaurant gebucht. Fehlt nur eine Kleinigkeit. Einlass."
+    "Bahnticket gebucht, Zimmer gebucht, Tisch reserviert. Fehlt nur noch eine Kleinigkeit. Die Konzertkarte."
    ],
    "say1W": [
     "Zwei passen ins Auto. Die mit den langen Haaren vorne ist meine Puppe. Ihr sitzt hinten."
@@ -14805,16 +14805,16 @@ const locales = {
     "Wir wollten abwechseln. Mein Liebling hatte letztes Jahr Februar. Warum schon wieder Februar?"
    ],
    "say2M": [
-    "Luo Tianyi und SeeU teilen ein Mikro. Hab’s verkleinert. Zweimal Pony und ein Mikro."
+    "Luo Tianyi und SeeU teilen sich ein Mikro. Hab’s verkleinert. Jetzt seh ich nur noch zwei Stirnfransen und ein Mikro."
    ],
    "say2N": [
-    "Hab alle synthetischen Stimmen aufs Familienfoto gepackt. Warum ist das nach dem Hochladen ein Teller bunter Sesam?"
+    "Hab alle synthetischen Stimmen aufs Familienfoto gepackt. Wieso sieht das nach dem Hochladen aus wie ein Teller voller Zuckerstreusel?"
    ],
    "say2O": [
     "Ein Albumcover? Zehn Jahre Fan und jetzt merke ich, dass der Mond das Loch in der CD war."
    ],
    "say2P": [
-    "Wer hat das Original gezeichnet? Nach fünf Wasserzeichen landete ich bei unserer letzten Gruppenbildankündigung."
+    "Wer hat das Original gezeichnet? Nach fünf Wasserzeichen bin ich wieder bei unserem letzten Post zum neuen Gruppenbild gelandet."
    ],
    "say2Q": [
     "Ich sagte Coverbild einer „KING“-Coverversion. Warum schickt ihr denselben Stuhl mit lauter anderen Leuten drauf?"
@@ -14889,10 +14889,10 @@ const locales = {
    "q3": [
     "Unterwegs wieder fünf Versionen desselben Lieds. Welche speicherst du?",
     "Die vom Produzenten selbst. Mal hören, ob ihm seine Atempausen reichen.",
-    "Die erste. Muss raus.",
+    "Gleich die erste. Ich muss hier raus!",
     "MAIKAs spanisches Cover. Den Text singe ich sogar zur japanischen Version.",
     "Die, wo der Utaite in Strophe zwei loslacht. Auf dem Album fehlt das.",
-    "Die Staffel mit vier Stimmbanken. Wer hält den letzten Ton?",
+    "Die Version, bei der sich vier Stimmbanken abwechseln. Wer hält wohl den letzten Ton?",
     "Den Mix aus maimai und PJSK. Meine Finger kennen die Stelle zum Chartwechsel."
    ],
    "q4": [
@@ -14906,8 +14906,8 @@ const locales = {
    ],
    "q5": [
     "Der Mod erwacht zu 729 neuen Nachrichten. Welche ist von dir?",
-    "Geht noch nicht, ich erstelle einen Mod-Chat.",
-    "Wie hoch liegt die Grenze für die Top 1000 inzwischen?",
+    "Noch nicht rausgehen! Ich mach schnell einen Chat für die Mods auf.",
+    "Wie viele Punkte braucht man bei dem Event inzwischen für die Top 1000?",
     "Nicht mitten im Satz abschneiden. Hab das Itoh-Interview gefunden.",
     "Hier das Original. Bitte „Originalstimme“ im Titel korrigieren.",
     "Verzählt. Mikus zweite Stimme ist jetzt in der Tabelle."
@@ -14925,7 +14925,7 @@ const locales = {
     "Der Chat produziert eine Fan-CD. Ein Posten frei. Was übernimmst du?",
     "Coverfoto. Auto hab ich, wer hält den Reflektor?",
     "Vor dem Mix die Einzelspuren bitte. Eine Zeile braucht Feinschliff.",
-    "Song in Auftrag geben. Kenne ihn noch vom alten Pseudonym.",
+    "Den Song in Auftrag geben. Ich kenne den Produzenten noch unter seinem alten Künstlernamen.",
     "Extras einzeln durchrechnen. Wer nimmt das Shikishi?",
     "Mit drei Kopfhörern probehören. Ja, Lautstärke gleiche ich an."
    ],
@@ -14940,8 +14940,8 @@ const locales = {
    "q9": [
     "Fantreffen am Wochenende. Letztes Feld „Sonstige Wünsche“. Was trägst du ein?",
     "Ein komplettes Solo für MEIKO bitte.",
-    "Weit zur Spielhalle? Beim Schluss müsste ich dran sein.",
-    "Stände nebeneinander zum Tauschen von Heften möglich?",
+    "Wie weit ist’s zur Spielhalle? Wenn wir hier fertig sind, müsste ich an der Reihe sein.",
+    "Können wir zum Tauschen unserer Dōjinshi zwei Stände nebeneinander bekommen?",
     "Zimmer teilen? Habe zwei Sätze Leuchtstäbe.",
     "Zeichne vor Ort Gratisbilder. Wer leiht mir zwei Stifte?",
     "Beim Gruppenfoto bitte in die Reihe der alten Hasen."
@@ -14963,7 +14963,7 @@ const locales = {
     "Einen Chat für echte Vocaloid-Kenner gründen und die Aufnahmeprüfung schreiben."
    ],
    "AF": [
-    "Neuling mit teuer erkauften Fanjahren",
+    "Der Neuling, der sich zum alten Hasen kauft",
     "Seit drei Monaten Fan, im Schrank hängen vierzig Jahre Erfahrung. Hat für den roten Happi der MIKU EXPO 2019 ASIA ein Vermögen bezahlt. Fragt jeden Neuling „In welchem Block saßt ihr damals?“",
     "[[A]] erinnert sich an den Regen nach dem Konzert. Er befühlt den Ärmel. „Daher also der Wasserfleck.“ [[A]] sagt „Ich meinte das andere Konzert.“",
     "Fürchtet den Vorbesitzer. Auf einem sechs Jahre alten Gruppenfoto kreist er eine rote Jacke hinten ein. „Da bin ich!“ Dreißig Sekunden später markiert der Vorbesitzer dieselbe Person.",
@@ -14997,7 +14997,7 @@ const locales = {
  },
  "it": {
   "ui": {
-   "V家图鉴": "Guida ai fan di V",
+   "V家图鉴": "Guida ai fan di Vocaloid",
    "我们都是": "Siamo tutti ",
    "V家厨": "fan di Vocaloid",
    "我们都是V家厨": "Siamo tutti fan di Vocaloid",
@@ -15009,16 +15009,16 @@ const locales = {
    "然而，这五个人却": "Eppure quei cinque ",
    "无法成为朋友。": "non sarebbero mai diventati amici.",
    "群聊现场": "Chat di gruppo",
-   "随机一位": "Fan a caso",
+   "随机一位": "Un fan a caso",
    "我的成分": "Il mio mix",
    "测测我的成分": "Fai il quiz",
    "拉个群试试": "Avvia una chat",
    "全部": "Tutti",
    "入坑方式": "Primi passi",
    "音游玩家": "Giochi ritmici",
-   "单推与声库": "Preferiti e banche vocali",
+   "单推与声库": "Voci del cuore e banche vocali",
    "音乐与创作": "Musica e creazione",
-   "同人与线下": "Opere dei fan e incontri",
+   "同人与线下": "Fan art e raduni",
    "圈内生态": "Vita da fan",
    "隐藏角色": "Personaggi segreti",
    "搜字母、歌名、梗…": "Lettera, canzone, meme…",
@@ -15028,13 +15028,13 @@ const locales = {
    "语言": "Lingua",
    "三个小时后，群里多了729条消息。": "Tre ore dopo, 729 nuovi messaggi.",
    "所以那首歌到底叫什么？": "Ma insomma, come si chiama la canzone?",
-   "围观群聊": "Leggi la chat",
+   "围观群聊": "Sbircia nella chat",
    "同好玩梗，测试结果仅供娱乐。": "Da fan, per gioco. Prendete il quiz con filosofia.",
    "回到开头": "Torna su",
    "你是第{n}位访问本站的用户": "Sei il visitatore numero {n}",
-   "正在获取访客编号…": "Recupero del tuo numero…",
+   "正在获取访客编号…": "Cerco il tuo numero di visita…",
    "计数暂不可用": "Contatore non disponibile",
-   "离线版不计数": "Le visite offline non contano",
+   "离线版不计数": "Visite offline escluse dal conteggio",
    "重试": "Riprova",
    "按浏览器首次访问计数，刷新保留原编号。": "Ogni browser riceve un numero alla prima visita. Ricaricando la pagina lo conserva.",
    "这不就是我吗": "Sono io!",
@@ -15056,12 +15056,12 @@ const locales = {
    "回到成分": "Torna al mio mix",
    "上一位": "Precedente",
    "下一位": "Avanti",
-   "已加入成分": "Salvato",
+   "已加入成分": "Nel mio mix",
    "这不就是我": "Sono io",
    "已加入我的成分": "Aggiunto al mio mix",
    "已移除": "Rimosso",
    "移除": "Rimuovi",
-   "你是哪种V家厨？": "Che fan di Vocaloid sei?",
+   "你是哪种V家厨？": "Che tipo di fan di Vocaloid sei?",
    "点一下卡片右上角的爱心。": "Tocca il cuore in alto a destra sulla scheda.",
    "可以多选，成分复杂很正常。": "Scegline quanti vuoi. Siamo tutti un po’ di tutto.",
    "先测一测": "Fai il quiz",
@@ -15077,13 +15077,13 @@ const locales = {
    "依然没有人告诉AE这首歌叫什么名字。": "E a [[AE]] nessuno ha ancora detto il titolo.",
    "最后谁找到了？": "Chi l’ha scoperto alla fine?",
    "最后，F通过听歌识曲找到了答案。": "Alla fine [[F]] ha usato un’app per riconoscere le canzoni.",
-   "F是谁来着？": "Chi era F, poi?",
+   "F是谁来着？": "Chi era F, già?",
    "成分测试": "Quiz dei fan",
    "上一题": "Indietro",
    "单选，选最像你的一句": "Scegli la risposta che ti somiglia di più.",
    "分": "pt",
    "最像你的群友": "Il tipo che ti somiglia di più",
-   "这三位怎么算出来的？": "Perché proprio questi tre?",
+   "这三位怎么算出来的？": "Come vengono scelti i tre profili?",
    "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Ogni risposta assegna 3, 2 e 1 punto a tre tipi diversi. A parità conta chi ha più risposte da 3 punti, poi la risposta più recente, poi il suo peso. Il podio è solo per gioco. Tocca una lettera per il profilo completo.",
    "加入我的成分": "Salva nel mio mix",
    "让这三位聊聊": "Mettili a chiacchierare",
@@ -15216,7 +15216,7 @@ const locales = {
    "E": "Sul modulo d’iscrizione al circolo musicale, [[E]] lasciò in bianco la canzone preferita. «Non ne sai nemmeno una?», chiese [[Z]] in chat. «Col titolo la troverei da me», disse [[E]]. «Cerco la mia preferita da sette anni. Posso canticchiarla qui?» Dieci minuti dopo il modulo aveva un pulsante nuovo. «Carica una registrazione».",
    "F": "Due ore di presentazione. La sera [[F]] mandò in chat i minutaggi della registrazione. Ottavo minuto, diretta d’esordio. Trentaseiesimo, scandalo. Trenta secondi dopo, scuse pubbliche. Ultimi due minuti, laurea. «Chi si laurea?», chiese [[AC]]. [[F]] mandò la clip del presidente che supplicava tutti di chiudere. «Domattina discuto la tesi.»",
    "G": "La sera prima che si portassero via il vecchio cabinato, [[G]] passò in rassegna i costumi preferiti degli habitué. [[H]] mandò le foto in chat. Dopo dieci anni tutti sapevano ancora di chi fosse ciascuno. Poi arrivarono costume da bagno, sciarpa e cappello da cuoco. Un account muto da otto anni intervenne. «Cappello sbagliato.»",
-   "H": "La moto di [[H]] non partiva. Per pagare le riparazioni avrebbe dato lezioni di giochi ritmici in sala. [[G]] aveva un lavoretto più rapido. Consegne in moto, pagate subito. [[H]] arrivò col casco per ritirare le chiavi della moto di scorta. [[G]] gli porse un controller. A sera aveva già guadagnato tutto. Il meccanico aveva una sola domanda. «Riesci a farli uscire dal gioco, quei soldi?»",
+   "H": "La moto di [[H]] non partiva. Per pagare le riparazioni avrebbe dato lezioni di giochi musicali in sala giochi. [[G]] aveva un lavoretto più rapido. Consegne in moto, pagate subito. [[H]] arrivò col casco per ritirare le chiavi della moto di scorta. [[G]] gli porse un controller. A sera aveva già guadagnato tutto. Il meccanico aveva una sola domanda. «Riesci a farli uscire dal gioco, quei soldi?»",
    "I": "Dopo la proiezione [[I]] mandò in chat la solita tabella, i tempi dei sei cantanti virtuali al secondo. [[L]] sosteneva che alla sorellona mancasse una strofa. Tornarono indietro. Sullo schermo lei porgeva il microfono al pubblico. In sala a cantare era solo [[L]]. Alla tabella si aggiunse una settima riga.",
    "J": "[[J]] invita a un raduno la chat della sala giochi e quella di PJSK. [[D]] vuole parlare della trama dal vivo. [[I]] porta carte dei Virtual Singer da scambiare. Quante sedie servono? [[J]] conta gli avatar nelle due liste e chiede a ciascuno come si chiama nell’altra chat. Rinunciano a metà dello spazio prenotato.",
    "K": "[[K]] sognò di portare in salvo una cantante prigioniera e di sorvegliare la porta finché lei allentò la presa sulla coperta. Poco prima di svegliarsi ne sentì il nome. Nel pomeriggio si era lamentato in chat proprio di lei, che sul manifesto rubava spazio alla sua cantante preferita. [[K]] cancellò il resto dello sfogo in bozza e chiese se qualcuno avesse un suo assolo.",
@@ -15235,7 +15235,7 @@ const locales = {
    "X": "Otto anni dopo la chiusura dei server, [[X]] fece funzionare la modalità allenamento del vecchio gioco ritmico. La chat voleva un video. Lui chiedeva se dopo la scelta del brano ci fosse un piccolo blocco. [[G]] recuperò un filmato. C’era. Mezz’ora dopo [[X]] pubblicò le note della patch. «Corretto un errore che faceva partire il gioco subito dopo la scelta del brano.»",
    "Y": "[[Y]] raccolse le interviste del presidente in un libro e chiese pareri in chat. «Scommetto che preferirebbe che usassi quel tempo per scrivere una canzone», disse [[R]]. Alle due di notte [[Y]] pubblicò il suo primo brano originale. Tutti volevano il testo. Lunga pausa. «Qualcuno mi spiega prima come citare il capitolo diciassette?»",
    "Z": "Un nuovo arrivato chiese chi fosse la ragazza che faceva roteare il porro nel video. «Usa la ricerca», disse [[Z]]. Lo fece [[AA]]. Stessa domanda, oltre dieci anni prima, avatar familiare. [[Z]] fissò la schermata per un po’, poi ripescò la playlist per principianti che gli avevano mandato quel giorno.",
-   "AA": "[[AA]] ripulì l’audio della prima proiezione. Via lo sfrigolio del wok al piano di sotto, la sedia trascinata e la richiesta stonata di un bis dall’ultima fila. Nessuno volle una copia. Tornò online l’originale. Qualcuno andò dritto all’istante in cui il cibo toccava la padella. «Sentite. È lì che siamo arrivati noi.»",
+   "AA": "[[AA]] ripulì l’audio della prima proiezione del gruppo. Via lo sfrigolio della friggitoria al piano di sotto, la sedia trascinata e quel «Bis!» stonato dall’ultima fila. Nessuno volle una copia. Rimise online l’originale. Qualcuno andò dritto al momento in cui buttavano le patatine nell’olio bollente. «Sentite. È qui che siamo arrivati noi.»",
    "AB": "Alla biglietteria del suo raduno [[AB]] sbadigliava dalla noia. Nella foto di gruppo, cosplayer e proprietari di itasha entrati gratis riempivano l’inquadratura. In chat chiesero dove fosse l’organizzatore. Il fotografo pubblicò la foto intera. Eccolo in un angolo, accovacciato a spingere fuori campo gli scatoloni di gadget.",
    "AC": "[[AC]] voleva riunire le fazioni nemiche per fare pace. Litigarono sul posto. Poi si seppe che aumentava il prezzo della metro. Di colpo spuntarono like reciproci. «Adesso per sentirmi insultare da te devo pure pagare il biglietto?» [[AC]] colse l’attimo e mise ai voti la prima mozione approvata all’unanimità nella storia della chat. Continuare a litigare online.",
    "AD": "[[AD]] inoltrò nell’altra chat i bordi di un manifesto. L’autore del post, muto al compleanno della ragazza del suo avatar, tagliava la torta con la nuova preferita. La lite su chi festeggiasse attirò persino il disegnatore. Solo allora [[AD]] rimise il centro. Sulla torta era stampato il tesserino aziendale del tizio. Festeggiava il compleanno del suo posto di lavoro.",
@@ -15314,9 +15314,9 @@ const locales = {
     "Aspetti ancora un nuovo DIVA. Intanto i compagni di allora hanno messo su famiglia."
    ],
    "H": [
-    "Fanatico dei giochi ritmici da sala",
+    "Patito dei giochi musicali da sala",
     "Arrivato a Vocaloid tramite maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin o SOUND VOLTEX. Ricorda BPM, difficoltà interna, sequenze, autore della mappa, passaggi critici e percentuale.",
-    "Alla grigliata gli canticchi mezza canzone. Mai sentita. Posi le bacchette e tracci un cerchio da sinistra a destra lungo il bordo del tavolo. Alza la testa di scatto. «Ah! Lì ieri ho perso la SSS+!»",
+    "In pizzeria gli canticchi mezza canzone. Mai sentita. Appoggi la forchetta e tracci un arco da sinistra a destra sul bordo del tavolo. Alza la testa di scatto. «Ah! È proprio lì che ieri mi sono giocato il grado SSS+!»",
     "L’indomani ti invita a sentire un pezzo nuovo. Prima i guanti al bancone. Quaranta minuti di fila alla lavatrice. Finalmente tocca a voi. Sceglie un pezzo che ascolti da otto anni. Nel gioco è uscito oggi, nessuno ha provato la mappa viola.\n\nIn fila per maimai gioca a PJSK sul telefono. Gli chiedi dov’è [[J]], che doveva venire anche lui. Ti guarda. «Quale dei miei account hai aggiunto?»",
     "Canzone Vocaloid preferita?",
     "«The Disappearance of Hatsune Miku».",
@@ -15339,7 +15339,7 @@ const locales = {
     "Il tuo preferito ha cantato due versi e mezzo. Il mezzo conta, sta in tabella."
    ],
    "J": [
-    "Agonista di PJSK",
+    "A caccia di un posto in classifica su PJSK",
     "Stesso gioco di [[D]] e [[I]], quasi niente da dirsi. Ignora trama, coppie, cantanti e compleanni. Contano AP, FC, grado, latenza, frequenza dello schermo e classifica.",
     "Il primo giorno il coinquilino vede sul tavolo tappetino antiscivolo, copridita, ventilatore e talco. Non osa chiedere che faccia la notte. A luci spente lo sente. Tatatatatà. Silenzio. «Cazzo, GREAT sull’ultima nota.»",
     "Finita la scalata, la riproduzione casuale pesca «Hitorinbo Envy». All’intro picchietta l’aria per riflesso. Sentendo la parte tagliata nel gioco si accorge per la prima volta di quanto sia lunga.",
@@ -15384,7 +15384,7 @@ const locales = {
     "Fan delle voci sintetiche in generale",
     "Oltre a VOCALOID ascolta UTAU, Synthesizer V e CeVIO. Ama Kasane Teto, KAFU, Stardust e Hanakuma Chifuyu, qualunque sia il motore.",
     "Ha due versioni di Teto, una graffia come una vecchia radio, l’altra respira all’orecchio. Le adora entrambe. Qualcuno dice che la nuova può mandare in pensione la vecchia. Quella sera monta quaranta minuti di successi della vecchia.",
-    "L’amministratore gli chiede di classificare la playlist. Ogni canzone torna con banca vocale, motore e responsabile della voce. «Intendevo in cinese e in giapponese.»",
+    "L’admin gli chiede di riordinare la playlist. Per ogni brano annota la banca vocale, il motore e chi ha curato la voce. «Volevo solo dividere i pezzi in italiano da quelli in giapponese.»",
     "Mi piace quella voce, tutto qui.",
     "Perché per forza VOCALOID?",
     "Quando dite Vocaloid includete UTAU?",
@@ -15405,7 +15405,7 @@ const locales = {
    "P": [
     "Paladino dell’originale",
     "Tiene a originale, primo interprete, data e crediti. Basta un «meglio la cover» per farlo accorrere. Non sopporta che una cover venga scambiata per l’originale.",
-    "La cartella dei preferiti «Per la prossima volta che lo chiedono» contiene originale, ripubblicazione autorizzata, versione dell’autore e sottotitoli cinesi dello stesso brano. Persino il link preciso alla lite nei commenti.",
+    "La cartella dei preferiti «Per la prossima volta che lo chiedono» contiene originale, ripubblicazione autorizzata, versione dell’autore e sottotitoli in italiano dello stesso brano. Persino il link preciso alla lite nei commenti.",
     "Trova un idiota con avatar predefinito che otto anni fa chiedeva sotto l’originale perché fosse peggio della versione umana. Sta per rispondere quando nota il pulsante «Elimina» sulla destra.",
     "Link all’originale?",
     "Rispettate l’autore.",
@@ -15447,7 +15447,7 @@ const locales = {
     "Altri ascoltano musica. Tu filtri il condizionatore più rumoroso della sala."
    ],
    "T": [
-    "Artista fan e amante delle coppie",
+    "Disegnatore di fan art e fan delle ship",
     "Di casa su Pixiv, X, LOFTER e AO3. Segue relazioni, disegna, commissiona opere e abbina personaggi. Per lui i cantanti virtuali si possono interpretare liberamente.",
     "Un fan lamenta un anno di carestia per la coppia di nicchia. [[T]] porta nove disegni l’indomani. Tre da innamorati, tre mentre si lasciano, tre da innamorati nella vita precedente. L’intero fandom, quattro persone, si spacca in due la sera stessa.",
     "[[D]] chiede se nell’originale i due si siano mai parlati. [[T]] prende la penna e aggiunge «Ciao» in un fumetto. Adesso sì.",
@@ -15469,7 +15469,7 @@ const locales = {
     "Listino, prezzo pagato, prezzo dichiarato a casa. Tieni tre registri contabili."
    ],
    "V": [
-    "Fan dei concerti e del tifo",
+    "Quello che lancia i cori ai concerti",
     "L’anno ruota attorno a Magical Mirai, MIKU EXPO, Miku With You, Hatsune Miku Symphony, raduni e proiezioni. Sa tutto di sorteggi, fasce di prezzo, posti, trasferte, bastoncini luminosi, happi e cori.",
     "Studia le uscite sei mesi prima. Sulla piantina indica quale colonna coprirà quale schermo. Dov’era seduto l’ultima volta? Foto nera, tre luci in basso a sinistra. «Tutti dei nostri.»",
     "All’uscita sono afoni, una dozzina decide a gesti dove cenare. Dall’altro marciapiede parte un’intro. Quello che non riusciva a dire il nome di un piatto urla tutto il coro attraverso due corsie.",
@@ -15479,7 +15479,7 @@ const locales = {
     "Che albergo stavolta?",
     "Dopo il concerto ci prendiamo una pizza al taglio?",
     "Telefono pieno di foto con la chat fuori dai palazzetti. Per [[A]] è troppo commerciale. [[V]] si chiede come faccia [[A]] a fare il veterano online senza mai venire dal vivo.",
-    "Prima della prevendita hai già prenotato la cena del dopoconcerto."
+    "Hai già prenotato il tavolo per il dopo concerto e non sono ancora aperte le prevendite."
    ],
    "W": [
     "Cosplay, itasha, fotografia e bambole",
@@ -15509,7 +15509,7 @@ const locales = {
    "Y": [
     "Devoto di Crypton e Hiroyuki Itoh",
     "Conosce storia, modello commerciale, licenze, comunità creativa di Crypton Future Media e ogni dichiarazione pubblica della dirigenza.",
-    "A che ora si aprono le vendite venerdì? Manda una conferenza di novanta minuti sul settore, raccomandando la seconda metà. Mancano i sottotitoli cinesi? [[Y]] invia quattro schermate della sua traduzione a orecchio.",
+    "A che ora mettono in vendita i biglietti venerdì? Manda il video di una conferenza di un’ora e mezza e raccomanda di seguire bene la seconda parte. Mancano i sottotitoli in italiano? [[Y]] invia subito quattro schermate della traduzione che ha fatto a orecchio.",
     "Alla mostra con [[K]]. Mentre [[K]] cerca per dieci minuti l’angolazione perfetta davanti alla sagoma a grandezza naturale, [[Y]] fotografa da sinistra a destra la cronologia aziendale accanto. Entrambi hanno finalmente incontrato il loro idolo.",
     "Non capite niente di Crypton.",
     "Sapete quanto ha fatto Hiroyuki Itoh per i creatori?",
@@ -15519,7 +15519,7 @@ const locales = {
     "Loro collezionano carte limitate. Tu trascrizioni integrali delle interviste al presidente."
    ],
    "Z": [
-    "Guardiano del cancello di Vocaloid",
+    "Custode della purezza di Vocaloid",
     "Forse mai composto, regolato una voce, disegnato, suonato o comprato legalmente il programma. Sa con certezza chi ha diritto di amare VOCALOID. Specialità, anno d’ingresso, rarità, prime pubblicazioni e purezza culturale.",
     "Un nuovo arrivato cita tre canzoni. Sbuffa, tutte nella Hall of Fame. Gli chiedono una rarità. Preferisce tenere il suo gioiello nascosto. Quando il nuovo lo trova da solo vuole sapere chi ha fatto la spia.",
     "Teme che qualcuno ritrovi i commenti di dieci anni fa. Avatar predefinito, tre «titolo pls» di fila sotto una cover virale, l’ultimo seguito da una fila di faccine in lacrime.",
@@ -15547,7 +15547,7 @@ const locales = {
     "Sulle foto della sala gli altri discutono delle luci, lui conta le prese. Voto unanime per ingresso libero, omaggi, ospiti e bevande gratis. Apre un altro sondaggio. Chi si offre di pagare il conto?",
     "Ripete che conta l’atmosfera. La chiamata più agitata arriva mezz’ora prima dell’apertura dall’amico incaricato dell’atmosfera, fermo in cartoleria. Nastro biadesivo largo o stretto?",
     "Un attimo di tregua.",
-    "La tariffa anticipata scade oggi.",
+    "Ultimo giorno per i biglietti scontati in prevendita.",
     "Gadget esclusivi sul posto.",
     "Chi conosce i gestori della sala?",
     "Preferisci Miku o PJSK?\n«Entrambi.»\n\nGli chiedi se ha vinto o perso. Risponde «Ci ho guadagnato».",
@@ -15565,7 +15565,7 @@ const locales = {
     "Per ridurre il numero di chat hai aperto una chat di coordinamento."
    ],
    "AD": [
-    "Qui solo per lo spettacolo",
+    "Qui solo per il gossip",
     "Ascolta e conosce un po’ di tutto. Ama soprattutto osservare i tipi precedenti litigare. Appena si calmano porta una schermata da un altro gruppo.",
     "Quando due si sono appena augurati la buonanotte, scrive «Ah, parlavate di due cose diverse». Dieci minuti dopo sono di nuovo online. Si mette comodo e collega il caricatore.",
     "L’amministratore chiede chi abbia divulgato le schermate. Confronta ritagli e orari, sempre più silenzioso. Alla fine cambia il colore dei propri messaggi.",
@@ -15737,7 +15737,7 @@ const locales = {
     "Cambiamo anche la campanella d’inizio? La mia canzone preferita comincia a darmi la nausea."
    ],
    "topic1": [
-    "Data aggiuntiva",
+    "Una data in più!",
     "È ufficiale, altra data sabato sera! Vendite fra cinque minuti. Chi viene con me?",
     "Cinque minuti dopo, «Sabato insieme a vedere Miku» diventa «Sabato insieme a fare foto davanti al palazzetto»."
    ],
@@ -15757,7 +15757,7 @@ const locales = {
     "Se sabato è qui, come fa a essere alla stessa ora nella città accanto? Quale delle due è vera?"
    ],
    "say1F": [
-    "Cinque minuti bastano per rinnovare l’abbonamento? Dove sta la prevendita per gli iscritti?"
+    "Faccio in tempo a rinnovare l’abbonamento al canale in cinque minuti? Dov’è il link alla prevendita per gli abbonati?"
    ],
    "say1G": [
     "Appena parte «Two-Faced Lovers» devo premere tasti. Mi trovate un posto dove non prenda nessuno a gomitate?"
@@ -15805,7 +15805,7 @@ const locales = {
     "Chi viene in fila ai gadget? Mi serve qualcuno che mi tappi la bocca prima che dica «una cassa intera»."
    ],
    "say1V": [
-    "Viaggio, camera e ristorante prenotati. Manca solo una cosetta. Il diritto di entrare."
+    "Treno, albergo, pizzeria. Ho prenotato tutto. Mi manca solo un dettaglio. Il biglietto del concerto."
    ],
    "say1W": [
     "Ho due posti in auto. Quella coi capelli lunghi davanti è la bambola. Voi dietro."
@@ -15900,7 +15900,7 @@ const locales = {
     "Disegno pronto. Per non finire tagliate devono stare così vicine. Se l’ho fatto apposta? Sì."
    ],
    "say2U": [
-    "Non comprimete ancora. Tonda va benissimo per una spilletta da 58 mm. Chi chiede già se si può prendere solo quella a sinistra?"
+    "Aspettate a comprimere la foto! Tonda così è perfetta per una spilletta da 58 mm. Come sarebbe che vogliono già prenotare solo il personaggio a sinistra?"
    ],
    "say2V": [
     "La foto di gruppo a fine concerto. Ingrandite il mare verde. Quello col bastoncino scarico sono io."
@@ -15933,7 +15933,7 @@ const locales = {
     "Ho rinominato la chat «Quella della musica». Ora vi trovo con qualunque immagine."
    ],
    "q0": [
-    "Un amico manda quindici secondi di audio e chiede se li conosci. Rispondi…",
+    "Un amico ti manda un audio di quindici secondi e ti chiede se riconosci la canzone. Cosa rispondi?",
     "Sì! Quella che fa «Scialla, dai»!",
     "Aspetta, subito dopo Teto si gira.",
     "Canticchiata così non mi dice nulla. Prestami il tavolo che batto due colpi.",
@@ -15984,7 +15984,7 @@ const locales = {
     "Avevo sbagliato il conto. Ho aggiunto alla tabella l’armonia di Miku."
    ],
    "q6": [
-    "A tavola qualcuno dice «Piace anche a me Hatsune Miku». Prima risposta?",
+    "A tavola qualcuno dice «Anche a me piace Hatsune Miku». Qual è la prima cosa che rispondi?",
     "Aspetti anche tu il nuovo gioco di Sega?",
     "Ho più di seicento immagini di lei da sola. Bastano per una mostra personale?",
     "Che bella canzone hai scoperto di recente?",
@@ -16013,12 +16013,12 @@ const locales = {
     "Un assolo intero per MEIKO, per favore.",
     "È lontana la sala giochi? A fine raduno dovrebbe toccare a me.",
     "Possiamo avere stand vicini per scambiarci i fumetti?",
-    "Chi divide la stanza? Ho due set di bastoncini luminosi.",
+    "Chi vuole dividere la camera con me? Ho portato due set di bastoncini luminosi.",
     "Disegno omaggi sul posto. Mi prestate due penne?",
     "Nella foto mettetemi in fila con i veterani."
    ],
    "q10": [
-    "Il capo ti passa il microfono per scegliere il prossimo pezzo. Dici…",
+    "L’admin ti passa il microfono. Tocca a te scegliere il prossimo pezzo. Che cosa dici?",
     "«Senbonzakura». Questa la sapranno cantare tutti.",
     "Quella di prima, ma possiamo passare alla versione Virtual Singer?",
     "Aspettate, ho trovato la prima pubblicazione in assoluto.",
@@ -16026,7 +16026,7 @@ const locales = {
     "Posso chiedere UTAU? Decidiamolo prima di litigare altri tre giorni."
    ],
    "q11": [
-    "Il capo scioglie il gruppo. Cosa fai all’ultimo secondo?",
+    "L’admin sta per chiudere il gruppo. Che fai all’ultimo secondo?",
     "Salvo l’ultima schermata. Altre sette chat aspettano il finale.",
     "Salvo i file. Scopro che anche il link di riserva fissato in alto ha bisogno di un link di riserva.",
     "Finisco di mandare l’intervista sulle licenze di Crypton.",

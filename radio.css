@@ -71,3 +71,15 @@
 @media(max-height:660px){#air #entry{padding-block:9px max(10px,env(safe-area-inset-bottom))}#air #entry span{font-size:12px}#air #acceptDJ{padding:9px;font-size:14px}#copyDJ{padding-block:12px}#tuner{padding-block:6px 3px}#trackBar{padding-block:1px 6px}}
 @media(max-height:500px) and (min-width:481px){#dial>div,#copyDJ{padding-inline:15px}#copyDJ h1{font-size:28px}#entry{gap:10px}#tuner select,#trackDJ,#shuffleDJ{padding-block:3px;height:32px}}
 @media(prefers-reduced-motion:reduce){#tuner i:after{transition:none}}
+
+/* Extended broadcasts. Let the dialogue breathe on narrow receivers. */
+#copyDJ[data-feature] h1{font-size:clamp(32px,3.7vw,70px);margin:6px 0 24px;letter-spacing:-.025em}
+#copyDJ[data-feature] blockquote{color:#fff3dd;padding:2px 0 2px 1em;line-height:1.68}
+#copyDJ[data-feature] blockquote span{display:block}
+#copyDJ[data-feature] blockquote span+span{margin-top:.55em}
+#copyDJ[data-feature] aside{letter-spacing:.025em;margin-top:1.3em}
+#copyDJ[data-feature] aside:first-child{letter-spacing:.1em;font:800 .81em/1.6 monospace;margin-top:0}
+#copyDJ[data-feature] .legalDJ{color:#dbbdd9;line-height:1.65;font-family:inherit;font-size:.89em;font-weight:500;letter-spacing:0}
+#copyDJ[data-feature]:lang(th) h1{line-height:1.45;letter-spacing:0}
+@media(max-width:760px),(max-height:500px){#copyDJ[data-feature] h1{font-size:clamp(25px,6vw,37px);margin-bottom:16px}}
+
