@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17191e">
+<meta name="description" content="我是V家厨。啊，我也是！然而，这五个人却无法成为朋友。A到Z，外加五个隐藏角色。">
+<title>我们都是V家厨 · V家图鉴</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='12' fill='%2352e8ca'/%3E%3Cpath fill='%23171a20' d='M5 10h9l7 16 7-16h9L26 33h-10z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.5 4.9a5.6 5.6 0 0 0-7.9 0l-.6.7-.7-.7a5.6 5.6 0 0 0-7.8 8L12 21l8.5-8.1a5.6 5.6 0 0 0 0-8Z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.6 19.2 3 21l1.2-4.9C2.9 14.8 2 13.2 2 11.1 2 6.7 6.2 3 12 3s10 3.7 10 8.1c0 4.7-4.6 8.8-10 8.8a14.5 14.5 0 0 1-4.4-.7Z"/><path stroke-width="2.7" d="M7.8 11.8h.01m4.19 0h.01m4.19 0h.01"/></symbol>
+<symbol id="i-dice" viewBox="0 0 24 24"><g transform="rotate(-14 12 12)"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4"/><path d="M8.2 8.2h.01m7.6 0h.01M12 12h.01M8.2 15.8h.01m7.6 0h.01" stroke-width="2.9"/></g></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="M16.1 16.1 21.3 21.3"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H5A2.5 2.5 0 0 0 2.5 5v9A1.5 1.5 0 0 0 4 15.5h1"/></symbol>
+<symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="5.5" cy="18.5" rx="3.5" ry="2.5"/><ellipse cx="17.5" cy="16.5" rx="3.5" ry="2.5"/></symbol>
+<symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 10v4m4.5-9v14M12 2v20m4.5-15v10M21 9v6" stroke-width="2.5"/></symbol>
+<symbol id="i-group" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-16a4 4 0 0 1 0 8m2 2a6 5 0 0 1 4 5v1"/></symbol>
+</defs></svg>
+<header id="intro"><div class="wrap navrow">
+<a class="logo" href="#intro" aria-label="V家图鉴 首页">
+<svg width="43" height="40" viewBox="0 0 48 42" fill="none" aria-hidden="true">
+<path d="M6.8 25v-3.7C6.8 11.4 13.5 4 24 4s17.2 7.4 17.2 17.3V25" stroke="currentColor" stroke-width="4.3"/>
+<rect x="1" y="19" width="8" height="15" rx="3" fill="currentColor"/><rect x="39" y="19" width="8" height="15" rx="3" fill="currentColor"/>
+<path fill="currentColor" d="M11.6 23a8 8 0 0 1 8-8H28a8 8 0 0 1 8 8v5a8 8 0 0 1-8 8h-5.7l-7.8 4.2.5-5.8a7.5 7.5 0 0 1-3.4-6.4Z"/>
+<path stroke="#15171c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="m18.5 22.3 5.3 7.8 5.5-7.8"/>
+</svg><strong>V家图鉴</strong></a>
+<nav aria-label="互动">
+<button data-do="chat" aria-label="群聊现场"><svg class="ic"><use href="#i-chat"/></svg><span>群聊现场</span></button>
+<button data-do="dice" aria-label="随机一位"><svg class="ic"><use href="#i-dice"/></svg><span>随机一位</span></button>
+<button data-do="mine" class="mine"><svg class="ic"><use href="#i-heart"/></svg><span>我的成分</span><b id="num">0</b></button>
+</nav></div></header>
+<main>
+<section class="hero">
+<div class="wrap cover">
+<div class="preface">
+<h1>我们都是<span>V家厨</span></h1>
+<div class="prologue">
+<p><b>A</b>我是V家厨。</p>
+<p><b>B</b>啊，我也是……哈哈。</p>
+<p><b>C</b>哇，你们也是？！</p>
+<p><b>D</b>我们好好相处吧！</p>
+<p><b>E</b>没问题！</p>
+</div>
+<p class="punch">然而，这五个人却<span>无法成为朋友。</span></p>
+<div class="actions"><button class="primary" data-do="test"><svg class="ic"><use href="#i-wave"/></svg>测测我的成分</button><button class="secondary" data-do="game"><svg class="ic"><use href="#i-group"/></svg>拉个群试试</button></div>
+</div>
+<div class="art"><img src="./friends.png" alt="五个Q版虚拟歌手凑在一起看初音未来的手机，表情各异。" width="1774" height="887" fetchpriority="high"></div>
+</div>
+</section>
+<section class="wrap catalogue" id="catalogue" aria-label="群友分类">
+<div class="tools">
+<div id="cats" class="cats" role="group" aria-label="选择分类"></div>
+<div class="find"><svg class="ic"><use href="#i-search"/></svg><input id="q" type="search" placeholder="搜字母、歌名、梗…" autocomplete="off" aria-label="搜索类型、歌名、梗或字母"><button class="tiny" aria-label="清空搜索" data-do="clear" hidden><svg class="ic"><use href="#i-close"/></svg></button></div>
+</div>
+<div class="results" id="results" aria-live="polite" hidden></div>
+<div class="grid" id="grid"></div>
+<div class="finale" id="finale"><div><span>三个小时后，群里多了729条消息。</span><strong>所以那首歌到底叫什么？</strong></div><button class="primary" data-do="chat"><svg class="ic"><use href="#i-chat"/></svg>围观群聊</button></div>
+</section>
+</main>
+<footer class="wrap"><span>同好玩梗，测试结果仅供娱乐。</span><a href="#intro">回到开头</a></footer>
+<dialog id="panel" aria-labelledby="panelTitle"><div id="inner"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="./profiles.js"></script>
+<script src="./quiz.js"></script>
+<script src="./chat.js"></script>
+<script src="./app.js"></script>
+<script src="./activities.js"></script>
+</body>
+</html>
