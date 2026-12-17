@@ -36,3 +36,38 @@
 #entry button{font-size:15px;padding:12px}
 }
 @media(max-height:500px){#air{grid-template-columns:35% 65%;grid-template-rows:100%}#station{font-size:6vw}#tuner,#entry{padding-block:7px}#entry button{padding:6px}}
+
+#air{width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;border:0;border-radius:0;padding:0;overflow:hidden}
+#air:not([open]){display:none}
+#air::backdrop{background:#150e26}
+#dial{grid-template-rows:auto auto minmax(0,1fr) auto}
+#tuner{padding-bottom:9px;border:0}
+#tuner i:after{left:var(--needle,39%);transition:left .18s ease}
+#trackBar{display:flex;align-items:center;gap:12px;padding-block:3px 14px;border-bottom:1px solid #ffffff29;min-width:0}
+#stationLang,#trackDJ{cursor:pointer}
+#trackDJ{min-width:0;flex:1;max-width:100%;height:40px;padding:0 8px;background:#180e2b;color:#fff3dc;border:1px solid #805379;border-radius:6px;font-family:inherit;font-size:15px;font-weight:700;text-overflow:ellipsis}
+#shuffleDJ{width:42px;height:40px;background:#ff509d20;color:#ff87b9;border:1px solid #ff78aa80;border-radius:6px;flex:none}
+#shuffleDJ svg{width:23px;height:23px}
+#shuffleDJ:hover{color:#21102e;background:#ff9ab7}
+#nowDJ{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+#copyDJ{min-height:0;padding-top:clamp(18px,3vh,40px)}
+#copyDJ h1{white-space:normal;text-wrap:balance;line-height:1.2}
+#copyDJ blockquote{white-space:pre-line}
+#homeDJ{width:fit-content;max-width:100%;align-self:flex-start;min-height:38px;padding:6px 14px 6px 9px;border:1px solid #f48bb464;border-radius:30px;background:linear-gradient(104deg,#3d1837,#271d39);color:#ffbad6;gap:10px;font-size:14px;margin:0 0 10px;text-wrap:balance}
+#homeDJ b{color:#fff2da;font:italic 1000 15px/1 Arial;white-space:nowrap;letter-spacing:-.04em}
+#homeDJ svg{color:#61ffe7;width:22px;height:22px;flex:none}
+#homeDJ:hover{border-color:#ff7bac;background:#502242}
+#homeDJ span{border-left:1px solid #ff99be66;padding-left:10px}
+#replayDJ{flex:none}
+#air #acceptDJ{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:800px){#homeDJ{justify-self:center}}
+@media(max-width:760px){
+ #tuner{padding-block:8px 4px}
+ #trackBar{gap:8px;padding-block:3px 9px}
+ #trackDJ,#shuffleDJ{height:36px}
+ #trackDJ{font-size:14px}
+}
+@media(max-width:480px){footer.wrap{flex-wrap:wrap}#air{grid-template-rows:min(30dvh,270px) minmax(0,1fr);grid-template-columns:100%}}
+@media(max-height:660px){#air #entry{padding-block:9px max(10px,env(safe-area-inset-bottom))}#air #entry span{font-size:12px}#air #acceptDJ{padding:9px;font-size:14px}#copyDJ{padding-block:12px}#tuner{padding-block:6px 3px}#trackBar{padding-block:1px 6px}}
+@media(max-height:500px) and (min-width:481px){#dial>div,#copyDJ{padding-inline:15px}#copyDJ h1{font-size:28px}#entry{gap:10px}#tuner select,#trackDJ,#shuffleDJ{padding-block:3px;height:32px}}
+@media(prefers-reduced-motion:reduce){#tuner i:after{transition:none}}

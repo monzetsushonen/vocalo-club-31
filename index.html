@@ -8,14 +8,18 @@
 <title>我们都是V家厨 · V家图鉴</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='12' fill='%2352e8ca'/%3E%3Cpath fill='%23171a20' d='M5 10h9l7 16 7-16h9L26 33h-10z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="./style.css?v=32.18">
-<link rel="stylesheet" href="./radio.css?v=39">
+<link rel="stylesheet" href="./radio.css?v=40">
 </head>
 <body>
-<div id="air" hidden>
+<dialog id="air" aria-label="V-RADIO 39.0 FM">
 <div id="coverDJ"><img alt="Hatsune Miku · V-RADIO" src="./dj.webp" fetchpriority="high"><div id="station">V-RADIO<small>39.0 FM</small></div></div>
-<div id="dial"><div id="tuner"><b>ON AIR</b><i></i><select id="stationLang" aria-label="语言"><option value="zh-CN">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="fr">Français</option><option value="vi">Tiếng Việt</option><option value="es">Español</option><option value="th">ไทย</option><option value="ms">Bahasa Melayu</option><option value="id">Bahasa Indonesia</option><option value="pt">Português</option><option value="ru">Русский</option><option value="de">Deutsch</option><option value="it">Italiano</option></select></div>
-<article id="copyDJ" tabindex="0"></article>
-<div id="entry"><span id="noticeDJ"></span><button id="acceptDJ" aria-describedby="noticeDJ"></button></div></div></div>
+<div id="dial"><div id="tuner"><b>ON AIR</b><i></i><select id="stationLang" aria-label="语言"></select></div>
+<div id="trackBar">
+<select id="trackDJ"></select>
+<button id="shuffleDJ" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h2c6 0 8 14 14 14h2m-3-3 3 3-3 3M3 19h2c2 0 3-1 5-4m4-6c2-3 3-4 5-4h2m-3-3 3 3-3 3"/></svg></button>
+<span id="nowDJ" role="status"></span></div>
+<article id="copyDJ" tabindex="0" aria-labelledby="radioHeading"></article>
+<div id="entry"><span id="noticeDJ"></span><button id="acceptDJ" aria-describedby="noticeDJ"></button></div></div></dialog>
 <noscript>请启用 JavaScript · Please enable JavaScript.</noscript>
 <template id="clubDJ">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -47,6 +51,7 @@
 <section class="hero">
 <div class="wrap cover">
 <div class="preface">
+<button id="homeDJ" type="button" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-wave"/></svg><b>V-RADIO 39.0</b><span></span></button>
 <h1>我们都是<span>V家厨</span></h1>
 <div class="prologue">
 <p><b>A</b>我是V家厨。</p>
@@ -81,7 +86,8 @@
 <script src="./chat.js?v=32.18"></script>
 <script src="./locales.js?v=32.18"></script>
 <script src="./counter.js?v=32.18"></script>
-<script src="./radio.js?v=39"></script>
+<script src="./spots.js?v=40"></script>
+<script src="./radio.js?v=40"></script>
 
 
 

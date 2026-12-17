@@ -46,6 +46,7 @@ function localizePage(){
   selector.addEventListener('change',()=>{
     try{localStorage.setItem(localeKey,selector.value)}catch{}
     url.searchParams.set('lang',selector.value);
+    try{sessionStorage.setItem('vc31.radio.switch',url.href)}catch{}
     location.replace(url.href)
   });
   const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
@@ -60,7 +61,7 @@ function localizePage(){
   initCounter()
 }
 localizePage();
-window.addEventListener('DOMContentLoaded',()=>{
+function openRadioLink(){
   const fan=url.searchParams.get('fan')?.toUpperCase();
   if(Object.hasOwn(byId,fan)){
     detail(fan);
@@ -70,4 +71,4 @@ window.addEventListener('DOMContentLoaded',()=>{
     }
     if(stories[fan]&&url.searchParams.get("story")==="1")showEpisode()
   }
-});
+}
