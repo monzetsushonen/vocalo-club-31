@@ -51,7 +51,7 @@ function chooseCat(i){
   const b=cats.children[cat];cats.scrollLeft=b.offsetLeft-cats.clientWidth/2+b.clientWidth/2;
 }
 function modal(title,mark,body,foot){panel.dataset.page=mode;
-  inner.innerHTML='<div class="dialogTitle"><div class="headLeft">'+mark+'<h2 id="panelTitle">'+title+'</h2></div>'+(['detail','room','chat','report','poster'].includes(mode)?ClubShare.trigger(lang):'')+'<button class="dismiss" data-do="close" aria-label="'+tr("关闭")+'" autofocus>'+ic('close')+'</button></div>'+
+  inner.innerHTML='<div class="dialogTitle"><div class="headLeft">'+mark+'<h2 id="panelTitle">'+title+'</h2></div>'+(['detail','room','chat','report','poster','stage'].includes(mode)?ClubShare.trigger(lang):'')+'<button class="dismiss" data-do="close" aria-label="'+tr("关闭")+'" autofocus>'+ic('close')+'</button></div>'+
     '<div class="dialogBody">'+body+'</div>'+(foot?'<div class="footbar">'+foot+'</div>':'');
   if(!panel.open)panel.showModal();panel.scrollTop=0;$('.dismiss').focus({preventScroll:true});
 }

@@ -282,7 +282,12 @@ const ClubCards=(()=>{
     const site=u['我们都是V家厨'];
     const layout={code,site,kind:'home',id:'club',heading:site,tag:u['V家图鉴'],
       teaser:u['然而，这五个人却']+u['无法成为朋友。'],
-      bottom:u['V家图鉴    /    12 道题  ·  32 种群友'].split('/').pop().trim()};
+      bottom:u['V家图鉴    /    12 道题  ·  32 种群友'].split('/').pop().trim().replace('12','12 / 24')};
+    if(p.has('stage')){
+      const i=Number(p.get('stage'))-1;
+      if(Number.isInteger(i)&&skits[i])return {...layout,kind:'stage',id:'stage-'+(i+1),tag:stageWords[0],
+        issue:stageWords[actOf(i)]+' · '+num(i+1),heading:skits[i][0],teaser:skits[i][1]}
+    }
     if(p.has('radio')){
       const n=Number(p.get('radio')), {original,spots,features,labels,station}=radioAds[code];
       const feature=features[n-spots.length-2];
@@ -310,9 +315,9 @@ const ClubCards=(()=>{
     if(p.has('chat'))return {...layout,kind:'chat',id:'chat',heading:u['V家同好群（32）'],
       tag:u['群聊现场'],teaser:u['三个小时后，群里多了729条消息。']+' '+u['所以那首歌到底叫什么？']};
     if(document.querySelector('#panel[open]')&&['report','poster'].includes(mode)){
-      // The image shows the three results. Neither the link nor the QR contains answers or scores.
-      return {...layout,kind:'results',id:'top-3',tag:u['成分测试'],heading:u['我的成分  /  TOP 3'],
-        scores:leaders.slice(0,3).map(({id,points})=>[id,byId[id].name,points+' '+u['分']])}
+      // The image shows the results. Neither the link nor the QR contains answers or scores.
+      return {...layout,kind:'results',id:'top-'+leaders.length,tag:quizMode(play.ids.length),heading:showTie?tieLabel():quizTop(),
+        scores:leaders.map(({id,points})=>[id,byId[id].name,points+' '+u['分']])}
     }
     return layout
   }
@@ -440,7 +445,7 @@ const ClubCards=(()=>{
       text('FAN CLUB',x,357,108,w,mint,'italic 1000','Arial,sans-serif');
       rect(x,419,w,2,'#ffffff52');
       text('32 FAN TYPES',x,493,40,w,paper,850);
-      text('12 QUESTIONS    /    15 LANGUAGES',x,553,28,w,pink,750);
+      text('12 / 24 QUESTIONS   ·   15 LANGUAGES',x,553,28,w,pink,750);
       return canvas
     }
     circle(x+8,63,8,pink);
@@ -452,7 +457,7 @@ const ClubCards=(()=>{
     if(kind==='results'){
       text(data.heading,x,160,43,w,paper,850);
       data.scores.forEach(([id,name,points],i)=>{
-        const top=191+i*84,accent=[mint,pink,'#ffdd84'][i];
+        const top=data.scores.length>3?178+i*55:191+i*84,accent=[mint,pink,'#ffdd84','#b5a9ff','#93caff'][i];
         text(id,x,top+40,39,58,accent,900);
         text(name,x+74,top+38,32,380,paper,720);
         text(points,x+477,top+38,25,79,accent,700)

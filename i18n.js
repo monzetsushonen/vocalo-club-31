@@ -25,14 +25,11 @@ function localizeData(){
     [topic.title,topic.prompt,topic.ending]=terms['topic'+i];
     for(const [id] of profiles)topic.lines[id]=terms['say'+i+id][0]
   });
-  // Append choices so old saved option indices retain their meaning.
-  for(const [i,x,y] of [[2,'U','V'],[4,'AA','X'],[6,'Z','U'],[9,'V','Z']]){
-    testQuestions[i].options.push({ids:['AF',x,y]})
-  }
-  testQuestions[3].options.push({ids:['J','H','G']});
+  ui['搞笑剧场']=stageTranslations[lang][0][0];
   testQuestions.forEach((q,i)=>{
-    const [title,...options]=terms['q'+i];
-    q.title=title; q.options.forEach((o,j)=>o.text=options[j])
+    const values=quizRows[lang][i];
+    q.title=values[0];q.pass=values[9];
+    q.options.forEach((o,j)=>o.text=values[j+1])
   });
 }
 localizeData();
@@ -59,6 +56,12 @@ function localizePage(){
 }
 localizePage();
 function openRadioLink(){
+  const scene=url.searchParams.get('stage');
+  if(scene==='all'){stageMenu();return}
+  const index=Number(scene)-1;
+  if(Number.isInteger(index)&&index>=0&&index<skits.length){runStage(index);return}
+  const size=Number(url.searchParams.get('quiz'));
+  if([12,24].includes(size)){resumeQuiz(size);return}
   const fan=url.searchParams.get('fan')?.toUpperCase();
   if(Object.hasOwn(byId,fan)){
     detail(fan);

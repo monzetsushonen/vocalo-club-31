@@ -89,6 +89,12 @@ const ClubShare=(()=>{
           params.set('story','1');
           subtitle+=' · '+tr('群聊番外')
         }
+      }else if(mode==='stage'){
+        params.set('stage',String(stageIndex+1));
+        subtitle=stageWords[0]+' · '+skits[stageIndex][0]
+      }else if(mode==='report'||mode==='poster'){
+        params.set('quiz',String(play.ids.length));
+        subtitle=quizMode(play.ids.length)+' · '+tr('成分测试')
       }else if(mode==='room'){
         params.set('team',team.join('.'));params.set('topic',topic);
         subtitle=chatTopics[topic].title
@@ -114,7 +120,7 @@ const ClubShare=(()=>{
   }
   function links(url,title){
     const href=encodeURIComponent(url),caption=encodeURIComponent(title),post=caption+'%0A'+href;
-    const image=encodeURIComponent('https://monzetsushonen.github.io/vocalo-club-31/v-radio-39.jpg');
+    const image=encodeURIComponent('https://monzetsushonen.github.io/vocalo-club-31/v-radio-39-quiz.jpg');
     return {
       QQ:'https://connect.qq.com/widget/shareqq/index.html?url='+href+'&title='+caption+'&pics='+image,
       LINE:'https://social-plugins.line.me/lineit/share?url='+href+'&text='+caption,

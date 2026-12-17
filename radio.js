@@ -126,6 +126,7 @@
    air.remove();
    const tpl=$('clubDJ');
    tpl.replaceWith(tpl.content);
+   document.querySelector('.actions').inert=true;
    const label=radioAds[language].labels[0];
    $('homeDJ').querySelector('span').textContent=label;
    $('homeDJ').insertAdjacentHTML('afterend',ClubShare.trigger(language,true));
@@ -134,7 +135,7 @@
    active=true;
    for(const file of ['i18n','book','app','activities']){
      const js=document.createElement('script');
-     js.src='./'+file+'.js?v=51';
+     js.src='./'+file+'.js?v=52';
      const loaded=await new Promise(resolve=>{
        js.onload=()=>resolve(true);
        js.onerror=()=>resolve(false);
@@ -144,6 +145,7 @@
        const retry=document.createElement('button');retry.textContent='↻ '+radioAds[language].station[1];retry.onclick=()=>location.reload();document.body.prepend(retry);return
      }
    }
+   document.querySelector('.actions').inert=false;
    openRadioLink();
    if(!page.searchParams.has('fan')&&location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()
  }
