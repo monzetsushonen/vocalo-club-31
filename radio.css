@@ -83,3 +83,59 @@
 #copyDJ[data-feature]:lang(th) h1{line-height:1.45;letter-spacing:0}
 @media(max-width:760px),(max-height:500px){#copyDJ[data-feature] h1{font-size:clamp(25px,6vw,37px);margin-bottom:16px}}
 
+
+/* Share sheet */
+.shareBtn,#clubShare .shareHead>svg,#clubShare .shareNative svg{color:var(--green)}
+.shareBtn svg,#clubShare svg{width:21px;height:21px;flex:none}
+.shareBtn{background:#62ebd710;border:1px solid #5be4d66b;border-radius:50%;width:38px;height:38px;flex:none}
+.shareBtn:hover{background:#62ebd727}
+#trackBar .shareBtn{border-radius:6px;width:42px;height:40px;color:var(--sea)}
+#trackBar .shareBtn:hover{background:#6fffe9;color:#150e26}
+.clubLinks{display:flex;max-width:100%;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+.clubLinks #homeDJ{margin:0}
+.clubLinks .shareBtn{width:auto;min-height:38px;height:auto;padding:6px 14px 6px 11px;border-radius:24px;font-size:14px;gap:7px;overflow-wrap:anywhere}
+.clubLinks .shareBtn svg{width:18px;height:18px}
+.dialogTitle .shareBtn{margin-left:auto}
+.dialogTitle:has(.shareBtn){gap:10px}
+#volume .bookTools .shareBtn{border:0;color:var(--gold);background:transparent}
+#volume .bookTools .shareBtn:hover{background:#ffffff18}
+#clubShare{width:min(496px,94vw);max-width:none;max-height:90vh;max-height:90dvh;border:1px solid #595065;padding:0 22px 18px;border-radius:21px;background:radial-gradient(ellipse at 97% 0%,#49214050,transparent 60%),#211f29;color:#fff8f1;scrollbar-color:#70627c transparent}
+#clubShare::backdrop{background:#0d071ab0}
+.shareHead,.shareCopy,.shareOption{display:flex;align-items:center;gap:10px}
+.shareHead{position:sticky;top:0;z-index:1;background:#231f2af7;padding:14px 22px 10px;margin-inline:-22px;border-bottom:1px solid #ffffff12}
+.shareHead h2{font-size:21px;margin:0;overflow-wrap:anywhere}
+.shareClose{margin-left:auto;font:400 30px/1 Arial;flex:none;border-radius:50%;width:36px;height:36px;background:#ffffff0d}
+.shareClose:hover{background:#ffffff1c}
+.shareSubject{color:#ffc1dc;line-height:1.4;font-size:15px;font-weight:650;overflow-wrap:anywhere;margin:15px 0 12px}
+.shareCopy{border:1px solid #6d607b;background:#16131c;border-radius:12px;gap:4px;padding:4px}
+.shareCopy input{padding:5px 8px;color:#fff;font-size:16px;flex:1;width:0}
+.shareCopy button{min-height:38px;max-width:60%;background:#61efda;color:#12262b;border-radius:8px;font-size:14px;padding:7px 12px;overflow-wrap:anywhere}
+.shareCopy button:hover{background:#94fff1}
+.shareOption{cursor:pointer;font-size:14px;color:#e6dfeb;min-height:44px;margin:4px 0 6px}
+.shareOption input{width:17px;height:17px;accent-color:#57efce;flex:none;cursor:pointer}
+.shareGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.shareGrid a,.shareGrid button{display:flex;align-items:center;justify-content:flex-start;flex-direction:column;border-radius:12px;gap:7px;padding:9px 0;color:#faf8ff;font:600 13px/1.25 system-ui,sans-serif}
+.shareGrid :is(a,button):hover,.shareGrid [aria-expanded=true],.shareNative:hover{background:#ffffff10}
+.shareGrid i{border-radius:15px;display:grid;place-content:center;width:46px;height:46px;color:white;background:var(--badge);box-shadow:inset 0 1px 1px #fff3;font:800 20px/1 Arial,sans-serif;letter-spacing:-1px}
+.shareGrid [data-network=LINE] i{font-size:15px}
+.shareGrid [data-network=Facebook] i{font-size:34px}
+.shareGrid [data-network=Telegram] i{border-radius:50%}
+.shareGrid button i{font-size:21px;letter-spacing:-3px}
+#shareQR{margin-top:12px;text-align:center;color:#d8d3dc}
+#shareQR img{width:min(245px,100%);border-radius:10px;display:block;margin:auto;image-rendering:pixelated}
+#shareQR p{font-size:14px;line-height:1.5;margin:8px auto;max-width:36ch}
+.shareNative{width:100%;border-radius:12px;min-height:42px;margin-top:13px;padding:6px 8px;color:#c6fff4;border:1px solid #5be4d66b}
+#clubShare [role=status]{color:#86ffe8;font-size:14px;text-align:center}
+#clubShare [role=status]:not(:empty){margin-top:12px}
+@media(max-width:800px){.clubLinks{justify-content:center}}
+@media(max-width:600px){#trackBar .shareBtn{height:36px;width:38px}}
+@media(max-height:500px) and (min-width:481px){#trackBar .shareBtn{height:32px}}
+@media(max-width:480px){
+ #clubShare{padding-inline:13px}.shareHead{margin-inline:-13px;padding-inline:13px}
+ .shareGrid{gap:2px}.shareGrid a,.shareGrid button{font-size:11px}
+ .dialogTitle:has(.shareBtn){padding-inline:12px;gap:6px}
+}
+@media(max-width:380px){.shareGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.shareGrid a,.shareGrid button{flex-direction:row;gap:4px;font-size:11px}.shareGrid i{width:30px;height:30px;border-radius:10px;font-size:14px}.shareGrid [data-network=LINE] i{font-size:11px}.shareGrid [data-network=Facebook] i{font-size:22px}.shareGrid button i{font-size:14px}.shareGrid>a:last-child{grid-column:2}}
+
+#clubShare .shareGrid svg{width:30px;height:30px}
+@media(max-width:380px){#clubShare .shareGrid svg{width:21px;height:21px}}

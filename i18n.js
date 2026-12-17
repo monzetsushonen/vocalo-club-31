@@ -1,9 +1,6 @@
 // One language per page load, so saved letter IDs and quiz weights never depend on language.
 const url=new URL(location.href);
-const localeKey='vclub.locale.v1';
-let lang=url.searchParams.get('lang');
-if(!Object.hasOwn(locales,lang))try{lang=localStorage.getItem(localeKey)}catch{}
-if(!Object.hasOwn(locales,lang))lang='zh-CN';
+const lang=typeof ClubLanguage==='object'?ClubLanguage.initial(url):url.searchParams.get('lang');
 const {ui,book:B,data:terms,stories,misheard}=locales[lang];
 const tr=(key,n)=>n==null?ui[key]??key:(ui[key]??key).replace('{n}',String(n));
 const plain=s=>s.replaceAll('[[','').replaceAll(']]','');
@@ -42,10 +39,10 @@ localizeData();
 function localizePage(){
   document.documentElement.lang=lang;
   const selector=document.getElementById('lang');
+  selector.add(new Option(ClubShare.autoLabel(lang),'auto'));
   selector.value=lang;
   selector.addEventListener('change',()=>{
-    try{localStorage.setItem(localeKey,selector.value)}catch{}
-    url.searchParams.set('lang',selector.value);
+    ClubLanguage.save(url,selector.value);
     try{sessionStorage.setItem('vc31.radio.switch',url.href)}catch{}
     location.replace(url.href)
   });
@@ -67,8 +64,17 @@ function openRadioLink(){
     detail(fan);
     if(fan==='Y'&&url.searchParams.get('book')==='1'){
       const n=Number(url.searchParams.get('chapter'));
-      openBook(Number.isInteger(n)&&n>0&&n<=sources.length?n+1:0)
+      openBook(url.searchParams.get('chapter')==='toc'?1:Number.isInteger(n)&&n>0&&n<=sources.length?n+1:0)
     }
     if(stories[fan]&&url.searchParams.get("story")==="1")showEpisode()
+   }else if(url.searchParams.get('chat')==='1'){
+    chat()
+  }else if(url.searchParams.has('team')){
+    const ids=url.searchParams.get('team').split('.');
+    const n=Number(url.searchParams.get('topic'));
+    if(ids.length>=3&&ids.length<=5&&new Set(ids).size===ids.length&&ids.every(id=>Object.hasOwn(byId,id))&&
+       Number.isInteger(n)&&n>=0&&n<chatTopics.length){
+      team=ids;topic=n;conversation()
+    }
   }
 }

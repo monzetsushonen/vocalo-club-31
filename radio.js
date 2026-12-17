@@ -5,11 +5,11 @@
  const copy=$('copyDJ'), accept=$('acceptDJ'), notice=$('noticeDJ');
  pick.append(...Array.from($('clubDJ').content.querySelector('#lang').options,option=>option.cloneNode(true)));
  const page=new URL(location.href);
- let language=page.searchParams.get('lang');
- if(!Object.hasOwn(radioAds,language))try{language=localStorage.getItem('vclub.locale.v1')}catch{}
- if(!Object.hasOwn(radioAds,language))language='zh-CN';
+ let language=ClubLanguage.initial(page), preference;
+ const autoOption=new Option(ClubShare.autoLabel(language),'auto');
+ pick.add(autoOption);
  const size=1+radioAds[language].spots.length+radioAds[language].features.length;
- const rotationKey='vc31.radio.rotation.2';
+ const rotationKey='vc31.radio.rotation.3';
  let state={last:-1,bag:[]}, number, active=false, savedTitle;
  // A shuffle bag gives every spot one turn before repeating, even on reload.
  function tune(request){
@@ -41,6 +41,10 @@
    $('tuner').querySelector('b').textContent=on;
    $('coverDJ').querySelector('img').alt=miku+' · V-RADIO';
    air.lang=code;
+   autoOption.text=ClubShare.autoLabel(code);
+   const old=air.querySelector('.shareBtn');
+   if(!old)shuffle.insertAdjacentHTML('afterend',ClubShare.trigger(code));
+   else if(old.dataset.share!==code)old.outerHTML=ClubShare.trigger(code);
    if(!active)document.documentElement.lang=code;
    pick.setAttribute('aria-label',loc.ui['语言']);
    track.setAttribute('aria-label',select);
@@ -103,13 +107,16 @@
  air.addEventListener('cancel',event=>{event.preventDefault();if(active)leave()});
  track.onchange=()=>tune(track.selectedIndex);
  shuffle.onclick=()=>tune();
- pick.onchange=draw;
+ pick.onchange=()=>{
+   preference=pick.value;
+   if(preference==='auto')pick.value=ClubLanguage.detect();
+   draw()
+ };
  accept.onclick=()=>{
    if(active){leave();return}
-   if(pick.value!==language){
+   if(preference){
      language=pick.value;
-     page.searchParams.set('lang',language);
-     try{localStorage.setItem('vclub.locale.v1',language)}catch{}
+     ClubLanguage.save(page,preference);
      history.replaceState(null,'',page.href)
    }
    leave();
@@ -121,12 +128,13 @@
    tpl.replaceWith(tpl.content);
    const label=radioAds[language].labels[0];
    $('homeDJ').querySelector('span').textContent=label;
+   $('homeDJ').insertAdjacentHTML('afterend',ClubShare.trigger(language,true));
    $('replayDJ').setAttribute('aria-label',label+' · V-RADIO 39.0 FM');
    $('homeDJ').onclick=$('replayDJ').onclick=()=>show();
    active=true;
    for(const file of ['i18n','book','app','activities']){
      const js=document.createElement('script');
-     js.src='./'+file+'.js?v='+(file==='i18n'?'40':'32.18');
+     js.src='./'+file+'.js?v=50';
      const loaded=await new Promise(resolve=>{
        js.onload=()=>resolve(true);
        js.onerror=()=>resolve(false);

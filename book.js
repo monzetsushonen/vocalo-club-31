@@ -162,7 +162,7 @@ const lastPage=sources.length+1;
 function changePage(number){
   const from=page;
   page=Math.min(lastPage,Math.max(0,number));
-  const top='<div class="bookTools">'+jump('close','‹ '+B[7])+'<span aria-hidden="true">✦</span>'+jump(page===1?0:1,page===1?B[5]:B[6])+'</div>';
+  const top='<div class="bookTools">'+jump('close','‹ '+B[7])+(typeof ClubShare==='object'?ClubShare.trigger(lang):'<span aria-hidden="true">✦</span>')+jump(page===1?0:1,page===1?B[5]:B[6])+'</div>';
   let content;
   if(!page){
     const resume=bookmark?jump(bookmark+1,shelf[4]+' · '+folio(bookmark)+'　'+B[13+(bookmark-1)*4],'resume'):'';
