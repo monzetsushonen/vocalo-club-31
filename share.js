@@ -114,8 +114,9 @@ const ClubShare=(()=>{
   }
   function links(url,title){
     const href=encodeURIComponent(url),caption=encodeURIComponent(title),post=caption+'%0A'+href;
+    const image=encodeURIComponent('https://monzetsushonen.github.io/vocalo-club-31/v-radio-39.jpg');
     return {
-      QQ:'https://connect.qq.com/widget/shareqq/index.html?url='+href+'&title='+caption,
+      QQ:'https://connect.qq.com/widget/shareqq/index.html?url='+href+'&title='+caption+'&pics='+image,
       LINE:'https://social-plugins.line.me/lineit/share?url='+href+'&text='+caption,
       Facebook:'https://www.facebook.com/sharer/sharer.php?u='+href,
       X:'https://twitter.com/intent/tweet?url='+href+'&text='+caption,
@@ -123,7 +124,7 @@ const ClubShare=(()=>{
       Reddit:'https://www.reddit.com/submit?url='+href+'&title='+caption,
       WhatsApp:'https://wa.me/?text='+post,
       Telegram:'https://t.me/share/url?url='+href+'&text='+caption,
-      VK:'https://vk.com/share.php?url='+href+'&title='+caption
+      VK:'https://vk.com/share.php?url='+href+'&title='+caption+'&image='+image
     }
   }
   // Use links, never third-party SDKs. No platform receives a URL when the dialog opens.
@@ -138,15 +139,109 @@ const ClubShare=(()=>{
     ['Facebook','f','#1465e0'],['X',cross,'#08080c'],['Threads','@','#19181e'],
     ['Reddit',alien,'#d83900'],['WhatsApp',phoneMark,'#008459'],['Telegram',plane,'#097bad'],['VK','VK','#235fe6']
   ];
+  // Sharing APIs need a user gesture. Prepare the PNG before enabling any button.
+  function prepareCard(dialog,code,url,title){
+    const t=ClubCards.labels[code],find=s=>dialog.querySelector(s);
+    const image=find('#shareCard'),save=find('#saveCard'),send=find('#sendCard'),copy=find('#copyCard');
+    const frame=find('.cardFrame'),retry=find('#retryCard'),state=find('#cardState'),hint=find('.cardHint');
+    let current=null,version=0;
+    const card=ClubCards.capture(code,url);
+    const canCopy=!!(navigator.clipboard?.write&&window.ClipboardItem&&
+      (!ClipboardItem.supports||ClipboardItem.supports('image/png')));
+    const message=s=>{state.textContent=s};
+    const release=()=>{
+      if(current)URL.revokeObjectURL(current.src);
+      current=null
+    };
+    dialog.addEventListener('close',()=>{version++;release()});
+    copy.onclick=async()=>{
+      const item=current;
+      if(!item)return;
+      try{
+        await navigator.clipboard.write([new ClipboardItem({'image/png':item.blob})]);
+        if(current===item)message(t[3])
+      }catch{if(current===item)message(t[8])}
+    };
+    send.onclick=async()=>{
+      const item=current;
+      if(!item?.payload)return;
+      try{
+        await navigator.share(item.payload)
+      }catch(e){
+        if(current!==item)return;
+        if(e.name==='AbortError'){message(t[9]);return}
+        // Some mobile targets accept an image alone but reject a URL alongside it.
+        if(item.payload.url){
+          item.payload={files:item.payload.files};
+          try{await navigator.share(item.payload);return}
+          catch(err){if(err.name==='AbortError')return}
+        }
+        send.hidden=true;hint.textContent=t[4];
+        save.focus()
+      }
+    };
+    async function render(){
+      const id=++version,href=url.href;
+      release();frame.setAttribute('aria-busy','true');
+      image.hidden=true;save.hidden=copy.hidden=send.hidden=retry.hidden=true;
+      save.removeAttribute('href');image.removeAttribute('src');hint.textContent='';
+      message(t[5]);
+      try{
+        const canvas=await ClubCards.paint(card,href);
+        if(id!==version||!dialog.open)return;
+        const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+        if(id!==version||!dialog.open)return;
+        if(!blob)throw Error('PNG export failed');
+        const name='vocalo-'+card.id+'-'+code+'.png';
+        const src=URL.createObjectURL(blob);
+        current={blob,src};
+        image.alt=t[12]+' · '+(card.scores?card.scores.map(row=>row.join(' ')).join(', '):title);
+        image.src=src;
+        save.download=name;save.href=src;
+        image.hidden=save.hidden=false;
+        copy.hidden=!canCopy;
+        try{
+          if(navigator.share&&navigator.canShare&&typeof File==='function'){
+            const files=[new File([blob],name,{type:'image/png'})];
+            if(navigator.canShare({files})){
+              const mix={files,url:href,title};
+              current.payload=navigator.canShare(mix)?mix:{files};
+              send.hidden=false
+            }
+          }
+        }catch{/* Download and clipboard do not require a system share sheet. */}
+        hint.textContent=send.hidden?t[4]:t[13];
+        message('')
+      }catch{
+        if(id!==version)return;
+        retry.hidden=false;message(t[6])
+      }finally{
+        if(id===version)frame.setAttribute('aria-busy','false')
+      }
+    }
+    retry.onclick=render;
+    return render
+  }
+
+  const icon=path=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="'+path+'"/></svg>';
   function show(code){
     const [heading,copy,copied,more,instructions,pin,manual]=words(code);
     const {url,title}=destination(code);
+    const t=ClubCards.labels[code];
     const dialog=document.createElement('dialog');
     dialog.id='clubShare';dialog.lang=code;dialog.setAttribute('aria-labelledby','shareHeading');
     const native=typeof navigator.share==='function';
     dialog.innerHTML='<div class="shareHead">'+glyph+'<h2 id="shareHeading">'+heading+'</h2>'+
       '<button class="shareClose" type="button" aria-label="'+locales[code].ui['关闭']+'">×</button></div>'+
       '<p class="shareSubject"></p>'+
+      '<figure class="cardFrame"><img hidden id="shareCard" alt=""></figure>'+
+      '<div class="cardActions">'+
+        '<button type="button" hidden id="sendCard">'+glyph+t[0]+'</button>'+
+        '<a hidden id="saveCard">'+icon('M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5')+t[1]+'</a>'+
+        '<button type="button" hidden id="copyCard">'+icon('M9 9h12v12H9zM5 15H3V3h12v2')+t[2]+'</button>'+
+      '</div><p class="cardHint"></p>'+
+      '<div role="status" aria-live="polite" id="cardState"></div><button hidden type="button" id="retryCard">'+t[15]+'</button>'+
+      '<div class="shareRule">'+t[14]+'</div>'+
       '<div class="shareCopy"><input readonly aria-label="URL"><button type="button">'+copy+'</button></div>'+
       '<label class="shareOption"><input type="checkbox">'+pin+'</label>'+
       '<div class="shareGrid"></div><div id="shareQR" hidden><img alt="WeChat QR"><p>'+instructions+'</p></div>'+
@@ -154,7 +249,8 @@ const ClubShare=(()=>{
       '<div role="status" aria-live="polite"></div>';
     const find=s=>dialog.querySelector(s);
     find('.shareSubject').textContent=title;
-    const qr=find('#shareQR'),field=find('.shareCopy input'),lock=find('.shareOption input'),status=find('[role=status]');
+    const qr=find('#shareQR'),field=find('.shareCopy input'),lock=find('.shareOption input'),status=find('[role=status]:last-child');
+    const renderCard=prepareCard(dialog,code,url,title);
     for(const [name,icon,color] of badges){
       const wechat=name==='WeChat',item=document.createElement(wechat?'button':'a');
       if(wechat){
@@ -163,7 +259,7 @@ const ClubShare=(()=>{
           qr.hidden=!qr.hidden;
           item.setAttribute('aria-expanded',String(!qr.hidden));
           if(!qr.hidden){
-            find('img').src=qrImage(field.value);
+            find('#shareQR img').src=qrImage(field.value);
             qr.scrollIntoView({block:'nearest'})
           }
         }
@@ -180,7 +276,8 @@ const ClubShare=(()=>{
       field.value=url.href;field.scrollLeft=0;status.textContent='';
       const routes=links(url.href,title);
       for(const item of dialog.querySelectorAll('[data-network]'))item.href=routes[item.dataset.network];
-      if(!qr.hidden)find('img').src=qrImage(url.href)
+      if(!qr.hidden)find('#shareQR img').src=qrImage(url.href);
+      renderCard()
     }
     lock.onchange=update;
     field.onclick=()=>field.select();
@@ -208,7 +305,7 @@ const ClubShare=(()=>{
       if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()
     };
     dialog.onclose=()=>dialog.remove();
-    update();document.body.append(dialog);dialog.showModal()
+    document.body.append(dialog);dialog.showModal();update()
   }
   document.addEventListener('click',e=>{
     const button=e.target.closest('button[data-share]');

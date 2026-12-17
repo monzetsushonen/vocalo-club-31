@@ -139,3 +139,37 @@
 
 #clubShare .shareGrid svg{width:30px;height:30px}
 @media(max-width:380px){#clubShare .shareGrid svg{width:21px;height:21px}}
+
+/* Image and link sharing remain separate so a platform link never implies a file upload. */
+#clubShare{width:min(530px,95vw);max-height:94vh;max-height:94dvh}
+#clubShare .shareHead{padding-block:9px;background:#231f2b}
+#clubShare .shareSubject{margin:10px 0;font-size:14px}
+.cardFrame{position:relative;min-height:4em;margin:0;overflow:hidden;border-radius:12px;box-shadow:0 0 0 1px #ffd6e820;background:#15131d}
+.cardFrame[aria-busy=true]{aspect-ratio:1200/630}
+#shareCard{display:block;width:100%;height:auto;aspect-ratio:1200/630;-webkit-touch-callout:default;user-select:auto}
+#clubShare .cardActions{display:flex;gap:7px;align-items:stretch;justify-content:center;margin-top:12px}
+#clubShare .cardActions:has(+.cardHint:empty){margin-top:0}
+.cardActions :is(button,a){display:flex;min-width:0;flex:1 1 auto;align-items:center;justify-content:center;gap:6px;padding:8px 7px;border-radius:10px;min-height:41px;text-align:center;line-height:1.25;font-size:14px;font-weight:680;background:#373440;border:1px solid #ffffff20;color:#fff8f0;overflow-wrap:anywhere}
+.cardActions :is(button,a):hover{background:#4a4557}
+#clubShare .cardActions svg{width:18px;height:18px;flex:none}
+#sendCard,#sendCard[hidden]+#saveCard{background:#66efd8;color:#10242c}
+#sendCard:hover,#sendCard[hidden]+#saveCard:hover{background:#adffed}
+#retryCard{margin:10px auto 0;display:flex;color:#7af4dc}
+.cardHint{margin:8px 0;font-size:13px;line-height:1.45;color:#c7c0d1;text-wrap:pretty}
+.cardHint:empty{display:none}
+.shareRule{display:flex;align-items:center;gap:12px;color:#e9daed;font-size:14px;font-weight:640;margin:12px 0 9px}
+.shareRule::after{height:1px;background:#ffffff24;content:'';flex:1}
+#clubShare .shareCopy button{background:#3a3446;color:#fff}
+#clubShare .shareCopy button:hover{background:#51465f}
+#clubShare .shareOption{margin:0;min-height:38px}
+#clubShare .shareGrid{row-gap:2px}
+#clubShare .shareGrid :is(a,button){padding:6px 0}
+#clubShare [role=status]:not(:empty){margin:6px 0}
+@media(max-width:440px){
+ #clubShare .cardActions{gap:5px}
+ .cardActions :is(button,a){font-size:13px;gap:4px;padding-inline:6px}
+ #clubShare .cardActions:has(#sendCard:not([hidden])){display:grid;grid-template-columns:1fr 1fr}
+ #sendCard{grid-column:1/-1}
+ #clubShare .cardActions:has(#copyCard[hidden]){display:flex}
+}
+@media(max-height:720px){#clubShare .shareHead{padding-block:5px}#clubShare .shareGrid i{max-width:36px;max-height:36px;border-radius:11px}}
