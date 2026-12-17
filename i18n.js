@@ -1,0 +1,69 @@
+// One language per page load, so saved letter IDs and quiz weights never depend on language.
+const url=new URL(location.href);
+const localeKey='vclub.locale.v1';
+let lang=url.searchParams.get('lang');
+if(!Object.hasOwn(locales,lang))try{lang=localStorage.getItem(localeKey)}catch{}
+if(!Object.hasOwn(locales,lang))lang='zh-CN';
+const {ui,book:B,data:terms,stories,misheard}=locales[lang];
+const tr=(key,n)=>n==null?ui[key]??key:(ui[key]??key).replace('{n}',String(n));
+const plain=s=>s.replaceAll('[[','').replaceAll(']]','');
+function quoted(text){
+  const [left,right]=({'zh-Hant':['「','」'],ja:['「','」'],fr:['« ',' »'],es:['«','»']})[lang]||['“','”'];
+  return left+text+right
+}
+function localizeData(){
+  for(const p of profiles){
+    const id=p[0],v=terms[id],count=p[3].length;
+    p[1]=v[0]; p[2]=v[1]; extra[id]=v.slice(2,4);
+    p[3]=v.slice(4,4+count); p[4]=v.length>5+count?v[4+count]:'';
+    resultPuns[id]=v.at(-1);
+  }
+  const af=terms.AF;
+  profiles.push(['AF',af[0],af[1],af.slice(4,6),af[6],'MIKU EXPO 2019 ASIA happi 大红袍 大紅袍 法披 法被']);
+  extra.AF=af.slice(2,4); resultPuns.AF=af[7];
+  ending.forEach((row,i)=>row[1]=terms['end'+i][0]);
+  ending.splice(15,0,['AF',terms.end18[0]]);
+  chatTopics.forEach((topic,i)=>{
+    [topic.title,topic.prompt,topic.ending]=terms['topic'+i];
+    for(const [id] of profiles)topic.lines[id]=terms['say'+i+id][0]
+  });
+  // Append choices so old saved option indices retain their meaning.
+  for(const [i,x,y] of [[2,'U','V'],[4,'AA','X'],[6,'Z','U'],[9,'V','Z']]){
+    testQuestions[i].options.push({ids:['AF',x,y]})
+  }
+  testQuestions[3].options.push({ids:['J','H','G']});
+  testQuestions.forEach((q,i)=>{
+    const [title,...options]=terms['q'+i];
+    q.title=title; q.options.forEach((o,j)=>o.text=options[j])
+  });
+}
+localizeData();
+function localizePage(){
+  document.documentElement.lang=lang;
+  const selector=document.getElementById('lang');
+  selector.value=lang;
+  selector.addEventListener('change',()=>{
+    try{localStorage.setItem(localeKey,selector.value)}catch{}
+    url.searchParams.set('lang',selector.value);
+    location.replace(url.href)
+  });
+  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  for(let n=walker.nextNode();n;n=walker.nextNode()){
+    if(Object.hasOwn(ui,n.data))n.data=tr(n.data)
+  }
+  for(const attr of ['placeholder','aria-label','alt']){
+    document.querySelectorAll('['+attr+']').forEach(el=>el.setAttribute(attr,tr(el.getAttribute(attr))))
+  }
+  document.title=tr('我们都是V家厨')+' · '+tr('V家图鉴');
+  document.querySelector('meta[name="description"]').content=tr('我是V家厨。')+' '+tr('啊，我也是……哈哈。')+' '+tr('然而，这五个人却')+tr('无法成为朋友。');
+  initCounter()
+}
+localizePage();
+window.addEventListener('DOMContentLoaded',()=>{
+  const fan=url.searchParams.get('fan')?.toUpperCase();
+  if(Object.hasOwn(byId,fan)){
+    detail(fan);
+    if(fan==='Y'&&url.searchParams.get('book')==='1')openBook()
+    if(stories[fan]&&url.searchParams.get("story")==="1")showEpisode()
+  }
+});
