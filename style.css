@@ -154,11 +154,11 @@ dialog[data-page=setup]{width:min(735px,94vw)}
 .langMenu:after{content:"";position:absolute;right:14px;top:14px;width:6px;height:6px;transform:rotate(45deg);border:solid #bfc1cd;border-width:0 1.6px 1.6px 0;pointer-events:none}
 .langMenu select{font-weight:550;line-height:1.3;font-family:inherit;font-size:.9rem;appearance:none;cursor:pointer;padding:7px 29px 7px 36px;color:inherit;background:transparent;border:0;border-radius:22px}
 .langMenu option{background:#282a31;color:#fff}
-#visitor{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;margin:7px auto 0;font-size:.85rem;min-height:26px;letter-spacing:.018em;color:#bdc1ce;font-weight:500}
-#visitor:disabled{opacity:1;cursor:default}
-#visitor b{display:inline-block;font:700 1rem/1.36 ui-monospace,Consolas,monospace;letter-spacing:.14em;background:#152b2d;color:#76f6d9;box-shadow:0 0 0 1px #34736a88 inset;border-radius:6px;padding:2px 7px 2px 9px}
+:is(#visitor,#visitTotal){display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;margin:7px auto 0;font-size:.85rem;min-height:26px;letter-spacing:.018em;color:#bdc1ce;font-weight:500}
+:is(#visitor,#visitTotal):disabled{opacity:1;cursor:default}
+:is(#visitor,#visitTotal) b{display:inline-block;font:700 1rem/1.36 ui-monospace,Consolas,monospace;letter-spacing:.14em;background:#152b2d;color:#76f6d9;box-shadow:0 0 0 1px #34736a88 inset;border-radius:6px;padding:2px 7px 2px 9px}
 #visitor:enabled span{color:var(--pink)}
-#visitor span:empty{display:none}
+:is(#visitor,#visitTotal) span:empty{display:none}
 :root:not(:lang(zh)) h1{font-size:clamp(2.2rem,3.6vw,3rem);white-space:normal;line-height:1.08;text-wrap:balance}
 :root:not(:lang(zh)) h1 span{margin:0}
 :root:lang(ko) h1,:root:lang(ja) h1{line-height:1.3;font-size:clamp(1.9rem,3.5vw,2.9rem);word-break:keep-all}
@@ -233,8 +233,8 @@ dialog[data-page=setup]{width:min(735px,94vw)}
  :root:not(:lang(zh)) .preface h1{font-size:clamp(1.7rem,7.7vw,2.65rem);text-align:center}
  nav button:not(.mine) span{display:none}
  nav button:not(.mine){width:34px}
- #visitor{font-size:.775rem;margin-top:9px;gap:4px}
- #visitor b{font-size:.9rem}
+ :is(#visitor,#visitTotal){font-size:.775rem;margin-top:9px;gap:4px}
+ :is(#visitor,#visitTotal) b{font-size:.9rem}
  .bookPromo{padding:16px 19px}
 }
 @media(max-width:585px){
@@ -273,3 +273,64 @@ dialog[data-page=setup]{width:min(735px,94vw)}
 
 .moreText p{white-space:pre-line}
 .closing.mixEvent{font-size:.93rem;background:#292735;border:1px dashed #595073;color:#dfd2f5;padding:13px;border-radius:10px;line-height:1.65}
+
+/* Reader, volume I */
+#volume{width:min(505px,93vw)}
+.gilt p{letter-spacing:.075em}
+.gilt .turn{margin-bottom:23px}
+.resume{display:block;max-width:97%;color:#f9e9c7;font:500 .91rem/1.55 system-ui;overflow-wrap:anywhere;margin:-6px auto 16px;padding:4px 8px}
+.resume:hover,.chapterShare button:hover{text-decoration:underline;text-underline-offset:4px}
+.rubric,.contents h3{text-align:center;font-size:.91rem;letter-spacing:.04em;line-height:1.4;color:#815a26}
+.rubric{margin:11px 0 0}
+.rubric+h2{margin:12px 0 20px}
+.contents h3{margin:20px 0 4px;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600}
+.contents h3:before,.contents h3:after{content:'';height:1px;background:#b7935d60;flex:1;min-width:5px}
+.contents h3 i{font:italic 1.1rem Georgia}
+.contents button{padding:11px 5px;line-height:1.5;font-family:inherit;font-weight:500;align-items:center}
+.contents button:hover,.contents button.marked{background:#dab97629;color:#064733}
+.contents button.marked b{color:#996535}
+.chapterShare{display:flex;justify-content:center;margin-top:20px}
+.chapterShare button,.chapterShare input{color:#175d44;font:500 .86rem/1.5 system-ui;border:1px solid #5d886c66;background:transparent;border-radius:5px;padding:8px 12px}
+.chapterShare input{width:100%}
+.bookTools.bottom button{max-width:43%;overflow-wrap:anywhere}
+.visitors{display:grid;justify-items:center;text-align:center;line-height:1.35}
+.visitors #visitTotal{color:#c2c7d4;margin-top:4px}
+.visitors #visitTotal b{background:#292636;color:#e5cdfd;box-shadow:0 0 0 1px #9883d145 inset}
+#visitTotal:enabled:hover{text-decoration:underline;text-underline-offset:3px}
+.visitors button{max-width:100%;overflow-wrap:anywhere}
+@media(min-width:801px){.art img{max-height:clamp(244px,23.7vw,328px);object-fit:contain}.art{width:56%}.cover{min-height:clamp(334px,31vw,421px)}}
+.langMenu select{max-width:190px;text-overflow:ellipsis}
+@media(max-width:585px){.langMenu select{max-width:140px}.bookTools button{font-size:.85rem}.leaf{padding-top:18px}}
+@media(max-width:380px){.langMenu select{max-width:112px}.bookTools{padding-inline:8px;gap:3px}}
+:root:lang(th) body,:root:lang(th) .leaf,:root:lang(th) .gilt{font-family:Tahoma,"Noto Sans Thai",sans-serif}
+:root:lang(th) h1{line-height:1.32}
+:root:is(:lang(de),:lang(ru),:lang(ms),:lang(id),:lang(it),:lang(pt)) :is(h1,.item,.cats button,.saying,.profileintro,.actions button){overflow-wrap:anywhere}
+
+@media(min-width:801px) and (max-width:1040px){
+ :root:not(:lang(zh)) .punch{white-space:normal}
+ :root:not(:lang(zh)) nav button:not(.mine) span{display:none}
+ :root:not(:lang(zh)) nav button:not(.mine){width:36px}
+}
+@media(max-width:700px){.logo strong{display:none}}
+@media(max-width:585px){
+ .langMenu .ic{display:none}
+ .langMenu select{padding-left:12px;max-width:min(43vw,165px);font-size:.82rem}
+ nav .mine{padding-inline:8px;gap:4px}
+}
+@media(max-width:390px){
+ .langMenu select{padding-left:9px;padding-right:21px;max-width:40vw;font-size:.78rem}
+ nav{gap:4px}
+ nav button:not(.mine){width:32px}
+ .langMenu:after{right:9px}
+}
+#volume{overscroll-behavior:contain}
+#volume .leaf p{text-wrap:pretty}
+#volume .leaf .marginal p{line-height:1.85}
+#volume .source a{display:inline-block;max-width:100%;margin-right:3px}
+#volume .editorLink{padding:2px 3px}
+#volume .turn,#volume .bookTools button{min-height:40px}
+#volume .contents button{min-height:44px}
+#volume .gilt p{text-wrap:balance}
+#volume .leaf .publication{margin-bottom:4px}
+#volume .chapterShare button{min-height:40px}
+

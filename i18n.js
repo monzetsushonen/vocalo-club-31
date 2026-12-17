@@ -14,6 +14,7 @@ function quoted(text){
 function localizeData(){
   for(const p of profiles){
     const id=p[0],v=terms[id],count=p[3].length;
+    if(id==='M'&&!lang.startsWith('zh'))p[5]+=' SeeU MAIKA AVANNA 시유 Luo Tianyi';
     p[1]=v[0]; p[2]=v[1]; extra[id]=v.slice(2,4);
     p[3]=v.slice(4,4+count); p[4]=v.length>5+count?v[4+count]:'';
     resultPuns[id]=v.at(-1);
@@ -63,7 +64,10 @@ window.addEventListener('DOMContentLoaded',()=>{
   const fan=url.searchParams.get('fan')?.toUpperCase();
   if(Object.hasOwn(byId,fan)){
     detail(fan);
-    if(fan==='Y'&&url.searchParams.get('book')==='1')openBook()
+    if(fan==='Y'&&url.searchParams.get('book')==='1'){
+      const n=Number(url.searchParams.get('chapter'));
+      openBook(Number.isInteger(n)&&n>0&&n<=sources.length?n+1:0)
+    }
     if(stories[fan]&&url.searchParams.get("story")==="1")showEpisode()
   }
 });

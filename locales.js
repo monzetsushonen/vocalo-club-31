@@ -1,4 +1,5 @@
 // [[A]] denotes an inline link to a fan. E and the first quiz choice share a localized misheard lyric.
+// book holds 13 labels, followed by title, story, quotation and editorial note for each chapter.
 const locales = {
  "zh-CN": {
   "ui": {
@@ -119,7 +120,10 @@ const locales = {
    "空耳揭晓": "空耳揭晓",
    "《六兆年与一夜物语》": "《六兆年与一夜物语》",
    "五位虚拟歌手围在一起看手机。": "五位虚拟歌手围在一起看手机。",
-   "阅读番外": "阅读番外"
+   "阅读番外": "阅读番外",
+   "累计访问本站的用户共{n}人": "共有{n}人访问过本站",
+   "正在获取累计访客数…": "正在获取累计访客数…",
+   "刷新累计访客数": "刷新累计访客数"
   },
   "pair": "[[H]] 和 [[J]] 同时进群了。有人问他们能不能一起拍张照。对方正在切换账号……",
   "book": [
@@ -136,32 +140,113 @@ const locales = {
    "原文出处",
    "编者按",
    "本册为群友戏仿。篇名和按语由 Y 拟写，故事据公开资料转述。引文附日文原文，译文仅供参考。",
+   "论手速问题",
+   "高中时，伊藤坐火车上学要一个半小时。放学就回家，自己练吉他。那时的摇滚少年颇有运动员风范，弹得快还得会几手绝活。比着比着，伊藤累了。听说电脑照着程序就能弹，他觉得这办法好。多年后上电台，主持人看见他身后还摆着一把吉他，问他现在还弹吗。",
+   "偶尔摸摸，给手指做做康复训练。",
+   "[[H]] 把这句话抄在请假条上。老师问，康复训练为什么要买四十个游戏币？",
+   "关于一首曲子的往返时间",
+   "伊藤和一位海外乐友恰巧用着同样的设备，便约好合写一首曲子。伊藤把写好的部分存进软盘，寄航空信。对方添上一段，再寄回来。如此几趟，等到一首曲子写完，开头那股兴奋劲早忘光了。后来伊藤在大学里见识了互联网的速度，才知道这些等待本可以省去。",
+   "这得花上好几个月。",
+   "[[R]] 说现在发过去只要一秒。问什么时候能收到回复，他把这一页翻了回来。",
    "关于一则小广告的问题",
    "约在1988或1989年，伊藤还是大学职员，业余用键盘做音色。他在书店翻到美国杂志《KEYBOARD》，发现小广告不贵，便登了一则。每天有两三封传真或航空信来询价、订货。算完账，刚够付广告费。",
    "出售我的得意音色！",
-   "AB 读到“刚够”二字，把这一页折了起来。",
+   "[[AB]] 读到“刚够”二字，把这一页折了起来。",
+   "一片玉米地应当怎样响",
+   "海外一位大学老师来信，问伊藤有没有一大片玉米地着火、一路烧过去的声音。伊藤自己做了一段寄去。回信说，正是要找的那个声响，已经用在音乐剧里了，还邀他路过时来坐坐。两边通信全用英语。说起自己的英语水平，伊藤说，那点底子也就够应付升学考试。",
+   "英语是后来的事。",
+   "[[S]] 坚持要听无损版，好分辨火是从左往右烧的，还是耳机戴反了。",
+   "关于先有公司还是先有货的问题",
+   "日元升值，往海外卖音色越来越吃亏。和伊藤一起写过曲子的朋友们倒做起了音源生意，托他帮忙在国内卖。他们先把光盘寄来，伊藤卖出多少，就往回汇多少货款。白天照旧上班，其余时间帮朋友卖碟。到了一九九五年，这份顺手帮的忙已经大得让他非开家公司不可了。",
+   "算是顺势开了家公司。",
+   "[[U]] 在群里问谁愿意帮忙寄卖。十个人问抽成，还有一个问将来股份怎么算。",
    "论十日元的铃声",
    "约在2001年，团队从约一百万条声音素材里选出三四百条，供手机下载，每条十日元。下载量猛增。以前买声音的大多是专业人士，如今普通人也会买一声，等别人来电话。",
    "这生意真划算。",
-   "AB 读到此处，把上一页的折角抚平了。",
+   "[[AB]] 翻回第三篇，把折起的页角抚平了。",
+   "论给合唱团发一本歌词",
+   "到二十一世纪初，想在电脑里凑支乐队，钢琴、提琴、吉他、贝斯都找得到。轮到人声，合唱团能唱一声“啊”，也能换一声“呜”，把歌词递过去就没辙了。伊藤听到歌声合成技术的测试版，离理想还远，却看到了把整首词唱出来的希望。早期的歌声偶尔露出一点机械味，他倒觉得有趣。",
+   "有点科幻味，这也挺有意思。",
+   "[[R]]昨天交来的小样也只唱了一个“啊”。他说软件早就解决了，词还没到。",
+   "关于省去“专业版”三个字的意见",
+   "2004年，伊藤考虑过给第一款日语 VOCALOID 起个气派的名字，大意是《虚拟歌手2004专业版》。他后来笑着说，光听名字就觉得卖不动。既然盒子里装的是人的歌声，干脆借来献声歌手的名字，再请公司里会画漫画的员工画个形象。MEIKO 就这样上了货架，光在日本便卖了约三千套。",
+   "总觉得卖不动（笑）。",
+   "[[L]]试着在演唱会上喊了一遍原先那个名字。喊到“专业版”，副歌已经结束了。",
+   "关于给男声起名的调查报告",
+   "轮到第二位歌手，团队决定向大家征名。两三百个候选名字摆在一起，得让外国人也念得顺口，还得跟 MEIKO 并排写在纸上看着舒服。KAITO 就这么胜出了。2006年2月，男声软件正式开卖。伊藤回忆，当时卖了约五百套。大家原本就没指望能赶上 MEIKO，结果比预想的还少。",
+   "根本就卖不动。",
+   "请[[L]]把“当时”两个字圈起来。好了，别再描了，纸要破了。",
    "从哪里去找一个声音",
    "为初音未来选声时，有歌手担心软件会抢走工作。团队转向声优，却连该找哪家事务所都不熟悉。那年入职的一名新人熟悉这一行。团队听取了新人的意见，借来样音光盘，负责人从早听到晚。",
    "于是我们换了个思路，把目光转向了声优。",
-   "请 Z 把“那年入职的一名新人”划下来。下次出入群题要考。",
+   "请 [[Z]] 把“那年入职的一名新人”划下来。下次出入群题要考。",
+   "从旧软件的新订单说起",
+   "2006年底，伊藤和同事刚开始构思初音未来，上市两年的 MEIKO 又陆续有人下单。办公室里都在琢磨，谁又想起她了？一打听，原来有人把她唱的歌做成视频发到了 N 站。2007年8月31日，初音未来发售。后来伊藤和员工天天上站看投稿，原创曲要听，整活曲也舍不得跳过。",
+   "起初我都不知道有 N 站。",
+   "请[[Z]]恢复社长的入群资格。[[Z]]说可以，先发一张注册日期的截图。",
    "论一声谢谢",
    "有画师发现自己的画被配进了初音视频，事先却没人问过。伊藤回忆，团队为此做了 piapro，让作者自己写明使用条件。后来他在京都讲课，说起想看到怎样的创作接力。",
    "我希望创作的粉丝们能彼此道谢，让这份感谢传下去，而不至于互相憎恨。",
-   "本页原拟印发全群。后来想了想，先给画封面的朋友发了句“谢谢”。"
+   "本页原拟印发全群。后来想了想，先给画封面的朋友发了句“谢谢”。",
+   "论第三首与第二十九首的关系",
+   "2012年最后一届「初音之日感谢祭」的午场，初音唱完《SPiCa》，谢了幕。台下喊她的名字，她回来唱了三首。台下又喊再来一次。于是，歌单上第三首《世界第一的公主殿下》，到第二十九首又唱了一遍。散场后，伊藤想起五年前，连她的名字和模样都还没定下来，手头只有一段段要剪接的声音。",
+   "一个劲儿地剪接语音",
+   "[[AA]]整理完歌单，发现还差一首。查了半天，原来表格开了自动去重。",
+   "一张贴纸，两个会场",
+   "2012年，海外歌迷想办同好会，给团队写信。初音的官方账号替他们招呼人来，主办方则收到一叠印着 Mikubook.com 网址的初音贴纸，负责分给到场的人。团队还琢磨过给每张贴纸编个号。散了场，回家上网输入号码，就能领一枚到场纪念章。至于怎么赚钱，伊藤说可以往后放放。",
+   "生意上的点子以后再想。",
+   "[[AF]]只问了一句，贴纸要是转手了，到过现场的算谁？",
+   "关于初音到哪里去的问题",
+   "第一届 MIKU EXPO 去哪儿办？团队把问题交给了歌迷，全球投来十万多票。订场地、办签证，连后台的饭也得自己张罗。十年后，伊藤回忆起2014年首站的队伍，一直排到了场地外。有人把当地传统服饰改成了初音的样式。还有人找来一件跟初音头发同色的蓝绿色 T 恤，往头上一套。",
+   "全是我们自己动手办的。",
+   "[[W]]翻箱倒柜，终于找到一件颜色正好的。[[U]]一把按住他的手。那可是没拆封的初版。",
+   "弹钢琴要不要给钢琴厂写信？",
+   "大学校长问起初音未来的二次创作，伊藤把谈话带到了钢琴前。一个人用钢琴写了首曲子，准备发行，谁会先给造琴的厂家写信请示？他从做音乐的人这头看初音，也想把接下来会出现怎样的作品，交给创作者自己决定。",
+   "初音未来是用来做音乐的软件，可以说是一件乐器。",
+   "[[Z]]连夜删掉入群问卷里的钢琴厂一栏。第二天又加回去了。他想知道谁给钢琴调的律。",
+   "创作实践论",
+   "要是跑去问大学生愿不愿意创业，伊藤估计，迎面就得碰一鼻子灰。他换了个问法。音乐、电影、跳舞，有没有哪一件事让你一头扎进去？自己动手做一点，给人看。有人看了高兴，你还想再做。等到开始盘算靠什么把它做下去，开公司的念头也许就来了。",
+   "创业只是结果。",
+   "[[R]]把群名从「原创曲制作筹备委员会」改成了「谁有空听一下这八小节」。建群以来，群文件里第一次有了声音。",
+   "歌声的矛盾论",
+   "电吉他有过一桩麻烦。声音失真，跟木吉他一比，仿佛吃了亏。后来摇滚乐手偏偏爱上了那股失真。谈到生成式 AI 的时候，伊藤也想起了合成歌声的来路。当初想让电脑替人唱，听众却爱上了人嗓子里没有的那点机器味。下一种声音会是什么样？他还在等着听。",
+   "人们期待生成式 AI 做出的表达，未必非得像人吧？",
+   "校样送到[[K]]手里，退回来时只改了一处。[[Y]]写的是「这里可以听出合成的痕迹」。[[K]]把「可以」圈掉，改成了「幸好能」。"
   ],
   "misheard": "希腊奶",
   "stories": {
-   "AB": "[[AB]]办同好会，售票处冷清得直打哈欠。拍合影时，拿赠票来的痛车车主和出角的同好倒把镜头挤满了。群里问怎么没看见主办。摄影发来没裁过的原图，大家才在角落里找到他，正蹲着把装满周边的纸箱往画面外推。",
-   "AF": "[[AF]]把高价收来的红法披晒进群，特意把背后的图案放大，提议聚餐按入坑先后排座位。原主人入坑早，报完名顺口问了句，衣服也算吗？管理员说算。座位表发下来，[[AF]]赶紧私聊管理员，能不能把我跟衣服调到同桌？",
+   "A": "老歌放映夜，[[A]]在群里预告，第二段会飘过一条弹幕，“明天考试，听完就睡。”[[B]]问，后来考得怎么样？[[A]]说，勉强及格。播到第二段，屏幕上紧跟着那行老字，飘过一行新字，“我也明天考，前辈保佑。”",
+   "B": "招新群催[[B]]交宣传片。十五秒，红蓝两位歌姬转了一圈，末尾刚好接回开头。[[A]]看完说，前两分钟还挺新鲜，后面有点重复，建议剪短。[[B]]把这条意见截下来，填进了活动总结的“人均观看时长”。",
+   "C": "群里给社刊征封面，[[C]]交了张《微积分习题集》。[[T]]问，你发错群了吧？[[C]]让大家点开大图，原来是张两面都能用的书衣，翻过来才是歌姬。当天就有七个人私聊他，只要书衣。七个人报了七种尺寸。",
+   "D": "群里请[[D]]给游戏里的一首二重唱配字幕。两位姑娘刚吵完架，歌词一左一右，跟着各自的颜色走。[[Q]]试播完问，最后一行怎么挤在一块儿了？[[D]]说，和好那段剧情你又跳了吧？她俩都抱上了，字幕还得分居？",
+   "E": "音乐社招新，[[E]]把“最喜欢的歌”那栏空着。[[Z]]在群里问，一首都叫不上来？[[E]]说，知道名字的我自己就能找到。最喜欢的那首找了七年了，你们这儿能哼吗？十分钟后，报名表多了个上传录音的按钮。",
+   "F": "新生说明会开了两小时。[[F]]连夜在群里发了回放索引。第八分钟，出道首播。第三十六分钟，炎上。半分钟后，谢罪。最后两分钟，毕业。[[AC]]问，谁毕业了？[[F]]甩了段切片过来，社长在催大家散会，自己明早还得答辩。",
+   "G": "老机台撤走前一晚，[[G]]把当年常客爱用的几套造型挨个换了一遍。[[H]]拍下来发到群里。隔了十年，大家还认得出哪套是谁的。换到泳裤配围巾，再加一顶厨师帽，一个沉默了八年的头像突然冒泡，“帽子戴错了。”",
    "H": "[[H]]的摩托打不着火，答应去机厅教人打音游，攒钱修车。[[G]]说有个活儿来钱更快，骑车送货，送到就结。[[H]]拎着头盔去拿备用车的钥匙，[[G]]往他手里塞了个手柄。当晚修车钱就凑齐了。师傅问，这钱能从游戏里提出来吗？",
-   "AC": "[[AC]]想把吵翻的各派约出来当面和解。光是约在哪儿，群里就又吵翻了。地铁涨价的消息传来，各派终于开始互相点赞：“合着我还得买门票去听你骂我？”[[AC]]趁热发起投票。群史上头一回全票通过的决议是，改在线上吵。",
+   "I": "观影会散场，[[I]]照例往群里发了张表，六位虚拟歌手各唱了多少秒。[[L]]说少算了，大姐还有整整一段呢。两人把现场录像拖回那儿。台上大姐把话筒递给观众，放映厅里只有[[L]]一个人接上了。表里多了第七行。",
+   "J": "[[J]]提议把机厅群和 PJSK 群约到一起。[[D]]说想当面聊剧情，[[I]]带了虚拟歌手的交换卡。店员问要留几张椅子。[[J]]把两份名单摊开，照着头像数了一遍，又让大家把另一边的昵称报上来。最后退掉了半间包房。",
    "K": "[[K]]梦见自己背着受困的主唱逃了出来，守在门边，等她攥着毯子的手慢慢松开。快要醒来的时候才听清她的名字。白天在群里为海报吵架，嫌她挤了自家歌姬位置的，正是自己。[[K]]删掉没发完的长文，问群里谁有她的独唱。",
+   "L": "观影群要拿每个人最喜欢的角色做纪念票。[[L]]交了张六人合照，退回两次，第三次还是这张。“就没拍到单人的吗？”“有啊，他独唱的时候我特意拍了。”紧接着发来一张前排六个人的后脑勺。",
+   "M": "群里聊起第一首会背的中文虚拟歌手曲。[[M]]刚在语音里哼了个开头，厨房就有人把整段副歌接完了。全群请阿姨讲讲入坑经历。妈妈擦着手过来，“他上初中那三年，拿这歌当闹钟，一次都没把他自己叫醒过。”",
+   "N": "群里吵了两晚，没吵明白哪几种歌声合成引擎算一家。[[N]]干脆让四种引擎轮流唱一句，发群里盲选。票数最高的是开头数“一、二、三、四”的男声。有人问声库在哪买。“他睡我上铺，等他醒了我问问。”",
+   "O": "[[O]]管着一个作曲人粉丝群，群规是连续三个月不说话就请出去。清完人，他最喜欢的作曲人发来好友申请。“不好意思，最近在赶新专辑。”当天群规多了一行小字。发一首新歌，按发言九十天算。",
+   "P": "群里流行一张打瞌睡的猫，配字“等本家链接”。[[P]]嫌大家转来转去画质太差，翻了六年的聊天记录，终于找到原图。群主问原作者是谁。“我。”又问猫呢。[[P]]开了视频，猫还在同一个位置睡觉。",
+   "Q": "观影会放到一半突然没声，后排有个女生把整段高音接了过去。散场后[[Q]]满群打听这位翻唱歌手在哪儿开播。半夜终于等到本人回复。“一般晚上十点，浴室。我妈一敲门就下播。”",
+   "R": "社歌拖了一个月，[[R]]终于往群里丢了试听。副歌有八个人轮着唱“好了吗”，一人一拍，连口气都不一样。社长感叹这得调多少遍啊。“前七个没动，都是你们催稿的语音。最后那个我妈问我洗好澡没，稍微剪了下。”",
+   "S": "观影会刚开场，[[S]]就在群里说右边有回声，慢了整整两拍。负责音响的拔掉右边的线，回声还在。两个人贴着墙听了半首，敲开隔壁厅的门。“你们也放这场啊？能不能快进两拍？”",
+   "T": "[[T]]把签绘长卷发到群里，最爱的一对一个画在最左，一个画在最右。大家问是不是拆了。布展当天，长卷往大厅那根圆柱上一围，两个人刚好牵上手。群里催交一张同框正面照。[[T]]发了张接缝特写，十指紧扣。",
+   "U": "团购的徽章还剩一枚没人认领。[[U]]只好自己留着，打包时拿它压住老往回卷的气泡膜。发到群里的四十张打包照，张张都有它。晚上突然有三个人高价求收。[[U]]问怎么又喜欢上了。“我家那枚临走前跟它合过影。”",
+   "V": "演唱会放映结束十分钟了，[[V]]还在群里喊大家别走，隔壁厅还在喊安可，肯定有彩蛋。[[AB]]推门看了看，两边银幕都黑了。左边喊完右边接，右边喊完左边接。隔壁群终于发来一句：“你们那边到底返场几次了？”",
+   "W": "痛车展快散场了，[[W]]在群里急寻车旁的两块展示牌。[[AA]]翻出下午的录像，放大到能看清搬牌子的人。[[W]]说再往前倒十秒，听听是谁指使的。音量一开，传来他自己的声音：“麻烦把这俩收我后备箱里，挡我拍照了。”",
+   "X": "停服八年，[[X]]总算把那款老音游的练习模式跑了起来。群里催他发录像，他却问谁还记得选完歌会不会卡一下。[[G]]翻出当年的录屏，确实卡。半小时后，[[X]]发来更新日志。“修复了选曲后立即进入游戏的问题。”",
+   "Y": "[[Y]]把社长的采访整理成册，发到群里征求意见。[[R]]说，有这工夫，社长大概希望你自己写首歌。凌晨两点，[[Y]]交了人生第一首原创曲。大家催他贴歌词，他犹豫了半天。“能不能先把第十七篇的引用格式教我一下？”",
+   "Z": "新人问群里，视频里那个甩葱的姑娘叫什么？[[Z]]回了四个字，善用搜索。[[AA]]还真去搜了，翻出十几年前一条一模一样的求助帖，楼主头像眼熟。[[Z]]盯着截图看了一会儿，把当年别人给他的那份入门歌单找了出来。",
+   "AA": "[[AA]]把第一次观影会的录音修好了。楼下炒菜的声音、旁边挪椅子的声音、最后排那声跑调的安可，全去掉了。群里试听完，没一个人肯收。只好再发一次原档。有人把进度条拉到下锅那一秒，说，听，我们几个这时候刚到。",
+   "AB": "[[AB]]办同好会，售票处冷清得直打哈欠。拍合影时，拿赠票来的痛车车主和出角的同好倒把镜头挤满了。群里问怎么没看见主办。摄影发来没裁过的原图，大家才在角落里找到他，正蹲着把装满周边的纸箱往画面外推。",
+   "AC": "[[AC]]想把吵翻的各派约出来当面和解。光是约在哪儿，群里就又吵翻了。地铁涨价的消息传来，各派终于开始互相点赞：“合着我还得买门票去听你骂我？”[[AC]]趁热发起投票。群史上头一回全票通过的决议是，改在线上吵。",
    "AD": "[[AD]]往隔壁丢了张只剩边角的庆祝海报。群友头像里那位过生日，他没吭声，海报上陪他切蛋糕的却是新推。为了他到底给谁庆生，隔壁吵得连画师都来了。[[AD]]这才把中间那块拼回去。蛋糕上印着群友本人的工牌。他在给自己的工龄过生日。",
-   "J": "[[J]]提议把机厅群和 PJSK 群约到一起。[[D]]说想当面聊剧情，[[I]]带了虚拟歌手的交换卡。店员问要留几张椅子。[[J]]把两份名单摊开，照着头像数了一遍，又让大家把另一边的昵称报上来。最后退掉了半间包房。"
+   "AE": "群里为了哪一版才配当入门曲，吵到凌晨一点。[[AE]]总算回了句，都听完了。大家屏息等他选。他问，第二首后面接第三首是谁排的？中间那口气接得真好。管理员把吵了五个小时的聊天记录往上翻。顺序是按文件大小排的。",
+   "AF": "[[AF]]把高价收来的红法披晒进群，特意把背后的图案放大，提议聚餐按入坑先后排座位。原主人入坑早，报完名顺口问了句，衣服也算吗？管理员说算。座位表发下来，[[AF]]赶紧私聊管理员，能不能把我跟衣服调到同桌？"
   },
   "data": {
    "A": [
@@ -236,7 +321,7 @@ const locales = {
    ],
    "H": [
     "街机音游痴",
-    "通过maimai DX、CHUNITHM、オンゲキ、太鼓达人、SOUND VOLTEX、Project DIVA Arcade接触V曲。记一首歌主要靠BPM、定数、配置、谱师、难点和达成率。",
+    "通过maimai DX、CHUNITHM、オンゲキ、太鼓达人、SOUND VOLTEX接触V曲。记一首歌主要靠BPM、定数、配置、谱师、难点和达成率。",
     "你在烤肉店哼了半天，他说没听过。你放下筷子，在桌沿由左往右搓了一圈。他突然抬头，“哦哦哦！我昨天就差这里没鸟加！”",
     "第二天约你出来听新歌。到地方，先去柜台买了副手套。两个人站在洗衣机前面等了四十分钟，总算轮到你们了。他选了首你听了八年的歌。今天刚收录，紫谱大家都还没摸过。\n\n排舞萌的时候，他掏出手机打了把 PJSK。你问怎么没看见约好一起出勤的[[J]]。他看了你一眼：“你加的我哪一个号？”",
     "你最喜欢哪首V曲？",
@@ -440,7 +525,7 @@ const locales = {
     "别人收藏限定卡，你收藏社长的采访原文。"
    ],
    "Z": [
-    "术力口婆罗门",
+    "术力口婆罗门 aka 术萌",
     "不一定会作曲、调教、画画、弹乐器，也不一定买过正版软件。唯独有一件事他非常清楚，谁有资格喜欢VOCALOID。主要研究入坑年份、冷门曲、本家和文化纯度。",
     "新人报了三首歌，他嫌全是殿堂曲。新人请他推荐几首冷门的，他说最喜欢的那首不希望被太多人知道。等新人自己找到了，他又来问你从哪儿知道的。",
     "最怕有人把十年前的评论翻出来。那年他顶着一张默认头像，在热门翻唱下面连发三条“求歌名”，最后一条还带着一长串哭脸。",
@@ -976,7 +1061,16 @@ const locales = {
    "end18": [
     "在向原主人求证自己当年坐在哪一区。"
    ]
-  }
+  },
+  "shelf": [
+   "声音的生意",
+   "歌声的诞生",
+   "舞台与创作",
+   "全卷 18 篇",
+   "接着读",
+   "复制本篇链接",
+   "已复制"
+  ]
  },
  "en": {
   "ui": {
@@ -1097,12 +1191,15 @@ const locales = {
    "空耳揭晓": "What was that lyric?",
    "《六兆年与一夜物语》": "Six Trillion Years and Overnight Story",
    "五位虚拟歌手围在一起看手机。": "Five virtual singers gather around a phone.",
-   "阅读番外": "Read the extra"
+   "阅读番外": "Read the extra",
+   "累计访问本站的用户共{n}人": "Total visitors {n}",
+   "正在获取累计访客数…": "Getting total visitors…",
+   "刷新累计访客数": "Refresh visitor total"
   },
   "pair": "[[H]] and [[J]] both joined. Someone asked for a photo of the two together. Switching accounts…",
   "book": [
    "Selected Works of Hiroyuki Itoh",
-   "Little Green Book",
+   "The Green Bible",
    "Volume I",
    "Edited by Y · Fan parody",
    "Open the book",
@@ -1114,32 +1211,113 @@ const locales = {
    "Source",
    "Editor’s note",
    "A fan parody. Y wrote the titles and notes. Stories retell public accounts. Quotations include the Japanese original. Translations are unofficial.",
+   "On the Question of Finger Speed",
+   "In high school, Itoh had a ninety-minute train ride to school. After class he went straight home to practice guitar alone. Rock kids competed like athletes back then. Fast fingers were a start, but you needed a few tricks to show off, too. Itoh got tired of it. A computer could play whatever you programmed into it. That sounded good. Years later, a radio host spotted a guitar behind him and asked if he still played.",
+   "I only pick it up to give my fingers a little rehab.",
+   "[[H]] copied that onto a school absence form. The teacher wanted to know why rehab required forty arcade tokens.",
+   "On the Round-Trip Time of a Song",
+   "Itoh and a musician abroad happened to own the same gear. They decided to write a piece together. Itoh saved his part to a floppy disk and sent it by air mail. His friend added a part and mailed it back. A few trips later, the piece was finished and Itoh could barely remember the excitement that had set it in motion. At the university, the speed of the internet put those postal delays in a whole new light.",
+   "It takes months.",
+   "[[R]] says sending a track takes a second now. Asked how long it takes to get a reply, he turned back to this page.",
    "On the Question of a Classified Ad",
    "Around 1988 or 1989, Itoh worked at a university and made sounds on a keyboard in his spare time. Spotting affordable classifieds in the American magazine KEYBOARD at a bookstore, he bought one. Two or three orders or inquiries arrived daily by fax or airmail. Sales covered the ad.",
    "My best sounds for sale!",
-   "AB dog-eared the page at “covered the ad.”",
+   "[[AB]] dog-eared the page at “covered the ad.”",
+   "What Should a Cornfield Sound Like?",
+   "A professor abroad wrote to ask whether Itoh had the sound of fire sweeping across a vast cornfield. Itoh made the effect himself and sent it off. The reply said it was exactly the sound they needed, that it had gone into a musical and that he should stop by if he was ever in the area. The whole exchange took place in English. By Itoh’s own estimate, he knew about enough English to sit an entrance exam.",
+   "The English came later.",
+   "[[S]] insists on a lossless copy. Did the fire spread from left to right, or were his headphones on backwards?",
+   "Which Came First, the Company or the Stock?",
+   "As the yen rose, selling sounds abroad meant losing more and more money. Meanwhile, friends who had written music with Itoh had gone into the sample business. Could he help sell their CDs at home? They sent him the discs up front. He would wire back payment for however many he sold. He kept his day job and sold his friends’ CDs in his spare time. By 1995, the favor had grown big enough to need a company of its own.",
+   "I sort of ended up starting a company.",
+   "[[U]] asked the chat for help selling some merch on consignment. Ten people asked about commission. One asked about equity.",
    "On the Ten-Yen Ringtone",
    "Around 2001 the team chose 300 to 400 sounds from a library of about a million. Mobile downloads cost ten yen each. Demand soared. Sound buyers had mostly been professionals. Now anyone could buy a sound and wait for the phone to ring.",
    "Now that’s a profitable business.",
-   "AB smoothed out the previous page.",
+   "[[AB]] turned back to the third piece and smoothed out the dog-eared corner.",
+   "On Giving the Choir a Lyric Sheet",
+   "By the early 2000s you could put a band together on a computer. Piano, violin, guitar, bass, all there. The choir could sing “ah” or switch to “ooh.” Hand it a lyric sheet and you were out of luck. The singing synthesizer Itoh heard in beta was rough, but he could hear the promise of a whole song, words and all. He even liked the moments when a hint of machinery slipped through in those early voices.",
+   "That sci-fi feel was fun, too.",
+   "Yesterday’s demo from [[R]] also had just one “ah.” He says the software sorted that out ages ago. Still waiting on the lyrics.",
+   "A Proposal to Drop “Professional Edition”",
+   "In 2004, Itoh considered a grand name for the first Japanese-language VOCALOID, something like Virtual Singer 2004 Professional Edition. He later joked that he couldn’t picture it selling. The voice in the box belonged to a real singer, so why not borrow her name? He asked an employee who could draw manga to design a character. MEIKO hit the shelves and sold around 3,000 copies in Japan alone.",
+   "Somehow I just couldn’t see it selling (laughs).",
+   "[[L]] tried shouting that first name at a concert. By the time they got to “Professional Edition,” the chorus was over.",
+   "Report on the Naming of a Male Voice",
+   "For their second singer, the team invited the public to suggest names. They had 200 to 300 to choose from. The name had to roll off the tongue for people outside Japan and look good written next to MEIKO. KAITO won. The male voice went on sale in February 2006. Itoh recalled selling about 500 copies back then. They hadn’t expected to match MEIKO, but even that modest forecast turned out to be optimistic.",
+   "It barely sold at all.",
+   "Could [[L]] please circle the words “back then”? Okay, that’s enough. You’re going to wear a hole in the paper.",
    "Where to Find a Voice",
    "Some singers worried that Miku’s software might cost them work. The team turned to voice actors but barely knew which agencies to approach. A new hire knew the field. They took the newcomer’s advice, borrowed demo CDs, and the person in charge listened from morning till night.",
    "So we changed tack and turned our attention to voice actors.",
-   "Z, underline “a new hire.” It’s on the next group entrance exam.",
+   "[[Z]], underline “a new hire.” It’s on the next group entrance exam.",
+   "On New Orders for Old Software",
+   "In late 2006, just as Itoh and his colleagues began planning Hatsune Miku, orders started trickling in again for MEIKO, already two years old. Who’d remembered her all of a sudden? The office investigated. People were posting videos of her singing on Niconico. Hatsune Miku came out on August 31, 2007. Soon Itoh and his staff were watching uploads every day. They came for the original songs and couldn’t bring themselves to skip the joke tracks either.",
+   "At first I didn’t even know about Niconico.",
+   "We ask [[Z]] to let the company president back into the group chat. [[Z]] says fine, just send a screenshot of his sign-up date first.",
    "On Saying Thank You",
    "Artists found their drawings in Miku videos without anyone asking first. Itoh recalled how the team built piapro so creators could specify terms of use. In Kyoto he later described the kind of creative chain he hoped for.",
    "I wanted a chain where fans who create could thank one another instead of hating one another.",
-   "I was going to send this page to the whole chat. I thanked the friend who drew the cover first."
+   "I was going to send this page to the whole chat. I thanked the friend who drew the cover first.",
+   "On the Relationship Between Songs Three and Twenty-Nine",
+   "At the matinee of the last Miku Day Thanksgiving Festival in 2012, the curtain fell after “SPiCa.” The crowd chanted Miku’s name. She came back for three songs. They called for one more. So “World Is Mine,” third on the set list, came round again at number twenty-nine. After the show, Itoh thought back five years. She had no name or face yet, just bits of voice waiting to be spliced together.",
+   "Just cutting and splicing bits of voice, over and over",
+   "[[AA]] came up one song short while archiving the set list. After a long search, the culprit emerged. The spreadsheet was removing duplicates.",
+   "One Sticker, Two Venues",
+   "In 2012, fans abroad would write in about a meetup they wanted to hold. Miku’s official account helped spread the word, and the team mailed the organizers Miku stickers bearing the address Mikubook.com to hand out at the event. They even considered numbering the stickers. Once home, fans could enter their number online for a digital stamp proving they’d been there. How to make money could wait, Itoh said.",
+   "We’ll think up business ideas later.",
+   "[[AF]] had just one question. If the sticker changes hands, who gets to say they were there?",
+   "On the Question of Where Miku Should Go",
+   "Where to hold the first MIKU EXPO? The team put it to the fans. More than 100,000 votes came in from around the world. The team handled the venue, visas, even the backstage meals. Ten years later, Itoh remembered the line stretching beyond the grounds at that first stop in 2014. Some fans had given traditional local dress a Miku twist. One had found a T-shirt the very same teal as Miku’s hair and pulled it over their head.",
+   "We did it all ourselves.",
+   "After rummaging through every drawer, [[W]] finally found one in just the right shade. [[U]] grabbed his wrist. That was a first edition, still sealed.",
+   "Must We Write to the Piano Factory?",
+   "When a university president brought up Miku fan works, Itoh turned the conversation to the piano. Suppose you write a piece on one and want to release it. Who writes to the piano maker for permission first? Looking at Miku from the musician’s side, he wanted creators to decide for themselves what to make next.",
+   "Hatsune Miku is software for making music, so you could call her an instrument.",
+   "[[Z]] struck the piano maker field from the group application that very night. It was back by morning. He wanted to know who tuned the piano.",
+   "On Creative Practice",
+   "Ask a roomful of students to start a company and Itoh expects a chilly reception. He suggested a different way in. Music, film, dance. What could you lose yourself in? Make a little something and show it to someone. If it brings them joy, you want to do it again. By the time you start wondering how to keep going, opening a business might occur to you.",
+   "Starting a business is just the outcome.",
+   "[[R]] renamed the chat from “Original Music Production Steering Committee” to “Anyone free to listen to these eight bars?” For the first time in the group’s history, the shared folder made a sound.",
+   "On Contradiction in the Singing Voice",
+   "Distortion once counted against the electric guitar when people compared it with an acoustic. Then rock musicians fell for that very sound. Discussing generative AI, Itoh recalled a similar turn in the history of synthetic singing. Computers were meant to stand in for singers. Listeners grew attached to the trace of machinery no human throat could produce. What will the next new sound be? He’s still listening for it.",
+   "Must the kind of expression we want from generative AI necessarily sound human?",
+   "[[K]] sent the proofs back with a single edit. [[Y]] had written “You can hear the synthesis here.” [[K]] put “Thank goodness” at the front."
   ],
   "misheard": "she ran all night",
   "stories": {
-   "AB": "The ticket desk at [[AB]]’s fan meetup was so dead he kept yawning. Come group photo time, the itasha owners and cosplayers with free passes filled the frame. Someone in chat asked where the organizer was. The photographer posted the uncropped shot. There he was in the corner, crouched down, shoving boxes of merch out of frame.",
-   "AF": "[[AF]] showed off the red happi he’d paid a fortune for, zoomed in on the design on the back and suggested seating everyone at dinner by how long they’d been fans. The original owner, an old hand, signed up and casually asked if the jacket counted too. The mod said yes. The seating chart dropped. [[AF]] went straight to the mod’s DMs. “Any chance I could sit at the same table as my jacket?”",
+   "A": "At the oldies watch party, [[A]] told the chat to watch for a comment floating across the second verse. “Exam tomorrow. Bed after this song.” [[B]] asked how the exam went. “Barely passed,” said [[A]]. When verse two came around, a new line drifted across the screen right behind the old one. “Mine’s tomorrow too. Send me some of that luck, old-timer.”",
+   "B": "The recruitment chat chased [[B]] for the club promo. Fifteen seconds, a red-haired diva and a blue-haired diva spinning round, the last frame looping perfectly into the first. [[A]] had notes. “Loved the first two minutes. Gets a bit repetitive after that. Maybe trim it?” [[B]] put a screenshot of the feedback in the wrap-up report under “Average watch time.”",
+   "C": "The group asked for cover designs for the club zine. [[C]] submitted Calculus Exercises. “Wrong chat?” asked [[T]]. [[C]] told everyone to open the full image. It was a reversible dust jacket, with the diva on the other side. Seven people sent private messages that day asking for just the jacket. In seven different sizes.",
+   "D": "The chat asked [[D]] to subtitle a duet from the game. The two girls had just had a fight, so their lyrics stayed on opposite sides of the screen, each in her own color. After a test run, [[Q]] asked why the last line was all squished together. “You skipped the part where they made up again, didn’t you?” said [[D]]. “They’re hugging. Why should the subtitles still be living apart?”",
+   "E": "On the music club application, [[E]] left “Favorite song” blank. “Can’t name a single one?” asked [[Z]] in the chat. “If I know the title, I can find it myself,” said [[E]]. “I’ve been looking for my favorite for seven years. Can I hum it here?” Ten minutes later, the form had a new button. “Upload a recording.”",
+   "F": "Orientation ran for two hours. That night [[F]] posted timestamps for the replay in chat. Eight minutes in, debut stream. Thirty-six minutes in, scandal. Thirty seconds later, public apology. Last two minutes, graduation. “Who’s graduating?” asked [[AC]]. [[F]] dropped a clip of the club president begging everyone to wrap it up. “I’ve got my thesis defense in the morning.”",
+   "G": "The night before the old arcade cabinet was hauled away, [[G]] went through the old regulars’ favorite outfits, one by one. [[H]] sent photos to the chat. Ten years on, everyone could still tell whose was whose. Then came the swim trunks, scarf and chef’s hat. An account that had been silent for eight years piped up. “Wrong hat.”",
    "H": "[[H]]’s motorbike wouldn’t start, so he agreed to teach rhythm games at the arcade to pay for repairs. [[G]] knew a quicker gig. Make deliveries by bike, get paid on the spot. [[H]] showed up, helmet in hand, to collect the keys to the spare bike. [[G]] handed him a controller. By bedtime he’d earned the whole repair bill. The mechanic had one question. “Can you get that money out of the game?”",
-   "AC": "[[AC]] wanted the warring factions to meet in person and make peace. Picking a venue started another fight. Then word got out that subway fares were going up. Suddenly rival camps were liking each other’s posts. “So now I have to buy a ticket to hear you insult me?” [[AC]] seized the moment and called a vote. For the first time in the chat’s history, a motion passed unanimously. Keep fighting online.",
+   "I": "After the watch party, [[I]] posted the usual spreadsheet in chat, timing all six virtual singers down to the second. [[L]] insisted a whole verse was missing from Big Sis’s total. They rewound the footage. Onscreen, Big Sis held the mic out to the audience. In the screening room, [[L]] was the only one who picked up the tune. The spreadsheet gained a seventh row.",
+   "J": "[[J]] invites the arcade chat and the PJSK chat to a meetup. [[D]] wants to talk story in person. [[I]] brings Virtual Singer cards to trade. How many chairs, the staff ask. [[J]] counts the avatars on both lists, then asks everyone for their name in the other chat. They give up half the space they booked.",
    "K": "[[K]] dreamed of carrying a trapped singer to safety, then standing guard at the door until her grip on the blanket eased. Just before he woke up, he caught her name. That afternoon, he’d been the one complaining in the group chat that she took up too much of his favorite singer’s space on the poster. [[K]] deleted the rest of his unfinished rant and asked if anyone had a solo of hers.",
+   "L": "The screening group wanted everyone’s favorite character on a souvenir ticket. [[L]] sent a group shot of six. They rejected it twice. Same photo on the third try. “Got one of just him?” “Yeah, I took one specially during his solo.” Next photo, the backs of six heads in the front row.",
+   "M": "The chat was reminiscing about the first virtual singer song they’d learned by heart in another language. [[M]] hummed the opening of a song in Chinese on voice chat. Someone in the kitchen sang the whole chorus. Everyone begged his mom to tell them how she got into the scene. She came over, drying her hands. “That was his alarm for three years in middle school. Never woke him up once.”",
+   "N": "After two nights of arguing over which vocal synth engines belonged in the same family, [[N]] gave four engines a line each and put it to a blind vote in the chat. The guy counting “one, two, three, four” at the start won. “Where can I buy that voicebank?” “He’s in the top bunk. I’ll ask when he wakes up.”",
+   "O": "[[O]] runs a fan chat for his favorite composer. Three months of silence and you’re out. After the latest purge, the composer sent him a friend request. “Sorry, I’ve been racing to finish the new album.” A line of fine print appeared in the rules that day. One new song counts as ninety days of chat activity.",
+   "P": "The chat loved a meme of a dozing cat captioned “Waiting for a link to the original.” Sick of the pixels lost with every repost, [[P]] went through six years of chat logs to find the original photo. “Who took it?” asked the admin. “Me.” “And the cat?” [[P]] switched on the camera. Still asleep in the same spot.",
+   "Q": "The sound cut out halfway through the screening. A girl in the back row took over and hit every high note. Afterward, [[Q]] asked everyone in the chat where this cover singer streamed. Around midnight, the singer herself replied. “Usually 10 p.m., live from the bathroom. Stream ends when Mom knocks.”",
+   "R": "A month late, [[R]] finally dropped a preview of the club anthem in the chat. Eight voices took turns singing “Done yet?” in the chorus, one per beat, each with a different inflection. The club president marveled at the hours of vocal tuning. “Didn’t touch the first seven. Those are your voice notes chasing me up. Mom asking if I was done in the shower took a little trimming.”",
+   "S": "Barely a minute into the screening, [[S]] reported an echo on the right in the group chat, exactly two beats late. The sound tech unplugged the right speaker. Still there. They spent half a song with their ears to the wall, then went and knocked on the next room’s door. “You’re showing the same concert? Could you skip ahead two beats?”",
+   "T": "When [[T]] shared the illustrated autograph banner in the chat, the two halves of a favorite ship were at opposite ends. “You split them up?” On setup day the banner went around a pillar in the lobby. Their hands met perfectly. The chat demanded a front view with both of them in frame. [[T]] sent a close-up of the seam. Fingers intertwined.",
+   "U": "One pin from the group order went unclaimed. [[U]] kept it and used it to weigh down the bubble wrap that kept curling up. It turned up in all forty packing photos in the chat. That night three people offered good money for it. [[U]] asked what had changed. “Mine had its photo taken with that one just before it left.”",
+   "V": "Ten minutes after the concert screening ended, [[V]] was still telling the group chat to stay put. They were chanting “Encore!” next door. There had to be a bonus scene. [[AB]] peeked into both theaters. Both screens were dark. The room on the left would finish chanting, the one on the right would take over, then back to the left. Finally a message came from the other chat. “Just how many encores have you had over there?”",
+   "W": "The itasha show was wrapping up. [[W]] sent a frantic message to the group chat about the two missing signs from beside his car. [[AA]] found the afternoon’s footage and zoomed in until they could make out who’d moved the signs. [[W]] wanted to go back ten seconds to hear who’d put them up to it. They turned up the volume. There was his own voice. “Could you stick those two in my trunk? They’re in my shot.”",
+   "X": "Eight years after the servers shut down, [[X]] finally got practice mode working in that old rhythm game. The chat wanted a video. He wanted to know if anyone remembered a little freeze after picking a song. [[G]] dug up an old screen recording. Sure enough, it froze. Half an hour later, [[X]] posted the patch notes. “Fixed an issue where the game would start immediately after song selection.”",
+   "Y": "[[Y]] compiled the company president’s interviews into a book and asked the chat for feedback. “I bet he’d rather you spent the time writing a song,” said [[R]]. At two in the morning, [[Y]] posted his first original song. Everyone wanted the lyrics. A long pause. “Can somebody show me how to cite chapter seventeen first?”",
+   "Z": "A newcomer asked the chat who the girl spinning the leek in the video was. “Use the search bar,” said [[Z]]. So [[AA]] did. Up came the very same question, posted over a decade ago by someone with a familiar avatar. [[Z]] stared at the screenshot for a bit, then dug out the starter playlist someone had sent him that day.",
+   "AA": "[[AA]] cleaned up the recording of their first watch party. Gone were the sizzling wok downstairs, the scraping chair and the off-key cry for an encore from the back row. Nobody in the chat wanted a copy. Back up went the original. Someone scrubbed to the instant the food hit the pan. “Listen. That’s when we got there.”",
+   "AB": "The ticket desk at [[AB]]’s fan meetup was so dead he kept yawning. Come group photo time, the itasha owners and cosplayers with free passes filled the frame. Someone in chat asked where the organizer was. The photographer posted the uncropped shot. There he was in the corner, crouched down, shoving boxes of merch out of frame.",
+   "AC": "[[AC]] wanted the warring factions to meet in person and make peace. Picking a venue started another fight. Then word got out that subway fares were going up. Suddenly rival camps were liking each other’s posts. “So now I have to buy a ticket to hear you insult me?” [[AC]] seized the moment and called a vote. For the first time in the chat’s history, a motion passed unanimously. Keep fighting online.",
    "AD": "[[AD]] dropped the edges of a party poster into the next chat. The guy who posted it hadn’t said a word on the birthday of the girl in his avatar. Yet here he was cutting cake with his new fave. The fight over whose birthday he was celebrating got so loud that even the artist showed up. Only then did [[AD]] put the middle back in. The cake had the guy’s own employee badge printed on it. He’d thrown his job a birthday party.",
-   "J": "[[J]] invites the arcade chat and the PJSK chat to a meetup. [[D]] wants to talk story in person. [[I]] brings Virtual Singer cards to trade. How many chairs, the staff ask. [[J]] counts the avatars on both lists, then asks everyone for their name in the other chat. They give up half the space they booked."
+   "AE": "By one in the morning the group was still arguing over which version a beginner should hear first. “Heard them all,” said [[AE]] at last. Everyone held their breath. “Who put track three after track two? The way that breath carries over is perfect.” The admin scrolled back through five hours of messages. The files were sorted by size.",
+   "AF": "[[AF]] showed off the red happi he’d paid a fortune for, zoomed in on the design on the back and suggested seating everyone at dinner by how long they’d been fans. The original owner, an old hand, signed up and casually asked if the jacket counted too. The mod said yes. The seating chart dropped. [[AF]] went straight to the mod’s DMs. “Any chance I could sit at the same table as my jacket?”"
   },
   "data": {
    "A": [
@@ -1214,7 +1392,7 @@ const locales = {
    ],
    "H": [
     "Arcade rhythm game addict",
-    "Met Vocaloid through maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin, SOUND VOLTEX or Project DIVA Arcade. Remembers songs by BPM, internal difficulty rating, note patterns, chart designer, tricky bits and achievement percentage.",
+    "Met Vocaloid through maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin or SOUND VOLTEX. Remembers songs by BPM, internal difficulty rating, note patterns, chart designer, tricky bits and achievement percentage.",
     "You hum half the song over barbecue. He’s never heard it. You set down your chopsticks and sweep a circle from left to right along the edge of the table. His head snaps up. “OH! That’s the bit that cost me my SSS+ yesterday!”",
     "Next day he invites you out to hear a new song. First stop is the counter for gloves. Forty minutes in line at the washing machine and it’s finally your turn. He picks a song you’ve been listening to for eight years. It just dropped in-game today. Nobody’s tried the purple chart yet.\n\nWhile queuing for maimai, he plays a round of PJSK on his phone. You ask where [[J]] is. Wasn’t he coming too? He looks up. “Which of my accounts did you add?”",
     "What’s your favorite Vocaloid song?",
@@ -1271,13 +1449,13 @@ const locales = {
     "You can spot your fave in a group shot faster than the official account can post a solo pic."
    ],
    "M": [
-    "Chinese VOCALOID fan",
-    "Got hooked through Luo Tianyi, Yanhe, Yuezheng Ling, Yuezheng Longya and friends. Knows Chinese originals, early Bilibili creator culture and Chinese virtual singer concerts by heart. Might know relatively little about the Japanese side.",
-    "Someone queues up “普通DISCO” at karaoke and the whole table’s having a blast. Then he queues “达拉崩吧” and suddenly everyone needs a drink. He scoots toward the middle of the couch on his own, leaving a seat each for the king and the dragon.",
-    "He finishes singing and finds the chat buzzing with a “Your top ten Vocaloid songs” poll. He carefully types out all ten titles. The poll creator DMs him. “Sorry, forgot to say Japanese songs only.”",
-    "Does Luo Tianyi somehow not count as VOCALOID?",
-    "Everyone proceeds to discuss Yamaha, voicebank companies, engine versions and the history of virtual singer culture in China and Japan.",
-    "The intro hits and the whole table’s chanting “pǔtōng” with you."
+    "Fan of VOCALOID in other languages",
+    "Loves digging for VOCALOID songs beyond the Japanese scene. Hit shuffle and you might get Luo Tianyi in Chinese, SeeU in Korean, MAIKA in Spanish and AVANNA in English. Ask for a translation and he’ll happily send you one. Ask him to translate it himself and he’ll send you the link again.",
+    "At karaoke he picks a song he knows by heart in Spanish. The intro ends and up pop the lyrics in Japanese. Someone offers to skip it. “Leave it on. I can do this.” He sings the whole thing in Spanish. He and the screen agree on exactly two words. “Oh yeah.”",
+    "Back in the chat, he finds a poll for everyone’s top ten VOCALOID songs. He types all ten titles, switching keyboards three times. A DM arrives. “Sorry, forgot to say Japanese songs only.”",
+    "If MAIKA sings in Spanish, does she stop being a VOCALOID?",
+    "The chat spends the rest of the night debating whether the language of a song goes by the voicebank, the lyrics or what everybody actually sang at karaoke.",
+    "Four languages around the table. Everybody comes in together on “Oh yeah.”"
    ],
    "N": [
     "All-around vocal synth fan",
@@ -1376,7 +1554,7 @@ const locales = {
     "Did you pull SS seats?",
     "Anyone got a spare ticket?",
     "Where are we staying this time?",
-    "Haidilao after the show?",
+    "Anyone up for a late-night slice after the show?",
     "His camera roll is all group pics with chat friends outside venues. [[A]] thinks he’s gone too commercial. [[V]] wonders how [[A]] can skip every live show and still play the veteran online all day.",
     "You’ve got the post-show dinner reservation before tickets even go on sale."
    ],
@@ -1579,7 +1757,7 @@ const locales = {
     "“Sweet Magic” at noon. Let Rin finish this time. Last time they cut to the cafeteria menu and it actually flowed pretty well."
    ],
    "say0M": [
-    "“普通DISCO” before lunch, “达拉崩吧” before dinner. Spelling test on that guy’s name at evening study hall."
+    "That Korean song by SeeU, thirty seconds from the start of the chorus. If you hear verse two, the bell’s broken."
    ],
    "say0N": [
     "Can I request Kasane Teto’s “Ochame Kinou”? Otherwise I’m asking the school radio station next door if they’re recruiting."
@@ -1677,7 +1855,7 @@ const locales = {
     "We’re all yelling MEIKO together this time, right? Last time I found out afterward that all five voices around me were my own echo."
    ],
    "say1M": [
-    "If there’s a Chinese encore, who’ll sing “权御天下” with me? Last time I opened my mouth and realized I only knew the scrolling comments."
+    "Count me in! If they do the encore in Spanish, give me a nudge. Last time I belted out the Korean version."
    ],
    "say1N": [
     "A friend asked if Teto’s coming and I’m typing out the explanation. You guys haven’t already checked out, have you?"
@@ -1775,7 +1953,7 @@ const locales = {
     "We agreed to rotate the icon. My fave got February last year. Why’s it February again this year?"
    ],
    "say2M": [
-    "Tianyi holding soup dumplings, please. One of my chats uses that and every day at noon sharp someone starts listing dishes."
+    "Luo Tianyi and SeeU sharing a mic. Okay, I tried shrinking it. It’s two sets of bangs and a mic."
    ],
    "say2N": [
     "Made a family portrait of all the vocal synths. Why does it look like a plate of multicolored sesame seeds after upload?"
@@ -1860,7 +2038,7 @@ const locales = {
     "Five versions of the same song on your commute again. Which one do you save?",
     "The producer’s self-cover. Time to find out if he gave himself enough places to breathe.",
     "The first one. This is my stop.",
-    "The Chinese lyrics version by Yanhe and Luo Tianyi. I used to know it by heart.",
+    "MAIKA’s Spanish cover. I keep singing those lyrics over the Japanese version.",
     "The one where the utaite cracks up in the second verse. They edited it out on the album.",
     "The four-voicebank relay. I’m guessing who took that last long note.",
     "The mashup of the maimai and PJSK cuts. My fingers know exactly where to switch charts."
@@ -1921,7 +2099,7 @@ const locales = {
     "“Senbonzakura.” Surely everyone can sing along to that one.",
     "The one we just heard, can we switch to the Virtual Singer version?",
     "Wait, I found the earliest upload of this song.",
-    "“普通DISCO”! Don’t you cut my Yanhe part.",
+    "The one with the chorus in four languages. Save the Korean part for me!",
     "Can I request UTAU? Let’s settle that first so we don’t argue for three days again."
    ],
    "q11": [
@@ -1954,7 +2132,16 @@ const locales = {
    "end18": [
     "is asking the seller where he himself sat back then."
    ]
-  }
+  },
+  "shelf": [
+   "The business of sound",
+   "A singing voice is born",
+   "On stage and in the studio",
+   "18 pieces",
+   "Continue reading",
+   "Copy chapter link",
+   "Copied"
+  ]
  },
  "ja": {
   "ui": {
@@ -2075,12 +2262,15 @@ const locales = {
    "空耳揭晓": "空耳の答え",
    "《六兆年与一夜物语》": "『六兆年と一夜物語』",
    "五位虚拟歌手围在一起看手机。": "バーチャル・シンガー5人がスマホをのぞき込む。",
-   "阅读番外": "番外編を読む"
+   "阅读番外": "番外編を読む",
+   "累计访问本站的用户共{n}人": "これまでの訪問者は計{n}人です",
+   "正在获取累计访客数…": "累計訪問者数を取得中…",
+   "刷新累计访客数": "累計訪問者数を更新"
   },
   "pair": "[[H]]と[[J]]が入室。ツーショットを頼まれました。アカウントを切り替えています……",
   "book": [
    "伊藤博之選集",
-   "緑の宝書",
+   "緑の宝典",
    "第一巻",
    "Y 編・ファンによるパロディ",
    "本を開く",
@@ -2092,32 +2282,113 @@ const locales = {
    "出典",
    "編者注",
    "ファンによるパロディ。章題と注はYの創作で、本文は公開資料の要約。引用には日本語の原文を掲載。各言語の訳は非公式です。",
+   "指の速さをめぐる問題",
+   "高校時代、伊藤の汽車通学は一時間半。放課後はまっすぐ家に帰り、一人でギターを練習した。当時のロック少年はまるでスポーツ選手だ。速弾きを競い、特殊な奏法を覚えては披露する。だんだん疲れてきた伊藤には、プログラムを組めば演奏してくれるコンピューターが魅力的に映った。ずっと後のラジオ出演で、背後のギターを見つけた司会者が、今も弾くのかと尋ねた。",
+   "指のリハビリで触る程度",
+   "[[H]]がこの一節を欠席届に書き写した。先生から一言。「リハビリにどうしてゲーセンのメダルが四十枚もいるの？」",
+   "一曲の往復に要する時間について",
+   "海外の音楽仲間とたまたま機材が同じだったので、伊藤は二人で一曲作ることにした。自分のパートをフロッピーディスクに入れ、エアメールで送る。相手が音を足して送り返す。何度か往復して一曲が仕上がる頃には、作り始めのあの高揚感がもう思い出せない。大学でインターネットの速さを知ったとき、あの郵便の待ち時間が一気に縮まることに気づいた。",
+   "何カ月もかかるんです。",
+   "[[R]]いわく、今なら送信は一秒。返事はいつ来るのかと聞いたら、このページを開き直した。",
    "ある小さな広告の問題について",
    "1988年か89年ごろ、大学職員だった伊藤は趣味で鍵盤を使い音作りをしていた。書店で米誌『KEYBOARD』の広告料が安いと知り、広告を出した。FAXや航空便で日に2、3件の注文や問い合わせが届き、売上で広告費はまかなえた。",
    "自慢の音を売ります！",
-   "ABは「広告費」のところでページの角を折った。",
+   "[[AB]]は「広告費」のところでページの角を折った。",
+   "トウモロコシ畑はいかに鳴るべきか",
+   "海外の大学の先生から、広いトウモロコシ畑に火が回り、燃えていくような音はないかと手紙が来た。伊藤は自分で効果音を作って送った。折り返し、探していたのはまさにこの音で、ミュージカルに使った、こちらに来ることがあればぜひ寄ってほしい、と返事が届いた。やりとりはすべて英語。伊藤に言わせれば、当時の英語力は受験英語くらいだった。",
+   "英語は後からです。",
+   "[[S]]がどうしてもロスレスで聴きたいと言い張る。火が左から右へ燃え広がったのか、ヘッドホンが逆だったのかを確かめたいらしい。",
+   "会社が先か、商品が先かという問題について",
+   "円高が進み、海外に音を売るほど赤字が膨らんだ。一方、伊藤と曲を作っていた海外の仲間は音源の商売を始め、国内での販売を彼に頼んだ。先にCDを預かり、売れた分だけその都度代金を送る。昼はいつもの仕事、空いた時間には仲間のCDを売る。やがて片手間で引き受けられる量を超え、1995年、とうとう会社を立ち上げた。",
+   "成り行きで会社を作ったみたいな感じ",
+   "[[U]]がグッズの委託販売を手伝ってくれる人を募集した。十人が手数料を聞き、一人が将来の持ち株比率を聞いた。",
    "十円の着信音について",
    "2001年ごろ、約100万件の音素材から300〜400件を選び、携帯向けに1件10円で配信した。ダウンロード数は急増。それまで買い手の多くはプロだった。今や普通の人も音を一つ買い、電話を待つ。",
    "これは美味しいビジネスだ",
-   "ABは前のページの折り目を伸ばした。",
+   "[[AB]]は第三篇に戻り、折ってあったページの角を伸ばした。",
+   "合唱団に歌詞カードを配ることについて",
+   "2000年代初め、パソコンでバンドを組もうと思えば、ピアノもバイオリンもギターもベースもそろった。ところが合唱団は「あー」「うー」と声を出せても、歌詞カードを渡したとたんにお手上げだ。伊藤が耳にした歌声合成のベータ版はまだ粗削りだったが、いつか歌詞を丸ごと歌わせられる手応えがあった。初期の歌声にふと機械らしさがのぞくのも、彼には面白かった。",
+   "SFっぽいのも面白いなと",
+   "昨日[[R]]が送ってきたデモも「あー」だけだった。ソフトの問題はとっくに解決したそうだ。歌詞がまだ来ない。",
+   "「プロフェッショナルエディション」省略の提案",
+   "2004年、伊藤は日本語初のVOCALOIDに「バーチャル・シンガー2004 プロフェッショナルエディション」といった立派な名前を考えていた。だが、どうも売れそうにない。そう振り返って笑う。せっかく人の歌声を箱に詰めるのだから、声を提供した歌手の名前を借りよう。漫画の描ける社員にキャラクターを描いてもらった。こうして店頭に並んだMEIKOは国内だけで約3,000本売れた。",
+   "なんか売れる気がしなくて（笑）。",
+   "[[L]]がライブで試しに当初の案でコールしてみた。「プロフェッショナルエディション」まで来た頃にはサビが終わっていた。",
+   "男声の命名に関する調査報告",
+   "二人目の歌手の名前は公募にした。候補は200から300。外国の人にも発音しやすく、MEIKOと紙に並べて書いたときに見栄えがすること。この条件で選ばれたのがKAITOだった。2006年2月、男声のソフトが発売された。伊藤の記憶では、当時売れたのは約500本。MEIKOほどは売れないと見込んでいたが、その予想も下回った。",
+   "さっぱり売れなかった。",
+   "[[L]]さん、「当時」の二文字に丸をつけてください。はい、もう結構です。紙に穴が開きます。",
    "声をどこに求めるか",
    "ミクの声を探す中、仕事が減ると心配する歌手もいた。声優に目を向けたが、事務所のことさえよく知らなかった。その年の新入社員が詳しく、意見を聞いてサンプルCDを借り、担当者は朝から晩まで聴いた。",
    "そこで発想を変えて、「声優」さんに注目しました。",
-   "Zは「その年の新入社員」に線を引くこと。次の入会試験に出ます。",
+   "[[Z]]は「その年の新入社員」に線を引くこと。次の入会試験に出ます。",
+   "旧製品に入った新しい注文から",
+   "2006年末、伊藤たちが初音ミクの企画を考え始めた頃、発売から2年たったMEIKOにまたぽつぽつと注文が入った。今になって誰が彼女を思い出したのか。社内で話題になり、調べてみると、ニコニコ動画にMEIKOに歌わせた曲の動画が上がっていた。2007年8月31日、初音ミク発売。やがて伊藤も社員も毎日投稿をチェックするようになった。オリジナル曲はもちろん、ネタ曲も飛ばすには惜しい。",
+   "最初はニコ動のことは知りませんでした。",
+   "[[Z]]さん、社長をグループに戻してあげてください。[[Z]]いわく、いいけど先に登録日のスクショを送って。",
    "「ありがとう」について",
    "ミクの動画に無断で絵を使われたと、絵師から相談があった。伊藤によると、作者が利用条件を指定できるように作ったのがpiaproだった。後に京都の講義で、望んでいた創作の連鎖について語った。",
    "創作したファン同士が憎み合うのではなく，ありがとうと言い合える連鎖にしたかったのです",
-   "このページを全員に配るつもりだった。まず表紙を描いた友人に「ありがとう」と送った。"
+   "このページを全員に配るつもりだった。まず表紙を描いた友人に「ありがとう」と送った。",
+   "三曲目と二十九曲目の関係について",
+   "2012年「最後のミクの日感謝祭」昼の部。ミクが「SPiCa」を歌い終え、幕が下りた。ミクコールに応えて三曲。客席からもう一度、今度はもう一回という声が上がった。こうして三曲目の「ワールドイズマイン」が二十九曲目にも登場した。終演後、伊藤が思い返したのは、名前も姿もまだない声の断片をつないでいた五年前のことだった。",
+   "ひたすら音声を切って貼る",
+   "[[AA]]がセットリストを整理したら一曲足りない。散々調べた末、表計算ソフトの重複削除機能が働いていたと判明した。",
+   "一枚のステッカー、二つの会場",
+   "2012年、海外からファンイベントを開きたいと連絡が来ると、ミクの公式アカウントが集客を手伝った。主催者のところには、来場者に配るためのミクのステッカーが届く。印刷されているのは Mikubook.com のアドレス。一枚ずつ番号を振り、家に帰ってサイトに入力すれば来場記念のスタンプがもらえる、という案もあった。商売の話はそのあとでいいと伊藤は言う。",
+   "ビジネスのアイデアは後で考える",
+   "[[AF]]から質問が一つだけ来た。ステッカーが人手に渡ったら、現地参戦したことになるのはどっちですか。",
+   "ミクはどこへ行くべきか",
+   "初のMIKU EXPOをどこで開くか。ファンに尋ねると、世界中から十万票を超える投票があった。会場を押さえ、ビザを取り、楽屋の食事まで自分たちで手配した。十年後、伊藤が振り返ったのは、2014年の初開催で敷地の外まで延びた列。地元の民族衣装をミク風に仕立てた人もいれば、ミクの髪と同じ青緑のTシャツを頭からかぶった人もいた。",
+   "全て自力でやっていましたね",
+   "[[W]]が引き出しをひっくり返し、ようやくぴったりの色の一枚を見つけた。すかさず[[U]]がその手を押さえた。初版の未開封品だぞ。",
+   "ピアノを弾くのにメーカーへの手紙は必要か",
+   "大学の総長から初音ミクの二次創作について聞かれた伊藤は、ピアノの話を持ち出した。ピアノで一曲作り、世に出すとして、まず製造元にお伺いを立てる人がいるだろうか。音楽を作る側の目線でミクを捉え、その先にどんな作品が生まれるかは作り手に任せたいと考えていた。",
+   "初音ミクは、音楽を作るソフトウェアなので楽器といえます。",
+   "[[Z]]はその夜のうちに入会申込書からピアノのメーカー欄を削除した。翌朝には復活していた。誰が調律したか気になったらしい。",
+   "創作実践論",
+   "大学生にいきなり起業を勧めても、たいていは尻込みするだろうと伊藤は言う。では、音楽でも映画でもダンスでも、夢中になれることから始めてはどうか。何か作って人に見せる。喜んでもらえると、また作りたくなる。どうすれば続けていけるかを考えるうちに、会社を作るという発想も出てくる。",
+   "起業は結果にすぎない。",
+   "[[R]]がグループ名を「オリジナル楽曲制作準備委員会」から「誰かこの8小節聴いてくれない？」に変えた。グループ結成以来、共有フォルダから初めて音がした。",
+   "歌声の矛盾論",
+   "かつてエレキギターの音のひずみは、アコースティックギターと比べると欠点に思われた。ところがロックの演奏家はそのひずみに惚れ込んだ。生成AIの話題から、伊藤は合成歌声の歩みにも話を広げた。人の代わりにコンピューターに歌ってもらうはずが、人の喉には出せない機械っぽさに聴き手が魅了された。次はどんな音がするのか。彼はその登場を楽しみにしている。",
+   "生成AIに求められているのは、必ずしも人間らしい表現とは限らないのではないか",
+   "[[K]]から戻ってきた校正刷りには、一か所だけ赤が入っていた。[[Y]]が書いた「ここで合成音だとわかる」の末尾に、[[K]]は「のがいい」と書き足した。"
   ],
   "misheard": "白米、白米",
   "stories": {
-   "AB": "[[AB]]主催のオフ会。チケット売り場はあくびが出るほど暇だったのに、集合写真となると招待券で来た痛車オーナーとレイヤーで画面はぎっしり。グルチャで「主催どこ？」と聞かれ、カメラマンがトリミング前の写真を投下。隅にいた。しゃがんでグッズ満載の段ボールを必死に画面の外へ押し出していた。",
-   "AF": "大枚をはたいて手に入れた赤い法被をグルチャで披露した[[AF]]。背中の柄をわざわざ拡大してから、食事会の席はファン歴の長い順にしようと提案した。古参の前の持ち主が参加表明ついでに「法被も数に入る？」と聞くと、管理人は快諾。席次表が出るなり、[[AF]]から管理人にDM。「すみません、法被と同じテーブルにしてもらえませんか？」",
+   "A": "懐かしの曲の上映会。[[A]]がチャットで「2番で『明日テスト。これ聴いたら寝る』ってコメが流れるよ」と予告した。[[B]]が「で、テストどうだった？」と聞くと、[[A]]は「ギリギリ受かった」。2番に入ると、昔のコメントのすぐ後ろを新しい一行が流れていった。「自分も明日テストです。先輩、ご利益ください」",
+   "B": "新歓のグループで催促され、[[B]]が宣伝動画を提出した。赤と青の歌姫が一回転して、終わりがぴたりと頭につながる15秒。[[A]]の感想は「最初の2分は新鮮だったけど、後半は繰り返しが多い。もう少し短くしては？」。[[B]]はそのスクショを活動報告書の「平均視聴時間」欄に貼った。",
+   "C": "グループで部誌の表紙を募集したら、[[C]]から『微積分演習』が届いた。[[T]]が「送るとこ間違えてない？」と聞くと、[[C]]は「画像を開いてみて」。裏返すと歌姫が現れるリバーシブルのブックカバーだった。その日のうちに7人から「カバーだけ欲しい」と個別に連絡が来た。希望のサイズは7人とも違った。",
+   "D": "グループの頼みで[[D]]がゲームのデュエット曲に字幕をつけた。二人はけんかしたばかり。歌詞は左右に分けて、それぞれの色で。試しに再生した[[Q]]が「最後の一行だけ、なんでこんなにくっついてるの？」と聞いた。[[D]]は「また仲直りの回を飛ばしたでしょ。二人はもう抱き合ってるのに、字幕だけ別居を続けるの？」",
+   "E": "音楽サークルの入会届で、[[E]]は「一番好きな曲」の欄を空けていた。[[Z]]がチャットで「一曲も出てこないの？」と聞くと、[[E]]は「題名がわかる曲なら自分で探せるんです。一番好きな曲はもう7年探してて。ここで鼻歌、送ってもいいですか？」。10分後、入会フォームに録音をアップロードするボタンが増えた。",
+   "F": "新入生説明会は2時間に及んだ。その晩、[[F]]がチャットにアーカイブのタイムスタンプを貼った。8分、初配信。36分、炎上。30秒後、謝罪。ラスト2分、卒業。[[AC]]が「誰が卒業するの？」と聞くと、[[F]]から切り抜きが届いた。「もう解散しようよ。明日の朝、卒論の口頭試問なんだってば」と部長が必死に訴えていた。",
+   "G": "古い筐体が撤去される前夜、[[G]]が昔の常連たちの定番コーデを一つずつ再現した。[[H]]が写真を撮ってグループに送る。10年たっても、どれが誰のかみんなわかる。海パンにマフラー、仕上げにコック帽。そこで8年間沈黙していたアイコンがひょっこり顔を出した。「帽子が違う」",
    "H": "バイクのエンジンがかからず、[[H]]は修理代を稼ぐためにゲーセンで音ゲーを教えることにした。[[G]]いわく、もっと手っ取り早いのがバイク便。届けたら即金だ。[[H]]がヘルメット片手に予備のバイクの鍵を取りに行くと、[[G]]が握らせたのはコントローラー。その晩には修理代が貯まった。バイク屋さんが一言。「そのお金、ゲームの外に出せる？」",
-   "AC": "[[AC]]は対立する各派を集めて直接仲直りさせようとした。待ち合わせ場所を決めるだけでグルチャはまた大荒れ。そこへ地下鉄値上げの知らせが届いた。「お前に罵倒されに行くのに、こっちがチケット代払うの？」ようやく各派が互いの投稿にいいねを押し始めた。すかさず[[AC]]が採決にかけ、グループ史上初の全会一致で可決。ケンカはオンラインで続行する。",
+   "I": "上映会が終わると、[[I]]がいつもの表をチャットに貼った。バーチャル・シンガー6人がそれぞれ何秒歌ったか。[[L]]が「姉さんのパート、丸々ひとつ抜けてるよ」と指摘した。二人で会場の映像を巻き戻す。画面の中で姉さんが客席にマイクを向けていた。上映会場で続きを歌ったのは[[L]]ひとり。表に7行目が増えた。",
+   "J": "[[J]]がゲーセン組とプロセカ組の合同オフ会を企画。[[D]]は会ってストーリーを語りたいと言い、[[I]]は交換用のバーチャル・シンガーのカードを持参した。店員に椅子の数を聞かれ、[[J]]は両方の名簿のアイコンを数えてから、もう一方での名前をみんなに聞いた。予約した部屋は半分の広さで済んだ。",
    "K": "[[K]]は夢の中で、閉じ込められていたボーカルを背負って逃げた。毛布を握りしめた彼女の手がゆっくりほどけるまで、扉の前で見張りをした。目が覚める間際に、ようやく名前が聞き取れた。昼間、ポスターの件で「この子のせいでうちの歌姫のスペースが減った」とグルチャで騒いでいたのは自分だ。[[K]]は書きかけの長文を消して、誰かこの子のソロ持ってる？と送った。",
+   "L": "上映会のグループで、各自の推しを記念チケットにすることになった。[[L]]が出したのは六人の集合写真。二度差し戻しても、三度目も同じ写真。「ソロの写真ないの？」「あるよ、独唱のときわざわざ撮ったもん」。続いて届いたのは前列六人の後頭部だった。",
+   "M": "初めて歌詞を覚えた外国語のボカロ曲の話。[[M]]が通話で中国語の曲の出だしを口ずさむと、台所からサビが丸ごと返ってきた。みんなが「お母さん、沼に落ちたきっかけは？」と聞く。手を拭きながらやって来た母いわく、「中学の三年間、この子の目覚ましがこれだったの。本人が起きたことは一度もないけどね」。",
+   "N": "どこまでが同じ歌声合成エンジンの仲間か、グループで二晩もめた。[[N]]は四種類のエンジンに一行ずつ歌わせ、名前を伏せて人気投票にかけた。一位は冒頭で「いち、に、さん、し」と数えた男声。「その音源どこで買える？」「二段ベッドの上で寝てるから、起きたら聞いとく」。",
+   "O": "[[O]]は推しの作曲家のファングループを管理している。三か月発言がなければ退会。それで何人か外した直後、推し本人から友達申請が来た。「すみません、新譜の締め切りに追われてて」。その日、規約に小さく一行加わった。新曲一曲の発表をもって九十日分の発言とする。",
+   "P": "グループで流行ったのは「本家リンク待ち」と書かれた居眠り猫の画像。転載を重ねるうちに画質が落ちたのが気に入らず、[[P]]は六年分のログをさかのぼって元画像を発掘した。管理人が「撮ったの誰？」「俺」「猫は？」。[[P]]がカメラをつけると、同じ場所でまだ寝ていた。",
+   "Q": "上映会の途中で音が途切れた。後ろの席の女の子がそのまま高音パートを歌い切った。終演後、[[Q]]はグループでこの歌い手の配信先を聞いて回った。夜中にようやく本人から返信。「だいたい夜十時、お風呂場からです。母がノックしたら配信終了です」。",
+   "R": "一か月遅れで[[R]]がようやく部歌の試聴版をグループに投下。サビは八人が一拍ずつ、違う口調で「まだ？」と歌う。部長が「これ調声大変だったでしょ」と感心した。「最初の七人は無加工。みんなが催促してきたボイスメッセージ。最後の母さんの『お風呂まだ？』だけちょっと切った」。",
+   "S": "上映会が始まるなり、[[S]]がチャットに「右からちょうど二拍遅れて音が返ってくる」。音響係が右のスピーカーを抜いても消えない。二人で半曲ほど壁に耳を当ててから、隣の部屋をノックした。「そっちも同じライブですか？　二拍だけ早送りしてもらえません？」",
+   "T": "[[T]]がグループに上げた寄せ描きの横断幕。推しカプの片方は左端、もう片方は右端。「え、カプ解消？」。設営当日、ロビーの丸い柱に巻いたら、二人がぴったり手をつないだ。みんなが正面からのツーショットをせがむと、[[T]]は継ぎ目のアップを送った。しっかり恋人つなぎだった。",
+   "U": "共同購入で引き取り手のなかった缶バッジが一個。[[U]]が引き取って、梱包中に丸まってしまうプチプチの重しにした。グループに上げた梱包写真、四十枚全部にそいつが写っていた。その晩、高値で買い取りたい人が急に三人も現れた。[[U]]が「なんで今になって？」と聞くと、「うちの子、出発前にその子とツーショット撮ってるんですよ」。",
+   "V": "ライブ上映が終わって十分。[[V]]はまだグループチャットで「みんな帰るな、隣でまだアンコールが起きてる。絶対おまけ映像あるぞ」と呼びかけていた。[[AB]]がドアを開けてのぞくと、両方のスクリーンが真っ暗。左のコールがやむと右が始まり、右がやむとまた左。やっと隣のグループから連絡が来た。「そっち、もう何回アンコールに応えてくれたの？」",
+   "W": "痛車展示会もそろそろお開き。[[W]]がグループチャットで、愛車の横にあった看板二枚を大慌てで探していた。[[AA]]が昼間の動画を掘り出し、看板を運んだ人の顔がわかるまで拡大した。[[W]]が「十秒戻して。誰の指図か聞こう」。音量を上げると、本人の声がした。「その二枚、俺のトランクにしまっといてくれる？ 写真に入っちゃうんで」",
+   "X": "サービス終了から八年。[[X]]がとうとうあの古い音ゲーの練習モードを動かした。グループのみんなが動画をせがむと、逆に「選曲直後って一瞬固まったっけ？」と聞いてきた。[[G]]が当時の録画を探し出した。確かに固まる。三十分後、[[X]]から更新履歴が届いた。「選曲後、すぐにゲームが始まってしまう不具合を修正しました。」",
+   "Y": "社長のインタビューを一冊にまとめた[[Y]]が、グループで感想を募った。[[R]]いわく「社長なら、その時間で一曲作ってほしいって言うんじゃない？」。午前二時、[[Y]]が人生初のオリジナル曲を投稿した。歌詞も見たいとせがまれ、さんざん迷った末にひと言。「先に第十七篇の出典の書き方、教えてくれない？」",
+   "Z": "新入りが「動画でネギ振ってる女の子、なんて名前？」と聞いた。[[Z]]は「検索しろ」。本当に検索した[[AA]]が、十数年前のまったく同じ質問を掘り出した。見覚えのあるアイコンだ。[[Z]]はしばらくスクショを見つめ、当時誰かが教えてくれた初心者向けの曲リストを探し出した。",
+   "AA": "[[AA]]が初上映会の録音をきれいにした。階下で炒め物をする音、隣で椅子を引く音、最後列の調子っぱずれのアンコール。全部消した。試聴したグループの誰も欲しがらない。仕方なく元の音源を上げ直すと、誰かが鍋のジュッという音まで戻した。「ほら、ここで俺たち着いたんだよ」",
+   "AB": "[[AB]]主催のオフ会。チケット売り場はあくびが出るほど暇だったのに、集合写真となると招待券で来た痛車オーナーとレイヤーで画面はぎっしり。グルチャで「主催どこ？」と聞かれ、カメラマンがトリミング前の写真を投下。隅にいた。しゃがんでグッズ満載の段ボールを必死に画面の外へ押し出していた。",
+   "AC": "[[AC]]は対立する各派を集めて直接仲直りさせようとした。待ち合わせ場所を決めるだけでグルチャはまた大荒れ。そこへ地下鉄値上げの知らせが届いた。「お前に罵倒されに行くのに、こっちがチケット代払うの？」ようやく各派が互いの投稿にいいねを押し始めた。すかさず[[AC]]が採決にかけ、グループ史上初の全会一致で可決。ケンカはオンラインで続行する。",
    "AD": "[[AD]]が隣のグルチャにお祝いポスターの端っこだけ投下した。投稿主、アイコンの子の誕生日にはだんまりだったのに、ポスターで一緒にケーキを切ってるのは新しい推しだ。いったい誰の生誕祭だと揉めに揉め、絵師まで出てきたところで、[[AD]]がようやく真ん中を戻した。ケーキにプリントされていたのは投稿主の社員証。自分の勤続年数の誕生日を祝っていた。",
-   "J": "[[J]]がゲーセン組とプロセカ組の合同オフ会を企画。[[D]]は会ってストーリーを語りたいと言い、[[I]]は交換用のバーチャル・シンガーのカードを持参した。店員に椅子の数を聞かれ、[[J]]は両方の名簿のアイコンを数えてから、もう一方での名前をみんなに聞いた。予約した部屋は半分の広さで済んだ。"
+   "AE": "どのバージョンを入門に勧めるか、グループの議論は深夜一時まで続いた。ようやく[[AE]]が「全部聴いたよ」。一同、息をのむ。「二曲目の次に三曲目を置いたの誰？　息継ぎがすごくきれいにつながってる」。管理人が五時間分のログをさかのぼった。ファイルサイズ順だった。",
+   "AF": "大枚をはたいて手に入れた赤い法被をグルチャで披露した[[AF]]。背中の柄をわざわざ拡大してから、食事会の席はファン歴の長い順にしようと提案した。古参の前の持ち主が参加表明ついでに「法被も数に入る？」と聞くと、管理人は快諾。席次表が出るなり、[[AF]]から管理人にDM。「すみません、法被と同じテーブルにしてもらえませんか？」"
   },
   "data": {
    "A": [
@@ -2192,7 +2463,7 @@ const locales = {
    ],
    "H": [
     "ゲーセンの音ゲー廃人",
-    "maimai でらっくす、CHUNITHM、オンゲキ、太鼓の達人、SOUND VOLTEX、Project DIVA Arcadeでボカロ曲を知った。曲を覚える手がかりは主にBPM、譜面定数、配置、譜面制作者、難所、達成率。",
+    "maimai でらっくす、CHUNITHM、オンゲキ、太鼓の達人、SOUND VOLTEXでボカロ曲を知った。曲を覚える手がかりは主にBPM、譜面定数、配置、譜面制作者、難所、達成率。",
     "焼肉屋で君がいくら口ずさんでも「知らないなあ」。箸を置いてテーブルの縁を左から右へぐるっとこすった瞬間、顔を上げた。「あああ！　昨日そこだけで鳥プラ逃したんだよ！」",
     "翌日、新曲を聴きに行こうと誘われた。着いたらまずカウンターで手袋を買う。二人で洗濯機の前に立って40分、ようやく順番が回ってきた。選んだのは君が8年前から聴いてる曲だ。今日入ったばかりで、紫譜面はまだ誰も触ってない。\n\nmaimaiの順番待ちにスマホでプロセカを一曲。一緒にゲーセンに来るはずの[[J]]はどこかと聞くと、顔を上げた。「俺のどっちの垢と繋がってる？」",
     "一番好きなボカロ曲は？",
@@ -2249,13 +2520,13 @@ const locales = {
     "公式がソロ絵を出すより先に、君は集合絵の中から推しを見つける。"
    ],
    "M": [
-    "中国語ボカロ推し",
-    "洛天依、言和、楽正綾、楽正龍牙あたりから入った。中国語のオリジナル曲、初期のビリビリ動画の創作文化、中国語バーチャル・シンガーのライブに詳しい。日本のボカロ事情には疎いことも。",
-    "集まりで『普通DISCO』を入れたらテーブルのみんなが盛り上がった。続けて『达拉崩吧』を入れたら、みんな飲み物を取りに行くと言って席を立った。一人でソファの真ん中にちょっと詰めて、王様とドラゴンの席を一つずつ空けておいた。",
-    "歌い終えて戻るとグルチャでは「あなたのボカロ曲ベスト10」投票が大盛況。真剣に10曲のタイトルを打ち終えたところで主催者からDM。「ごめん、日本語曲限定って書き忘れた」",
-    "洛天依ってVOCALOIDじゃないの？",
-    "ここからヤマハ、音源の開発会社、エンジンのバージョン、日中のバーチャル・シンガー文化の発展史をめぐる議論が始まる。",
-    "イントロが鳴るとテーブル中が君に合わせて「普通」と唱え出す。"
+    "日本語以外のボカロ曲推し",
+    "日本語以外のボカロ曲を掘るのが好き。シャッフル再生すると中国語の洛天依、韓国語のSeeU、スペイン語のMAIKA、英語のAVANNAと続く。訳詞を頼むとすぐリンクをくれる。「君が訳してよ」と頼むと、もう一度同じリンクをくれる。",
+    "カラオケでスペイン語の歌詞を丸暗記している曲を入れた。イントロが終わると、画面の歌詞は日本語。「飛ばす？」「いや、いける」。最後までスペイン語で歌い通した。画面と一致したのは「Oh yeah」の二語だけだった。",
+    "歌い終えると、グルチャで「あなたのボカロ曲ベスト10」の投票が始まっていた。キーボードを三回切り替えて十曲分のタイトルを打ち込んだところで、主催者からDM。「ごめん、日本語曲限定って書き忘れた」",
+    "MAIKAがスペイン語で歌ったらボカロじゃなくなるの？",
+    "そのあとは、曲の言語は音源で決まるのか、歌詞で決まるのか、それともカラオケで実際に歌った言葉で決まるのか、夜中まで議論が続いた。",
+    "テーブルを囲んで四か国語。「Oh yeah」だけ全員ぴったりそろった。"
    ],
    "N": [
     "合成音声なんでも派",
@@ -2354,7 +2625,7 @@ const locales = {
     "SS席当たった？",
     "チケット1枚余ってる人いない？",
     "今回はどこのホテル泊まる？",
-    "終わったら海底撈で火鍋？",
+    "終演後、ラーメン食べて帰らない？",
     "スマホのアルバムは会場の外でグルチャ仲間と撮った集合写真だらけ。[[A]]に言わせると商業主義に染まりすぎ。[[V]]に言わせると[[A]]は現場にも来ずネットで古参ぶって何様だよ。",
     "チケット発売前に、打ち上げの店まで予約済み。"
    ],
@@ -2557,7 +2828,7 @@ const locales = {
     "昼は『スイートマジック』で、リンに最後まで歌わせて。前回は途中で学食の献立に切り替わった。妙に自然だったけど。"
    ],
    "say0M": [
-    "昼食前は『普通DISCO』、夕食前は『达拉崩吧』。夜の自習時間にさっきの人名の書き取りテストね。"
+    "SeeUのあの韓国語曲、サビ頭から30秒。二番まで聞こえたらチャイムの故障です。"
    ],
    "say0N": [
     "重音テトの『おちゃめ機能』リクエストしていい？　ダメなら隣の学校の放送部が部員募集中か聞いてくる。"
@@ -2655,7 +2926,7 @@ const locales = {
     "今度こそ一緒にMEIKOって叫ぶ約束だよ。前回叫び終わって気づいたけど、周りの5人分の声、全部自分のやまびこだった。"
    ],
    "say1M": [
-    "中国語のアンコールあったら誰か『权御天下』一緒に歌わない？　前回口を開いたら歌えるの弾幕だけだった。"
+    "行く！ アンコールがスペイン語だったら教えて。前回、一人で韓国語版を熱唱しちゃったから。"
    ],
    "say1N": [
     "「テト来る？」って友達に聞かれて今説明打ってる。まさかみんなもう決済済んだ？"
@@ -2753,7 +3024,7 @@ const locales = {
     "アイコンは持ち回りって約束だったよね？　去年うちの推し2月だったのに、なんで今年も2月なの？"
    ],
    "say2M": [
-    "小籠包持ってる天依にしようよ。うちの別グループこれだけど、毎日お昼ぴったりに誰かが献立を読み上げるよ。"
+    "洛天依とSeeUでマイクを一本。試しに縮小したら、前髪二人分とマイクになった。"
    ],
    "say2N": [
     "合成音声の集合写真作った。なんでアップするとカラフルなゴマの盛り合わせになるんだろう。"
@@ -2838,7 +3109,7 @@ const locales = {
     "通勤中、また同じ曲が5バージョン流れてきた。どれを保存する？",
     "Pのセルフカバー。自分で書いたブレス位置で本人の息が続くのか、やっとわかる。",
     "最初のやつ。もう駅に着いた。",
-    "言和と洛天依の中国語詞カバー。昔歌詞を暗記したよ。",
+    "MAIKAのスペイン語カバー。日本語版を流してもついそっちの歌詞で歌っちゃう。",
     "歌い手が2番で吹き出すやつ。アルバムだと修正されちゃった。",
     "4音源でリレーするやつ。最後のロングトーン誰が引き継いだか当ててるとこ。",
     "maimai版とプロセカ版をつないだやつ。譜面の切り替えどころは指が覚えてる。"
@@ -2899,7 +3170,7 @@ const locales = {
     "『千本桜』でいこう。これならさすがにみんなついてこられるよね。",
     "今の曲、バーチャル・シンガーver.に切り替えてもらえる？",
     "ちょっと待って、この曲の一番古い投稿見つけた。",
-    "『普通DISCO』！　うちの言和のパート切らないでね。",
+    "サビが四か国語のやつ！ 韓国語パートは僕に歌わせて。",
     "UTAUリクエストしていい？　先に決めとこう。また3日も議論したくないし。"
    ],
    "q11": [
@@ -2932,7 +3203,16 @@ const locales = {
    "end18": [
     "は前の持ち主に自分の当時の席を確認中。"
    ]
-  }
+  },
+  "shelf": [
+   "音を売る仕事",
+   "歌声の誕生",
+   "舞台と創作",
+   "全18篇",
+   "続きから読む",
+   "この篇のリンクをコピー",
+   "コピーしました"
+  ]
  },
  "ko": {
   "ui": {
@@ -3053,12 +3333,15 @@ const locales = {
    "空耳揭晓": "몬더그린의 정답",
    "《六兆年与一夜物语》": "〈육조 년과 하룻밤 이야기〉",
    "五位虚拟歌手围在一起看手机。": "버추얼 싱어 다섯 명이 휴대폰을 들여다본다.",
-   "阅读番外": "외전 읽기"
+   "阅读番外": "외전 읽기",
+   "累计访问本站的用户共{n}人": "지금까지 총 {n}명이 방문했습니다",
+   "正在获取累计访客数…": "누적 방문자 수 불러오는 중…",
+   "刷新累计访客数": "누적 방문자 수 새로 고침"
   },
   "pair": "[[H]]와 [[J]]가 입장했습니다. 둘이 같이 사진 한 장 찍어 달라는 요청이 왔습니다. 계정 전환 중…",
   "book": [
    "이토 히로유키 선집",
-   "녹색 보물책",
+   "초록빛 바이블",
    "제1권",
    "Y 편집 · 팬 패러디",
    "책 펼치기",
@@ -3070,32 +3353,113 @@ const locales = {
    "출처",
    "편집자 주",
    "팬 패러디입니다. 제목과 주석은 Y가 썼으며 일화는 공개 자료를 요약했습니다. 인용문에 일본어 원문을 실었으며 번역은 비공식입니다.",
+   "손 빠르기 문제에 관하여",
+   "고등학생 시절 이토는 기차로 한 시간 반을 달려 학교에 갔다. 수업이 끝나면 곧장 집으로 와 혼자 기타를 연습했다. 당시 록에 빠진 소년들은 운동선수 같았다. 속주로 겨루고 특수 주법도 몇 가지 선보여야 했다. 슬슬 지쳐 가던 이토는 프로그램을 짜면 컴퓨터가 연주해 준다는 게 마음에 들었다. 한참 뒤 라디오 진행자가 그의 뒤에 놓인 기타를 보고 지금도 치느냐고 물었다.",
+   "손가락 재활 삼아 만져 보는 정도예요.",
+   "[[H]]가 이 구절을 결석 사유서에 옮겨 적었다. 선생님이 물었다. “재활하는 데 오락실 코인이 왜 마흔 개나 필요하니?”",
+   "한 곡이 왕복하는 데 걸리는 시간에 관하여",
+   "이토와 해외의 음악 친구는 마침 같은 장비를 쓰고 있었다. 둘이 곡을 하나 쓰기로 했다. 이토가 자기 파트를 플로피 디스크에 담아 항공 우편으로 보내면 친구가 소리를 보태서 돌려보냈다. 몇 차례 오간 끝에 곡이 완성될 무렵이면 처음의 그 설렘이 어땠는지조차 가물가물했다. 대학에서 인터넷의 속도를 접한 이토는 그 긴 기다림이 단숨에 줄어들 수 있다는 걸 깨달았다.",
+   "몇 달씩 걸리거든요.",
+   "[[R]]은 요즘은 보내는 데 딱 1초면 된다고 했다. 답장은 언제 오느냐고 묻자 도로 이 페이지를 펼쳤다.",
    "작은 광고 한 건에 관한 문제",
    "1988년이나 1989년 무렵, 대학 직원이던 이토는 취미로 키보드 음색을 만들었다. 서점에서 미국 잡지 KEYBOARD의 광고료가 저렴한 걸 보고 광고를 냈다. 팩스와 항공우편으로 하루 두세 건씩 주문과 문의가 왔다. 수입은 광고비를 충당할 정도였다.",
    "제가 자랑하는 소리를 팝니다!",
-   "AB는 ‘광고비’에서 책장을 접었다.",
+   "[[AB]]는 ‘광고비’에서 책장을 접었다.",
+   "옥수수밭은 어떤 소리를 내야 하는가",
+   "외국의 한 대학교수가 편지를 보내와 드넓은 옥수수밭에 불이 번지며 타는 소리가 있느냐고 물었다. 이토는 직접 효과음을 만들어 보냈다. 딱 찾던 소리라 뮤지컬에 썼다는 답장이 왔다. 근처에 오면 꼭 들러 달라는 말도 있었다. 편지는 모두 영어로 주고받았다. 정작 이토 본인이 말하는 당시 영어 실력은 입시 영어 정도였다.",
+   "영어는 그다음이었어요.",
+   "[[S]]가 꼭 무손실로 들어야겠다고 우긴다. 불이 왼쪽에서 오른쪽으로 번진 건지 헤드폰을 거꾸로 쓴 건지 확인해야 한단다.",
+   "회사가 먼저인가, 물건이 먼저인가 하는 문제에 관하여",
+   "엔화 가치가 오르자 해외에 음원을 팔수록 적자가 커졌다. 그사이 이토와 함께 곡을 쓰던 해외 친구들은 음원 사업을 시작했고, 이토에게 그가 사는 곳에서 판매를 도와줄 수 있느냐고 물었다. 먼저 친구들이 CD를 보내고 이토는 팔린 만큼만 그때그때 송금했다. 낮에는 직장에 다니고 남는 시간에 친구들 CD를 팔았다. 1995년 무렵엔 가볍게 시작한 부탁이 회사를 차려야 감당할 수 있을 만큼 커져 있었다.",
+   "어쩌다 보니 회사를 차린 셈이죠.",
+   "[[U]]가 단톡방에 굿즈 위탁 판매를 도와줄 사람을 구했다. 열 명은 수수료를, 한 명은 나중에 지분을 얼마나 받느냐고 물었다.",
    "10엔짜리 벨소리에 대하여",
    "2001년경 약 100만 개의 소리 중 300~400개를 골라 휴대폰용으로 개당 10엔에 내놓았다. 다운로드가 급증했다. 주 고객이 전문가였던 시절을 지나 이제 누구나 소리 하나를 사고 전화가 오길 기다렸다.",
    "이거 꽤 짭짤한 장사네.",
-   "AB는 앞장의 접힌 귀퉁이를 폈다.",
+   "[[AB]]는 제3편으로 돌아가 접어 둔 귀퉁이를 폈다.",
+   "합창단에 가사집을 나눠 주는 일에 관하여",
+   "2000년대 초에는 컴퓨터로 밴드를 꾸리려면 피아노, 바이올린, 기타, 베이스를 다 구할 수 있었다. 합창단도 “아”를 부르다 “우”로 바꿀 수 있었다. 그런데 가사집을 건네면 거기서 끝이었다. 이토가 들어 본 가창 합성 기술의 베타 버전은 아직 거칠었지만, 언젠가 가사를 처음부터 끝까지 부르게 할 수 있겠다는 생각이 들었다. 초기 노랫소리에 가끔 기계 티가 나는 것도 재미있었다고 한다.",
+   "SF 같은 느낌도 재밌더라고요.",
+   "어제 [[R]]이 보낸 데모도 “아”가 전부였다. 소프트웨어 문제는 진작 해결됐단다. 아직 가사가 안 왔다.",
+   "‘프로페셔널 에디션’ 생략에 관한 건의",
+   "2004년 이토는 최초의 일본어 VOCALOID에 ‘버추얼 싱어 2004 프로페셔널 에디션’ 같은 거창한 이름을 붙일까 생각했다. 훗날 그는 이름만 들어도 안 팔릴 것 같았다며 웃었다. 상자에 담긴 게 사람의 노랫소리니 목소리를 빌려준 가수의 이름도 빌리기로 했다. 만화를 그릴 줄 아는 직원에게 캐릭터를 부탁했다. 그렇게 매장에 나온 MEIKO는 일본에서만 약 3천 개가 팔렸다.",
+   "왠지 팔릴 것 같지가 않아서요(웃음).",
+   "[[L]]이 공연장에서 처음 생각했던 이름을 한번 외쳐 봤다. ‘프로페셔널 에디션’까지 왔을 때는 후렴이 끝나 있었다.",
+   "남성 음성의 이름을 정하는 일에 관한 조사 보고서",
+   "두 번째 가수의 이름은 공모로 정하기로 했다. 후보는 이삼백 개. 외국인도 발음하기 쉽고 MEIKO와 종이에 나란히 적었을 때 보기도 좋아야 했다. 그렇게 뽑힌 이름이 KAITO였다. 2006년 2월 남성 음성 소프트웨어가 출시됐다. 이토의 기억으로는 당시 약 500개가 팔렸다. 애초에 MEIKO만큼 팔릴 거라 기대하지도 않았는데 그 예상에도 못 미쳤다.",
+   "영 팔리질 않았어요.",
+   "[[L]]님, ‘당시’ 두 글자에 동그라미 쳐 주세요. 네, 그만 그리세요. 종이 뚫리겠어요.",
    "목소리를 어디서 찾을 것인가",
    "미쿠의 목소리를 찾을 때 일감이 줄까 걱정하는 가수들이 있었다. 성우 쪽으로 눈을 돌렸지만 어느 기획사에 연락할지도 막막했다. 그해 입사한 신입이 이 분야에 밝았다. 신입의 조언을 듣고 샘플 CD를 빌려 담당자가 아침부터 밤까지 들었다.",
    "그래서 발상을 바꿔 성우에게 주목했습니다.",
-   "Z는 ‘그해 입사한 신입’에 밑줄을 그을 것. 다음 입장 시험에 나온다.",
+   "[[Z]]는 ‘그해 입사한 신입’에 밑줄을 그을 것. 다음 입장 시험에 나온다.",
+   "옛 제품에 들어온 새 주문을 두고",
+   "2006년 말 이토와 동료들이 하츠네 미쿠를 구상하기 시작할 무렵, 출시한 지 2년 된 MEIKO에 다시 주문이 드문드문 들어왔다. 이제 와서 누가 MEIKO를 떠올렸을까? 사무실에서 다들 궁금해하다 알아보니 니코니코 동화에 MEIKO가 부르는 노래 영상이 올라오고 있었다. 2007년 8월 31일 하츠네 미쿠가 출시됐다. 이후 이토와 직원들은 매일 올라오는 영상을 챙겨 봤다. 오리지널 곡은 물론 개그 곡도 건너뛰기 아까웠다.",
+   "처음엔 니코니코 동화가 있는 줄도 몰랐어요.",
+   "[[Z]]님, 사장님을 다시 단톡방에 들여 주세요. [[Z]]의 대답은 좋으니 일단 가입 날짜부터 캡처해서 보내라는 것이었다.",
    "고맙다는 한마디에 대하여",
    "그림 작가들은 자신도 모르게 그림이 미쿠 영상에 사용된 걸 발견했다. 이토는 창작자가 이용 조건을 정할 수 있도록 piapro를 만들었다고 회상했다. 훗날 교토 강연에서 그가 바라던 창작의 연쇄를 설명했다.",
    "창작한 팬들이 서로 미워하는 대신 고맙다고 말할 수 있는 연쇄를 만들고 싶었습니다.",
-   "이 쪽을 단체방에 돌리려다가 먼저 표지를 그려 준 친구에게 “고마워”라고 보냈다."
+   "이 쪽을 단체방에 돌리려다가 먼저 표지를 그려 준 친구에게 “고마워”라고 보냈다.",
+   "세 번째 곡과 스물아홉 번째 곡의 관계에 대하여",
+   "2012년 ‘마지막 미쿠의 날 감사제’ 낮 공연. 미쿠가 〈SPiCa〉를 마치자 막이 내렸다. 관객이 미쿠의 이름을 연호하자 미쿠는 다시 나와 세 곡을 불렀다. 이번엔 한 번 더 해 달라는 함성이 터졌다. 그렇게 세 번째 곡 〈월드 이즈 마인〉이 스물아홉 번째 곡으로 돌아왔다. 공연이 끝나고 이토는 이름도 모습도 정해지기 전, 짤막한 음성을 이어 붙이던 5년 전을 떠올렸다.",
+   "그저 음성을 자르고 붙이는 일의 반복",
+   "[[AA]]가 곡 순서를 정리하고 보니 한 곡이 모자랐다. 한참을 뒤진 끝에야 스프레드시트의 중복 항목 자동 삭제 기능을 발견했다.",
+   "스티커 한 장, 행사장 두 곳",
+   "2012년에는 해외에서 팬 모임을 열고 싶다는 연락이 오면 미쿠 공식 계정이 홍보를 도왔다. 주최자에게는 참석자들에게 나눠 줄 미쿠 스티커를 보내 줬다. Mikubook.com 주소가 인쇄된 스티커였다. 한 장씩 번호를 매겨서 집에 돌아가 사이트에 입력하면 참석 기념 스탬프를 주는 방안도 검토했다. 돈을 어떻게 벌지는 나중에 생각해도 된다고 이토는 말했다.",
+   "사업 아이디어는 나중에 생각한다",
+   "[[AF]]의 질문은 딱 하나였다. 스티커를 중고로 팔면 누가 직관한 걸로 쳐 주나요?",
+   "미쿠는 어디로 가야 하는가",
+   "첫 MIKU EXPO는 어디서 열까? 팬들에게 물었더니 전 세계에서 10만 표가 넘게 모였다. 공연장 대관부터 비자 신청, 대기실 식사까지 팀이 직접 챙겼다. 10년 뒤 이토는 2014년 첫 개최 당시 행사장 밖까지 이어진 줄을 떠올렸다. 현지 전통 의상을 미쿠풍으로 고친 사람도 있었고 미쿠 머리색과 똑같은 청록색 티셔츠를 구해 머리에 뒤집어쓴 사람도 있었다.",
+   "전부 우리 힘으로 했죠.",
+   "[[W]]가 온 서랍을 뒤져 딱 맞는 색의 티셔츠를 찾아냈다. [[U]]가 다급히 그 손을 붙잡았다. 그거 미개봉 초판이야.",
+   "피아노를 치려면 제조사에 편지를 써야 하는가",
+   "대학 총장이 하츠네 미쿠의 2차 창작에 관해 묻자 이토는 피아노 이야기를 꺼냈다. 피아노로 곡을 써서 발표하려는데 누가 먼저 피아노 제조사에 허락을 구하겠는가. 음악을 만드는 사람의 입장에서 미쿠를 바라본 그는 다음에 어떤 작품을 만들지도 창작자에게 맡기고 싶었다.",
+   "하츠네 미쿠는 음악을 만드는 소프트웨어이니 악기라고 할 수 있습니다.",
+   "[[Z]]는 그날 밤 가입 신청서에서 피아노 제조사 칸을 지웠다. 이튿날 아침에 다시 넣었다. 누가 조율했는지 궁금했단다.",
+   "창작 실천론",
+   "대학생에게 다짜고짜 창업을 권하면 손사래부터 칠 거라고 이토는 말한다. 그는 질문을 바꿨다. 음악이든 영화든 춤이든 푹 빠질 만한 게 있는가? 조금이라도 직접 만들어 남에게 보여 주자. 그 사람이 즐거워하면 또 만들고 싶어진다. 어떻게 계속할 수 있을지 궁리하다 보면 회사라도 차려 볼까 하는 생각이 들 수도 있다.",
+   "창업은 결과일 뿐이다.",
+   "[[R]]이 단톡방 이름을 ‘오리지널 곡 제작 준비위원회’에서 ‘이 여덟 마디 좀 들어 줄 사람?’으로 바꿨다. 방이 생긴 이래 처음으로 공유 폴더에서 소리가 났다.",
+   "노랫소리의 모순론",
+   "한때 전기 기타는 어쿠스틱 기타와 비교할 때 소리가 일그러진다는 게 흠이었다. 그런데 록 음악가들은 바로 그 일그러진 소리에 반했다. 생성형 AI를 이야기하며 이토는 합성 가창의 역사에서도 비슷한 장면을 떠올렸다. 사람 대신 컴퓨터에 노래를 시키려 했는데, 정작 듣는 이들은 사람 목으로 낼 수 없는 그 기계적인 맛을 좋아하게 됐다. 다음엔 어떤 소리가 나올까? 그도 귀를 기울이고 있다.",
+   "생성형 AI에 기대하는 표현이 꼭 인간다워야 하는 건 아니지 않을까요?",
+   "[[K]]가 돌려보낸 교정지엔 딱 한 곳에만 빨간 글씨가 있었다. [[Y]]가 쓴 ‘여기서 합성음이라는 게 들린다’ 앞에 [[K]]가 ‘다행히도’를 덧붙였다."
   ],
   "misheard": "실화냐, 실화냐",
   "stories": {
-   "AB": "[[AB]]가 연 팬 모임은 매표소에서 하품만 나올 만큼 한산했다. 막상 단체 사진을 찍으니 초대권으로 온 이타샤 차주와 코스어들로 화면이 꽉 찼다. 단톡방에서 주최자는 어디 갔냐고 묻자 사진사가 자르기 전 원본을 올렸다. 구석에 쪼그려 앉아 굿즈가 가득 든 종이 상자를 화면 밖으로 밀어내고 있었다.",
-   "AF": "[[AF]]가 거금을 주고 산 빨간 핫피를 단톡방에 자랑하고 등판 무늬까지 굳이 확대해서 보여 준 뒤, 뒤풀이 자리는 입덕순으로 정하자고 했다. 고인물인 전 주인이 참석 신청을 하다가 무심코 물었다. “옷도 쳐 줘요?” 방장이 된다고 했다. 자리표가 뜨자마자 [[AF]]가 방장에게 갠톡을 보냈다. “혹시 저랑 옷이랑 같은 테이블로 옮겨 주실 수 있나요?”",
+   "A": "추억의 노래 상영회 날, [[A]]가 단톡방에 예고했다. “2절에 ‘내일 시험. 이것만 듣고 잔다’는 댓글이 지나갈 거야.” [[B]]가 그래서 시험은 어땠냐고 묻자 [[A]]가 “간신히 붙었지.” 2절이 되자 옛날 댓글 바로 뒤로 새 댓글이 흘러갔다. “저도 내일 시험이에요. 선배님, 기운 좀 나눠 주세요.”",
+   "B": "신입 모집 단톡방에서 재촉하자 [[B]]가 홍보 영상을 올렸다. 빨간 머리와 파란 머리의 두 가수가 한 바퀴 빙 돌고 마지막 장면이 처음으로 감쪽같이 이어지는 15초짜리였다. [[A]]가 평을 남겼다. “처음 2분은 신선한데 뒤에 반복이 좀 많아. 조금 자를까?” [[B]]는 그 말을 캡처해 활동 보고서의 ‘평균 시청 시간’ 칸에 붙였다.",
+   "C": "단톡방에서 동아리 회지 표지를 공모했더니 [[C]]가 『미적분 연습문제집』을 냈다. [[T]]가 “방 잘못 찾은 거 아냐?”라고 묻자 [[C]]는 이미지를 크게 열어 보라고 했다. 뒤집으면 가수가 나오는 양면 책 커버였다. 그날만 일곱 명이 따로 연락해서 커버만 달라고 했다. 일곱 명이 불러 준 치수가 전부 달랐다.",
+   "D": "단톡방에서 부탁을 받은 [[D]]가 게임 속 듀엣곡에 자막을 달았다. 두 소녀는 막 싸운 참이라 가사도 각자의 색으로 화면 양쪽에 떨어뜨려 놨다. 미리 돌려 본 [[Q]]가 마지막 한 줄만 왜 다닥다닥 붙었냐고 물었다. [[D]]가 말했다. “너 또 화해하는 부분 건너뛰었지? 둘은 벌써 껴안고 있는데 자막만 계속 별거하라고?”",
+   "E": "음악 동아리 가입 신청서에서 [[E]]는 ‘가장 좋아하는 노래’ 칸을 비워 뒀다. [[Z]]가 단톡방에서 “한 곡도 못 대?”라고 묻자 [[E]]가 답했다. “제목을 알면 제가 찾아 들으면 되죠. 제일 좋아하는 곡은 7년째 찾고 있는데, 여기 흥얼거려서 올려도 돼요?” 10분 뒤 신청서에 녹음 파일을 올리는 버튼이 생겼다.",
+   "F": "신입생 설명회가 두 시간이나 이어졌다. 그날 밤 [[F]]가 단톡방에 다시보기 타임스탬프를 올렸다. 8분, 데뷔 방송. 36분, 논란 발생. 30초 뒤, 사과 방송. 마지막 2분, 졸업. [[AC]]가 “누가 졸업해?”라고 묻자 [[F]]가 클립을 하나 던졌다. 동아리 회장이 다들 제발 좀 끝내자고 사정하고 있었다. “나 내일 아침에 논문 심사 있다고.”",
+   "G": "오래된 게임기가 철거되기 전날 밤, [[G]]가 옛 단골들이 즐겨 쓰던 의상 조합을 하나씩 재현했다. [[H]]가 사진을 찍어 단톡방에 올렸다. 10년이 지났는데 다들 누구 옷인지 척척 맞혔다. 수영복에 목도리를 두르고 요리사 모자까지 씌웠을 때, 8년 동안 말이 없던 프로필 사진이 불쑥 나타났다. “모자 그거 아닌데.”",
    "H": "오토바이 시동이 안 걸려서 [[H]]는 수리비를 벌려고 오락실에서 리겜 과외를 하기로 했다. [[G]]가 더 빨리 벌 수 있는 일이 있단다. 오토바이로 배달하면 도착 즉시 정산. [[H]]가 헬멧을 들고 여분의 오토바이 열쇠를 받으러 가자 [[G]]가 손에 쥐여 준 건 게임패드였다. 그날 밤 수리비를 다 모았다. 정비사 아저씨가 물었다. “그 돈 게임 밖으로 뺄 수 있어요?”",
-   "AC": "[[AC]]는 싸우던 각 파벌을 한자리에 불러 화해시키려 했다. 어디서 만날지 정하는 것만으로도 단톡방이 또 뒤집혔다. 그때 지하철 요금 인상 소식이 떴다. “이젠 너한테 욕먹으러 가는 데 입장권까지 끊어야 되냐?” 드디어 각 파벌이 서로의 글에 좋아요를 누르기 시작했다. [[AC]]가 이때다 싶어 투표를 열었다. 톡방 역사상 최초로 만장일치 안건이 통과됐다. 싸움은 온라인으로 계속하기로.",
+   "I": "상영회가 끝나자 [[I]]가 여느 때처럼 버추얼 싱어 여섯 명이 각각 몇 초씩 불렀는지 정리한 표를 단톡방에 올렸다. [[L]]이 “우리 언니 파트가 통째로 한 단락 빠졌잖아”라고 했다. 둘이 현장 영상을 돌려 봤다. 화면 속 언니가 관객석으로 마이크를 내밀었다. 상영관에서 이어 부른 사람은 [[L]] 한 명뿐이었다. 표에 일곱 번째 줄이 생겼다.",
+   "J": "[[J]]가 오락실 단톡방과 프세카 단톡방의 합동 정모를 제안했다. [[D]]는 직접 만나 스토리 얘기를 하고 싶다고 했고, [[I]]는 교환할 버추얼 싱어 카드를 챙겼다. 직원이 의자를 몇 개 놓을지 물었다. [[J]]는 두 명단의 프로필 사진을 세다 다들 다른 방에서 쓰는 닉네임을 물어봤다. 예약한 공간은 절반만 있어도 됐다.",
    "K": "[[K]]는 꿈에서 갇혀 있던 보컬을 업고 탈출했다. 담요를 꼭 쥔 손에 서서히 힘이 풀릴 때까지 문 앞을 지켰다. 잠에서 깨기 직전에야 그 애 이름이 또렷이 들렸다. 낮에 단톡방에서 포스터를 두고 저 애 때문에 내 최애 자리가 줄었다고 따진 게 바로 나였다. [[K]]는 마저 쓰던 장문을 지우고 단톡방에 물었다. 혹시 이 애 솔로곡 있는 사람?",
+   "L": "상영회 단톡방에서 각자 최애를 넣은 기념 티켓을 만들기로 했다. [[L]]가 보낸 건 여섯 명이 나온 단체 사진. 두 번 퇴짜를 맞고 세 번째도 같은 사진을 냈다. “독사진 없어?” “있지. 솔로 때 일부러 찍었어.” 이어서 앞줄 여섯 명의 뒤통수가 올라왔다.",
+   "M": "처음으로 가사를 외운 외국어 가상 가수 노래 얘기가 나왔다. [[M]]이 음성 채팅에서 중국어 곡의 첫 소절을 흥얼거리자 부엌에서 누가 후렴을 끝까지 불렀다. 다들 어머님께 입덕 계기를 물었다. 손을 닦으며 다가온 어머니가 말했다. “얘가 중학교 삼 년 내내 이걸 알람으로 썼거든. 정작 얘는 한 번도 안 깼어.”",
+   "N": "어느 노래 합성 엔진까지 한 식구로 쳐 줄지 단톡방에서 이틀 밤을 싸웠다. [[N]]이 네 가지 엔진에 한 소절씩 맡기고 이름을 가린 채 투표에 부쳤다. 1위는 도입부에서 “하나, 둘, 셋, 넷”을 센 남자 목소리. “그 음원 어디서 사?” “윗침대에서 자고 있어. 깨면 물어볼게.”",
+   "O": "[[O]]가 운영하는 최애 작곡가 팬 단톡방은 석 달 연속 말이 없으면 강퇴다. 잠수 인원을 정리하자 작곡가 본인이 친구 신청을 보내 왔다. “죄송해요. 요즘 새 앨범 마감에 쫓겨서요.” 그날 공지에 작은 글씨로 한 줄이 추가됐다. 신곡 한 곡 발매 시 90일간 발언한 것으로 인정함.",
+   "P": "단톡방에선 졸고 있는 고양이에 ‘원곡 링크 기다리는 중’이라고 쓴 짤이 유행이었다. 퍼 올 때마다 화질이 깨지는 게 싫었던 [[P]]가 6년 치 대화를 뒤져 원본을 찾아냈다. 방장이 물었다. “누가 찍었어?” “나.” “고양이는?” [[P]]가 카메라를 켰다. 아직도 그 자리에서 자고 있었다.",
+   "Q": "상영회 도중 갑자기 소리가 끊겼다. 뒷줄의 한 여학생이 그대로 고음 파트를 끝까지 불렀다. 상영이 끝나자 [[Q]]가 이 커버 가수는 어디서 방송하냐고 단톡방에 수소문했다. 한밤중에 드디어 본인이 답했다. “보통 밤 열 시에 욕실에서요. 엄마가 노크하면 방종이에요.”",
+   "R": "한 달이나 밀린 동아리 노래의 미리 듣기 버전을 [[R]]이 드디어 단톡방에 올렸다. 후렴에서 여덟 명이 한 박자씩 돌아가며 저마다 다른 말투로 “다 됐어?”를 부른다. 회장이 조교하느라 고생했겠다고 감탄했다. “앞에 일곱은 안 건드렸어. 너희가 독촉한 음성 메시지야. 마지막에 엄마가 샤워 다 했냐고 물은 것만 좀 잘랐어.”",
+   "S": "상영회가 시작되자마자 [[S]]가 단톡방에 오른쪽에서 정확히 두 박자 늦게 메아리가 들린다고 썼다. 음향 담당이 오른쪽 스피커 선을 뽑아도 그대로였다. 둘이서 반 곡쯤 벽에 귀를 대고 듣다가 옆 상영관 문을 두드렸다. “여기도 같은 공연 틀어요? 두 박자만 빨리 감아 주실래요?”",
+   "T": "[[T]]가 단톡방에 올린 긴 롤링페이퍼 그림을 보니 최애 커플 중 한 명은 맨 왼쪽, 한 명은 맨 오른쪽에 있었다. “둘이 헤어졌어?” 설치 당일 로비의 둥근 기둥에 종이를 두르자 두 사람의 손이 딱 맞닿았다. 단톡방에서 정면 투 샷을 조르자 [[T]]가 이음새를 확대한 사진을 올렸다. 손깍지를 꼭 끼고 있었다.",
+   "U": "공동 구매한 캔 배지 중 딱 하나만 주인이 없었다. [[U]]는 할 수 없이 자기가 갖기로 하고, 포장할 때 자꾸 말리는 뽁뽁이를 그걸로 눌러 뒀다. 단톡방에 올린 포장 사진 마흔 장에 빠짐없이 그 배지가 찍혔다. 그날 밤 갑자기 세 명이 웃돈을 주고 사겠다고 나섰다. [[U]]가 왜 갑자기 마음에 드느냐고 물었다. “우리 애가 떠나기 전에 걔랑 같이 사진 찍었잖아요.”",
+   "V": "콘서트 상영이 끝난 지 10분. [[V]]는 옆 상영관에서 아직도 앙코르를 외치니 분명 쿠키 영상이 있다며 단톡방에 다들 가지 말라고 거듭 글을 올렸다. [[AB]]가 문을 열고 들여다보니 양쪽 다 스크린은 깜깜했다. 왼쪽에서 외치다 멈추면 오른쪽이, 오른쪽이 멈추면 다시 왼쪽이 이어받았다. 드디어 옆 상영관 단톡방에서 연락이 왔다. “거긴 도대체 몇 번이나 다시 나왔어요?”",
+   "W": "이타샤 전시회가 끝날 무렵, [[W]]가 단톡방에 차 옆에 세워 둔 안내판 두 개를 급히 찾는다는 글을 올렸다. [[AA]]가 오후에 찍은 영상을 찾아 안내판을 옮긴 사람이 보이도록 확대했다. [[W]]는 누가 시킨 건지 들어 보자며 10초만 뒤로 돌리라고 했다. 볼륨을 키우자 자기 목소리가 들렸다. “저거 두 개 제 차 트렁크에 좀 넣어 주실래요? 사진 찍는 데 걸려서요.”",
+   "X": "서비스 종료 8년 만에 [[X]]가 드디어 그 옛날 리듬 게임의 연습 모드를 실행하는 데 성공했다. 단톡방에서 다들 영상을 올려 달라고 재촉하자 오히려 곡을 고른 직후 잠깐 멈췄는지 기억나느냐고 물었다. [[G]]가 당시 화면 녹화본을 찾아냈다. 과연 잠깐 멈췄다. 30분 뒤 [[X]]가 패치 노트를 올렸다. “곡 선택 직후 게임이 바로 시작되는 문제를 수정했습니다.”",
+   "Y": "[[Y]]가 사장 인터뷰를 한 권으로 엮어 단톡방에 감상을 물었다. [[R]]이 말했다. “사장님이라면 그 시간에 네 곡을 하나 써 보라고 하시지 않을까?” 새벽 두 시, [[Y]]가 생애 첫 자작곡을 올렸다. 다들 가사도 올리라고 재촉하자 한참을 망설이다 물었다. “일단 제17편을 인용할 때 출처는 어떻게 적는지 좀 알려 줄래?”",
+   "Z": "새로 온 사람이 단톡방에 영상에서 파를 돌리는 여자애 이름이 뭐냐고 물었다. [[Z]]가 “검색 좀 해”라고 답했다. 진짜로 검색한 [[AA]]가 십여 년 전 똑같은 질문을 찾아냈다. 글쓴이의 프로필 사진이 낯익었다. [[Z]]는 한참 캡처를 바라보다 그날 누군가가 보내 준 입문용 재생 목록을 찾아냈다.",
+   "AA": "[[AA]]가 첫 단체 상영회 녹음을 손봤다. 아래층에서 요리하는 소리, 옆자리에서 의자 끄는 소리, 맨 뒷줄에서 음이 나간 앙코르까지 싹 지웠다. 단톡방에서 들어 본 사람 중 아무도 파일을 달라고 하지 않았다. 결국 원본을 다시 올리자 누군가 팬이 지글거리는 순간으로 돌렸다. “들어 봐. 이때 딱 우리가 도착했잖아.”",
+   "AB": "[[AB]]가 연 팬 모임은 매표소에서 하품만 나올 만큼 한산했다. 막상 단체 사진을 찍으니 초대권으로 온 이타샤 차주와 코스어들로 화면이 꽉 찼다. 단톡방에서 주최자는 어디 갔냐고 묻자 사진사가 자르기 전 원본을 올렸다. 구석에 쪼그려 앉아 굿즈가 가득 든 종이 상자를 화면 밖으로 밀어내고 있었다.",
+   "AC": "[[AC]]는 싸우던 각 파벌을 한자리에 불러 화해시키려 했다. 어디서 만날지 정하는 것만으로도 단톡방이 또 뒤집혔다. 그때 지하철 요금 인상 소식이 떴다. “이젠 너한테 욕먹으러 가는 데 입장권까지 끊어야 되냐?” 드디어 각 파벌이 서로의 글에 좋아요를 누르기 시작했다. [[AC]]가 이때다 싶어 투표를 열었다. 톡방 역사상 최초로 만장일치 안건이 통과됐다. 싸움은 온라인으로 계속하기로.",
    "AD": "[[AD]]가 옆 단톡방에 축하 포스터 가장자리만 잘라서 던졌다. 포스터를 올린 사람은 프사 속 캐릭터 생일엔 조용하더니 정작 포스터에서 같이 케이크를 자르는 건 새 최애였다. 대체 누구 생일을 챙기는 거냐고 싸우다 그림 그린 사람까지 등판하고 나서야 [[AD]]가 가운데 조각을 끼워 넣었다. 케이크 위에 인쇄된 건 당사자의 사원증이었다. 자기 근속 연수 생일을 챙기고 있었다.",
-   "J": "[[J]]가 오락실 단톡방과 프세카 단톡방의 합동 정모를 제안했다. [[D]]는 직접 만나 스토리 얘기를 하고 싶다고 했고, [[I]]는 교환할 버추얼 싱어 카드를 챙겼다. 직원이 의자를 몇 개 놓을지 물었다. [[J]]는 두 명단의 프로필 사진을 세다 다들 다른 방에서 쓰는 닉네임을 물어봤다. 예약한 공간은 절반만 있어도 됐다."
+   "AE": "새벽 한 시까지 단톡방에서는 입문용으로 어느 버전을 들려줄지 논쟁 중이었다. 드디어 [[AE]]가 “다 들었어”라고 했다. 모두 숨을 죽였다. “두 번째 곡 다음에 세 번째 곡 넣은 사람 누구야? 숨소리가 절묘하게 이어지더라.” 방장이 다섯 시간 치 대화를 거슬러 올라갔다. 파일 크기순이었다.",
+   "AF": "[[AF]]가 거금을 주고 산 빨간 핫피를 단톡방에 자랑하고 등판 무늬까지 굳이 확대해서 보여 준 뒤, 뒤풀이 자리는 입덕순으로 정하자고 했다. 고인물인 전 주인이 참석 신청을 하다가 무심코 물었다. “옷도 쳐 줘요?” 방장이 된다고 했다. 자리표가 뜨자마자 [[AF]]가 방장에게 갠톡을 보냈다. “혹시 저랑 옷이랑 같은 테이블로 옮겨 주실 수 있나요?”"
   },
   "data": {
    "A": [
@@ -3170,7 +3534,7 @@ const locales = {
    ],
    "H": [
     "오락실 리겜 폐인",
-    "maimai DX, CHUNITHM, 온게키, 태고의 달인, 사운드 볼텍스, Project DIVA Arcade로 보카로 곡을 접했다. 주로 BPM, 채보 상수, 배치, 채보 제작자, 난구간, 달성률로 곡을 기억한다.",
+    "maimai DX, CHUNITHM, 온게키, 태고의 달인, 사운드 볼텍스로 보카로 곡을 접했다. 주로 BPM, 채보 상수, 배치, 채보 제작자, 난구간, 달성률로 곡을 기억한다.",
     "고깃집에서 네가 한참 흥얼거려도 처음 듣는 곡이란다. 젓가락을 내려놓고 탁자 모서리를 왼쪽에서 오른쪽으로 한 바퀴 쓱 긁었다. 갑자기 고개를 번쩍 든다. “아아아! 나 어제 딱 거기 때문에 트리플 플러스 못 찍었잖아!”",
     "다음 날 신곡을 들으러 가자고 불러냈다. 도착하자마자 카운터에서 장갑부터 샀다. 둘이 세탁기 앞에서 40분을 기다린 끝에 드디어 차례가 왔다. 고른 곡은 네가 8년째 듣던 노래. 오늘 막 수록돼서 보라색 채보는 아직 아무도 안 쳐 봤다.\n\n마이마이 순서를 기다리며 폰으로 프세카를 한 판 한다. 같이 오기로 한 [[J]]는 왜 안 보이냐고 묻자 고개를 든다. “내 계정 둘 중에 어느 쪽 친추했어?”",
     "제일 좋아하는 보카로 곡은?",
@@ -3227,13 +3591,13 @@ const locales = {
     "공식이 개인 일러를 올리는 속도보다 네가 단체 일러에서 최애를 찾는 속도가 빠르다."
    ],
    "M": [
-    "중국어 보컬로이드 덕후",
-    "뤄톈이, 옌허, 웨정링, 웨정룽야 같은 캐릭터로 입덕했다. 중국어 오리지널 곡, 초기 비리비리의 창작 문화와 중국어 버추얼 싱어 콘서트에 익숙하다. 일본 보카로는 잘 모를 수도 있다.",
-    "모임에서 「普通DISCO」를 예약했더니 한 테이블이 다 신났다. 이어서 「达拉崩吧」를 넣자 다들 음료수 가지러 간다며 자리를 떴다. 혼자 소파 가운데로 조금 옮겨 앉아 왕과 용에게 한 자리씩 남겨 줬다.",
-    "다 부르고 돌아오니 단톡방은 ‘내 마음속 보카로 명곡 TOP 10’ 투표가 한창이었다. 진지하게 곡명 열 개를 다 치고 나자 글쓴이가 갠톡을 보냈다. “죄송해요. 일본어 곡만 받는다고 쓰는 걸 깜빡했네요.”",
-    "뤄톈이는 VOCALOID 아니야?",
-    "이어서 야마하, 음원 제작사, 엔진 버전과 중국과 일본의 버추얼 싱어 문화 발전사에 대한 토론이 벌어진다.",
-    "전주가 울리자 같은 테이블 사람들이 전부 너를 따라 ‘普通’을 외친다."
+    "다국어 보카로 곡 덕후",
+    "일본어 말고도 여러 언어로 된 보카로 곡을 찾아 듣는 걸 좋아한다. 랜덤 재생을 누르면 뤄톈이의 중국어 곡, 시유(SeeU)의 한국어 곡, MAIKA의 스페인어 곡, AVANNA의 영어 곡이 줄줄이 나온다. 가사 번역 좀 보여 달라면 바로 링크를 준다. 직접 번역해 달라면 같은 링크를 한 번 더 준다.",
+    "노래방에서 스페인어 가사를 통째로 외운 노래를 골랐다. 전주가 끝나자 화면에 뜨는 건 일본어 가사. “넘길까?” “아냐, 할 수 있어.” 끝까지 스페인어로 불렀다. 화면이랑 일치한 건 딱 두 단어, “Oh yeah”였다.",
+    "노래를 마치고 보니 단톡방에서 ‘내 인생 보카로 곡 톱 10’ 투표가 한창이다. 키보드 언어를 세 번 바꿔 가며 열 곡 제목을 다 적자 개인 메시지가 왔다. “미안, 일본어 곡만 받는다고 쓰는 걸 깜빡했어.”",
+    "MAIKA가 스페인어로 노래하면 보카로가 아니게 돼?",
+    "그날 밤 단톡방에선 곡의 언어를 정하는 기준이 음원인지, 가사인지, 노래방에서 사람들이 실제로 부른 말인지 두고 토론이 이어졌다.",
+    "한 테이블에서 네 가지 언어가 들린다. “Oh yeah”에서만 다 같이 딱 맞았다."
    ],
    "N": [
     "음성 합성이면 다 듣는 덕후",
@@ -3332,7 +3696,7 @@ const locales = {
     "SS석 당첨됐어?",
     "한 장 남는 사람 없어?",
     "이번엔 어디 호텔 묵어?",
-    "끝나고 하이디라오 콜?",
+    "공연 끝나고 치킨 먹으러 갈 사람?",
     "폰 갤러리는 공연장 밖에서 톡방 사람들과 찍은 단체 사진으로 가득하다. [[A]]는 상업주의에 너무 물들었다고 본다. [[V]]는 [[A]]가 현장에도 안 오면서 인터넷에서 맨날 무슨 고인물 행세냐고 생각한다.",
     "티켓 오픈 전에 뒤풀이 식당까지 예약해 뒀다."
    ],
@@ -3535,7 +3899,7 @@ const locales = {
     "점심엔 「스위트 매직」 틀고 카가미네 린이 끝까지 부르게 해 줘. 저번에는 중간에 급식 메뉴로 넘어갔는데 의외로 자연스럽더라."
    ],
    "say0M": [
-    "점심 전엔 「普通DISCO」, 저녁 전엔 「达拉崩吧」. 야자 시간에 방금 나온 사람 이름 받아쓰기."
+    "시유 그 한국어 곡, 후렴 시작부터 30초. 2절까지 들리면 종이 고장 난 거야."
    ],
    "say0N": [
     "카사네 테토 「장난기 기능」 신청 가능? 안 되면 옆 학교 방송부에 부원 뽑냐고 물어보게."
@@ -3633,7 +3997,7 @@ const locales = {
     "이번엔 진짜 같이 MEIKO 외치기로 한 거다. 저번엔 다 외치고 알았는데 주변 다섯 목소리가 전부 내 메아리였어."
    ],
    "say1M": [
-    "중국어 앙코르 있으면 누가 나랑 「权御天下」 이어 부를래? 지난번에 입 열고 보니 내가 부를 줄 아는 건 탄막 댓글뿐이더라."
+    "나 갈래! 앙코르가 스페인어면 옆에서 슬쩍 알려 줘. 지난번엔 나 혼자 한국어 버전으로 열창했어."
    ],
    "say1N": [
     "친구가 테토 오냐고 해서 지금 설명 타이핑 중이야. 너희 설마 벌써 결제 끝났어?"
@@ -3731,7 +4095,7 @@ const locales = {
     "프사 돌아가면서 하자며. 작년에 내 최애가 2월이었는데 올해 왜 또 2월이야?"
    ],
    "say2M": [
-    "샤오룽바오 든 톈이로 바꾸자. 내 다른 톡방이 이건데 매일 점심때만 되면 누가 칼같이 메뉴를 읊어 줘."
+    "뤄톈이랑 시유가 마이크 하나를 같이 쓰는 사진 어때? 줄여 봤더니 앞머리 두 개에 마이크 하나네."
    ],
    "say2N": [
     "합성 음성 대가족 사진 만들었는데 올리니까 왜 알록달록한 깨 한 접시 같지?"
@@ -3816,7 +4180,7 @@ const locales = {
     "출근길에 또 같은 곡이 다섯 버전이나 피드에 떴다. 뭘 저장할까?",
     "P가 직접 부른 것. 자기가 짠 호흡 포인트로 본인도 숨이 안 차는지 드디어 알겠네.",
     "첫 번째 거. 벌써 내릴 역이야.",
-    "옌허랑 뤄톈이가 중국어로 개사해 부른 버전. 나 예전에 가사도 외웠어.",
+    "MAIKA의 스페인어 커버. 일본어 버전을 틀어도 자꾸 그 가사로 부르게 돼.",
     "우타이테가 2절에서 웃음 터진 버전. 앨범에선 고쳤더라.",
     "음원 네 종류로 이어 부른 버전. 마지막 긴 음은 누가 이어받았는지 맞히는 중이야.",
     "마이마이 버전이랑 프세카 버전을 이어 붙인 거. 어디서 채보가 바뀌는지 손가락이 기억해."
@@ -3877,7 +4241,7 @@ const locales = {
     "「천본앵」 듣자. 이건 다들 따라 부를 수 있겠지.",
     "방금 그 곡 버추얼 싱어 버전으로 바꿔 줄 수 있어?",
     "잠깐, 이 곡 최초 투고 영상 찾았어.",
-    "「普通DISCO」! 우리 옌허 파트 자르지 마.",
+    "후렴이 네 가지 언어로 나오는 거! 한국어 파트는 내가 부를게.",
     "UTAU 신청해도 돼? 미리 정해 두자. 또 사흘씩 토론하지 말고."
    ],
    "q11": [
@@ -3910,7 +4274,16 @@ const locales = {
    "end18": [
     "본인이 어느 구역에 앉았는지 원래 주인에게 묻는 중."
    ]
-  }
+  },
+  "shelf": [
+   "소리를 파는 일",
+   "노랫소리의 탄생",
+   "무대와 창작",
+   "총 18편",
+   "이어 읽기",
+   "이 글의 링크 복사",
+   "복사 완료"
+  ]
  },
  "fr": {
   "ui": {
@@ -4031,12 +4404,15 @@ const locales = {
    "空耳揭晓": "Les vraies paroles",
    "《六兆年与一夜物语》": "Six Trillion Years and Overnight Story",
    "五位虚拟歌手围在一起看手机。": "Cinq chanteurs virtuels regardent un téléphone.",
-   "阅读番外": "Lire l’anecdote"
+   "阅读番外": "Lire l’anecdote",
+   "累计访问本站的用户共{n}人": "Déjà {n} visiteurs",
+   "正在获取累计访客数…": "Chargement du nombre de visiteurs…",
+   "刷新累计访客数": "Actualiser le nombre de visiteurs"
   },
   "pair": "[[H]] et [[J]] ont rejoint le groupe. Quelqu’un voudrait une photo d’eux deux ensemble. Changement de compte en cours…",
   "book": [
    "Œuvres choisies de Hiroyuki Itoh",
-   "Petit Livre vert",
+   "La Bible verte",
    "Tome I",
    "Parodie de fan par Y",
    "Ouvrir le livre",
@@ -4048,32 +4424,113 @@ const locales = {
    "Source",
    "Note de la rédaction",
    "Parodie de fans. Titres et notes sont de Y. Les récits résument des sources publiques. Les citations sont accompagnées du japonais original. Traductions non officielles.",
+   "Sur la question de la vélocité des doigts",
+   "Au lycée, Itoh faisait une heure et demie de train pour aller en cours. Après les cours, il rentrait directement travailler la guitare en solo. Les jeunes rockeurs se mesuraient comme des athlètes. Il fallait jouer vite et épater les copains avec quelques prouesses techniques. Itoh a fini par se lasser. Un ordinateur qui jouerait ce qu’on lui aurait programmé, voilà qui lui plaisait. Bien plus tard, à la radio, l’animatrice a repéré une guitare derrière lui. En jouait-il encore ?",
+   "J’y touche tout juste pour rééduquer mes doigts.",
+   "[[H]] a recopié la phrase sur son mot d’absence. Le prof a demandé pourquoi la rééducation nécessitait quarante jetons de salle d’arcade.",
+   "Du temps que met un morceau à faire l’aller-retour",
+   "Itoh et un ami musicien vivant à l’étranger avaient par hasard le même matériel. Ils ont décidé de composer à deux. Itoh enregistrait sa partie sur une disquette et l’envoyait par avion. Son ami ajoutait la sienne et lui renvoyait le tout. Au bout de quelques allers-retours, le morceau était terminé et Itoh peinait à se rappeler l’élan du début. À l’université, en découvrant la vitesse d’Internet, il a mesuré tout le temps qu’ils auraient pu gagner.",
+   "Ça prend des mois.",
+   "[[R]] dit qu’aujourd’hui, l’envoi prend une seconde. Quand on lui a demandé le délai de réponse, il est revenu à cette page.",
    "Sur la question d’une petite annonce",
    "Vers 1988 ou 1989, Itoh travaillait dans une université et créait des sons au clavier pour le plaisir. En librairie, il vit que les annonces du magazine américain KEYBOARD coûtaient peu et en passa une. Deux ou trois demandes ou commandes par jour, par fax ou courrier aérien. De quoi payer l’annonce.",
    "Je vends les sons dont je suis fier !",
-   "AB a corné la page à « de quoi payer l’annonce ».",
+   "[[AB]] a corné la page à « de quoi payer l’annonce ».",
+   "Quel bruit doit faire un champ de maïs ?",
+   "Un professeur d’université à l’étranger a écrit à Itoh pour lui demander s’il avait le son d’un incendie qui gagne un immense champ de maïs. Itoh a créé l’effet lui-même et le lui a envoyé. La réponse disait que c’était exactement le son recherché, qu’il avait servi dans une comédie musicale et qu’Itoh serait le bienvenu s’il passait dans le coin. Toute la correspondance était en anglais. Selon Itoh, son niveau lui suffisait tout juste pour les concours d’entrée.",
+   "L’anglais est venu après.",
+   "[[S]] exige la version sans perte. Le feu a-t-il progressé de gauche à droite ou avait-il mis son casque à l’envers ?",
+   "De l’antériorité du stock sur l’entreprise",
+   "Avec la hausse du yen, plus Itoh vendait de sons à l’étranger, plus il perdait d’argent. Entre-temps, ses amis musiciens à l’étranger s’étaient lancés dans la vente de samples. Pourrait-il écouler leurs CD chez lui ? Ils lui confiaient les disques à l’avance et il leur virait le montant des ventes au fur et à mesure. Le jour, il gardait son emploi. Le reste du temps, il vendait les CD des copains. En 1995, le petit service avait pris une telle ampleur qu’il a fallu créer une entreprise.",
+   "J’ai un peu créé la boîte au fil des événements.",
+   "[[U]] demande au groupe de l’aide pour un dépôt-vente. Dix personnes veulent connaître la commission. Une autre demande sa future part du capital.",
    "De la sonnerie à dix yens",
    "Vers 2001, sur un million de sons environ, l’équipe en choisit 300 à 400 à télécharger sur mobile pour dix yens pièce. Les téléchargements explosèrent. Les acheteurs étaient surtout des pros. Désormais, chacun pouvait acheter un son et attendre un appel.",
    "Voilà une affaire qui rapporte.",
-   "AB a défroissé la page précédente.",
+   "[[AB]] est revenu au troisième texte pour en déplier le coin de page.",
+   "De la distribution des paroles à la chorale",
+   "Au début des années 2000, on pouvait monter un groupe sur ordinateur. Piano, violon, guitare, basse, tout y était. La chorale passait du « ah » au « ouh » sans peine. Mais donnez-lui les paroles et plus rien. La version bêta du synthétiseur de chant qu’a entendue Itoh était encore rudimentaire. Il devinait pourtant qu’on pourrait un jour lui faire chanter tout un texte. Le petit côté mécanique qui ressortait parfois dans ces premières voix lui plaisait même.",
+   "Ce côté science-fiction aussi, je le trouvais amusant.",
+   "Dans la maquette envoyée hier par [[R]], on n’entend qu’un « ah ». D’après lui, le logiciel sait faire le reste depuis longtemps. Il attend les paroles.",
+   "Proposition de supprimer la mention « Édition professionnelle »",
+   "En 2004, Itoh envisageait un nom pompeux pour le premier VOCALOID en japonais, quelque chose comme « Chanteuse virtuelle 2004 Édition professionnelle ». Rien qu’au nom, il doutait d’en vendre, racontera-t-il en riant. Puisque la voix dans la boîte appartenait à une chanteuse, autant lui emprunter son nom. Un employé qui savait dessiner des mangas s’est chargé du personnage. C’est ainsi que MEIKO est arrivée en rayon. Rien qu’au Japon, il s’en est vendu quelque 3 000 exemplaires.",
+   "Je ne sais pas pourquoi, je voyais mal ça se vendre (rires).",
+   "[[L]] a essayé de crier le premier nom envisagé en plein concert. Le temps d’arriver à « Édition professionnelle », le refrain était fini.",
+   "Rapport d’enquête sur le choix d’un nom pour une voix masculine",
+   "Pour son deuxième chanteur, l’équipe a fait appel au public. Il fallait choisir parmi 200 à 300 noms. Le nom devait être facile à prononcer à l’étranger et faire bel effet sur le papier à côté de MEIKO. KAITO l’a emporté. La voix masculine est sortie en février 2006. De mémoire, Itoh estime les ventes à environ 500 exemplaires à l’époque. On ne comptait pas faire aussi bien que MEIKO, et même cette prévision modeste s’est révélée trop optimiste.",
+   "Ça ne se vendait pratiquement pas.",
+   "Que [[L]] veuille bien entourer « à l’époque ». Voilà, ça suffit. Tu vas trouer le papier.",
    "Où chercher une voix",
    "Des chanteurs craignaient que le logiciel de Miku leur prenne du travail. L’équipe se tourna vers le doublage, sans même savoir quelles agences contacter. Une recrue connaissait le milieu. Sur ses conseils, on emprunta des CD de démo. La personne chargée du choix les écouta du matin au soir.",
    "On a donc changé d’approche et on s’est intéressés aux comédiens de doublage.",
-   "Z, soulignez « une recrue ». Ce sera au prochain examen d’entrée du groupe.",
+   "[[Z]], soulignez « une recrue ». Ce sera au prochain examen d’entrée du groupe.",
+   "À propos des nouvelles commandes d’un vieux logiciel",
+   "Fin 2006, alors qu’Itoh et ses collègues commençaient à imaginer Hatsune Miku, les commandes de MEIKO, sortie deux ans plus tôt, reprenaient au compte-gouttes. Qui se souvenait soudain d’elle ? Au bureau, on a mené l’enquête. Des internautes publiaient sur Niconico des vidéos où elle chantait. Le 31 août 2007, Hatsune Miku est sortie. Bientôt, Itoh et son équipe regardaient les nouveautés tous les jours. Ils écoutaient les compositions originales et ne se résignaient pas à sauter les chansons pour rire.",
+   "Au départ, je ne connaissais même pas Niconico.",
+   "On demande à [[Z]] de réintégrer le patron dans le groupe de discussion. [[Z]] veut bien, mais exige d’abord une capture d’écran de sa date d’inscription.",
    "Sur l’art de dire merci",
    "Des artistes ont retrouvé leurs dessins dans des vidéos de Miku sans qu’on leur ait rien demandé. Itoh raconte que l’équipe a créé piapro pour que chaque auteur fixe ses conditions d’utilisation. À Kyoto, il a ensuite décrit la chaîne créative qu’il espérait.",
    "Je voulais une chaîne où les fans qui créent puissent se remercier au lieu de se détester.",
-   "Je comptais envoyer cette page au groupe. J’ai d’abord remercié la personne qui a dessiné la couverture."
+   "Je comptais envoyer cette page au groupe. J’ai d’abord remercié la personne qui a dessiné la couverture.",
+   "Du rapport entre la troisième et la vingt-neuvième chanson",
+   "En 2012, à la séance de l’après-midi du dernier concert de remerciement du Miku Day, le rideau tombe après « SPiCa ». Le public scande le nom de Miku. Elle revient pour trois chansons. La salle en redemande une. « World Is Mine », troisième au programme, revient donc en vingt-neuvième position. Après le spectacle, Itoh se souvient que cinq ans plus tôt, elle n’avait encore ni nom ni visage. Il y avait juste des bouts de voix à assembler.",
+   "Découper et recoller sans relâche des bouts de voix",
+   "En archivant le programme, [[AA]] trouve une chanson de moins que prévu. Après une longue enquête, le coupable est démasqué. Le tableur supprimait les doublons.",
+   "Un autocollant, deux lieux de rencontre",
+   "En 2012, quand des fans à l’étranger écrivaient pour organiser une rencontre, le compte officiel de Miku en faisait la promotion. L’équipe envoyait aux organisateurs des autocollants de Miku à distribuer sur place, avec l’adresse Mikubook.com. Elle avait même envisagé de les numéroter. Une fois chez soi, on aurait pu saisir le numéro sur le site pour recevoir un tampon virtuel attestant sa présence. Pour Itoh, la question des revenus pouvait attendre.",
+   "Les idées pour en faire un commerce, on y pensera plus tard.",
+   "[[AF]] n’avait qu’une question. Si l’autocollant change de mains, qui peut dire qu’il y était ?",
+   "Où faut-il envoyer Miku ?",
+   "Où tenir la première MIKU EXPO ? L’équipe a soumis la question aux fans. Plus de 100 000 votes sont arrivés du monde entier. Salle, visas, jusqu’aux repas en coulisses, l’équipe s’est occupée de tout. Dix ans après, Itoh se souvenait de la file qui débordait de l’enceinte en 2014. Certains avaient adapté le costume traditionnel local à la mode de Miku. Une personne s’était coiffée d’un t-shirt du même bleu-vert que les cheveux de Miku.",
+   "On a tout fait nous-mêmes.",
+   "Après avoir retourné tous ses tiroirs, [[W]] a enfin trouvé la bonne couleur. [[U]] lui a saisi le poignet. C’était la première édition, encore sous plastique.",
+   "Faut-il écrire au fabricant du piano ?",
+   "Interrogé par un président d’université sur les créations des fans de Miku, Itoh a pris l’exemple du piano. Vous composez un morceau et vous voulez le publier. Qui penserait à demander d’abord l’accord du fabricant du piano ? En se plaçant du côté des musiciens, Itoh voulait laisser aux créateurs le choix de ce qu’ils feraient de Miku.",
+   "Hatsune Miku est un logiciel de création musicale. On peut donc dire que c’est un instrument.",
+   "[[Z]] a supprimé le champ « Fabricant du piano » du formulaire d’admission le soir même. Le lendemain matin, il était de retour. Il voulait savoir qui avait accordé le piano.",
+   "De la pratique créative",
+   "Proposez à des étudiants de fonder une entreprise et vous risquez de faire un flop, estime Itoh. Il suggère une autre entrée en matière. Musique, cinéma, danse… Qu’est-ce qui vous passionne au point d’en oublier l’heure ? Faites un premier essai et montrez-le. Si ça fait plaisir à quelqu’un, vous aurez envie de recommencer. À force de chercher comment continuer, l’idée de monter une boîte viendra peut-être.",
+   "Créer une entreprise n’est qu’un aboutissement.",
+   "[[R]] a rebaptisé le groupe « Comité préparatoire à la production musicale originale » en « Qui a deux minutes pour écouter ces huit mesures ? ». Pour la première fois, un son est sorti du dossier partagé.",
+   "De la contradiction dans la voix chantée",
+   "Face à la guitare acoustique, la guitare électrique avait un défaut, la distorsion. Les musiciens de rock se sont épris de ce son précis. En parlant d’IA générative, Itoh a évoqué un tournant semblable dans le chant de synthèse. On voulait faire chanter un ordinateur à la place d’un humain. Le public s’est attaché à ce grain mécanique qu’aucune gorge humaine ne pouvait produire. Quel sera le prochain son inédit ? Il a hâte de l’entendre.",
+   "Attend-on forcément de l’IA générative une forme d’expression qui ressemble à celle des humains ?",
+   "[[K]] a rendu les épreuves avec une seule correction. [[Y]] avait écrit « On entend ici que la voix est synthétique. » [[K]] a ajouté « Et heureusement. »"
   ],
   "misheard": "chili à l’ail",
   "stories": {
-   "AB": "À la rencontre organisée par [[AB]], on bâillait d’ennui à la billetterie. Pour la photo de groupe, les proprios d’itasha et les cosplayeurs invités gratuitement remplissaient tout le cadre. Dans le groupe, quelqu’un a demandé où était passé l’organisateur. Le photographe a posté la photo avant recadrage. Il était là, accroupi dans un coin, à pousser des cartons pleins de goodies hors champ.",
-   "AF": "[[AF]] a montré au groupe le happi rouge qu’il avait payé une fortune, a bien zoomé sur le motif dans le dos et a proposé un plan de table par ordre d’ancienneté dans le fandom. L’ancien propriétaire, fan de longue date, s’est inscrit et a demandé en passant si la veste comptait aussi. Le modo a dit oui. À peine le plan publié, [[AF]] lui a écrit en privé. « Y aurait moyen de me mettre à la même table que ma veste ? »",
+   "A": "Soirée clips rétro. Dans le chat, [[A]] prévient qu’au deuxième couplet, on verra défiler « Examen demain. Après cette chanson, au lit. » [[B]] demande comment s’est passé l’examen. « Je l’ai eu de justesse », répond [[A]]. Au deuxième couplet, juste derrière le vieux commentaire, une nouvelle ligne traverse l’écran. « Moi aussi, c’est demain. Que la chance des anciens soit avec moi. »",
+   "B": "Dans le groupe de recrutement, on réclamait à [[B]] le clip de promo. Quinze secondes, une diva aux cheveux rouges et l’autre aux cheveux bleus font un tour sur elles-mêmes. La boucle est parfaite. « Les deux premières minutes sont originales, ensuite ça se répète un peu, a fait remarquer [[A]]. On raccourcit ? » [[B]] a collé une capture de cet avis dans le bilan, rubrique « Durée moyenne de visionnage ».",
+   "C": "Pour la couverture du fanzine du club, [[C]] a proposé « Exercices de calcul intégral et différentiel ». « Tu t’es trompé de groupe ? » a demandé [[T]]. Sur les conseils de [[C]], tout le monde a ouvert l’image en grand. C’était une jaquette réversible, la diva était de l’autre côté. Le jour même, sept personnes lui ont écrit en privé pour avoir juste la jaquette. En sept formats différents.",
+   "D": "Le groupe a demandé à [[D]] de sous-titrer un duo du jeu. Les deux filles venaient de se disputer. Chacune avait donc sa couleur et son côté de l’écran. Après un essai, [[Q]] a demandé pourquoi tout était collé à la dernière ligne. « Tu as encore sauté la scène où elles se réconcilient ? a répondu [[D]]. Elles sont dans les bras l’une de l’autre et les sous-titres devraient continuer à faire chambre à part ? »",
+   "E": "Sur la fiche d’inscription au club de musique, [[E]] a laissé vide la case « Chanson préférée ». « Tu ne peux pas en citer une seule ? » a demandé [[Z]] dans le chat. « Quand j’ai le titre, je peux la retrouver sans aide, a répondu [[E]]. Ma préférée, ça fait sept ans que je la cherche. Je peux vous la fredonner ici ? » Dix minutes plus tard, le formulaire avait un nouveau bouton pour joindre un enregistrement.",
+   "F": "La réunion d’accueil a duré deux heures. Le soir même, [[F]] a publié les repères de la rediffusion dans le chat. À huit minutes, premier live. À trente-six minutes, scandale. Trente secondes plus tard, excuses publiques. Les deux dernières minutes, « graduation ». « Qui s’en va ? » a demandé [[AC]]. [[F]] a envoyé un extrait où le président du club suppliait tout le monde de lever la séance. « Je soutiens mon mémoire demain matin. »",
+   "G": "La veille du retrait de la vieille borne d’arcade, [[G]] a recréé une à une les tenues préférées des habitués d’autrefois. [[H]] envoyait les photos dans le chat. Dix ans après, tout le monde savait encore qui avait choisi quoi. Puis sont arrivés le maillot de bain, l’écharpe et la toque de cuisinier. Un compte silencieux depuis huit ans s’est manifesté. « C’est pas le bon chapeau. »",
    "H": "La moto de [[H]] refusait de démarrer. Pour payer les réparations, il a accepté de donner des cours de jeux de rythme à la salle d’arcade. [[G]] avait un plan plus rapide. Des courses à moto, payées à la livraison. [[H]] est arrivé, casque à la main, pour récupérer les clés de la moto de secours. [[G]] lui a tendu une manette. Le soir même, il avait réuni toute la somme. Le garagiste a juste demandé si cet argent pouvait sortir du jeu.",
-   "AC": "[[AC]] voulait réunir les clans ennemis pour qu’ils fassent la paix en personne. Rien que le choix du lieu a relancé les hostilités. Puis le groupe a appris que le prix du métro allait augmenter. « Il faut que je paie l’entrée pour venir me faire insulter par toi, maintenant ? » Les clans se sont enfin mis à liker les messages du camp adverse. [[AC]] en a profité pour lancer un vote. Pour la première fois de son histoire, le groupe a adopté une motion à l’unanimité. On continue à s’engueuler en ligne.",
+   "I": "Après la projection, [[I]] a publié dans le chat le tableau habituel avec le temps de chant de chacune des six voix virtuelles, à la seconde près. D’après [[L]], il manquait un couplet entier à Grande Sœur. Retour en arrière sur l’enregistrement. À l’écran, Grande Sœur tendait le micro au public. Dans la salle, seule la voix de [[L]] avait pris le relais. Le tableau s’est enrichi d’une septième ligne.",
+   "J": "[[J]] organise une rencontre entre le groupe de la salle d’arcade et celui de PJSK. [[D]] veut discuter du scénario en personne. [[I]] apporte des cartes Virtual Singer à échanger. Le personnel demande combien de chaises prévoir. [[J]] compte les avatars des deux listes, puis demande à chacun son pseudo dans l’autre groupe. La moitié de la salle réservée suffira.",
    "K": "En rêve, [[K]] a secouru une chanteuse prisonnière et l’a mise à l’abri en la portant sur son dos. Puis il a monté la garde à la porte jusqu’à ce qu’elle desserre doucement les doigts sur la couverture. Juste avant de se réveiller, il a enfin compris son nom. Et dire que cet après-midi, c’était lui qui râlait dans le groupe parce qu’elle prenait la place de sa diva préférée sur l’affiche. [[K]] a effacé la suite de son pavé. Quelqu’un aurait un solo d’elle ?",
+   "L": "Pour les billets souvenirs de la projection, chacun devait envoyer une photo de son personnage préféré. [[L]] a proposé une photo de groupe à six. Deux refus. Au troisième essai, la même photo. « T’en as pas une de lui tout seul ? — Si, j’en ai pris une exprès pendant son solo. » La photo suivante montrait six nuques au premier rang.",
+   "M": "On parlait de la première chanson en langue étrangère d’un chanteur virtuel qu’on avait apprise par cœur. [[M]] a fredonné les premières notes d’un titre en chinois sur le salon vocal. De la cuisine, quelqu’un a enchaîné sur tout le refrain. Le groupe a voulu savoir comment sa mère était devenue fan. Elle est venue en s’essuyant les mains. « Pendant trois ans au collège, c’était son réveil. Ça ne l’a jamais réveillé, lui. »",
+   "N": "Deux soirées à se disputer sur les moteurs de synthèse vocale à ranger dans la même famille. [[N]] a fait chanter une ligne à chacun des quatre moteurs et lancé un vote à l’aveugle dans le groupe. Premier du classement, le type qui compte « un, deux, trois, quatre » au début. « On l’achète où, cette banque de voix ? — Il dort dans le lit du haut. Je lui demande à son réveil. »",
+   "O": "[[O]] gère le groupe de fans de son compositeur préféré. Trois mois sans un mot et c’est la porte. Après le dernier ménage, le compositeur en personne lui a envoyé une demande d’ami. « Désolé, je suis à la bourre sur le nouvel album. » Le jour même, une ligne en petits caractères a rejoint le règlement. Toute nouvelle chanson publiée vaut quatre-vingt-dix jours de participation.",
+   "P": "Le groupe adorait un mème de chat assoupi avec la légende « En attendant le lien vers l’original ». Lassé de voir la photo perdre en qualité à chaque partage, [[P]] a remonté six ans de messages pour retrouver l’original. L’admin a demandé qui avait pris la photo. « Moi. — Et le chat ? » [[P]] a allumé sa caméra. Le chat dormait toujours au même endroit.",
+   "Q": "En pleine projection, le son a coupé. Une fille du fond a pris le relais et assuré tous les aigus. En sortant, [[Q]] a demandé à tout le groupe où cette chanteuse de reprises faisait ses lives. Vers minuit, l’intéressée a répondu. « En général, à 22 h, en direct de la salle de bains. Fin du live dès que maman frappe. »",
+   "R": "Avec un mois de retard, [[R]] a enfin partagé un extrait de l’hymne du club. Au refrain, huit voix chantent « T’as fini ? », une par temps, chacune sur un ton différent. Le président s’est extasié sur le travail de réglage des voix. « J’ai pas touché aux sept premières. C’est vos vocaux de relance. J’ai juste un peu coupé celui de ma mère qui demandait si j’avais fini ma douche. »",
+   "S": "À peine la projection lancée, [[S]] a signalé dans le groupe un écho à droite, pile deux temps en retard. Le technicien a débranché l’enceinte droite. Toujours là. Après une demi-chanson l’oreille collée au mur, tous deux ont frappé à la porte de la salle voisine. « Vous passez le même concert ? Vous pourriez avancer de deux temps ? »",
+   "T": "Sur la longue fresque de dédicaces que [[T]] a partagée dans le groupe, les deux personnages de son couple préféré étaient chacun à un bout. « Tu les as séparés ? » Le jour du montage, on a enroulé la fresque autour d’une colonne du hall. Leurs mains se sont rejointes pile au bon endroit. Le groupe réclamait une photo de face avec les deux dans le cadre. [[T]] a envoyé un gros plan de la jointure. Leurs doigts étaient entrelacés.",
+   "U": "Un seul badge de la commande groupée n’avait pas trouvé preneur. [[U]] l’a gardé pour caler le papier bulle qui s’enroulait tout seul pendant l’emballage. On le voyait sur les quarante photos des colis envoyées au groupe. Le soir, trois personnes en proposaient soudain un très bon prix. [[U]] a demandé ce qui leur avait fait changer d’avis. « Le mien a posé en photo avec lui juste avant de partir. »",
+   "V": "Dix minutes après la fin de la projection du concert, [[V]] répétait sur le groupe de ne pas partir. À côté, le public réclamait encore un rappel. Il y avait forcément une scène bonus. [[AB]] a passé la tête dans les deux salles. Les écrans étaient noirs. Quand la salle de gauche arrêtait de crier « Une autre ! », celle de droite prenait le relais, puis celle de gauche reprenait. Enfin, un message du groupe d’à côté. « Vous en êtes à combien de rappels, chez vous ? »",
+   "W": "L’exposition d’itasha touchait à sa fin. [[W]], affolé, cherchait sur le groupe les deux panneaux disparus qui se trouvaient à côté de sa voiture. [[AA]] a retrouvé la vidéo de l’après-midi et zoomé jusqu’à distinguer la personne qui les avait emportés. [[W]] a demandé de reculer de dix secondes pour entendre qui avait donné l’ordre. On a monté le son. C’était sa propre voix. « Tu peux me mettre ces deux panneaux dans mon coffre ? Ils sont dans le champ. »",
+   "X": "Huit ans après la fermeture des serveurs, [[X]] a enfin réussi à faire tourner le mode entraînement de ce vieux jeu de rythme. Le groupe réclamait une vidéo. Lui voulait savoir si quelqu’un se souvenait d’un bref blocage après le choix du morceau. [[G]] a déniché une capture vidéo de l’époque. Ça bloquait bien. Une demi-heure après, [[X]] a publié les notes de mise à jour. « Correction d’un bug qui faisait démarrer la partie immédiatement après la sélection du morceau. »",
+   "Y": "[[Y]] avait réuni les entretiens du patron en un volume et demandait l’avis du groupe. « À mon avis, il aurait préféré que tu passes ce temps à composer », a dit [[R]]. À deux heures du matin, [[Y]] a posté sa toute première chanson. Tout le monde réclamait les paroles. Après un long silence, il a demandé « Quelqu’un peut d’abord me montrer comment citer le chapitre dix-sept ? »",
+   "Z": "Une nouvelle recrue a demandé dans le groupe le nom de la fille qui faisait tournoyer un poireau dans la vidéo. « Utilise la barre de recherche », a répondu [[Z]]. C’est ce qu’a fait [[AA]]. Même question, plus de dix ans plus tôt, sous un avatar familier. [[Z]] a fixé la capture un moment, puis a retrouvé la playlist pour débutants qu’on lui avait offerte ce jour-là.",
+   "AA": "[[AA]] a nettoyé l’enregistrement de la première projection du groupe. Adieu le grésillement du wok en bas, la chaise qu’on traîne à côté, le « bis ! » qui déraille au dernier rang. Après écoute, personne n’en voulait. Il a remis l’original en ligne. Quelqu’un a retrouvé l’instant où les légumes tombent dans le wok. « Écoutez. C’est là qu’on est arrivés. »",
+   "AB": "À la rencontre organisée par [[AB]], on bâillait d’ennui à la billetterie. Pour la photo de groupe, les proprios d’itasha et les cosplayeurs invités gratuitement remplissaient tout le cadre. Dans le groupe, quelqu’un a demandé où était passé l’organisateur. Le photographe a posté la photo avant recadrage. Il était là, accroupi dans un coin, à pousser des cartons pleins de goodies hors champ.",
+   "AC": "[[AC]] voulait réunir les clans ennemis pour qu’ils fassent la paix en personne. Rien que le choix du lieu a relancé les hostilités. Puis le groupe a appris que le prix du métro allait augmenter. « Il faut que je paie l’entrée pour venir me faire insulter par toi, maintenant ? » Les clans se sont enfin mis à liker les messages du camp adverse. [[AC]] en a profité pour lancer un vote. Pour la première fois de son histoire, le groupe a adopté une motion à l’unanimité. On continue à s’engueuler en ligne.",
    "AD": "[[AD]] a balancé dans le groupe d’à côté les bords d’une affiche de fête. Le gars qui l’avait publiée n’avait pas dit un mot pour l’anniversaire de la fille sur son avatar. Et sur l’affiche, c’était sa nouvelle chouchoute qui coupait le gâteau avec lui. L’engueulade pour savoir de qui c’était l’anniversaire a même fait débarquer l’artiste. Là, [[AD]] a enfin remis le milieu de l’image. Sur le gâteau figurait le badge du gars. Il fêtait l’anniversaire de son embauche.",
-   "J": "[[J]] organise une rencontre entre le groupe de la salle d’arcade et celui de PJSK. [[D]] veut discuter du scénario en personne. [[I]] apporte des cartes Virtual Singer à échanger. Le personnel demande combien de chaises prévoir. [[J]] compte les avatars des deux listes, puis demande à chacun son pseudo dans l’autre groupe. La moitié de la salle réservée suffira."
+   "AE": "À une heure du matin, on se disputait encore sur la meilleure version pour débuter. « J’ai tout écouté », a enfin écrit [[AE]]. Le groupe a retenu son souffle. « Qui a enchaîné les pistes deux et trois ? La respiration tombe juste, c’est parfait. » L’admin a remonté cinq heures de discussion. Les fichiers étaient classés par taille.",
+   "AF": "[[AF]] a montré au groupe le happi rouge qu’il avait payé une fortune, a bien zoomé sur le motif dans le dos et a proposé un plan de table par ordre d’ancienneté dans le fandom. L’ancien propriétaire, fan de longue date, s’est inscrit et a demandé en passant si la veste comptait aussi. Le modo a dit oui. À peine le plan publié, [[AF]] lui a écrit en privé. « Y aurait moyen de me mettre à la même table que ma veste ? »"
   },
   "data": {
    "A": [
@@ -4148,7 +4605,7 @@ const locales = {
    ],
    "H": [
     "Accro aux jeux de rythme en arcade",
-    "Il a découvert Vocaloid avec maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin, SOUND VOLTEX ou Project DIVA Arcade. Pour retenir un morceau, il se fie aux BPM, à la difficulté précise, aux enchaînements, à l’auteur de la partition, aux passages corsés et au pourcentage de réussite.",
+    "Il a découvert Vocaloid avec maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin ou SOUND VOLTEX. Pour retenir un morceau, il se fie aux BPM, à la difficulté précise, aux enchaînements, à l’auteur de la partition, aux passages corsés et au pourcentage de réussite.",
     "Au resto de grillades, tu fredonnes le morceau un bon moment. Il connaît pas. Tu poses tes baguettes et tu frottes du bout des doigts le bord de la table en faisant un cercle de gauche à droite. Il relève la tête d’un coup. « Aaaah ! C’est juste là que j’ai raté mon SSS+ hier ! »",
     "Le lendemain, il t’invite à écouter un nouveau titre. Sur place, premier arrêt au comptoir pour acheter des gants. Quarante minutes d’attente devant le lave-linge et c’est enfin à vous. Il choisit un morceau que tu écoutes depuis huit ans. Il vient d’arriver dans le jeu ce matin, personne n’a encore testé la partition violette.\n\nDans la file pour maimai, il sort son portable et lance une partie de PJSK. Tu lui demandes où est [[J]], qui devait venir aussi. Il lève les yeux. « T’as ajouté lequel de mes deux comptes ? »",
     "C’est quoi ton morceau Vocaloid préféré ?",
@@ -4205,13 +4662,13 @@ const locales = {
     "Tu repères ton idole sur une image de groupe plus vite que le compte officiel ne publie les portraits individuels."
    ],
    "M": [
-    "Fan de VOCALOID en chinois",
-    "Il a commencé avec Luo Tianyi, Yanhe, Yuezheng Ling, Yuezheng Longya et compagnie. Il connaît les créations originales en chinois, la culture des débuts de Bilibili et les concerts de chanteurs virtuels chinois. Côté japonais, c’est parfois plus flou.",
-    "Au karaoké, quelqu’un choisit « 普通DISCO » et toute la table s’éclate. Quand il enchaîne avec « 达拉崩吧 », tout le monde prétexte une subite envie d’aller chercher à boire. Seul sur le canapé, il se décale vers le milieu pour garder une place au roi et une au dragon.",
-    "En revenant du micro, il trouve le groupe en pleine ébullition autour d’un sondage « Votre top 10 Vocaloid ». Il tape soigneusement ses dix titres. L’auteur du sondage lui écrit en privé. « Désolé, j’ai oublié de préciser qu’on prenait que les chansons en japonais. »",
-    "Luo Tianyi, ça compte pas comme VOCALOID ?",
-    "Et tout le monde se lance dans un débat sur Yamaha, les éditeurs de banques vocales, les versions des moteurs et l’histoire des chanteurs virtuels en Chine et au Japon.",
-    "Dès l’intro, toute la table scande « pǔtōng » avec toi."
+    "Fan de VOCALOID dans d’autres langues",
+    "Il adore dénicher des morceaux de VOCALOID dans d’autres langues que le japonais. En lecture aléatoire, on passe de Luo Tianyi en chinois à SeeU en coréen, puis à MAIKA en espagnol et à AVANNA en anglais. Tu veux une traduction des paroles ? Il t’envoie le lien. Tu lui demandes de traduire lui-même ? Il te renvoie le même lien.",
+    "Au karaoké, il choisit une chanson qu’il connaît par cœur en espagnol. À la fin de l’intro, les paroles s’affichent en japonais. « On passe à la suivante ? — Non, je gère. » Il chante tout en espagnol. Deux mots en commun avec l’écran. « Oh yeah. »",
+    "De retour sur le groupe, il découvre un sondage sur les dix titres VOCALOID préférés de chacun. Il change trois fois la langue de son clavier pour saisir les dix titres. Un message privé arrive. « Désolé, j’ai oublié de préciser qu’on ne prend que les chansons en japonais. »",
+    "Quand MAIKA chante en espagnol, elle ne compte plus comme VOCALOID ?",
+    "Le groupe passe le reste de la soirée à débattre. Pour déterminer la langue du morceau, on se fie à la banque vocale, aux paroles ou à ce que les gens ont vraiment chanté au karaoké ?",
+    "Quatre langues autour de la table. Sur « Oh yeah », tout le monde est synchro."
    ],
    "N": [
     "Fan de synthèse vocale tous moteurs confondus",
@@ -4310,7 +4767,7 @@ const locales = {
     "T’as eu des places SS au tirage ?",
     "Qui a un billet en rab ?",
     "On dort dans quel hôtel cette fois ?",
-    "Haidilao après le concert ?",
+    "On se fait un kebab après le concert ?",
     "Sa galerie déborde de photos avec les potes du groupe devant les salles. [[A]] le trouve trop commercial. [[V]] se demande comment [[A]] ose jouer les anciens à longueur de journée sur Internet sans jamais mettre les pieds à un concert.",
     "Avant même l’ouverture de la billetterie, tu as déjà réservé le resto pour après le concert."
    ],
@@ -4513,7 +4970,7 @@ const locales = {
     "« Sweet Magic » à midi. Laissez Rin finir cette fois. La dernière fois ils ont enchaîné sur le menu de la cantine, ça passait étonnamment bien."
    ],
    "say0M": [
-    "« 普通DISCO » avant le déjeuner et « 达拉崩吧 » avant le dîner. À l’étude du soir, dictée du nom du type de la chanson."
+    "Le morceau de SeeU en coréen, trente secondes à partir du refrain. Si on entend le deuxième couplet, la sonnerie est en panne."
    ],
    "say0N": [
     "On peut proposer « Ochame Kinou » de Kasane Teto ? Sinon je vais demander à la radio du lycée d’à côté s’ils recrutent."
@@ -4611,7 +5068,7 @@ const locales = {
     "On avait dit qu’on crierait MEIKO ensemble cette fois. La dernière fois, j’ai compris après coup que les cinq voix autour de moi, c’était mon propre écho."
    ],
    "say1M": [
-    "S’il y a un rappel en chinois, qui reprend « 权御天下 » avec moi ? La dernière fois j’ai ouvert la bouche et réalisé que je connaissais que les commentaires défilants."
+    "J’en suis ! Si le rappel est en espagnol, fais-moi signe. La dernière fois, j’ai chanté la version coréenne à tue-tête."
    ],
    "say1N": [
     "Un pote me demande si Teto vient, je suis en train de lui expliquer. Vous avez pas déjà payé, quand même ?"
@@ -4709,7 +5166,7 @@ const locales = {
     "On avait dit qu’on ferait tourner les persos. Mon chouchou a eu février l’an dernier, pourquoi c’est encore février cette année ?"
    ],
    "say2M": [
-    "Mettez Tianyi avec des xiaolongbao dans les mains. Un de mes groupes a cet avatar et tous les jours à midi pile, quelqu’un se met à réciter le menu."
+    "Luo Tianyi et SeeU qui se partagent un micro. Bon, j’ai essayé en tout petit. On voit deux franges et un micro."
    ],
    "say2N": [
     "J’ai fait un portrait de famille de toutes les voix de synthèse. Pourquoi une fois en ligne on dirait une assiette de graines de sésame multicolores ?"
@@ -4794,7 +5251,7 @@ const locales = {
     "Encore cinq versions du même titre sur ton trajet du matin. Laquelle tu gardes ?",
     "Celle chantée par le producteur. On va enfin savoir s’il s’est laissé assez de temps pour respirer.",
     "La première. C’est déjà mon arrêt.",
-    "La version aux paroles chinoises de Yanhe et Luo Tianyi, je la savais par cœur.",
+    "La reprise de MAIKA en espagnol. Même sur la version japonaise, je chante ces paroles-là.",
     "Celle où l’utaite éclate de rire au deuxième couplet. Sur l’album, ils l’ont coupé.",
     "Le relais à quatre banques vocales. J’essaie de deviner qui tient la dernière note.",
     "Le montage des versions maimai et PJSK. Mes doigts savent pile quand changer de partition."
@@ -4855,7 +5312,7 @@ const locales = {
     "« Senbonzakura », celle-là tout le monde devrait pouvoir suivre.",
     "Celle qu’on vient d’entendre, on pourrait passer à la version Virtual Singer ?",
     "Attendez, j’ai retrouvé la toute première publication de ce titre.",
-    "« 普通DISCO » ! Coupez pas mon passage de Yanhe.",
+    "Celle avec le refrain en quatre langues ! Laissez-moi le passage en coréen.",
     "On peut demander de l’UTAU ? Mettons-nous d’accord avant d’y repasser trois jours."
    ],
    "q11": [
@@ -4867,7 +5324,7 @@ const locales = {
     "Je crée un autre groupe réservé aux vrais connaisseurs de Vocaloid et je prépare les questions d’admission."
    ],
    "AF": [
-    "Le nouveau qui s’achète un passé de vétéran",
+    "Le parvenu qui s’achète un passé de vétéran",
     "Trois mois de fandom, quarante ans d’ancienneté dans le placard. Il a payé une fortune le happi rouge de MIKU EXPO 2019 ASIA, surnommé « la grande robe rouge ». À chaque nouveau il demande « T’étais dans quel bloc à l’époque ? »",
     "[[A]] se souvient de la pluie à la sortie. Il touche sa manche. « Ça explique cette auréole. » [[A]] précise « Je parlais d’un autre concert. »",
     "Sa hantise, c’est l’ancien propriétaire. Sur une photo de groupe prise six ans plus tôt, il entoure un happi rouge au dernier rang. « Trouvé, c’est moi ! » Trente secondes après, l’ancien propriétaire entoure la même personne.",
@@ -4888,7 +5345,16 @@ const locales = {
    "end18": [
     "demande au vendeur où il était assis à l’époque."
    ]
-  }
+  },
+  "shelf": [
+   "Le commerce des sons",
+   "Naissance d’une voix",
+   "La scène et la création",
+   "18 textes",
+   "Reprendre la lecture",
+   "Copier le lien du chapitre",
+   "Lien copié"
+  ]
  },
  "vi": {
   "ui": {
@@ -5009,12 +5475,15 @@ const locales = {
    "空耳揭晓": "Lời thật là gì?",
    "《六兆年与一夜物语》": "Sáu nghìn tỉ năm và câu chuyện một đêm",
    "五位虚拟歌手围在一起看手机。": "Năm ca sĩ ảo cùng nhìn vào điện thoại.",
-   "阅读番外": "Đọc ngoại truyện"
+   "阅读番外": "Đọc ngoại truyện",
+   "累计访问本站的用户共{n}人": "Đã có {n} người ghé trang này",
+   "正在获取累计访客数…": "Đang tải tổng số khách…",
+   "刷新累计访客数": "Cập nhật tổng số khách"
   },
   "pair": "[[H]] và [[J]] cùng vào nhóm. Có người xin một tấm ảnh chụp chung hai người. Đang đổi tài khoản…",
   "book": [
    "Tuyển tập Itō Hiroyuki",
-   "Bảo thư xanh",
+   "Kinh Thánh Xanh",
    "Tập I",
    "Bản nhại do Y biên soạn",
    "Mở sách",
@@ -5026,32 +5495,113 @@ const locales = {
    "Nguồn",
    "Lời người biên soạn",
    "Bản nhại của fan. Y đặt tên bài và viết lời bình. Các giai thoại được kể lại từ nguồn công khai. Trích dẫn có nguyên văn tiếng Nhật. Bản dịch không chính thức.",
+   "Bàn về tốc độ ngón tay",
+   "Hồi cấp ba, Itoh mất một tiếng rưỡi đi tàu đến trường. Tan học, ông về thẳng nhà tập ghi-ta một mình. Đám mê rock thời ấy thi thố như vận động viên. Đánh nhanh rồi còn phải biết vài ngón độc để trổ tài. Itoh dần thấy mệt. Nghe nói chỉ cần lập trình là máy tính sẽ chơi thay, ông thấy cách này hay đấy. Nhiều năm sau, trong một chương trình phát thanh, người dẫn thấy cây đàn sau lưng ông, bèn hỏi ông còn chơi không.",
+   "Tôi chỉ chạm vào đàn để tập phục hồi chức năng ngón tay thôi.",
+   "[[H]] chép câu này vào đơn xin nghỉ học. Thầy hỏi sao tập phục hồi chức năng lại phải mua tới bốn mươi xu ở tiệm game.",
+   "Về thời gian đi về của một bản nhạc",
+   "Itoh và một người bạn chơi nhạc ở nước ngoài tình cờ dùng cùng loại thiết bị. Hai người hẹn cùng viết một bản nhạc. Itoh lưu phần mình vào đĩa mềm rồi gửi qua đường hàng không. Người bạn thêm một đoạn rồi gửi trả. Qua mấy lượt, lúc bản nhạc hoàn thành, Itoh chẳng còn nhớ nổi cảm giác hào hứng ban đầu. Khi biết tốc độ của Internet ở trường đại học, ông nhận ra có thể rút ngắn quãng thời gian chờ đợi ấy biết bao.",
+   "Phải mất mấy tháng đấy.",
+   "[[R]] bảo bây giờ gửi đi chỉ mất một giây. Hỏi bao lâu mới có hồi âm, cậu lật trở lại trang này.",
    "Bàn về một mẩu quảng cáo",
    "Khoảng năm 1988 hoặc 1989, Itō làm nhân viên đại học, lúc rảnh tạo âm sắc trên đàn phím. Thấy mục rao vặt trên tạp chí Mỹ KEYBOARD ở hiệu sách khá rẻ, ông đăng một tin. Mỗi ngày có hai ba đơn hàng hoặc thư hỏi qua fax hay đường hàng không. Doanh thu vừa đủ trả tiền quảng cáo.",
    "Bán những âm thanh tôi tự hào nhất!",
-   "Đọc đến “vừa đủ”, AB gấp góc trang.",
+   "Đọc đến “vừa đủ”, [[AB]] gấp góc trang.",
+   "Một cánh đồng ngô phải phát ra âm thanh thế nào?",
+   "Một giảng viên đại học ở nước ngoài viết thư hỏi Itoh có âm thanh của lửa cháy lan trên cánh đồng ngô rộng mênh mông không. Ông tự làm hiệu ứng âm thanh rồi gửi đi. Thư hồi âm bảo đúng là tiếng cần tìm, họ đã dùng trong một vở nhạc kịch, có dịp đi ngang thì mời ông ghé chơi. Thư từ qua lại đều bằng tiếng Anh. Theo Itoh, vốn tiếng Anh của ông hồi ấy chỉ vừa đủ để thi đầu vào.",
+   "Tiếng Anh là chuyện về sau.",
+   "[[S]] nhất quyết đòi nghe bản lossless để xem lửa cháy từ trái sang phải hay mình đeo ngược tai nghe.",
+   "Bàn về chuyện công ty có trước hay hàng có trước",
+   "Đồng yên lên giá, càng bán âm thanh ra nước ngoài Itoh càng lỗ. Trong khi đó, những người bạn ở nước ngoài từng viết nhạc cùng ông bắt đầu kinh doanh âm thanh mẫu và nhờ ông bán hộ trong nước. Họ gửi đĩa CD trước, ông bán được bao nhiêu thì chuyển tiền trả bấy nhiêu. Ban ngày ông vẫn đi làm, lúc rảnh bán đĩa giúp bạn. Đến năm 1995, việc tiện tay giúp ấy đã lớn đến mức ông phải mở hẳn một công ty.",
+   "Cứ thế rồi tôi lập công ty lúc nào không hay.",
+   "[[U]] hỏi trong nhóm có ai nhận bán hàng ký gửi không. Mười người hỏi hoa hồng, một người hỏi sau này được chia bao nhiêu cổ phần.",
    "Bàn về nhạc chuông mười yên",
    "Khoảng năm 2001, nhóm chọn 300 đến 400 âm thanh từ kho gần một triệu mẫu để tải về điện thoại với giá mười yên mỗi mẫu. Lượt tải tăng vọt. Trước đây khách chủ yếu là dân chuyên. Giờ ai cũng có thể mua một âm rồi chờ điện thoại reo.",
    "Vụ này có lời đấy.",
-   "AB vuốt phẳng góc trang trước.",
+   "[[AB]] lật lại bài thứ ba, vuốt phẳng góc trang đã gấp.",
+   "Bàn về việc phát lời bài hát cho dàn hợp xướng",
+   "Đầu những năm 2000, muốn lập ban nhạc trên máy tính thì piano, violin, guitar, bass đều có đủ. Dàn hợp xướng cũng chuyển được từ “a” sang “u”. Đưa tờ lời bài hát cho họ là chịu. Bản thử nghiệm công nghệ tổng hợp giọng hát mà Itoh được nghe còn khá thô, nhưng ông đã thấy hy vọng một ngày nào đó máy có thể hát trọn lời một bài. Thỉnh thoảng giọng hát thuở đầu lại lộ chút chất máy móc, ông còn thấy thú vị.",
+   "Cái vẻ khoa học viễn tưởng ấy cũng thú vị đấy.",
+   "Bản demo [[R]] gửi hôm qua cũng chỉ có một tiếng “a”. Cậu ấy bảo phần mềm làm được từ lâu rồi. Vẫn đang đợi người ta gửi lời.",
+   "Kiến nghị lược bỏ cụm từ “Bản chuyên nghiệp”",
+   "Năm 2004, Itoh từng định đặt cho VOCALOID tiếng Nhật đầu tiên một cái tên thật kêu, đại loại như “Ca sĩ ảo 2004 Bản chuyên nghiệp”. Sau này ông cười kể rằng nghe tên thôi đã thấy khó bán. Giọng trong hộp là của một ca sĩ bằng xương bằng thịt, vậy mượn luôn tên cô ấy. Ông nhờ một nhân viên biết vẽ manga thiết kế nhân vật. MEIKO lên kệ như thế và bán được khoảng 3.000 bản chỉ riêng ở Nhật.",
+   "Chẳng hiểu sao tôi cứ thấy khó bán quá (cười).",
+   "[[L]] thử hô cái tên dự tính ban đầu ở buổi diễn. Đến được chữ “Bản chuyên nghiệp” thì hết điệp khúc.",
+   "Báo cáo điều tra về việc đặt tên cho giọng nam",
+   "Đến ca sĩ thứ hai, cả nhóm mời công chúng đề xuất tên. Có khoảng hai đến ba trăm phương án. Tên phải dễ đọc cả với người nước ngoài, viết cạnh MEIKO trên giấy lại phải đẹp. KAITO được chọn như thế. Tháng 2 năm 2006, phần mềm giọng nam ra mắt. Theo trí nhớ của Itoh, hồi đó bán được khoảng 500 bản. Mọi người vốn chẳng mong đuổi kịp MEIKO, vậy mà doanh số vẫn thấp hơn dự tính.",
+   "Hầu như chẳng bán được.",
+   "Mời [[L]] khoanh tròn hai chữ “hồi đó”. Được rồi, đừng tô nữa, sắp thủng giấy rồi.",
    "Tìm giọng hát ở đâu",
    "Khi tìm giọng cho Miku, một số ca sĩ lo phần mềm sẽ lấy mất việc. Nhóm chuyển sang diễn viên lồng tiếng nhưng chưa biết liên hệ công ty nào. Một nhân viên mới năm ấy am hiểu lĩnh vực này. Nghe lời khuyên của người mới, nhóm mượn đĩa CD giọng mẫu, người phụ trách nghe từ sáng đến tối.",
    "Vậy là chúng tôi đổi hướng, chú ý đến các diễn viên lồng tiếng.",
-   "Z hãy gạch dưới “một nhân viên mới năm ấy”. Đề thi vào nhóm lần tới sẽ có câu này.",
+   "[[Z]] hãy gạch dưới “một nhân viên mới năm ấy”. Đề thi vào nhóm lần tới sẽ có câu này.",
+   "Từ những đơn hàng mới cho phần mềm cũ",
+   "Cuối năm 2006, khi Itoh và đồng nghiệp vừa bắt đầu lên ý tưởng cho Hatsune Miku, phần mềm MEIKO ra mắt đã hai năm lại lác đác có đơn đặt hàng. Cả văn phòng thắc mắc, ai bỗng dưng nhớ đến cô ấy vậy? Hỏi ra mới biết có người đăng video MEIKO hát lên Niconico. Ngày 31 tháng 8 năm 2007, Hatsune Miku ra mắt. Sau đó ngày nào Itoh và nhân viên cũng lên xem video mới. Nhạc tự sáng tác thì phải nghe, nhạc tấu hài cũng chẳng nỡ bỏ qua.",
+   "Ban đầu tôi còn chẳng biết đến Niconico.",
+   "Đề nghị [[Z]] cho giám đốc vào lại nhóm chat. [[Z]] bảo được, nhưng gửi ảnh chụp màn hình ngày đăng ký trước đã.",
    "Bàn về một lời cảm ơn",
    "Có họa sĩ thấy tranh của mình trong video Miku mà không ai hỏi trước. Itō kể nhóm đã làm piapro để tác giả tự ghi điều kiện sử dụng. Sau này tại Kyoto, ông nói về chuỗi sáng tạo mình mong muốn.",
    "Tôi muốn tạo nên một chuỗi mà những người hâm mộ sáng tạo có thể cảm ơn nhau thay vì ghét nhau.",
-   "Định gửi trang này cho cả nhóm. Nghĩ lại, tôi nhắn “cảm ơn” người bạn vẽ bìa trước."
+   "Định gửi trang này cho cả nhóm. Nghĩ lại, tôi nhắn “cảm ơn” người bạn vẽ bìa trước.",
+   "Bàn về quan hệ giữa bài thứ ba và bài thứ hai mươi chín",
+   "Trong suất diễn chiều của kỳ Miku no Hi Kanshasai cuối cùng năm 2012, màn khép lại sau bài “SPiCa”. Khán giả hô vang tên Miku. Cô trở ra hát thêm ba bài. Cả khán phòng lại đòi thêm một bài nữa. Thế là “World Is Mine”, bài thứ ba trong chương trình, trở lại ở vị trí thứ hai mươi chín. Tan buổi diễn, Ito nhớ lại năm năm trước, khi cô chưa có tên hay hình hài, chỉ có những đoạn giọng rời rạc chờ ghép lại.",
+   "Cứ miệt mài cắt ghép từng đoạn giọng nói",
+   "[[AA]] lưu danh sách tiết mục xong, đếm lại thấy thiếu một bài. Tìm mãi mới ra. Bảng tính đang bật chế độ tự xóa mục trùng.",
+   "Một tấm nhãn dán, hai nơi gặp gỡ",
+   "Năm 2012, khi người hâm mộ ở nước ngoài viết thư ngỏ ý tổ chức buổi gặp mặt, tài khoản chính thức của Miku sẽ giúp quảng bá. Ban tổ chức nhận được một xấp nhãn dán hình Miku in địa chỉ Mikubook.com để phát cho người đến dự. Nhóm còn tính đánh số từng tấm. Về nhà nhập số lên trang web là có thể nhận một con dấu điện tử chứng nhận mình đã có mặt. Theo Ito, chuyện kiếm tiền cứ để sau.",
+   "Ý tưởng kinh doanh thì để sau hẵng nghĩ.",
+   "[[AF]] chỉ hỏi một câu. Nếu tấm nhãn dán đổi chủ thì ai được tính là đã đi dự?",
+   "Bàn về việc Miku nên đi đâu",
+   "Nên tổ chức MIKU EXPO đầu tiên ở đâu? Nhóm để người hâm mộ quyết định và nhận được hơn 100.000 phiếu từ khắp thế giới. Từ đặt địa điểm, xin thị thực đến lo bữa ăn ở hậu trường, nhóm đều tự làm. Mười năm sau, Ito vẫn nhớ hàng người kéo dài ra tận ngoài khuôn viên ở chặng đầu năm 2014. Có người biến tấu trang phục truyền thống địa phương theo phong cách Miku. Có người kiếm chiếc áo thun màu xanh ngọc y hệt tóc Miku rồi trùm lên đầu.",
+   "Chúng tôi tự làm lấy tất cả.",
+   "[[W]] lục tung các ngăn tủ mới tìm được một chiếc đúng màu. [[U]] vội giữ tay cậu lại. Áo đợt đầu còn nguyên bao đấy!",
+   "Chơi đàn có phải viết thư cho hãng đàn không?",
+   "Khi một hiệu trưởng đại học hỏi về các tác phẩm phái sinh của fan Miku, Ito chuyển sang chuyện đàn piano. Bạn dùng đàn viết một bản nhạc, giờ muốn phát hành. Có ai viết thư xin phép hãng đàn trước đâu? Nhìn Miku từ phía người làm nhạc, ông muốn để chính người sáng tác quyết định sẽ làm ra tác phẩm gì tiếp theo.",
+   "Hatsune Miku là phần mềm làm nhạc, nên cũng có thể gọi là một nhạc cụ.",
+   "Ngay đêm ấy, [[Z]] xóa mục hãng đàn khỏi đơn xin vào nhóm. Sáng hôm sau mục đó đã trở lại. Cậu muốn biết ai lên dây đàn.",
+   "Bàn về thực hành sáng tạo",
+   "Theo Ito, nếu đột nhiên rủ sinh viên lập công ty thì có lẽ ai cũng xua tay. Ông gợi ý hỏi cách khác. Âm nhạc, điện ảnh hay nhảy múa, có thứ gì khiến bạn say mê quên cả giờ giấc? Hãy tự làm thử một chút rồi cho người khác xem. Thấy họ vui, bạn lại muốn làm tiếp. Đến lúc nghĩ cách duy trì công việc ấy, biết đâu bạn sẽ tính chuyện mở công ty.",
+   "Khởi nghiệp chỉ là kết quả.",
+   "[[R]] đổi tên nhóm từ “Ban trù bị sản xuất ca khúc nguyên tác” thành “Ai rảnh nghe thử tám ô nhịp này không?”. Từ ngày lập nhóm, lần đầu tiên thư mục chung phát ra âm thanh.",
+   "Bàn về mâu thuẫn trong giọng hát",
+   "Khi so với đàn ghi-ta mộc, tiếng đàn ghi-ta điện từng bị chê vì méo tiếng. Rồi các tay đàn rock lại mê chính tiếng méo ấy. Khi nói về AI tạo sinh, Ito nhắc tới một bước ngoặt tương tự của giọng hát tổng hợp. Ban đầu người ta muốn máy tính hát thay người. Người nghe lại yêu chính cái chất máy móc mà cổ họng con người không thể tạo ra. Âm thanh mới tiếp theo sẽ thế nào? Ông vẫn chờ được nghe.",
+   "Liệu cách biểu đạt mà chúng ta mong đợi ở AI tạo sinh có nhất thiết phải giống con người không?",
+   "[[K]] gửi trả bản in thử với đúng một chỗ sửa. [[Y]] viết “Ở đây nghe ra được giọng tổng hợp.” [[K]] thêm hai chữ “May mà” vào đầu câu."
   ],
   "misheard": "chị ra ngay",
   "stories": {
-   "AB": "Buổi họp fan do [[AB]] tổ chức vắng đến mức ngồi bán vé chỉ biết ngáp. Đến lúc chụp ảnh chung, các chủ xe itasha và coser có vé mời lại đứng kín khung hình. Trong nhóm có người hỏi sao chẳng thấy ông tổ chức đâu. Thợ ảnh gửi bản gốc chưa cắt. Hóa ra ông ấy đang ngồi xổm trong góc, đẩy mấy thùng các tông đầy ắp đồ lưu niệm ra khỏi khung hình.",
-   "AF": "[[AF]] khoe trong nhóm chiếc áo happi đỏ mua với giá cắt cổ, còn phóng to cả họa tiết sau lưng rồi đề nghị xếp chỗ ăn theo thâm niên trong fandom. Chủ cũ là fan kỳ cựu, đăng ký xong tiện miệng hỏi áo có được tính luôn không. Admin bảo có. Sơ đồ chỗ ngồi vừa lên, [[AF]] vội nhắn riêng cho admin. “Cho mình ngồi cùng bàn với áo của mình được không?”",
+   "A": "Đêm chiếu MV nhạc xưa, [[A]] báo trước trong nhóm rằng đến lời hai sẽ có một bình luận chạy ngang màn hình. “Mai thi. Nghe nốt bài này rồi ngủ.” [[B]] hỏi thế rồi thi sao. [[A]] đáp, “Vừa đủ đậu.” Đến lời hai, ngay sau dòng chữ cũ lại có một dòng mới chạy qua. “Mai em cũng thi, tiền bối nhả vía cho em với.”",
+   "B": "Nhóm tuyển thành viên giục [[B]] nộp clip quảng bá. Mười lăm giây, hai nàng ca sĩ tóc đỏ và tóc xanh xoay một vòng, cảnh cuối nối khít với cảnh đầu. [[A]] xem xong góp ý, “Hai phút đầu còn thấy lạ, về sau hơi lặp. Cắt ngắn bớt đi.” [[B]] chụp màn hình lời góp ý, dán vào mục “Thời lượng xem trung bình” trong báo cáo tổng kết.",
+   "C": "Nhóm tuyển mẫu bìa cho tập san câu lạc bộ, [[C]] nộp bìa “Bài tập Giải tích”. “Gửi nhầm nhóm à?” [[T]] hỏi. [[C]] bảo mọi người mở ảnh lớn ra xem. Hóa ra là bìa bọc sách dùng được hai mặt, lật lại mới thấy nàng ca sĩ. Ngay hôm đó có bảy người nhắn riêng chỉ xin mỗi bìa bọc. Bảy người gửi bảy kích cỡ khác nhau.",
+   "D": "Cả nhóm nhờ [[D]] làm phụ đề cho một bài song ca trong game. Hai cô gái vừa cãi nhau nên lời mỗi người một màu, mỗi bên màn hình một người. [[Q]] xem thử rồi hỏi sao dòng cuối lại dính sát vào nhau. [[D]] đáp, “Lại bỏ qua đoạn hai đứa làm lành rồi chứ gì? Người ta ôm nhau rồi mà phụ đề vẫn phải ly thân à?”",
+   "E": "Trong đơn vào câu lạc bộ âm nhạc, [[E]] để trống mục “Bài hát yêu thích nhất”. [[Z]] hỏi trong nhóm, “Không kể tên nổi một bài à?” [[E]] đáp, “Biết tên thì mình tự tìm được rồi. Bài mình thích nhất tìm bảy năm nay chưa ra. Cho mình ngân nga vài câu trong nhóm được không?” Mười phút sau, mẫu đơn có thêm nút tải bản ghi âm lên.",
+   "F": "Buổi giới thiệu cho thành viên mới kéo dài hai tiếng. Tối đó [[F]] gửi mốc thời gian của bản phát lại vào nhóm. Phút thứ tám, livestream ra mắt. Phút thứ ba mươi sáu, dính phốt. Ba mươi giây sau, công khai xin lỗi. Hai phút cuối, tốt nghiệp. [[AC]] hỏi, “Ai tốt nghiệp thế?” [[F]] thả một đoạn cắt cảnh chủ nhiệm câu lạc bộ năn nỉ mọi người tan họp. “Sáng mai tôi còn phải bảo vệ khóa luận.”",
+   "G": "Đêm trước khi máy game cũ bị dọn đi, [[G]] lần lượt phối lại từng bộ đồ mà đám khách quen ngày xưa hay dùng. [[H]] chụp ảnh gửi vào nhóm. Mười năm rồi mà ai cũng nhận ra bộ nào của người nào. Đến bộ quần bơi quàng khăn, đội thêm mũ đầu bếp, một tài khoản im hơi lặng tiếng suốt tám năm bỗng lên tiếng. “Nhầm mũ rồi.”",
    "H": "Xe máy của [[H]] đề mãi không nổ. Để dành tiền sửa xe, cậu nhận dạy chơi game nhịp điệu ở khu máy thùng. [[G]] mách có kèo kiếm tiền nhanh hơn, chạy xe giao hàng, giao xong nhận tiền ngay. [[H]] xách mũ bảo hiểm đến lấy chìa khóa xe dự phòng. [[G]] dúi vào tay cậu cái tay cầm chơi game. Tối đó đã đủ tiền sửa xe. Bác thợ hỏi “Tiền này rút ra khỏi game được không cháu?”",
-   "AC": "[[AC]] định hẹn các phe đang cãi nhau ra gặp mặt giảng hòa. Mới bàn xem gặp ở đâu mà cả nhóm đã cãi ầm lên lần nữa. Rồi có tin giá vé tàu điện ngầm sắp tăng. “Ủa, giờ tao còn phải mua vé vào cửa để nghe mày chửi tao à?” Cuối cùng các phe cũng bắt đầu thả tim cho tin nhắn của nhau. [[AC]] chớp thời cơ mở bình chọn. Lần đầu trong lịch sử nhóm, một đề xuất được nhất trí thông qua. Chuyển sang cãi nhau online.",
+   "I": "Tan buổi chiếu, như thường lệ [[I]] gửi vào nhóm bảng thống kê sáu ca sĩ ảo, mỗi người được hát bao nhiêu giây. [[L]] bảo tính thiếu rồi, chị đại còn nguyên một đoạn cơ mà. Cả hai tua lại video quay tại buổi chiếu. Trên màn hình, chị đại đưa mic về phía khán giả. Trong phòng chiếu chỉ có mỗi [[L]] hát tiếp. Bảng thống kê có thêm dòng thứ bảy.",
+   "J": "[[J]] rủ nhóm máy thùng và nhóm PJSK gặp mặt chung. [[D]] muốn ngồi bàn cốt truyện cho đã, [[I]] mang thẻ Virtual Singer đến đổi. Nhân viên hỏi cần kê bao nhiêu ghế. [[J]] đếm ảnh đại diện trên cả hai danh sách rồi bảo mọi người đọc tên mình dùng bên nhóm kia. Cuối cùng trả lại một nửa chỗ đã đặt.",
    "K": "[[K]] mơ thấy mình cõng cô ca sĩ hát chính thoát khỏi chỗ bị nhốt, rồi đứng canh cửa đến khi bàn tay cô siết chặt tấm chăn từ từ thả lỏng. Sắp tỉnh giấc mới nghe rõ tên cô. Chiều nay lúc cả nhóm cãi nhau về tấm poster, chính mình đã chê cô ấy chiếm chỗ của nữ thần nhà mình. [[K]] xóa nốt bài sớ đang gõ dở rồi hỏi trong nhóm có ai giữ bài solo nào của cô ấy không.",
+   "L": "Nhóm chat buổi chiếu định in vé kỷ niệm có hình nhân vật yêu thích của từng người. [[L]] gửi ảnh cả sáu người. Bị trả về hai lần, lần thứ ba vẫn tấm ấy. “Không có ảnh riêng anh ấy à?” “Có chứ, mình canh đúng lúc anh ấy hát solo mà chụp.” Tấm tiếp theo chụp sáu cái gáy ở hàng ghế đầu.",
+   "M": "Nhóm đang kể về bài hát ngoại ngữ đầu tiên của ca sĩ ảo mà mình thuộc lòng. [[M]] vừa ngân nga câu đầu một bài tiếng Trung trong phòng thoại thì từ bếp có người hát trọn điệp khúc. Cả nhóm năn nỉ mẹ cậu kể cơ duyên nhập hội. Bà vừa lau tay vừa bước tới. “Ba năm cấp hai nó đặt bài này làm chuông báo thức. Riêng nó thì chưa tỉnh dậy lần nào.”",
+   "N": "Nhóm cãi nhau hai đêm xem những phần mềm tổng hợp giọng hát nào được tính là cùng nhà. [[N]] bèn cho bốn phần mềm thay nhau hát mỗi bên một câu rồi giấu tên để cả nhóm bình chọn. Giải nhất thuộc về giọng nam đếm “một, hai, ba, bốn” ở đầu bài. “Mua ngân hàng giọng đó ở đâu thế?” “Đang ngủ giường tầng trên. Để cậu ấy dậy rồi mình hỏi.”",
+   "O": "[[O]] quản lý nhóm chat của hội fan nhạc sĩ mình mê nhất. Ba tháng liền không nói gì là bị mời ra. Vừa dọn nhóm xong, cậu nhận được lời mời kết bạn từ chính nhạc sĩ ấy. “Xin lỗi nhé, dạo này tôi đang chạy hạn chót cho album mới.” Hôm đó nội quy có thêm một dòng chữ nhỏ. Ra một bài mới được tính là trò chuyện đủ chín mươi ngày.",
+   "P": "Nhóm hay dùng ảnh con mèo ngủ gật kèm dòng chữ “Đang đợi link bản gốc”. Thấy ảnh cứ bị chuyển tiếp đến mờ tịt, [[P]] lục lại sáu năm tin nhắn, cuối cùng cũng tìm ra ảnh gốc. Trưởng nhóm hỏi ai chụp. “Tớ.” “Thế mèo đâu?” [[P]] bật camera lên. Nó vẫn ngủ đúng chỗ ấy.",
+   "Q": "Buổi chiếu đang giữa chừng thì mất tiếng. Một cô gái ở hàng sau hát tiếp trọn đoạn lên cao. Tan buổi, [[Q]] hỏi khắp nhóm xem ca sĩ chuyên hát cover này hay livestream ở đâu. Nửa đêm chính chủ mới trả lời. “Thường là mười giờ tối, trực tiếp từ phòng tắm. Mẹ gõ cửa là hết buổi.”",
+   "R": "Trễ cả tháng, [[R]] cuối cùng cũng gửi bản nghe thử bài hát của câu lạc bộ vào nhóm. Đến điệp khúc, tám người thay nhau hát “Xong chưa?”, mỗi người một nhịp, chẳng ai giống giọng điệu ai. Chủ nhiệm trầm trồ hỏi chỉnh giọng chắc cực lắm. “Bảy người đầu để nguyên. Toàn tin nhắn thoại các cậu giục mình đấy. Câu cuối mẹ hỏi tắm xong chưa thì có cắt bớt chút.”",
+   "S": "Buổi chiếu vừa bắt đầu, [[S]] đã nhắn vào nhóm là bên phải có tiếng vọng trễ đúng hai nhịp. Người lo âm thanh rút dây loa bên phải ra. Vẫn còn. Hai người áp tai vào tường nghe hết nửa bài rồi sang gõ cửa phòng bên. “Bên này cũng chiếu buổi diễn đó à? Tua lên hai nhịp được không?”",
+   "T": "[[T]] gửi vào nhóm ảnh bức tranh cuộn dành cho mọi người ký tên. Cặp đôi mình mê nhất thì vẽ mỗi người một đầu. “Ủa, chia tay rồi à?” Hôm dựng triển lãm, vừa quấn tranh quanh cột tròn ở sảnh là hai người nắm tay nhau vừa khít. Cả nhóm giục chụp chính diện sao cho cả hai cùng lọt khung. [[T]] gửi ảnh chụp cận cảnh chỗ giáp mép. Mười ngón tay đan chặt.",
+   "U": "Cả đợt mua chung còn sót một chiếc huy hiệu chẳng ai nhận. [[U]] đành giữ lại, lấy nó chặn tấm xốp hơi cứ cuộn ngược lên lúc gói hàng. Bốn mươi tấm ảnh đóng gói gửi vào nhóm, tấm nào cũng có mặt nó. Tối đến, bỗng có ba người đòi mua lại giá cao. [[U]] hỏi sao tự nhiên lại thích. “Trước lúc lên đường, bé nhà mình có chụp ảnh chung với bé ấy mà.”",
+   "V": "Buổi chiếu hòa nhạc kết thúc đã mười phút mà [[V]] vẫn nhắn cả nhóm đừng về. Phòng bên còn hô “Hát nữa đi!”, chắc chắn có đoạn phim thưởng. [[AB]] đẩy cửa nhìn thử, màn hình hai bên đều tối đen. Bên trái dứt tiếng thì bên phải hô tiếp, bên phải vừa ngừng thì bên trái lại hô. Cuối cùng nhóm bên cạnh cũng nhắn sang. “Rốt cuộc bên các bạn ca sĩ đã trở ra hát thêm mấy lần rồi?”",
+   "W": "Triển lãm xe itasha sắp tan, [[W]] cuống cuồng nhắn cả nhóm tìm hai tấm biển dựng cạnh xe mình. [[AA]] lục ra đoạn phim quay buổi chiều, phóng to đến khi nhìn rõ người bê biển đi. [[W]] bảo tua lại mười giây xem ai sai khiến. Vừa tăng âm lượng đã nghe thấy giọng mình. “Phiền bạn cất hai tấm kia vào cốp xe tôi với, vướng khung hình quá.”",
+   "X": "Tám năm sau ngày máy chủ đóng cửa, [[X]] cuối cùng cũng chạy được chế độ luyện tập của trò chơi âm nhạc ngày xưa. Cả nhóm giục đăng video, cậu lại hỏi ai còn nhớ chọn bài xong có bị khựng một chút không. [[G]] lục được đoạn ghi màn hình hồi ấy. Đúng là có khựng. Nửa tiếng sau, [[X]] đăng nhật ký cập nhật. “Đã sửa lỗi trò chơi bắt đầu ngay sau khi chọn bài.”",
+   "Y": "[[Y]] gom các bài phỏng vấn giám đốc thành sách rồi gửi vào nhóm xin góp ý. [[R]] bảo, “Chắc ông ấy thích cậu dành thời gian đó tự viết một bài hát hơn đấy.” Hai giờ sáng, [[Y]] gửi ca khúc đầu tay. Cả nhóm giục đăng lời. Ngập ngừng mãi, cậu mới hỏi, “Có ai chỉ mình cách ghi nguồn khi trích bài thứ mười bảy trước được không?”",
+   "Z": "Một bạn mới vào nhóm hỏi cô gái vung cọng hành trong video tên gì. [[Z]] đáp, “Dùng ô tìm kiếm đi.” [[AA]] tìm thật, đào ra đúng câu hỏi ấy từ hơn mười năm trước. Ảnh đại diện người hỏi trông quen lắm. [[Z]] nhìn tấm ảnh chụp màn hình một lúc rồi tìm lại danh sách nhạc nhập môn mà ai đó đã gửi cho mình hôm ấy.",
+   "AA": "[[AA]] lọc lại bản ghi âm buổi xem chung đầu tiên. Tiếng xào rau dưới lầu, tiếng kéo ghế bên cạnh, cả tiếng hô hát lại lạc giọng ở hàng cuối đều biến mất. Nhóm nghe thử xong chẳng ai xin bản nào. Đành gửi lại bản gốc. Có người tua đến đúng tiếng xèo lúc rau vào chảo. “Nghe này, lúc đó tụi mình vừa tới.”",
+   "AB": "Buổi họp fan do [[AB]] tổ chức vắng đến mức ngồi bán vé chỉ biết ngáp. Đến lúc chụp ảnh chung, các chủ xe itasha và coser có vé mời lại đứng kín khung hình. Trong nhóm có người hỏi sao chẳng thấy ông tổ chức đâu. Thợ ảnh gửi bản gốc chưa cắt. Hóa ra ông ấy đang ngồi xổm trong góc, đẩy mấy thùng các tông đầy ắp đồ lưu niệm ra khỏi khung hình.",
+   "AC": "[[AC]] định hẹn các phe đang cãi nhau ra gặp mặt giảng hòa. Mới bàn xem gặp ở đâu mà cả nhóm đã cãi ầm lên lần nữa. Rồi có tin giá vé tàu điện ngầm sắp tăng. “Ủa, giờ tao còn phải mua vé vào cửa để nghe mày chửi tao à?” Cuối cùng các phe cũng bắt đầu thả tim cho tin nhắn của nhau. [[AC]] chớp thời cơ mở bình chọn. Lần đầu trong lịch sử nhóm, một đề xuất được nhất trí thông qua. Chuyển sang cãi nhau online.",
    "AD": "[[AD]] quăng sang nhóm bên tấm poster ăn mừng đã cắt chỉ còn mấy góc. Sinh nhật cô nàng trên avatar, ông bạn đăng poster im thin thít. Thế mà trên poster, người cắt bánh cùng ổng lại là bias mới. Bên kia cãi xem rốt cuộc ổng mừng sinh nhật ai, đến họa sĩ cũng phải vào cuộc. Bấy giờ [[AD]] mới ghép miếng giữa lại. Trên bánh in thẻ nhân viên của chính ông bạn. Hóa ra ổng mừng sinh nhật thâm niên đi làm của mình.",
-   "J": "[[J]] rủ nhóm máy thùng và nhóm PJSK gặp mặt chung. [[D]] muốn ngồi bàn cốt truyện cho đã, [[I]] mang thẻ Virtual Singer đến đổi. Nhân viên hỏi cần kê bao nhiêu ghế. [[J]] đếm ảnh đại diện trên cả hai danh sách rồi bảo mọi người đọc tên mình dùng bên nhóm kia. Cuối cùng trả lại một nửa chỗ đã đặt."
+   "AE": "Một giờ sáng, nhóm vẫn cãi xem nên cho người mới nghe bản nào trước. Cuối cùng [[AE]] lên tiếng, “Nghe hết rồi.” Cả nhóm nín thở. “Ai xếp bài ba ngay sau bài hai thế? Nhịp lấy hơi nối sang vừa khéo luôn.” Quản trị viên kéo ngược năm tiếng tin nhắn. Các tệp được xếp theo dung lượng.",
+   "AF": "[[AF]] khoe trong nhóm chiếc áo happi đỏ mua với giá cắt cổ, còn phóng to cả họa tiết sau lưng rồi đề nghị xếp chỗ ăn theo thâm niên trong fandom. Chủ cũ là fan kỳ cựu, đăng ký xong tiện miệng hỏi áo có được tính luôn không. Admin bảo có. Sơ đồ chỗ ngồi vừa lên, [[AF]] vội nhắn riêng cho admin. “Cho mình ngồi cùng bàn với áo của mình được không?”"
   },
   "data": {
    "A": [
@@ -5126,7 +5676,7 @@ const locales = {
    ],
    "H": [
     "Con nghiện game nhịp điệu máy thùng",
-    "Biết nhạc V qua maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin, SOUND VOLTEX và Project DIVA Arcade. Nhớ bài chủ yếu nhờ BPM, độ khó chi tiết, bố cục nốt, người làm chart, đoạn khoai và phần trăm thành tích.",
+    "Biết nhạc V qua maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin và SOUND VOLTEX. Nhớ bài chủ yếu nhờ BPM, độ khó chi tiết, bố cục nốt, người làm chart, đoạn khoai và phần trăm thành tích.",
     "Ở quán thịt nướng, bạn ngân nga mãi, cậu ấy bảo chưa nghe bao giờ. Bạn đặt đũa xuống, vuốt một vòng trên mép bàn từ trái sang phải. Cậu ấy chợt ngẩng phắt lên “À à à! Hôm qua tôi hụt SSS+ đúng khúc này!”",
     "Hôm sau hẹn bạn đi nghe nhạc mới. Đến nơi ghé quầy mua đôi găng tay trước. Hai đứa đứng chờ trước cái “máy giặt” bốn mươi phút mới tới lượt. Cậu ấy chọn bài bạn đã nghe tám năm nay. Hôm nay game vừa thêm vào, chưa ai được sờ chart tím cả.\n\nĐang xếp hàng chờ chơi maimai, cậu rút điện thoại làm một ván PJSK. Bạn hỏi sao không thấy [[J]], đã hẹn cùng ra tiệm mà. Cậu ngẩng lên. “Ông kết bạn với nick nào của tôi thế?”",
     "Bài V ông thích nhất là gì?",
@@ -5183,13 +5733,13 @@ const locales = {
     "Tốc độ bạn tìm thấy bias trong tranh cả nhóm còn nhanh hơn trang chính thức đăng ảnh riêng."
    ],
    "M": [
-    "Fan VOCALOID tiếng Trung",
-    "Lọt hố nhờ Lạc Thiên Y, Ngôn Hòa, Nhạc Chính Lăng, Nhạc Chính Long Nha và đồng bọn. Rành nhạc gốc tiếng Trung, văn hóa sáng tác thời đầu Bilibili và concert ca sĩ ảo Hoa ngữ. Có thể không biết nhiều về nhà V bên Nhật.",
-    "Đi liên hoan, có người chọn 普通DISCO, cả bàn đều vui. Đến lượt bạn này chọn thêm 达拉崩吧, cả hội thi nhau lấy cớ đi lấy nước. Một mình dịch vào giữa ghế sofa, chừa một chỗ cho nhà vua, một chỗ cho rồng khổng lồ.",
-    "Hát xong quay lại, thấy nhóm đang rôm rả bình chọn “10 bài V hay nhất trong lòng bạn”. Nắn nót gõ đủ mười tên bài, chủ thớt nhắn riêng “Ngại quá, mình quên ghi chỉ nhận bài tiếng Nhật”.",
-    "Lạc Thiên Y không tính là VOCALOID à?",
-    "Tiếp theo cả hội bắt đầu bàn về Yamaha, công ty làm thư viện giọng hát, các phiên bản engine và lịch sử phát triển văn hóa ca sĩ ảo ở Trung Quốc và Nhật Bản.",
-    "Dạo đầu vừa vang lên, cả bàn đồng thanh đọc “pǔtōng” theo bạn."
+    "Fan VOCALOID nhiều thứ tiếng",
+    "Mê lùng các bài VOCALOID bằng những thứ tiếng ngoài tiếng Nhật. Bật phát ngẫu nhiên là có ngay Lạc Thiên Y hát tiếng Trung, SeeU hát tiếng Hàn, MAIKA hát tiếng Tây Ban Nha rồi AVANNA hát tiếng Anh. Xin bản dịch lời bài hát thì cậu gửi ngay đường dẫn. Nhờ cậu tự dịch thì cậu gửi lại đúng đường dẫn đó.",
+    "Đi karaoke, cậu chọn một bài đã thuộc lòng lời tiếng Tây Ban Nha. Hết nhạc dạo, màn hình hiện lời tiếng Nhật. “Bỏ qua nhé?” “Cứ để đấy, hát được.” Cậu hát trọn bài bằng tiếng Tây Ban Nha. Khớp với màn hình đúng hai từ. “Oh yeah.”",
+    "Hát xong quay lại, thấy cả nhóm đang bình chọn mười bài VOCALOID yêu thích nhất. Cậu đổi ngôn ngữ bàn phím ba lần mới gõ đủ mười tựa bài. Vừa xong thì có tin nhắn riêng. “Xin lỗi nhé, mình quên ghi là chỉ nhận bài tiếng Nhật.”",
+    "MAIKA hát tiếng Tây Ban Nha thì hết là VOCALOID à?",
+    "Cả nhóm tranh luận suốt phần còn lại của buổi tối. Muốn biết một bài hát bằng thứ tiếng gì thì căn cứ vào ngân hàng giọng hát, lời bài hát hay những gì cả đám thực sự hát lúc đi karaoke?",
+    "Quanh bàn có tới bốn thứ tiếng. Đến câu “Oh yeah” thì cả bàn đồng thanh."
    ],
    "N": [
     "Fan mọi thể loại giọng tổng hợp",
@@ -5288,7 +5838,7 @@ const locales = {
     "Trúng vé SS chưa?",
     "Ai dư một vé không?",
     "Chuyến này ở khách sạn nào?",
-    "Tan show đi Haidilao nhé?",
+    "Tan show đi ăn ốc không mọi người?",
     "Thư viện ảnh toàn hình chụp chung với hội trong nhóm trước cổng concert. [[A]] chê bạn này chạy theo thương mại quá. [[V]] thấy [[A]] đến show còn chẳng đi, ngày ngày lên mạng ra vẻ lão làng cái gì.",
     "Concert chưa mở bán vé, bạn đã đặt bàn ăn sau show rồi."
    ],
@@ -5491,7 +6041,7 @@ const locales = {
     "Trưa bật スイートマジック, để Kagamine Rin hát hết nhé. Lần trước cắt ngang sang thực đơn căng tin, thế mà mượt phết."
    ],
    "say0M": [
-    "Trước bữa trưa bật 普通DISCO, trước bữa tối bật 达拉崩吧. Giờ tự học tối đọc chính tả cái tên người vừa nghe."
+    "Bài tiếng Hàn ấy của SeeU, lấy 30 giây từ đầu điệp khúc. Nghe đến lời hai là chuông hỏng rồi đấy."
    ],
    "say0N": [
     "Đề cử おちゃめ機能 của Kasane Teto được không? Không được thì tôi sang hỏi đài bên cạnh có tuyển người không."
@@ -5589,7 +6139,7 @@ const locales = {
     "Hứa lần này cùng hô MEIKO nhé. Lần trước hô xong mới nhận ra năm giọng xung quanh toàn tiếng mình vọng lại."
    ],
    "say1M": [
-    "Nếu encore tiếng Trung, ai hát nối 权御天下 với tôi? Lần trước mở miệng ra mới phát hiện mình chỉ thuộc mỗi phần bình luận bay."
+    "Tôi đi! Đến màn hát thêm mà là tiếng Tây Ban Nha thì huých tôi một cái nhé. Lần trước tôi hát vang cả bản tiếng Hàn."
    ],
    "say1N": [
     "Bạn tôi hỏi Teto có tới không, tôi đang gõ giải thích. Chắc mọi người chưa thanh toán xong hết rồi đấy chứ?"
@@ -5687,7 +6237,7 @@ const locales = {
     "Đã hứa thay phiên nhau lên avatar mà, năm ngoái bias tôi đến lượt tháng Hai, sao năm nay vẫn là tháng Hai?"
    ],
    "say2M": [
-    "Đổi thành Thiên Y cầm tiểu long bao đi. Có nhóm tôi dùng hình này, trưa nào cũng đúng giờ có người đọc tên món ăn."
+    "Cho Lạc Thiên Y với SeeU dùng chung một cái mic đi. Vừa thử thu nhỏ xong. Còn hai chỏm tóc mái với một cái mic."
    ],
    "say2N": [
     "Tôi làm ảnh đại gia đình giọng tổng hợp, sao tải lên trông như đĩa mè đủ màu vậy?"
@@ -5772,7 +6322,7 @@ const locales = {
     "Trên đường đi làm lại lướt trúng năm bản cùng một bài. Giữ bản nào?",
     "Bản producer tự hát. Cuối cùng cũng biết chỗ lấy hơi tự viết có đủ cho chính ông ấy không.",
     "Bản đầu. Đến trạm rồi.",
-    "Bản lời Trung của Ngôn Hòa và Lạc Thiên Y, hồi xưa tôi còn học thuộc.",
+    "Bản cover tiếng Tây Ban Nha của MAIKA. Bật bản tiếng Nhật lên mà tôi vẫn cứ hát lời bản này.",
     "Bản utaite phì cười đoạn hai, trong album bị sửa mất rồi.",
     "Bản bốn thư viện giọng hát nối tiếp nhau. Tôi đang đoán ai đỡ nốt ngân dài cuối cùng.",
     "Bản ghép hai đoạn trong maimai và PJSK. Ngón tay tôi nhớ cả chỗ đổi chart."
@@ -5833,7 +6383,7 @@ const locales = {
     "Nghe 千本桜 đi, bài này chắc ai cũng hát theo được.",
     "Vẫn bài vừa rồi, chuyển sang bản Virtual Singer được không?",
     "Khoan, tôi tìm thấy bản đăng sớm nhất của bài này rồi.",
-    "普通DISCO! Đừng cắt đoạn Ngôn Hòa nhà tôi.",
+    "Bài có điệp khúc bằng bốn thứ tiếng ấy! Để phần tiếng Hàn cho tôi nhé.",
     "Chọn UTAU được không? Chốt trước nhé, đừng lại bàn ba ngày."
    ],
    "q11": [
@@ -5866,7 +6416,16 @@ const locales = {
    "end18": [
     "đang hỏi chủ cũ hồi đó mình ngồi khu nào."
    ]
-  }
+  },
+  "shelf": [
+   "Chuyện kinh doanh âm thanh",
+   "Khi tiếng hát ra đời",
+   "Sân khấu và sáng tác",
+   "Trọn bộ 18 bài",
+   "Đọc tiếp",
+   "Sao chép liên kết bài này",
+   "Đã sao chép"
+  ]
  },
  "es": {
   "ui": {
@@ -5987,12 +6546,15 @@ const locales = {
    "空耳揭晓": "¿Qué decía en realidad?",
    "《六兆年与一夜物语》": "Seis billones de años y la historia de una noche",
    "五位虚拟歌手围在一起看手机。": "Cinco cantantes virtuales miran un teléfono.",
-   "阅读番外": "Leer la historia"
+   "阅读番外": "Leer la historia",
+   "累计访问本站的用户共{n}人": "Ya nos han visitado {n} personas",
+   "正在获取累计访客数…": "Consultando el total de visitantes…",
+   "刷新累计访客数": "Actualizar el total de visitantes"
   },
   "pair": "[[H]] y [[J]] se han unido al grupo. Alguien pide una foto de los dos juntos. Cambiando de cuenta…",
   "book": [
    "Obras escogidas de Hiroyuki Itoh",
-   "Libro Verde",
+   "La Biblia verde",
    "Tomo I",
    "Parodia de fans editada por Y",
    "Abrir el libro",
@@ -6004,32 +6566,113 @@ const locales = {
    "Fuente",
    "Nota editorial",
    "Parodia de fans. Y escribió los títulos y las notas. Los relatos resumen fuentes públicas. Se incluye el original japonés de las citas. Las traducciones no son oficiales.",
+   "Sobre la velocidad de los dedos",
+   "En secundaria, Itoh tardaba hora y media en tren en llegar a clase. Al salir se iba directo a casa a practicar la guitarra a solas. Los jóvenes roqueros de la época competían como atletas. Había que tocar rápido y lucirse con alguna técnica difícil. Itoh acabó cansado. Le gustó la idea de que un ordenador tocara lo que él programase. Años después, en la radio, la presentadora vio una guitarra detrás de él y le preguntó si seguía tocando.",
+   "Apenas la toco para rehabilitar los dedos.",
+   "[[H]] copió la frase en su justificante de ausencia. El profesor preguntó para qué necesitaba cuarenta fichas de recreativos en rehabilitación.",
+   "Sobre el tiempo de ida y vuelta de una canción",
+   "Itoh y un amigo músico que vivía en el extranjero tenían por casualidad el mismo equipo. Decidieron componer juntos. Itoh grababa su parte en un disquete y lo mandaba por correo aéreo. Su amigo añadía la suya y se lo devolvía. Tras varias idas y vueltas, la pieza estaba terminada e Itoh apenas recordaba la emoción del principio. Al descubrir en la universidad la velocidad de internet, se dio cuenta de cuánta espera podían ahorrarse.",
+   "Lleva meses.",
+   "[[R]] dice que hoy el envío tarda un segundo. Al preguntarle cuánto tarda la respuesta, volvió a abrir el libro por esta página.",
    "Sobre la cuestión de un pequeño anuncio",
    "Hacia 1988 o 1989, Itoh trabajaba en una universidad y creaba sonidos con un teclado en su tiempo libre. En una librería vio que los anuncios de la revista estadounidense KEYBOARD eran baratos y publicó uno. Recibía dos o tres pedidos o consultas diarios por fax o correo aéreo. Cubrió el coste del anuncio.",
    "¡Vendo los sonidos de los que estoy orgulloso!",
-   "AB dobló la esquina al leer «cubrió el coste».",
+   "[[AB]] dobló la esquina al leer «cubrió el coste».",
+   "¿Cómo debe sonar un maizal?",
+   "Un profesor universitario del extranjero escribió a Itoh para preguntarle si tenía el sonido de un incendio que se extendía por un maizal inmenso. Itoh creó el efecto y se lo mandó. La respuesta decía que era justo el sonido que buscaban, que lo habían utilizado en un musical y que, si pasaba por allí, fuera a visitarlos. Toda la correspondencia fue en inglés. Según Itoh, el suyo apenas le daba para los exámenes de acceso.",
+   "El inglés vino después.",
+   "[[S]] insiste en oír la versión sin pérdida. ¿El fuego avanzaba de izquierda a derecha o se había puesto los auriculares al revés?",
+   "¿Qué fue primero, la empresa o la mercancía?",
+   "Al subir el yen, cuanto más vendía Itoh sus sonidos en el extranjero, más dinero perdía. Mientras tanto, sus amigos del extranjero, con quienes había compuesto música, empezaron a vender muestras de sonido. ¿Podía él vender sus CD en el mercado local? Le enviaban los discos por adelantado y él les transfería el importe de lo vendido. De día conservaba su empleo y en sus ratos libres vendía los CD de sus amigos. En 1995, el favor había crecido tanto que tuvo que fundar una empresa.",
+   "Casi sin proponérmelo, acabé montando una empresa.",
+   "[[U]] preguntó en el chat quién podía ayudarle a vender artículos en consignación. Diez preguntaron por la comisión. Uno quiso saber cuántas acciones le tocarían.",
    "Sobre el tono de diez yenes",
    "Hacia 2001 eligieron de 300 a 400 sonidos entre cerca de un millón para descargar en el móvil a diez yenes cada uno. Las descargas se dispararon. Antes compraban sobre todo los profesionales. Ahora cualquiera podía comprar un sonido y esperar una llamada.",
    "Este sí que es un buen negocio.",
-   "AB alisó la esquina de la página anterior.",
+   "[[AB]] volvió al tercer texto y alisó la esquina que había doblado.",
+   "Sobre el reparto de las letras al coro",
+   "A principios de los 2000 ya se podía montar un grupo en la computadora. Había piano, violín, guitarra y bajo. El coro podía pasar de un «ah» a un «uh», pero en cuanto le dabas la letra, se acabó. La versión beta del sintetizador de canto que escuchó Itoh aún estaba muy verde. Aun así, ya se imaginaba que algún día cantaría toda la letra. Hasta le hacía gracia el toque mecánico que a veces se colaba en aquellas primeras voces.",
+   "Ese aire de ciencia ficción también me hacía gracia.",
+   "En la maqueta que mandó ayer [[R]] solo se oye un «ah». Dice que el programa resolvió eso hace años. Sigue esperando la letra.",
+   "Propuesta de suprimir «Edición profesional»",
+   "En 2004, Itoh barajaba un nombre pomposo para el primer VOCALOID en japonés, algo así como «Cantante virtual 2004 Edición profesional». Tiempo después contó entre risas que con ese nombre le costaba imaginar que se vendiera. Ya que la voz de la caja era de una cantante, ¿por qué no tomar prestado también su nombre? Le pidió a un empleado que sabía dibujar manga que diseñara el personaje. Así llegó MEIKO a las tiendas y vendió unos 3.000 ejemplares solo en Japón.",
+   "No sé por qué, pero no veía que eso se fuera a vender (risas).",
+   "[[L]] probó a gritar el nombre que se había pensado al principio en un concierto. Para cuando llegó a «Edición profesional», se había acabado el estribillo.",
+   "Informe sobre la elección de un nombre para una voz masculina",
+   "Para su segundo cantante, el equipo pidió sugerencias al público. Recibieron entre 200 y 300 nombres. Tenía que ser fácil de pronunciar en el extranjero y quedar bien escrito junto a MEIKO. Ganó KAITO. La voz masculina salió a la venta en febrero de 2006. Según recuerda Itoh, por entonces se vendieron unos 500 ejemplares. Nadie esperaba igualar las ventas de MEIKO, pero ni siquiera se alcanzó la previsión más modesta.",
+   "Apenas se vendió.",
+   "Se ruega a [[L]] que marque «por entonces» con un círculo. Ya está, no le des más vueltas, que vas a agujerear el papel.",
    "Dónde buscar una voz",
    "Al buscar la voz de Miku, algunos cantantes temían perder trabajo por el programa. El equipo pensó en actores de doblaje, pero apenas conocía las agencias. Alguien recién contratado conocía el sector. Siguiendo sus consejos, pidieron prestados unos CD de muestras y el responsable los escuchó de sol a sol.",
    "Así que cambiamos de enfoque y nos fijamos en los actores de doblaje.",
-   "Z, subraya «alguien recién contratado». Entra en el próximo examen de admisión al grupo.",
+   "[[Z]], subraya «alguien recién contratado». Entra en el próximo examen de admisión al grupo.",
+   "A propósito de los nuevos pedidos de un programa antiguo",
+   "A finales de 2006, cuando Itoh y sus compañeros empezaban a idear a Hatsune Miku, volvieron a llegar a cuentagotas pedidos de MEIKO, que llevaba dos años en el mercado. ¿Quién se había acordado de ella de repente? En la oficina se pusieron a investigar. Había gente subiendo videos de MEIKO cantando a Niconico. El 31 de agosto de 2007 salió Hatsune Miku. Al poco tiempo, Itoh y su equipo veían las novedades a diario. Escuchaban las canciones originales y hasta les daba pena saltarse las de broma.",
+   "Al principio ni siquiera conocía Niconico.",
+   "Se pide a [[Z]] que vuelva a admitir al presidente de la empresa en el chat. [[Z]] dice que vale, pero que primero mande una captura de su fecha de registro.",
    "Sobre dar las gracias",
    "Algunos artistas encontraron sus dibujos en vídeos de Miku sin que nadie les pidiera permiso. Itoh recordó que crearon piapro para que cada autor fijara sus condiciones de uso. Más tarde, en Kioto, habló de la cadena creativa que deseaba.",
    "Quería una cadena en la que los fans que crean pudieran darse las gracias en vez de odiarse.",
-   "Iba a enviar esta página a todo el grupo. Primero di las gracias a quien dibujó la portada."
+   "Iba a enviar esta página a todo el grupo. Primero di las gracias a quien dibujó la portada.",
+   "Sobre la relación entre la tercera canción y la vigesimonovena",
+   "En la función de tarde del último festival de agradecimiento del Día de Miku, en 2012, cayó el telón tras «SPiCa». El público coreó el nombre de Miku. Volvió para cantar tres temas. Pidieron uno más. Así fue como «World Is Mine», la tercera canción del repertorio, volvió a sonar en el puesto veintinueve. Al terminar, Itoh recordó que cinco años antes ella aún no tenía nombre ni rostro. Solo había fragmentos de voz por unir.",
+   "Sin parar de cortar y pegar fragmentos de voz",
+   "Al archivar el repertorio, [[AA]] echó en falta una canción. Tras mucho buscar, descubrió que la hoja de cálculo eliminaba los duplicados automáticamente.",
+   "Una pegatina, dos lugares de encuentro",
+   "En 2012, cuando fans de otros países escribían para organizar una quedada, la cuenta oficial de Miku les daba difusión. El equipo enviaba a los organizadores pegatinas de Miku con la dirección de Mikubook.com para repartir entre los asistentes. Hasta se plantearon numerarlas. Al llegar a casa, uno podría introducir el número en la web y recibir un sello digital que acreditara su asistencia. Según Itoh, la cuestión de los ingresos podía esperar.",
+   "Ya pensaremos en ideas de negocio más adelante.",
+   "[[AF]] solo tenía una pregunta. Si la pegatina cambia de manos, ¿quién puede decir que estuvo allí?",
+   "Sobre la cuestión de adónde debe ir Miku",
+   "¿Dónde celebrar la primera MIKU EXPO? El equipo dejó la decisión en manos de los fans. Llegaron más de 100 000 votos de todo el mundo. El equipo gestionó el recinto, los visados y hasta la comida de los camerinos. Diez años después, Itoh recordaba la cola que se extendía fuera del recinto en aquella primera parada de 2014. Algunos habían adaptado el traje tradicional local al estilo de Miku. Alguien se había puesto en la cabeza una camiseta del mismo tono verde azulado que el pelo de Miku.",
+   "Lo hicimos todo nosotros mismos.",
+   "Tras revolver todos los cajones, [[W]] dio por fin con una del color exacto. [[U]] le sujetó la mano. Era de la primera edición y seguía precintada.",
+   "¿Hay que escribirle al fabricante del piano?",
+   "Cuando el rector de una universidad le preguntó por las obras de los fans de Miku, Itoh puso el ejemplo del piano. Compones una pieza y quieres publicarla. ¿A quién se le ocurre escribir primero al fabricante del piano para pedir permiso? Viendo a Miku desde el lado del músico, Itoh quería dejar en manos de los creadores la decisión de qué hacer con ella.",
+   "Hatsune Miku es un programa para hacer música, así que se puede decir que es un instrumento.",
+   "Esa noche [[Z]] borró la casilla «Fabricante del piano» de la solicitud de ingreso. A la mañana siguiente la volvió a poner. Quería saber quién lo había afinado.",
+   "Sobre la práctica creativa",
+   "Si les propones a unos universitarios que monten una empresa, Itoh sospecha que saldrán corriendo. Sugiere empezar por otra pregunta. ¿Hay algo que te apasione tanto que pierdas la noción del tiempo, como la música, el cine o el baile? Crea algo pequeño y enséñaselo a alguien. Si le alegra el día, querrás repetir. Al pensar cómo seguir, quizá se te ocurra montar una empresa.",
+   "Crear una empresa es solo el resultado.",
+   "[[R]] cambió el nombre del grupo de «Comité preparatorio de producción musical original» a «¿Alguien tiene un minuto para escuchar estos ocho compases?». Por primera vez desde que se fundó el grupo, la carpeta compartida emitió un sonido.",
+   "Sobre la contradicción en la voz cantada",
+   "Al comparar la guitarra eléctrica con la acústica, la distorsión se consideraba un defecto. Los músicos de rock se enamoraron justo de ese sonido. Al hablar de la IA generativa, Itoh recordó un giro parecido en el canto sintético. Se quiso que la computadora cantara en lugar de una persona. El público acabó adorando ese toque mecánico que ninguna garganta humana podía producir. ¿Cómo sonará lo próximo? Sigue esperando oírlo.",
+   "¿Tiene que ser necesariamente humana la forma de expresión que esperamos de la IA generativa?",
+   "[[K]] devolvió las pruebas con una sola corrección. [[Y]] había escrito «Aquí se nota que la voz es sintética». [[K]] añadió «Por suerte» al principio."
   ],
   "misheard": "sí, la Nike",
   "stories": {
-   "AB": "En la quedada que organizó [[AB]], en taquilla no hacían más que bostezar. A la hora de la foto, los dueños de itashas y los cosplayers con entrada gratis llenaron el encuadre. En el chat preguntaron dónde estaba el organizador. El fotógrafo subió la foto sin recortar. Ahí estaba, en cuclillas en una esquina, empujando cajas de cartón llenas de merchandising para que no salieran en la foto.",
-   "AF": "[[AF]] presumió en el chat del happi rojo que le había costado una fortuna, amplió el dibujo de la espalda y propuso repartir las mesas de la cena por antigüedad en el fandom. El dueño anterior, todo un veterano, se apuntó y preguntó de paso si la chaqueta también contaba. El moderador dijo que sí. En cuanto salió el plano de las mesas, [[AF]] le escribió por privado. «¿Me podrías poner en la misma mesa que mi chaqueta?»",
+   "A": "En la noche de videos clásicos, [[A]] avisó al chat de que en la segunda estrofa verían un comentario cruzar la pantalla. «Mañana tengo examen. Oigo esta y a dormir». [[B]] preguntó cómo había ido el examen. «Aprobé por los pelos», dijo [[A]]. En la segunda estrofa, justo detrás del viejo comentario, pasó uno nuevo. «Yo también tengo examen mañana. Pásame un poco de esa suerte, veterano».",
+   "B": "En el chat de captación de socios le metían prisa a [[B]] con el video promocional. Quince segundos, una diva de pelo rojo y otra de pelo azul dan una vuelta y el último fotograma enlaza a la perfección con el primero. «Los dos primeros minutos son originales, luego se repite un poco —opinó [[A]]—. Yo lo recortaría». [[B]] pegó una captura de la sugerencia en el informe, bajo «Tiempo medio de visualización».",
+   "C": "En el grupo pidieron diseños de portada para el fanzine del club. [[C]] presentó «Ejercicios de cálculo». «¿Te equivocaste de chat?», preguntó [[T]]. [[C]] pidió que abrieran la imagen completa. Era una sobrecubierta reversible. La diva estaba del otro lado. Ese mismo día, siete personas le escribieron por privado para pedirle solo la sobrecubierta. En siete tamaños distintos.",
+   "D": "El grupo le pidió a [[D]] que subtitulara un dueto del juego. Las dos chicas acababan de pelearse, así que cada una tenía su color y su lado de la pantalla. Tras ver la prueba, [[Q]] preguntó por qué estaba todo tan pegado en la última línea. «Te volviste a saltar la escena de la reconciliación, ¿verdad? —dijo [[D]]—. Ellas ya se están abrazando y los subtítulos, ¿tienen que seguir viviendo separados?»",
+   "E": "En la solicitud del club de música, [[E]] dejó en blanco la casilla «Canción favorita». «¿No sabes decir ni una?», preguntó [[Z]] en el chat. «Si sé el título, la encuentro por mi cuenta —respondió [[E]]—. Llevo siete años buscando mi favorita. ¿Puedo tararearla aquí?». Diez minutos después, el formulario tenía un botón nuevo para subir una grabación.",
+   "F": "La reunión de bienvenida duró dos horas. Esa noche [[F]] publicó en el chat una guía de la grabación. Minuto ocho, directo de debut. Minuto treinta y seis, escándalo. Treinta segundos después, disculpa pública. Últimos dos minutos, graduación. «¿Quién se gradúa?», preguntó [[AC]]. [[F]] mandó un clip en el que el presidente del club suplicaba que terminaran ya la reunión. «Mañana por la mañana defiendo mi tesis».",
+   "G": "La noche antes de que se llevaran la vieja máquina recreativa, [[G]] recreó uno por uno los atuendos favoritos de los habituales de antaño. [[H]] mandaba fotos al chat. Diez años después, todos seguían sabiendo de quién era cada conjunto. Llegaron el bañador, la bufanda y el gorro de cocinero. Una cuenta que llevaba ocho años en silencio se manifestó. «Te equivocaste de gorro».",
    "H": "La moto de [[H]] no arrancaba y aceptó dar clases de juegos de ritmo en los recreativos para pagar el arreglo. [[G]] tenía un plan más rápido. Hacer repartos en moto y cobrar en cada entrega. [[H]] llegó con el casco a por las llaves de la moto de repuesto. [[G]] le puso un mando en la mano. Esa misma noche ya tenía todo el dinero. El mecánico solo quería saber si ese dinero se podía sacar del juego.",
-   "AC": "[[AC]] quería reunir a los bandos enfrentados para que hicieran las paces en persona. Solo con elegir dónde quedar ya se montó otra pelea. Entonces llegó la noticia de que iba a subir el precio del metro. «¿Ahora tengo que pagar entrada para ir a escuchar cómo me insultas?» Por fin los bandos rivales empezaron a darse likes. [[AC]] aprovechó para abrir una votación. Por primera vez en la historia del chat se aprobó una propuesta por unanimidad. Seguir peleándose por internet.",
+   "I": "Al terminar la proyección, [[I]] compartió en el chat la tabla de siempre con los segundos que había cantado cada uno de los seis cantantes virtuales. Según [[L]], a la Hermana Mayor le faltaba una estrofa entera. Rebobinaron la grabación. En la pantalla, la Hermana Mayor le tendía el micrófono al público. En la sala, la única voz que siguió cantando fue la de [[L]]. La tabla ganó una séptima fila.",
+   "J": "[[J]] propone juntar al grupo de las recreativas y al de PJSK. [[D]] quiere comentar la historia en persona e [[I]] trae cartas de Virtual Singer para intercambiar. El local pregunta cuántas sillas hacen falta. [[J]] cuenta los avatares de ambas listas y pide a cada cual su apodo en el otro grupo. Al final les basta con la mitad del espacio reservado.",
    "K": "[[K]] soñó que rescataba a una vocalista atrapada y la llevaba a salvo a la espalda. Se quedó vigilando la puerta hasta que ella aflojó poco a poco los dedos con que apretaba la manta. Justo antes de despertar entendió su nombre. Esa tarde, en la pelea del chat por el cartel, él mismo se había quejado de que esa chica le quitaba espacio a su diva favorita. [[K]] borró el resto del discurso que estaba escribiendo y preguntó si alguien tenía algún solo de ella.",
+   "L": "En el chat de la proyección querían hacer entradas de recuerdo con el personaje favorito de cada uno. [[L]] mandó una foto de los seis. Se la rechazaron dos veces. A la tercera, la misma foto. «¿No tienes una de él solo?» «Sí, le hice una justo cuando cantaba su solo». En la siguiente foto salían seis cogotes de la primera fila.",
+   "M": "El grupo recordaba la primera canción de un cantante virtual en otro idioma que se había aprendido de memoria. [[M]] tarareó el principio de una canción en chino en el chat de voz. Desde la cocina alguien cantó el estribillo entero. Todos querían saber cómo se había aficionado su madre. Se acercó secándose las manos. «Usó esa canción de despertador tres años en secundaria. A él nunca lo despertó».",
+   "N": "Tras dos noches discutiendo en el chat qué motores de síntesis de canto eran de la misma familia, [[N]] puso a cuatro a cantar una línea cada uno y organizó una votación a ciegas. Ganó la voz masculina que contaba «uno, dos, tres, cuatro» al principio. «¿Dónde se compra ese banco de voz?» «Duerme en la litera de arriba. Le pregunto cuando se despierte».",
+   "O": "[[O]] administra el chat de fans de su compositor favorito. Tres meses sin decir nada y fuera. Después de la última limpieza, el mismísimo compositor le mandó una solicitud de amistad. «Perdona, ando a contrarreloj con el disco nuevo». Ese mismo día se añadió una línea de letra pequeña al reglamento. Publicar una canción nueva equivale a noventa días de participación.",
+   "P": "En el chat triunfaba un meme de un gato dormitando con el texto «Esperando el enlace al original». Harto de que la foto perdiera calidad con cada reenvío, [[P]] repasó seis años de mensajes hasta dar con la original. «¿Quién hizo la foto?», preguntó el administrador. «Yo». «¿Y el gato?» [[P]] encendió la cámara. Seguía dormido en el mismo sitio.",
+   "Q": "El sonido se cortó a media proyección. Una chica de la última fila tomó el relevo y clavó todos los agudos. Al salir, [[Q]] preguntó por todo el chat dónde hacía sus directos aquella cantante de versiones. A medianoche por fin contestó ella. «Normalmente a las diez de la noche, desde el baño. En cuanto llama mi madre a la puerta, se acaba el directo».",
+   "R": "Con un mes de retraso, [[R]] por fin compartió un adelanto del himno del club. En el estribillo, ocho voces cantaban «¿Ya está?», una por pulso, cada cual en un tono distinto. El presidente se maravilló de las horas que habría llevado ajustar las voces. «Las siete primeras van tal cual. Son vuestros audios metiéndome prisa. Solo recorté un poco el de mi madre preguntando si había acabado de ducharme».",
+   "S": "Nada más empezar la proyección, [[S]] avisó al grupo de que a la derecha había un eco que iba justo dos tiempos por detrás. El técnico desenchufó el altavoz derecho. El eco seguía ahí. Tras media canción con la oreja pegada a la pared, los dos llamaron a la puerta de la sala contigua. «¿También estáis poniendo ese concierto? ¿Podéis adelantarlo dos tiempos?»",
+   "T": "En la pancarta de dedicatorias que [[T]] compartió en el chat, los dos personajes de su pareja favorita estaban cada uno en un extremo. «¿Los has separado?» El día del montaje, al envolver una columna del vestíbulo con la pancarta, las manos de los dos encajaron a la perfección. El grupo pidió una foto de frente de los dos juntos. [[T]] mandó un primer plano de la unión. Tenían los dedos entrelazados.",
+   "U": "Del pedido colectivo quedó una chapa que nadie quería. [[U]] se la quedó y la usó para sujetar el plástico de burbujas, que se enrollaba solo al preparar los paquetes. Salió en las cuarenta fotos del embalaje que mandó al grupo. Esa noche, de pronto, tres personas ofrecieron pagar una buena suma por ella. [[U]] preguntó por qué habían cambiado de opinión. «Es que la mía se hizo una foto con ella justo antes de salir».",
+   "V": "Diez minutos después de acabar la proyección del concierto, [[V]] seguía pidiendo por el chat que nadie se fuera. En la sala de al lado aún pedían un bis. Seguro que había una escena extra. [[AB]] se asomó a las dos salas. Ambas pantallas estaban en negro. Cuando la sala izquierda dejaba de gritar «¡Otra!», empezaba la derecha, y al callarse la derecha volvía la izquierda. Por fin llegó un mensaje del otro grupo. «Pero ¿cuántas veces han vuelto a salir en vuestra sala?»",
+   "W": "La exposición de itasha estaba a punto de terminar. [[W]] escribió al grupo, desesperado por encontrar los dos carteles que había junto a su coche. [[AA]] recuperó el vídeo de la tarde y amplió la imagen hasta distinguir a quien se los había llevado. [[W]] pidió retroceder diez segundos para oír quién había dado la orden. Subieron el volumen. Sonó su propia voz. «¿Me guardas esos dos en el maletero? Es que me salen en la foto».",
+   "X": "Ocho años después del cierre de los servidores, [[X]] consiguió por fin hacer funcionar el modo de práctica de aquel viejo juego de ritmo. El grupo le pedía un vídeo. Él preguntó si alguien recordaba si el juego se quedaba un instante congelado al elegir canción. [[G]] encontró una grabación de pantalla de la época. En efecto, se congelaba. Media hora después, [[X]] publicó las notas de actualización. «Se ha corregido un error que hacía que la partida empezara inmediatamente después de elegir canción».",
+   "Y": "[[Y]] reunió las entrevistas del director en un libro y pidió opiniones en el chat. «Seguro que él preferiría que dedicaras ese tiempo a componer», dijo [[R]]. A las dos de la mañana, [[Y]] publicó su primera canción. Todos le pedían la letra. Tras mucho dudar, preguntó «¿Alguien me enseña primero cómo se cita el capítulo diecisiete?»",
+   "Z": "Alguien nuevo preguntó en el chat cómo se llamaba la chica que agitaba el puerro en el vídeo. «Usa el buscador», respondió [[Z]]. Y eso hizo [[AA]]. Encontró la misma pregunta de hacía más de diez años. El avatar resultaba familiar. [[Z]] se quedó mirando la captura y luego rescató la lista de canciones para principiantes que le habían pasado aquel día.",
+   "AA": "[[AA]] limpió el audio de la primera proyección del grupo. Fuera el chisporroteo de la sartén del piso de abajo, el arrastre de la silla de al lado y aquel «¡otra!» desafinado de la última fila. Nadie quiso una copia. Volvió a subir el original. Alguien buscó el instante en que la verdura tocaba la sartén. «Escuchad. Ahí llegamos nosotros».",
+   "AB": "En la quedada que organizó [[AB]], en taquilla no hacían más que bostezar. A la hora de la foto, los dueños de itashas y los cosplayers con entrada gratis llenaron el encuadre. En el chat preguntaron dónde estaba el organizador. El fotógrafo subió la foto sin recortar. Ahí estaba, en cuclillas en una esquina, empujando cajas de cartón llenas de merchandising para que no salieran en la foto.",
+   "AC": "[[AC]] quería reunir a los bandos enfrentados para que hicieran las paces en persona. Solo con elegir dónde quedar ya se montó otra pelea. Entonces llegó la noticia de que iba a subir el precio del metro. «¿Ahora tengo que pagar entrada para ir a escuchar cómo me insultas?» Por fin los bandos rivales empezaron a darse likes. [[AC]] aprovechó para abrir una votación. Por primera vez en la historia del chat se aprobó una propuesta por unanimidad. Seguir peleándose por internet.",
    "AD": "[[AD]] soltó en el chat de al lado los bordes de un cartel de fiesta. El tipo que lo publicó no había dicho ni pío el día del cumpleaños de la chica de su avatar. Pero en el cartel cortaba el pastel con su nueva favorita. La pelea por averiguar de quién era el cumpleaños se puso tan buena que hasta apareció el dibujante. Solo entonces [[AD]] volvió a colocar el centro. El pastel llevaba impresa la credencial de empleado del propio tipo. Le festejaba el cumpleaños a su antigüedad en la empresa.",
-   "J": "[[J]] propone juntar al grupo de las recreativas y al de PJSK. [[D]] quiere comentar la historia en persona e [[I]] trae cartas de Virtual Singer para intercambiar. El local pregunta cuántas sillas hacen falta. [[J]] cuenta los avatares de ambas listas y pide a cada cual su apodo en el otro grupo. Al final les basta con la mitad del espacio reservado."
+   "AE": "A la una de la mañana seguían discutiendo en el chat qué versión convenía escuchar primero. «Ya las escuché todas», dijo por fin [[AE]]. El grupo contuvo la respiración. «¿Quién puso la tercera pista después de la segunda? Esa respiración enlaza las dos a la perfección». El administrador retrocedió cinco horas de mensajes. Los archivos estaban ordenados por tamaño.",
+   "AF": "[[AF]] presumió en el chat del happi rojo que le había costado una fortuna, amplió el dibujo de la espalda y propuso repartir las mesas de la cena por antigüedad en el fandom. El dueño anterior, todo un veterano, se apuntó y preguntó de paso si la chaqueta también contaba. El moderador dijo que sí. En cuanto salió el plano de las mesas, [[AF]] le escribió por privado. «¿Me podrías poner en la misma mesa que mi chaqueta?»"
   },
   "data": {
    "A": [
@@ -6104,7 +6747,7 @@ const locales = {
    ],
    "H": [
     "Adicto a los juegos de ritmo de arcade",
-    "Descubrió la música de Vocaloid por maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin, SOUND VOLTEX y Project DIVA Arcade. Para recordar una canción se guía por los BPM, la dificultad exacta, el patrón de notas, quién lo diseñó, los pasajes difíciles y su porcentaje de acierto.",
+    "Descubrió la música de Vocaloid por maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin y SOUND VOLTEX. Para recordar una canción se guía por los BPM, la dificultad exacta, el patrón de notas, quién lo diseñó, los pasajes difíciles y su porcentaje de acierto.",
     "En un restaurante de carne a la parrilla llevas un buen rato tarareando y te dice que nunca la ha oído. Dejas los palillos y deslizas la mano haciendo un arco de izquierda a derecha por el borde de la mesa. Levanta la cabeza de golpe. «¡Ah, ah, ah! ¡Justo ahí perdí el SSS+ ayer!».",
     "Al día siguiente te invita a escuchar música nueva. Al llegar, primero pasa por el mostrador a comprar guantes. Tras cuarenta minutos de pie frente a la «lavadora», por fin les toca. Elige una canción que llevas ocho años escuchando. La añadieron hoy y nadie ha probado aún el nivel morado.\n\nMientras espera su turno en maimai, se echa una partida de PJSK en el móvil. Le preguntas dónde está [[J]], que también iba a venir. Levanta la vista. «¿Cuál de mis dos cuentas agregaste?»",
     "¿Qué canción de Vocaloid te gusta más?",
@@ -6161,13 +6804,13 @@ const locales = {
     "Encuentras a tu favorito en la ilustración de grupo antes de que la cuenta oficial suba el retrato individual."
    ],
    "M": [
-    "Fan de VOCALOID en chino",
-    "Entró por Luo Tianyi, Yanhe, Yuezheng Ling, Yuezheng Longya y compañía. Conoce las composiciones originales en chino, la escena creativa de los inicios de Bilibili y los conciertos de cantantes virtuales en chino. Puede que sepa poco de la escena japonesa.",
-    "En una reunión alguien pidió 普通DISCO y toda la mesa se animó. Cuando pidió también 达拉崩吧, todos fueron a buscar algo de beber con distintas excusas. Se deslizó a solas hacia el centro del sofá y dejó un sitio para el rey y otro para el dragón.",
-    "Al volver de cantar encontró al grupo en plena votación de «Tus diez canciones favoritas de Vocaloid». Escribió con esmero los diez títulos y le llegó un privado de quien organizaba la encuesta. «Perdón, se me olvidó poner que solo aceptamos canciones en japonés».",
-    "¿Luo Tianyi no cuenta como VOCALOID?",
-    "A continuación todos se pusieron a debatir sobre Yamaha, las empresas de bancos de voz, las versiones de los motores y la historia de la cultura de los cantantes virtuales en China y Japón.",
-    "En cuanto suena la intro, toda la mesa corea «pǔtōng» contigo."
+    "Fan de VOCALOID en otros idiomas",
+    "Le encanta buscar canciones de VOCALOID en idiomas distintos del japonés. En modo aleatorio suenan Luo Tianyi en chino, SeeU en coreano, MAIKA en español y AVANNA en inglés. Si le pides una traducción de la letra, te manda un enlace al instante. Si le pides que la traduzca él, te vuelve a mandar el mismo enlace.",
+    "En el karaoke elige una canción que se sabe de memoria en español. Termina la intro y aparece la letra en japonés. «¿Pasamos a la siguiente?» «Déjala, que me la sé». La canta entera en español. Solo coincide con la pantalla en dos palabras. «Oh yeah».",
+    "Al volver al chat, se encuentra con una encuesta sobre las diez canciones favoritas de VOCALOID de cada uno. Cambia tres veces el idioma del teclado para escribir los diez títulos. Le llega un mensaje privado. «Perdón, se me olvidó poner que solo aceptamos canciones en japonés».",
+    "¿Acaso MAIKA deja de ser VOCALOID cuando canta en español?",
+    "El grupo se pasa el resto de la noche debatiendo si el idioma de una canción lo determina el banco de voz, la letra o lo que de verdad cantaron en el karaoke.",
+    "Cuatro idiomas en la misma mesa. Al llegar a «Oh yeah», todo el mundo canta al unísono."
    ],
    "N": [
     "Fan de todas las voces sintetizadas",
@@ -6266,7 +6909,7 @@ const locales = {
     "¿Te tocó entrada SS en el sorteo?",
     "¿A quién le sobra una entrada?",
     "¿En qué hotel nos quedamos esta vez?",
-    "¿Haidilao al salir?",
+    "¿Nos vamos de tapas después del concierto?",
     "La galería del teléfono está llena de fotos con el grupo a las puertas de los recintos. [[A]] cree que se ha vendido al negocio. [[V]] se pregunta de qué va [[A]] presumiendo de veterano todo el día en internet si ni siquiera va a los conciertos.",
     "Antes de que salgan las entradas, ya reservaste mesa para después del concierto."
    ],
@@ -6469,7 +7112,7 @@ const locales = {
     "A mediodía pongan スイートマジック y dejen terminar a Kagamine Rin. La última vez cortaron al menú del comedor y, curiosamente, la transición quedó bastante bien."
    ],
    "say0M": [
-    "Antes del almuerzo, 普通DISCO. Antes de la cena, 达拉崩吧. En la hora de estudio de la noche, dictado del nombre que acabamos de escuchar."
+    "La de SeeU en coreano, treinta segundos desde el principio del estribillo. Si se oye la segunda estrofa, se ha roto el timbre."
    ],
    "say0N": [
     "¿Se puede pedir おちゃめ機能 de Kasane Teto? Si no, voy a preguntar a la radio de al lado si buscan gente."
@@ -6567,7 +7210,7 @@ const locales = {
     "Quedamos en gritar MEIKO juntos esta vez, ¿eh? La vez pasada terminé de gritar y descubrí que las cinco voces que me rodeaban eran mi propio eco."
    ],
    "say1M": [
-    "Si hay bis en chino, ¿quién me sigue con 权御天下? La última vez abrí la boca y descubrí que solo me sabía los comentarios flotantes."
+    "¡Me apunto! Si el bis es en español, avísame. La última vez canté la versión en coreano a pleno pulmón."
    ],
    "say1N": [
     "Un amigo me preguntó si viene Teto y le estoy escribiendo la explicación. ¿No habrán terminado ya de pagar todos?"
@@ -6665,7 +7308,7 @@ const locales = {
     "Quedamos en ir rotando los personajes de la foto. Si a mi favorito le tocó febrero el año pasado, ¿por qué le vuelve a tocar febrero este año?"
    ],
    "say2M": [
-    "Pongamos a Tianyi con unos xiaolongbao en la mano. En un grupo mío usan esa y todos los días al mediodía en punto alguien recita el menú."
+    "Luo Tianyi y SeeU compartiendo micro. Ya probé a reducir la foto. Se ven dos flequillos y un micro."
    ],
    "say2N": [
     "Hice una foto de familia de todas las voces sintetizadas. ¿Por qué al subirla parece un plato de semillas de sésamo de colores?"
@@ -6750,7 +7393,7 @@ const locales = {
     "De camino al trabajo te vuelven a salir cinco versiones de la misma canción. ¿Cuál guardas?",
     "La que canta el propio productor. Por fin sabré si le bastan las pausas que escribió para respirar.",
     "La primera. Ya llegué a mi parada.",
-    "La versión con letra en chino de Yanhe y Luo Tianyi. Antes hasta me la sabía de memoria.",
+    "La versión en español de MAIKA. Hasta cuando suena la japonesa me sale esa letra.",
     "La que grabó el utaite cuando le dio un ataque de risa en la segunda parte. En el álbum lo quitaron.",
     "La versión en que se turnan cuatro bancos de voz. Estoy intentando adivinar quién canta la última nota larga.",
     "La que empalma las versiones de maimai y PJSK. Mis dedos saben hasta dónde cambia el patrón de notas."
@@ -6811,7 +7454,7 @@ const locales = {
     "Pongamos 千本桜. Esta seguro que la podemos seguir todos.",
     "La que acaba de sonar, ¿podemos pasar a la versión Virtual Singer?",
     "Esperen, encontré la primera publicación de esta canción.",
-    "¡普通DISCO! No me corten la parte de mi Yanhe.",
+    "¡La del estribillo en cuatro idiomas! Déjenme la parte en coreano.",
     "¿Se puede pedir UTAU? Dejémoslo claro antes, que no volvamos a discutir tres días."
    ],
    "q11": [
@@ -6844,7 +7487,16 @@ const locales = {
    "end18": [
     "le pregunta al antiguo dueño en qué sector se sentó."
    ]
-  }
+  },
+  "shelf": [
+   "El negocio del sonido",
+   "Nace una voz",
+   "El escenario y la creación",
+   "18 textos",
+   "Seguir leyendo",
+   "Copiar enlace del capítulo",
+   "Enlace copiado"
+  ]
  },
  "zh-Hant": {
   "ui": {
@@ -6965,7 +7617,10 @@ const locales = {
    "空耳揭晓": "空耳揭曉",
    "《六兆年与一夜物语》": "《六兆年與一夜物語》",
    "五位虚拟歌手围在一起看手机。": "五位虛擬歌手圍在一起看手機。",
-   "阅读番外": "閱讀番外"
+   "阅读番外": "閱讀番外",
+   "累计访问本站的用户共{n}人": "共有{n}人造訪過本站",
+   "正在获取累计访客数…": "正在取得累計訪客人數…",
+   "刷新累计访客数": "重新整理累計訪客人數"
   },
   "pair": "[[H]] 和 [[J]] 都加入了群聊。有人問能不能拍一張兩人的合照。對方正在切換帳號……",
   "book": [
@@ -6982,32 +7637,113 @@ const locales = {
    "原文出處",
    "編者按",
    "本冊為群友戲仿。篇名和按語由 Y 擬寫，故事據公開資料轉述。引文附日文原文，譯文僅供參考。",
+   "論手速問題",
+   "高中時，伊藤坐火車上學要一個半小時。放學就回家，自己練吉他。當時的搖滾少年頗有運動員風範，彈得快還得會幾手絕活。比著比著，伊藤累了。聽說電腦照著程式就能彈，他覺得這辦法好。多年後上廣播節目，主持人看見他身後還擺著一把吉他，問他現在還彈嗎。",
+   "偶爾摸摸，給手指做做復健。",
+   "[[H]] 把這句話抄在請假單上。老師問，復健為什麼要買四十枚遊戲代幣？",
+   "關於一首曲子的往返時間",
+   "伊藤和一位海外樂友恰巧用著相同的設備，便約好合寫一首曲子。伊藤把寫好的部分存進磁片，寄航空信。對方添上一段，再寄回來。如此幾趟，等到一首曲子寫完，早已記不起最初那股興奮勁了。後來伊藤在大學裡見識了網際網路的速度，才知道這些等待原本可以省去。",
+   "這得花上好幾個月。",
+   "[[R]] 說現在傳過去只要一秒。問他什麼時候能收到回覆，他把這一頁翻了回來。",
    "關於一則小廣告的問題",
    "約在1988或1989年，伊藤還是大學職員，業餘用鍵盤做音色。他在書店翻到美國雜誌《KEYBOARD》，發現小廣告不貴，便登了一則。每天有兩三封傳真或航空信來詢價、訂貨。算完帳，剛夠付廣告費。",
    "出售我的得意音色！",
-   "AB 讀到「剛夠」二字，把這一頁折了起來。",
+   "[[AB]] 讀到「剛夠」二字，把這一頁折了起來。",
+   "一片玉米田應當怎樣響",
+   "海外一位大學老師來信，問伊藤有沒有一大片玉米田起火、一路燒過去的聲音。伊藤自己做了一段寄去。回信說，正是要找的那個聲響，已經用在音樂劇裡了，還邀他經過時來坐坐。雙方全程用英語通信。說起自己的英語程度，伊藤說，那點基礎也就夠應付升學考試。",
+   "英語是後來的事。",
+   "[[S]] 堅持要聽無損版，好分辨火是從左往右燒的，還是耳機戴反了。",
+   "關於先有公司還是先有貨的問題",
+   "日圓升值，往海外賣音色越來越吃虧。和伊藤一起寫過曲子的朋友們倒做起了音源生意，託他幫忙在國內賣。他們先把光碟寄來，伊藤賣出多少，就往回匯多少貨款。白天照舊上班，其餘時間幫朋友賣光碟。到了一九九五年，這份順手幫的忙已經大得讓他非開家公司不可了。",
+   "算是順勢開了家公司。",
+   "[[U]] 在群裡問誰願意幫忙寄賣。十個人問抽成，還有一個問將來股份怎麼算。",
    "論十日元的鈴聲",
    "約在2001年，團隊從約一百萬條聲音素材裡選出三四百條，供手機下載，每條十日元。下載量猛增。以前買聲音的大多是專業人士，如今普通人也會買一聲，等別人來電話。",
    "這生意真划算。",
-   "AB 讀到此處，把上一頁的折角撫平了。",
+   "[[AB]] 翻回第三篇，把摺起的頁角撫平了。",
+   "論給合唱團發一本歌詞",
+   "到了二十一世紀初，想在電腦裡湊個樂團，鋼琴、提琴、吉他、貝斯都找得到。輪到人聲，合唱團能唱一聲「啊」，也能換一聲「嗚」，把歌詞遞過去就沒辦法了。伊藤聽到歌聲合成技術的測試版，離理想還遠，卻看見了把整首詞唱出來的希望。早期的歌聲偶爾帶點機械感，他倒覺得有趣。",
+   "帶點科幻色彩，這也很有意思。",
+   "[[R]]昨天交來的試聽版也只唱了一個「啊」。他說軟體早就能辦到，歌詞還沒送來。",
+   "關於省去「專業版」三個字的意見",
+   "2004年，伊藤考慮過給第一款日語 VOCALOID 取個氣派的名字，大意是《虛擬歌手2004專業版》。他後來笑著說，光聽名字就覺得賣不動。既然盒子裡裝的是人的歌聲，乾脆借用提供聲音的歌手的名字，再請公司裡會畫漫畫的員工畫個角色。MEIKO 就這樣上了貨架，光在日本便賣了約三千套。",
+   "總覺得賣不動（笑）。",
+   "[[L]]試著在演唱會上喊了一遍原先那個名字。喊到「專業版」，副歌已經結束了。",
+   "關於替男聲取名的調查報告",
+   "輪到第二位歌手，團隊決定向大家徵名。兩三百個候選名字放在一起，得讓外國人也念得順口，還得跟 MEIKO 並排寫在紙上看著順眼。KAITO 就這麼勝出了。2006年2月，男聲軟體正式發售。伊藤回憶，當時賣了約五百套。大家原本就沒指望能趕上 MEIKO，結果比預想的還少。",
+   "根本就賣不動。",
+   "請[[L]]把「當時」兩個字圈起來。好了，別再描了，紙要破了。",
    "從哪裡去找一個聲音",
    "為初音未來選聲時，有歌手擔心軟體會搶走工作。團隊轉向聲優，卻連該找哪家事務所都不熟悉。那年入職的一名新人熟悉這一行。團隊聽取了新人的意見，借來樣音光碟，負責人從早聽到晚。",
    "於是我們換了個思路，把目光轉向了聲優。",
-   "請 Z 把「那年入職的一名新人」劃下來。下次入群測驗會考。",
+   "請 [[Z]] 把「那年入職的一名新人」劃下來。下次入群測驗會考。",
+   "從舊軟體的新訂單談起",
+   "2006年底，伊藤和同事剛開始構思初音未來，上市兩年的 MEIKO 又陸續有人下單。辦公室裡大家都在想，誰又想起她了？一問才知道，原來有人把她唱的歌做成影片，上傳到 Niconico。2007年8月31日，初音未來發售。後來伊藤和員工每天都上站看投稿，原創曲要聽，搞笑歌曲也捨不得跳過。",
+   "起初我根本不知道有 Niconico。",
+   "請[[Z]]恢復社長的入群資格。[[Z]]說可以，先傳一張註冊日期的螢幕截圖。",
    "論一聲謝謝",
    "有畫師發現自己的畫被配進了初音影片，事先卻沒人問過。伊藤回憶，團隊為此做了 piapro，讓作者自己寫明使用條件。後來他在京都講課，說起想看到怎樣的創作接力。",
    "我希望創作的粉絲們能彼此道謝，讓這份感謝傳下去，而不至於互相憎恨。",
-   "本頁原擬印發全群。後來想了想，先給畫封面的朋友發了句「謝謝」。"
+   "本頁原擬印發全群。後來想了想，先給畫封面的朋友發了句「謝謝」。",
+   "論第三首與第二十九首的關係",
+   "2012年最後一屆「初音之日感謝祭」的午場，初音唱完《SPiCa》，謝了幕。台下喊她的名字，她回來唱了三首。台下又喊再來一次。於是，歌單上第三首《世界第一的公主殿下》，到了第二十九首又唱了一遍。散場後，伊藤想起五年前，連她的名字和模樣都還沒定下來，手邊只有一段段要剪接的聲音。",
+   "一個勁地剪接語音",
+   "[[AA]]整理完歌單，發現還少了一首。查了半天，才發現試算表會自動刪除重複項目。",
+   "一張貼紙，兩個會場",
+   "2012年，海外歌迷想辦同好會，寫信給團隊。初音的官方帳號替他們宣傳，主辦方則收到一疊印著 Mikubook.com 網址的初音貼紙，負責分給到場的人。團隊還考慮過為每張貼紙編號。散場後回家上網輸入號碼，就能領一枚到場紀念章。至於怎麼賺錢，伊藤說可以留到以後再想。",
+   "生意上的點子以後再想。",
+   "[[AF]]只問了一句，貼紙要是轉手了，算誰去過現場？",
+   "關於初音該去哪裡的問題",
+   "第一屆 MIKU EXPO 要去哪裡辦？團隊讓歌迷決定，全球共投下十萬多票。訂場地、辦簽證，連後台的餐點都得自己安排。十年後，伊藤回憶起2014年首站的隊伍，一直排到了場地外。有人把當地傳統服飾改成了初音的樣式。還有人找來一件跟初音頭髮同色的藍綠色 T 恤，往頭上一套。",
+   "全是我們自己動手辦的。",
+   "[[W]]翻箱倒櫃，終於找到一件顏色正好的。[[U]]一把按住他的手。那可是尚未拆封的初版。",
+   "彈鋼琴要不要寫信給鋼琴廠？",
+   "大學校長問起初音未來的二次創作，伊藤把話題帶到了鋼琴前。一個人用鋼琴寫了首曲子，準備發行，誰會先寫信請鋼琴製造商批准？他從音樂創作者的角度看初音，也希望把接下來要創作什麼樣的作品，交給創作者自己決定。",
+   "初音未來是用來製作音樂的軟體，可以說是一件樂器。",
+   "[[Z]]連夜刪掉入群問卷裡的鋼琴廠一欄。第二天又加回去了。他想知道誰替鋼琴調的音。",
+   "創作實踐論",
+   "要是直接問大學生願不願意創業，伊藤估計，多半會碰一鼻子灰。他換了個問法。音樂、電影、跳舞，有沒有哪一件事讓你全心投入？自己動手做一點，給人看。有人看了高興，你還想再做。等到開始盤算怎樣才能繼續下去，開公司的念頭也許就來了。",
+   "創業只是結果。",
+   "[[R]]把群名從「原創曲製作籌備委員會」改成了「誰有空聽一下這八小節」。自從群組成立以來，共用檔案裡第一次有了聲音。",
+   "歌聲的矛盾論",
+   "電吉他曾遇上一件麻煩事。聲音失真，跟木吉他一比，似乎吃了虧。後來搖滾樂手偏偏愛上了那股失真。談到生成式 AI 時，伊藤也想起了合成歌聲的來歷。當初想讓電腦代人唱歌，聽眾卻愛上了人聲裡沒有的那一點機械感。下一種聲音會是什麼樣子？他還在等著聽。",
+   "人們期待生成式 AI 做出的表達，未必非得像人吧？",
+   "校樣送到[[K]]手裡，退回來時只改了一處。[[Y]]寫的是「這裡可以聽出合成的痕跡」。[[K]]把「可以」圈掉，改成了「幸好能」。"
   ],
   "misheard": "洗了沒",
   "stories": {
-   "AB": "[[AB]]辦同好會，售票處冷清得直打呵欠。拍大合照時，拿贈票來的痛車車主和扮裝的同好倒把畫面擠滿了。群裡有人問怎麼沒看到主辦。攝影師傳來沒裁過的原圖，大家才在角落裡找到他，正蹲著把裝滿周邊的紙箱往畫面外推。",
-   "AF": "[[AF]]在群裡秀出花大錢收來的紅法被，特地把背後的圖案放大，提議聚餐按入坑先後排座位。原主人入坑早，報完名順口問了句，衣服也算嗎？管理員說算。座位表剛公布，[[AF]]就急著私訊管理員，能不能把我跟衣服調到同桌？",
+   "A": "經典歌曲放映夜，[[A]]在群裡預告，第二段會飄過一條彈幕，「明天考試，聽完就睡。」[[B]]問，後來考得怎麼樣？[[A]]說，勉強及格。播到第二段，螢幕上緊跟著那行舊字，飄過一行新字，「我也明天考，前輩保佑。」",
+   "B": "招募新社員的群組催[[B]]交宣傳短片。十五秒，紅藍兩位歌姬轉了一圈，結尾剛好接回開頭。[[A]]看完說，前兩分鐘還挺新鮮，後面有點重複，建議剪短。[[B]]把這則意見截圖，放進活動報告的「平均觀看時間」一欄。",
+   "C": "群裡為社刊徵求封面設計，[[C]]交了張《微積分習題集》。[[T]]問，你傳錯群組了吧？[[C]]請大家點開大圖，原來是張兩面都能用的書衣，翻過來才是歌姬。當天就有七個人私下聯絡他，只要書衣。七個人報了七種尺寸。",
+   "D": "群裡請[[D]]替遊戲裡的一首二重唱配字幕。兩個女孩剛吵完架，歌詞一左一右，各有自己的顏色。[[Q]]試播後問，最後一行怎麼擠在一起了？[[D]]說，和好那段劇情你又跳過了吧？她們都抱在一起了，字幕還得分居？",
+   "E": "音樂社招募新社員，[[E]]把「最喜歡的歌」那一欄空著。[[Z]]在群裡問，一首都說不出來？[[E]]說，知道名字的我自己就能找到。最喜歡的那首找了七年了，能在這裡哼給大家聽嗎？十分鐘後，報名表多了一個上傳錄音的按鈕。",
+   "F": "新生說明會開了兩小時。[[F]]當晚就在群裡發了重播索引。第八分鐘，出道首播。第三十六分鐘，掀起爭議。半分鐘後，公開道歉。最後兩分鐘，畢業。[[AC]]問，誰畢業了？[[F]]傳來一段短片，社長在催大家散會，明早還得去參加論文口試。",
+   "G": "老機台撤走前一晚，[[G]]把當年常客愛用的幾套造型逐一換上。[[H]]拍下來傳到群裡。隔了十年，大家還認得出哪套是誰的。換到泳褲配圍巾，再加一頂廚師帽，一個沉默了八年的帳號突然發言，「帽子戴錯了。」",
    "H": "[[H]]的機車發不動，答應去遊樂場教人打音遊，存錢修車。[[G]]說有個差事賺得更快，騎車送貨，送到就結帳。[[H]]拎著安全帽去拿備用車的鑰匙，[[G]]往他手裡塞了支遊戲手把。當晚就湊齊了修車費。師傅問，這筆錢能從遊戲裡領出來嗎？",
-   "AC": "[[AC]]想把吵翻的各派約出來當面和解。光是約在哪裡，群組裡就又吵翻了。捷運漲價的消息傳來，各派終於開始互相按讚：「所以我還得買門票去聽你罵我？」[[AC]]趁熱發起投票。群組史上頭一回全票通過的決議是，改在線上吵。",
+   "I": "觀影會散場，[[I]]照例在群裡發了一張表，列出六位虛擬歌手各唱了幾秒。[[L]]說漏算了，大姐還有整整一段呢。兩人把現場錄影倒回那裡。台上大姐把麥克風遞給觀眾，放映廳裡只有[[L]]一個人接著唱。表裡多了第七行。",
+   "J": "[[J]]提議讓街機群和 PJSK 群一起聚會。[[D]]想當面聊劇情，[[I]]帶了虛擬歌手的卡片來交換。店員問要預留幾張椅子。[[J]]把兩份名單攤開，照著頭像數了一遍，又請大家說出自己在另一個群裡的暱稱。最後只用得上原先預訂的一半空間。",
    "K": "[[K]]夢見自己背著受困的主唱逃了出來，守在門邊，等她攥著毯子的手慢慢鬆開。快要醒來的時候才聽清她的名字。白天群組裡為了海報吵架，嫌她擠了自家歌姬位子的，正是自己。[[K]]刪掉還沒發完的長文，問群裡誰有她的獨唱。",
+   "L": "觀影群要拿每個人最喜歡的角色做紀念票。[[L]]交了張六人合照，退回兩次，第三次還是這張。「就沒拍到單人的嗎？」「有啊，他獨唱的時候我特地拍了。」接著傳來一張前排六個人的後腦勺。",
+   "M": "群裡聊起第一首會背的中文虛擬歌手歌曲。[[M]]剛在語音裡哼了個開頭，廚房就有人把整段副歌接完了。大家請阿姨講講是怎麼入坑的。媽媽擦著手走過來，「他上初中那三年，拿這首歌當鬧鐘，一次都沒把他自己叫醒過。」",
+   "N": "群裡吵了兩晚，還是沒弄清楚哪幾種歌聲合成引擎算一家。[[N]]乾脆讓四種引擎輪流唱一句，傳到群裡盲選。票數最高的是開頭數「一、二、三、四」的男聲。有人問聲庫在哪裡買。「他睡我上鋪，等他醒了我問問。」",
+   "O": "[[O]]管著一個作曲人粉絲群，群規是連續三個月不說話就請出去。清完人，他最喜歡的作曲人送來好友申請。「不好意思，最近在趕新專輯。」當天群規多了一行小字。發一首新歌，按發言九十天算。",
+   "P": "群裡流行一張打瞌睡的貓，配字「等原作連結」。[[P]]嫌大家轉來轉去畫質太差，翻了六年的聊天記錄，終於找到原圖。群主問原作者是誰。「我。」又問貓呢。[[P]]開了視訊，貓還在同一個位置睡覺。",
+   "Q": "觀影會放到一半突然沒聲音，後排有個女生把整段高音接了過去。散場後[[Q]]在群裡到處打聽這位翻唱歌手在哪裡直播。半夜終於等到本人回覆。「通常晚上十點，浴室。我媽一敲門就結束直播。」",
+   "R": "社歌拖了一個月，[[R]]終於在群裡放出試聽。副歌有八個人輪流唱「好了嗎」，一人一拍，連語氣都不一樣。社長感嘆這得調多少遍啊。「前七個沒動，都是你們催稿的語音。最後那個是我媽問我洗好澡沒，稍微剪了一下。」",
+   "S": "觀影會剛開場，[[S]]就在群裡說右邊有回聲，慢了整整兩拍。負責音響的拔掉右邊的線，回聲還在。兩個人貼著牆聽了半首歌，敲開隔壁廳的門。「你們也放這場啊？能不能快轉兩拍？」",
+   "T": "[[T]]把簽繪長卷傳到群裡，最喜歡的一對，一個畫在最左邊，一個畫在最右邊。大家問是不是拆了。布展當天，長卷往大廳那根圓柱上一圍，兩個人剛好牽上手。群裡催著要一張兩人同框的正面照。[[T]]傳了張接縫特寫，十指緊扣。",
+   "U": "團購的徽章還剩一枚沒人認領。[[U]]只好自己留著，打包時拿它壓住一直往回捲的氣泡布。傳到群組裡的四十張打包照，張張都有它。晚上突然有三個人出高價想買。[[U]]問怎麼又喜歡上了。「我家那枚臨走前跟它合過影。」",
+   "V": "演唱會放映結束十分鐘了，[[V]]還在群組裡叫大家先別走，隔壁廳還在喊安可，肯定有彩蛋。[[AB]]推門看了看，兩邊銀幕都黑了。左邊喊完右邊接，右邊喊完左邊接。隔壁群組終於傳來一句：「你們那邊到底安可幾次了？」",
+   "W": "痛車展快結束了，[[W]]在群組裡急著找車旁的兩塊展示牌。[[AA]]翻出下午的錄影，放大到能看清搬牌子的人。[[W]]說再往前倒十秒，聽聽是誰指使的。音量一開，傳來他自己的聲音：「麻煩把這兩塊放進我的後車廂，擋到我拍照了。」",
+   "X": "遊戲停止營運八年後，[[X]]總算讓那款老音樂遊戲的練習模式跑了起來。群組裡大家催他傳影片，他卻問誰還記得選完歌會不會卡一下。[[G]]翻出當年的螢幕錄影，確實會卡。半小時後，[[X]]傳來更新紀錄。「修正了選曲後立即進入遊戲的問題。」",
+   "Y": "[[Y]]把社長的訪談整理成冊，發到群組裡徵求意見。[[R]]說，有這時間，社長大概希望你自己寫首歌。凌晨兩點，[[Y]]交了人生第一首原創曲。大家催他貼歌詞，他猶豫了許久。「能不能先教我怎麼標註第十七篇的出處？」",
+   "Z": "新人在群組裡問，影片裡那個甩蔥的女孩叫什麼？[[Z]]回了四個字，善用搜尋。[[AA]]還真去搜了，翻出十多年前一篇一模一樣的提問，發文者的頭像很眼熟。[[Z]]盯著截圖看了一會兒，找出了當年別人送他的那份入門歌單。",
+   "AA": "[[AA]]修好了第一次放映會的錄音。樓下炒菜的聲音、旁邊挪椅子的聲音、最後一排那聲走音的安可，全去掉了。群組裡聽完，沒一個人肯收。只好再發一次原始檔。有人把進度拉到菜下鍋的那一秒，說，聽，我們幾個這時候剛到。",
+   "AB": "[[AB]]辦同好會，售票處冷清得直打呵欠。拍大合照時，拿贈票來的痛車車主和扮裝的同好倒把畫面擠滿了。群裡有人問怎麼沒看到主辦。攝影師傳來沒裁過的原圖，大家才在角落裡找到他，正蹲著把裝滿周邊的紙箱往畫面外推。",
+   "AC": "[[AC]]想把吵翻的各派約出來當面和解。光是約在哪裡，群組裡就又吵翻了。捷運漲價的消息傳來，各派終於開始互相按讚：「所以我還得買門票去聽你罵我？」[[AC]]趁熱發起投票。群組史上頭一回全票通過的決議是，改在線上吵。",
    "AD": "[[AD]]往隔壁群組丟了張只剩邊角的慶祝海報。群友頭貼裡那位過生日，他沒吭聲，海報上陪他切蛋糕的卻是新推。為了他到底在幫誰慶生，隔壁吵得連繪師都來了。[[AD]]這才把中間那塊拼回去。蛋糕上印著群友本人的員工證。他在幫自己的年資過生日。",
-   "J": "[[J]]提議讓街機群和 PJSK 群一起聚會。[[D]]想當面聊劇情，[[I]]帶了虛擬歌手的卡片來交換。店員問要預留幾張椅子。[[J]]把兩份名單攤開，照著頭像數了一遍，又請大家說出自己在另一個群裡的暱稱。最後只用得上原先預訂的一半空間。"
+   "AE": "群組裡為了哪一版才適合當入門曲，吵到凌晨一點。[[AE]]總算回了句，都聽完了。大家屏息等他選。他問，第二首後面接第三首是誰排的？中間那口氣接得真好。管理員往回翻了五個小時的聊天紀錄。原來是按檔案大小排序的。",
+   "AF": "[[AF]]在群裡秀出花大錢收來的紅法被，特地把背後的圖案放大，提議聚餐按入坑先後排座位。原主人入坑早，報完名順口問了句，衣服也算嗎？管理員說算。座位表剛公布，[[AF]]就急著私訊管理員，能不能把我跟衣服調到同桌？"
   },
   "data": {
    "A": [
@@ -7082,7 +7818,7 @@ const locales = {
    ],
    "H": [
     "街機音遊狂",
-    "透過maimai DX、CHUNITHM、オンゲキ、太鼓達人、SOUND VOLTEX、Project DIVA Arcade接觸V曲。記一首歌主要靠BPM、定數、配置、譜師、難點和達成率。",
+    "透過maimai DX、CHUNITHM、オンゲキ、太鼓達人、SOUND VOLTEX接觸V曲。記一首歌主要靠BPM、定數、配置、譜師、難點和達成率。",
     "你在烤肉店哼了半天，他說沒聽過。你放下筷子，在桌沿由左往右搓了一圈。他突然抬頭，「喔喔喔！我昨天就差這裡沒鳥加！」",
     "第二天約你出來聽新歌。到地方，先去櫃檯買了副手套。兩個人站在洗衣機前面等了四十分鐘，總算輪到你們了。他選了首你聽了八年的歌。今天剛收錄，紫譜大家都還沒摸過。\n\n排隊等著玩 maimai 時，他拿出手機玩了一局 PJSK。你問他，約好一起來的[[J]]去哪了？他抬頭看了你一眼。「你加的是我哪個帳號？」",
     "你最喜歡哪首V曲？",
@@ -7244,7 +7980,7 @@ const locales = {
     "你抽到SS了嗎？",
     "誰有多的一張票？",
     "這次住哪間旅館？",
-    "散場以後海底撈？",
+    "散場後一起去吃宵夜嗎？",
     "手機相簿裡全是和群友在場館外的合影。[[A]]認為他太商業化。[[V]]認為[[A]]連現場都不去，整天在網上裝什麼老資歷。",
     "演唱會售票前，散場吃哪家你都訂好了。"
    ],
@@ -7822,6 +8558,7512 @@ const locales = {
    "end18": [
     "在向原持有人求證自己當年坐在哪一區。"
    ]
-  }
+  },
+  "shelf": [
+   "聲音的生意",
+   "歌聲的誕生",
+   "舞臺與創作",
+   "全卷 18 篇",
+   "繼續閱讀",
+   "複製本篇連結",
+   "已複製"
+  ]
+ },
+ "th": {
+  "ui": {
+   "V家图鉴": "คู่มือแฟนโวคาลอยด์",
+   "我们都是": "พวกเราล้วนเป็น",
+   "V家厨": "แฟนโวคาลอยด์",
+   "我们都是V家厨": "พวกเราล้วนเป็นแฟนโวคาลอยด์",
+   "我是V家厨。": "เราเป็นแฟนโวคาลอยด์",
+   "啊，我也是……哈哈。": "อ้าว เราก็ด้วย… ฮ่า ๆ",
+   "哇，你们也是？！": "โอ้โห พวกเธอก็ด้วยเหรอ?!",
+   "我们好好相处吧！": "งั้นมาเป็นเพื่อนกันนะ!",
+   "没问题！": "ได้เลย!",
+   "然而，这五个人却": "แต่ทั้งห้าคนนี้กลับ",
+   "无法成为朋友。": "เป็นเพื่อนกันไม่ได้",
+   "群聊现场": "ในห้องแชต",
+   "随机一位": "สุ่มสักคน",
+   "我的成分": "ส่วนผสมของฉัน",
+   "测测我的成分": "ลองทำแบบทดสอบ",
+   "拉个群试试": "ลองตั้งกลุ่ม",
+   "全部": "ทั้งหมด",
+   "入坑方式": "จุดเริ่มเข้าด้อม",
+   "音游玩家": "สายเกมดนตรี",
+   "单推与声库": "คนโปรดและคลังเสียง",
+   "音乐与创作": "ดนตรีและงานสร้างสรรค์",
+   "同人与线下": "งานแฟนเมดและนัดเจอ",
+   "圈内生态": "ชีวิตในด้อม",
+   "隐藏角色": "ตัวละครลับ",
+   "搜字母、歌名、梗…": "ค้นหาอักษร ชื่อเพลง มีม…",
+   "选择分类": "เลือกหมวด",
+   "清空搜索": "ล้างคำค้น",
+   "互动": "กิจกรรม",
+   "语言": "ภาษา",
+   "三个小时后，群里多了729条消息。": "สามชั่วโมงผ่านไป มีข้อความใหม่ 729 ข้อความ",
+   "所以那首歌到底叫什么？": "สรุปเพลงนั้นชื่ออะไรกันแน่?",
+   "围观群聊": "ส่องแชต",
+   "同好玩梗，测试结果仅供娱乐。": "แฟน ๆ แซวกันเล่น ผลทดสอบเอาไว้ดูขำ ๆ นะ",
+   "回到开头": "กลับด้านบน",
+   "你是第{n}位访问本站的用户": "คุณคือผู้เข้าชมเว็บคนที่ {n}",
+   "正在获取访客编号…": "กำลังรับหมายเลขผู้เข้าชม…",
+   "计数暂不可用": "ตัวนับยังไม่พร้อมใช้งาน",
+   "离线版不计数": "ไม่นับการเข้าชมแบบออฟไลน์",
+   "重试": "ลองอีกครั้ง",
+   "按浏览器首次访问计数，刷新保留原编号。": "นับครั้งแรกต่อเบราว์เซอร์ รีเฟรชแล้วได้เลขเดิม",
+   "这不就是我吗": "นี่มันฉันชัด ๆ",
+   "查看全部": "ดูทั้งหมด",
+   "找到 {n} 位群友": "พบสมาชิก {n} คน",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "ใช้อักษรครบ 26 ตัวแล้ว แต่ยังมีคนพิเศษอีกหลายคนที่ควรแยกมาเล่า",
+   "查看": "ดู",
+   "读全文": "อ่านต่อ",
+   "这个群里暂时没找到。": "ไม่พบสมาชิกที่ตรงกันในกลุ่มนี้",
+   "试试在全部群友里找找。": "ลองค้นหาจากสมาชิกทั้งหมด",
+   "换个关键词，也可以输入群友的字母。": "เปลี่ยนคำค้น หรือลองพิมพ์อักษรประจำตัวสมาชิก",
+   "搜索全部分类": "ค้นหาทุกหมวด",
+   "回到全部群友": "กลับไปดูสมาชิกทั้งหมด",
+   "关闭": "ปิด",
+   "返回上文": "ย้อนกลับ",
+   "返回结果": "กลับไปดูผล",
+   "回到群聊": "กลับเข้าแชต",
+   "再抽一位": "สุ่มอีกคน",
+   "回到成分": "กลับไปดูส่วนผสม",
+   "上一位": "คนก่อน",
+   "下一位": "คนถัดไป",
+   "已加入成分": "เพิ่มแล้ว",
+   "这不就是我": "นี่แหละฉัน",
+   "已加入我的成分": "เพิ่มในส่วนผสมของฉันแล้ว",
+   "已移除": "เอาออกแล้ว",
+   "移除": "เอาออก",
+   "你是哪种V家厨？": "คุณเป็นแฟนโวคาลอยด์สายไหน?",
+   "点一下卡片右上角的爱心。": "แตะหัวใจมุมขวาบนของการ์ด",
+   "可以多选，成分复杂很正常。": "เลือกได้หลายใบ คนเรามีหลายส่วนผสมเป็นเรื่องธรรมดา",
+   "先测一测": "ทำแบบทดสอบก่อน",
+   "仅保存在当前浏览器。": "บันทึกเฉพาะในเบราว์เซอร์นี้",
+   "当前浏览器未开启本地保存，刷新后选择将清空。": "เบราว์เซอร์ปิดการบันทึกในเครื่อง รีเฟรชแล้วรายการที่เลือกจะหายไป",
+   "复制成分": "คัดลอกส่วนผสม",
+   "我的V家厨成分": "ส่วนผสมแฟนโวคาลอยด์ของฉัน",
+   "已复制": "คัดลอกแล้ว",
+   "选中文字手动复制": "เลือกข้อความแล้วคัดลอกเอง",
+   "请长按复制": "กดค้างเพื่อคัดลอก",
+   "V家同好群（32）": "กลุ่มแฟนโวคาลอยด์ (32)",
+   "三小时后 · 729 条新消息": "สามชั่วโมงต่อมา · 729 ข้อความใหม่",
+   "依然没有人告诉AE这首歌叫什么名字。": "ยังไม่มีใครบอก [[AE]] ว่าเพลงนั้นชื่ออะไร",
+   "最后谁找到了？": "แล้วใครหาเจอ?",
+   "最后，F通过听歌识曲找到了答案。": "สุดท้าย [[F]] ใช้แอปฟังเสียงหาชื่อเพลงจนเจอ",
+   "F是谁来着？": "F คือใครนะ?",
+   "成分测试": "แบบทดสอบสายแฟน",
+   "上一题": "ข้อก่อน",
+   "单选，选最像你的一句": "เลือกคำตอบเดียวที่ตรงกับคุณที่สุด",
+   "分": "คะแนน",
+   "最像你的群友": "สมาชิกที่เหมือนคุณที่สุด",
+   "这三位怎么算出来的？": "สามคนนี้คิดคะแนนยังไง?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "แต่ละคำตอบให้คะแนนสามสายที่เกี่ยวข้อง 3, 2 และ 1 ตามลำดับ ถ้าคะแนนเสมอ ดูจำนวนครั้งที่ได้ 3 คะแนนก่อน แล้วดูข้อที่ตรงล่าสุดและน้ำหนักของตัวเลือกนั้น เอาสามอันดับแรกไว้ดูขำ ๆ แตะอักษรเพื่ออ่านประวัติเต็ม",
+   "加入我的成分": "เพิ่มในส่วนผสมของฉัน",
+   "让这三位聊聊": "ให้สามคนนี้คุยกัน",
+   "你的V家厨成分": "ส่วนผสมแฟนโวคาลอยด์ของคุณ",
+   "重新测": "ทำใหม่",
+   "保存结果卡": "บันทึกการ์ดผล",
+   "我的成分  /  TOP 3": "ส่วนผสมของฉัน / 3 อันดับแรก",
+   "V家图鉴    /    12 道题  ·  32 种群友": "คู่มือแฟนโวคาลอยด์ / 12 ข้อ · 32 สาย",
+   "仅供娱乐": "เพื่อความบันเทิง",
+   "图片还没加载好，请返回结果页再试。": "ภาพยังโหลดไม่เสร็จ กลับไปหน้าผลแล้วลองใหม่",
+   "结果卡": "การ์ดผลทดสอบ",
+   "正在生成图片…": "กำลังสร้างภาพ…",
+   "V家厨前三项成分及分数": "สามสายแรกของคุณพร้อมคะแนน",
+   "点字母看介绍，手机上可长按图片保存。": "แตะอักษรเพื่ออ่านประวัติ บนมือถือกดรูปค้างเพื่อบันทึกได้",
+   "下载 PNG": "ดาวน์โหลด PNG",
+   "清空": "ล้าง",
+   "随机组局": "สุ่มตั้งกลุ่ม",
+   "选 3–5 位，点字母看介绍": "เลือก 3–5 คน แตะอักษรเพื่ออ่านประวัติ",
+   "还差 {n} 位": "ขาดอีก {n} คน",
+   "开聊 · {n} 人": "เริ่มคุย · {n} คน",
+   "临时群聊 · {n} 人": "กลุ่มชั่วคราว · {n} คน",
+   "换群友": "เปลี่ยนคน",
+   "随机换一桌": "สุ่มโต๊ะใหม่",
+   "已满 5 位，先取消一位。": "ครบ 5 คนแล้ว เอาออกก่อนหนึ่งคน",
+   "已满 5 位。点亮着的名字可以取消选择。": "ครบ 5 คนแล้ว แตะชื่อที่ไฮไลต์เพื่อยกเลิก",
+   "已满 5 位 · 开聊": "ครบ 5 คน · เริ่มคุย",
+   "群聊番外": "แชตตอนพิเศษ",
+   "空耳揭晓": "เฉลยเนื้อที่ฟังเพี้ยน",
+   "《六兆年与一夜物语》": "เรื่องราวหกล้านล้านปีกับหนึ่งราตรี",
+   "五位虚拟歌手围在一起看手机。": "นักร้องเสมือนห้าคนล้อมวงดูมือถือ",
+   "阅读番外": "อ่านตอนพิเศษ",
+   "累计访问本站的用户共{n}人": "มีผู้เข้าชมเว็บนี้แล้ว {n} คน",
+   "正在获取累计访客数…": "กำลังอ่านยอดผู้เข้าชม…",
+   "刷新累计访客数": "อัปเดตยอดผู้เข้าชม"
+  },
+  "pair": "[[H]] กับ [[J]] เข้ากลุ่มพร้อมกัน มีคนขอให้ถ่ายรูปคู่กัน กำลังสลับบัญชี…",
+  "book": [
+   "สรรนิพนธ์ฮิโรยูกิ อิโตะ",
+   "คัมภีร์สีเขียว",
+   "เล่มหนึ่ง",
+   "เรียบเรียงโดย Y · งานล้อเลียนของแฟน ๆ",
+   "เปิดอ่าน",
+   "ปก",
+   "สารบัญ",
+   "กลับไปหา Y",
+   "หน้าก่อน",
+   "หน้าถัดไป",
+   "แหล่งที่มา",
+   "หมายเหตุบรรณาธิการ",
+   "หนังสือล้อเลียนฝีมือแฟน ๆ ชื่อเรื่องและหมายเหตุเขียนโดย Y เรื่องเล่าถอดความจากข้อมูลสาธารณะ คำพูดมีต้นฉบับภาษาญี่ปุ่นกำกับ คำแปลใช้ประกอบการอ่าน",
+   "ว่าด้วยปัญหาความไวนิ้ว",
+   "สมัยมัธยมปลาย อิโตะนั่งรถไฟไปโรงเรียนชั่วโมงครึ่ง เลิกเรียนก็กลับบ้านซ้อมกีตาร์เอง เด็กขาร็อกยุคนั้นแข่งกันอย่างกับนักกีฬา ต้องทั้งเล่นเร็วทั้งโชว์ท่ายาก พอเริ่มล้า เขาก็ถูกใจแนวคิดที่ว่าเขียนโปรแกรมให้คอมพิวเตอร์เล่นแทนได้ หลายปีต่อมา พิธีกรวิทยุเห็นกีตาร์ข้างหลังเขาจึงถามว่ายังเล่นอยู่ไหม",
+   "ก็จับบ้างพอทำกายภาพบำบัดนิ้วครับ",
+   "[[H]] ลอกประโยคนี้ใส่ใบลา ครูถามว่าทำกายภาพทำไมต้องซื้อเหรียญเกมตู้สี่สิบเหรียญ",
+   "ว่าด้วยเวลาไปกลับของเพลงหนึ่งเพลง",
+   "อิโตะกับเพื่อนนักดนตรีต่างแดนบังเอิญใช้อุปกรณ์เหมือนกัน เลยนัดแต่งเพลงร่วมกัน เขาบันทึกท่อนของตนลงแผ่นฟลอปปีดิสก์ ส่งทางไปรษณีย์อากาศ เพื่อนเติมอีกท่อนแล้วส่งกลับ กว่าจะไปกลับหลายรอบจนจบเพลงก็ลืมความตื่นเต้นตอนเริ่มเสียแล้ว พอได้ลองเน็ตเร็ว ๆ ที่มหาวิทยาลัย เขาจึงรู้ว่าประหยัดเวลารอได้มากแค่ไหน",
+   "กินเวลาหลายเดือนเลยครับ",
+   "[[R]] ว่าสมัยนี้ส่งแค่วินาทีเดียว พอถามว่าเมื่อไรจะได้คำตอบ เขาก็พลิกกลับมาหน้านี้",
+   "ว่าด้วยโฆษณาเล็ก ๆ ชิ้นหนึ่ง",
+   "ราวปี 1988 หรือ 1989 อิโตะเป็นพนักงานมหาวิทยาลัย เวลาว่างทำเสียงด้วยคีย์บอร์ด ที่ร้านหนังสือเขาเห็นค่าโฆษณาย่อยในนิตยสารอเมริกัน KEYBOARD ไม่แพง จึงลงไปหนึ่งช่อง ทุกวันมีแฟกซ์หรือจดหมายทางอากาศมาถามราคาและสั่งซื้อสองสามฉบับ รวมรายรับแล้วพอจ่ายค่าโฆษณาพอดี",
+   "ขายเสียงทีเด็ดของผมครับ!",
+   "[[AB]] อ่านถึงคำว่า “พอดี” แล้วพับมุมหน้านั้นไว้",
+   "ไร่ข้าวโพดควรฟังดูอย่างไร",
+   "อาจารย์มหาวิทยาลัยต่างแดนเขียนมาถามอิโตะว่ามีเสียงไฟลามทั่วไร่ข้าวโพดผืนใหญ่ไหม เขาทำเสียงขึ้นเองแล้วส่งไป ได้จดหมายตอบว่าตรงใจเป๊ะ ใช้ในละครเพลงแล้ว ถ้าผ่านมาให้แวะหาด้วย ทั้งหมดนี้คุยกันเป็นภาษาอังกฤษ ทั้งที่เจ้าตัวบอกว่ารู้ภาษาแค่ระดับสอบเข้าเรียน",
+   "ภาษาอังกฤษมาทีหลังครับ",
+   "[[S]] ขอฟังแบบไม่สูญเสียรายละเอียด จะได้รู้ว่าไฟลามจากซ้ายไปขวาหรือใส่หูฟังกลับข้าง",
+   "ปัญหาเรื่องบริษัทหรือสินค้ามาก่อนกัน",
+   "เงินเยนแข็ง ยิ่งขายเสียงไปต่างประเทศยิ่งขาดทุน เพื่อนต่างแดนที่เคยแต่งเพลงกับอิโตะเริ่มขายเสียงตัวอย่าง เลยฝากเขาขายในประเทศด้วย เพื่อนส่งซีดีมาให้ก่อน ขายได้เท่าไรก็โอนเงินกลับไปเท่านั้น กลางวันทำงานประจำ เวลาว่างขายแผ่นให้เพื่อน ถึงปี 1995 งานช่วยเพื่อนก็โตจนต้องตั้งบริษัท",
+   "ก็เรียกได้ว่าตั้งบริษัทไปตามน้ำครับ",
+   "[[U]] ถามในกลุ่มว่าใครรับฝากขายบ้าง สิบคนถามค่านายหน้า อีกคนถามว่าจะได้หุ้นเท่าไร",
+   "ว่าด้วยเสียงเรียกเข้าสิบเยน",
+   "ราวปี 2001 ทีมคัดเสียงสามสี่ร้อยรายการจากราวหนึ่งล้านเสียงให้โหลดลงมือถือ เสียงละสิบเยน ยอดโหลดพุ่ง เมื่อก่อนมีแต่มืออาชีพซื้อเสียง บัดนี้คนธรรมดาก็ซื้อสักเสียงแล้วรอคนโทรหา",
+   "ธุรกิจนี้คุ้มจริง ๆ ครับ",
+   "[[AB]] พลิกไปบทที่สามแล้วคลี่มุมกระดาษที่พับไว้ให้เรียบ",
+   "ว่าด้วยการแจกเนื้อเพลงให้คณะประสานเสียง",
+   "ต้นศตวรรษที่ 21 ถ้าจะตั้งวงในคอมพิวเตอร์ มีทั้งเปียโน ไวโอลิน กีตาร์ เบส พอถึงคิวคนร้อง คณะประสานเสียงร้อง “อา” ได้ เปลี่ยนเป็น “อู” ก็ได้ แต่ยื่นเนื้อเพลงให้ก็จนปัญญา อิโตะฟังระบบสังเคราะห์เสียงร้องรุ่นทดลอง แม้ยังไกลจากอุดมคติแต่ก็เห็นหวังว่าจะร้องได้ทั้งเพลง เสียงเครื่องจักรที่โผล่บ้างกลับน่าสนใจ",
+   "ติดกลิ่นไซไฟนิด ๆ ก็น่าสนุกดีครับ",
+   "เดโมเมื่อวานของ [[R]] มีแค่เสียง “อา” เหมือนกัน เขาว่าซอฟต์แวร์แก้ได้ตั้งนานแล้ว เนื้อเพลงยังไม่มา",
+   "ข้อเสนอให้ตัดคำว่า “รุ่นมืออาชีพ”",
+   "ปี 2004 อิโตะเคยคิดชื่อหรูให้ VOCALOID ภาษาญี่ปุ่นตัวแรก ทำนองว่า “นักร้องเสมือน 2004 รุ่นมืออาชีพ” มานึกทีหลังยังขำ แค่ชื่อก็ขายไม่ออกแล้ว ในกล่องมีเสียงคนร้อง จึงยืมชื่อนักร้องต้นเสียง ให้พนักงานที่วาดการ์ตูนเป็นออกแบบตัวละคร MEIKO ขึ้นชั้นขายแบบนี้ เฉพาะในญี่ปุ่นก็ขายได้ราวสามพันชุด",
+   "รู้สึกยังไงก็ขายไม่ออกครับ (หัวเราะ)",
+   "[[L]] ลองตะโกนชื่อเดิมในคอนเสิร์ต พอถึงคำว่า “รุ่นมืออาชีพ” ท่อนฮุกจบไปแล้ว",
+   "รายงานการสำรวจชื่อนักร้องชาย",
+   "ถึงนักร้องคนที่สอง ทีมเปิดให้คนเสนอชื่อ มีตัวเลือกสองสามร้อยชื่อ ต้องให้คนต่างชาติออกเสียงง่ายและเขียนข้าง MEIKO แล้วดูเข้ากัน KAITO จึงชนะ ซอฟต์แวร์เสียงชายออกขายเดือนกุมภาพันธ์ 2006 อิโตะจำได้ว่าตอนนั้นขายได้ราวห้าร้อยชุด ไม่ได้หวังจะทัน MEIKO อยู่แล้ว แต่ยังน้อยกว่าที่คาด",
+   "ขายไม่ออกเลยครับ",
+   "ขอให้ [[L]] วงคำว่า “ตอนนั้น” เอาล่ะ พอแล้ว อย่าย้ำจนกระดาษขาด",
+   "จะไปหาเสียงสักเสียงที่ไหน",
+   "ตอนหาเสียงให้ฮัตสึเนะ มิกุ นักร้องบางคนกลัวซอฟต์แวร์แย่งงาน ทีมเลยหันไปหานักพากย์ แต่ไม่รู้จะติดต่อค่ายไหน พอดีเด็กใหม่ที่เพิ่งเข้าทำงานปีนั้นรู้วงการดี ทีมจึงขอยืมซีดีตัวอย่างเสียงตามคำแนะนำ คนรับผิดชอบนั่งฟังตั้งแต่เช้ายันค่ำ",
+   "เราเลยเปลี่ยนวิธีคิด หันไปมองนักพากย์ครับ",
+   "ขอให้ [[Z]] ขีดเส้นใต้ “เด็กใหม่ที่เพิ่งเข้าทำงานปีนั้น” ข้อสอบเข้ากลุ่มรอบหน้าจะออกตรงนี้",
+   "เริ่มจากคำสั่งซื้อใหม่ของซอฟต์แวร์เก่า",
+   "ปลายปี 2006 ขณะที่อิโตะกับทีมเริ่มคิดเรื่องมิกุ จู่ ๆ MEIKO ที่ออกมาสองปีแล้วก็มีคนสั่งเข้ามาอีก ทั้งออฟฟิศสงสัยว่าใครนึกถึงเธอ ที่แท้มีคนเอาเพลงเธอไปทำคลิปลง Niconico วันที่ 31 สิงหาคม 2007 มิกุออกขาย หลังจากนั้นอิโตะกับทีมเข้าเว็บดูทุกวัน เพลงแต่งใหม่ก็ฟัง เพลงเล่นมุกก็เสียดายเกินกว่าจะกดข้าม",
+   "ตอนแรกผมไม่รู้ด้วยซ้ำว่ามี Niconico",
+   "ขอให้ [[Z]] คืนสิทธิ์เข้ากลุ่มให้ท่านประธาน [[Z]] บอกว่าคืนได้ ขอดูภาพหน้าจอวันสมัครก่อน",
+   "ว่าด้วยคำขอบคุณ",
+   "นักวาดพบภาพตัวเองในคลิปมิกุโดยไม่เคยมีใครขอ อิโตะเล่าว่าทีมจึงทำ piapro ให้เจ้าของผลงานระบุเงื่อนไขเอง ต่อมาตอนไปบรรยายที่เกียวโต เขาเล่าถึงการส่งต่องานสร้างสรรค์ที่อยากเห็น",
+   "ผมอยากให้แฟน ๆ ที่สร้างผลงานขอบคุณกัน ส่งต่อความขอบคุณนั้นไปเรื่อย ๆ โดยไม่ต้องเกลียดกัน",
+   "ตอนแรกว่าจะพิมพ์หน้านี้แจกทั้งกลุ่ม คิดอีกที ขอส่งคำว่า “ขอบคุณ” ให้เพื่อนที่วาดปกก่อน",
+   "ว่าด้วยความสัมพันธ์ระหว่างเพลงที่สามกับเพลงที่ยี่สิบเก้า",
+   "รอบบ่ายของงานขอบคุณวันมิกุครั้งสุดท้ายในปี 2012 มิกุร้อง “SPiCa” จบแล้วโค้งลา คนดูเรียกชื่อเธอ เธอกลับมาร้องอีกสามเพลง คนดูก็ยังขออีก เพลงที่สาม “World is Mine” เลยกลับมาเป็นเพลงที่ยี่สิบเก้า หลังงานอิโตะนึกถึงห้าปีก่อน ตอนนั้นทั้งชื่อทั้งหน้าตายังไม่ลงตัว มีแค่เสียงเป็นท่อน ๆ รอให้ตัดต่อ",
+   "เอาแต่ตัดต่อเสียงไม่หยุด",
+   "[[AA]] ทำรายชื่อเพลงเสร็จแล้วพบว่าขาดไปหนึ่งเพลง งมหาตั้งนาน ที่แท้เปิดลบรายการซ้ำอัตโนมัติไว้ในตาราง",
+   "สติกเกอร์หนึ่งใบ สองสถานที่",
+   "ปี 2012 แฟนต่างแดนเขียนมาขอจัดงานพบปะ บัญชีทางการของมิกุช่วยชวนคน ส่วนผู้จัดได้สติกเกอร์มิกุพิมพ์ที่อยู่ Mikubook.com ไปแจก ทีมเคยคิดจะใส่เลขแต่ละใบ กลับบ้านกรอกเลขบนเว็บแล้วรับตราที่ระลึกว่ามาร่วมงาน ส่วนจะทำเงินอย่างไร อิโตะบอกว่าค่อยคิด",
+   "ไอเดียธุรกิจค่อยคิดทีหลังครับ",
+   "[[AF]] ถามแค่ว่า ถ้าสติกเกอร์เปลี่ยนมือ ใครนับว่าเคยไปงาน?",
+   "ปัญหาว่าจะส่งมิกุไปที่ไหน",
+   "จัด MIKU EXPO ครั้งแรกที่ไหนดี? ทีมให้แฟนทั่วโลกโหวต ได้กว่าหนึ่งแสนเสียง ทั้งจองสถานที่ ทำวีซ่า จัดอาหารหลังเวที ต้องทำเองหมด สิบปีต่อมาอิโตะยังจำคิวงานแรกปี 2014 ที่ยาวออกไปนอกงานได้ บางคนดัดชุดพื้นเมืองเป็นชุดมิกุ บางคนหาเสื้อยืดเขียวอมฟ้าสีเดียวกับผมมิกุมาสวมหัว",
+   "พวกเราลงมือทำเองทุกอย่างครับ",
+   "[[W]] รื้อตู้จนเจอตัวที่สีตรงเป๊ะ [[U]] รีบคว้ามือไว้ นั่นรุ่นแรกยังไม่แกะซองเลยนะ!",
+   "เล่นเปียโนต้องเขียนจดหมายถึงโรงงานไหม?",
+   "อธิการบดีถามเรื่องการสร้างผลงานต่อยอดจากมิกุ อิโตะชวนคุยถึงเปียโน คนแต่งเพลงด้วยเปียโน ก่อนออกเพลงใครจะเขียนไปขออนุญาตโรงงานเปียโนก่อน? เขามองมิกุจากมุมคนทำเพลง จึงอยากให้เจ้าของผลงานตัดสินใจเองว่าจะสร้างสรรค์อะไรต่อไป",
+   "ฮัตสึเนะ มิกุเป็นซอฟต์แวร์ทำเพลง จะเรียกว่าเครื่องดนตรีชิ้นหนึ่งก็ได้ครับ",
+   "[[Z]] ลบช่องโรงงานเปียโนจากใบสมัครเข้ากลุ่มคืนนั้น เช้าวันถัดมาใส่กลับ อยากรู้ว่าใครตั้งเสียงเปียโน",
+   "ว่าด้วยการลงมือสร้างสรรค์",
+   "ถ้าถามนักศึกษาตรง ๆ ว่าอยากเปิดบริษัทไหม อิโตะคาดว่าคงโดนปฏิเสธทันควัน เลยเปลี่ยนคำถาม ดนตรี หนัง เต้น มีอะไรที่ทำแล้วลืมเวลาไหม? ลองทำสักนิด เอาให้คนอื่นดู พอคนดูชอบเราก็อยากทำอีก พอเริ่มคิดว่าจะเอาอะไรมาเลี้ยงงานให้ไปต่อได้ ความคิดเรื่องเปิดบริษัทอาจตามมาเอง",
+   "การตั้งธุรกิจเป็นเพียงผลที่ตามมาครับ",
+   "[[R]] เปลี่ยนชื่อกลุ่มจาก “คณะกรรมการเตรียมผลิตเพลงต้นฉบับ” เป็น “ใครว่างฟังแปดห้องนี้บ้าง” เป็นครั้งแรกตั้งแต่ตั้งกลุ่มที่ไฟล์ในกลุ่มมีเสียง",
+   "ว่าด้วยความขัดแย้งในเสียงร้อง",
+   "กีตาร์ไฟฟ้าเคยเสียเปรียบกีตาร์โปร่งตรงเสียงแตก แต่นักดนตรีร็อกกลับหลงรักเสียงแตกนั้น พอพูดถึง AI สร้างเนื้อหา อิโตะก็นึกถึงเส้นทางเสียงร้องสังเคราะห์ เดิมอยากให้คอมพิวเตอร์ร้องแทนคน คนฟังกลับรักกลิ่นเครื่องจักรเล็ก ๆ ที่คอคนไม่มี แล้วเสียงถัดไปจะเป็นอย่างไร? เขายังรอฟัง",
+   "สิ่งที่คนอยากให้ AI สร้างสรรค์ จำเป็นต้องเหมือนฝีมือคนเสมอไปหรือครับ?",
+   "[[K]] ส่งปรู๊ฟคืนพร้อมรอยแก้แห่งเดียว [[Y]] เขียนว่า “ตรงนี้พอจะได้ยินร่องรอยเสียงสังเคราะห์” [[K]] ขีดฆ่า “พอจะ” แล้วเขียนแทนว่า “โชคดีที่”"
+  ],
+  "misheard": "ชี้ร้านไหน",
+  "stories": {
+   "A": "คืนเปิดคลิปเก่า [[A]] บอกในกลุ่มว่าท่อนสองจะมีคอมเมนต์ลอยมาว่า “พรุ่งนี้สอบ ฟังจบแล้วนอน” [[B]] ถามว่าสอบเป็นไง [[A]] ตอบว่าผ่านหวุดหวิด พอถึงท่อนสอง มีข้อความใหม่ลอยตามบรรทัดเก่า “ผมก็สอบพรุ่งนี้ รุ่นพี่อวยพรให้ด้วย”",
+   "B": "กลุ่มรับน้องเร่ง [[B]] ส่งคลิปโปรโมต สิบห้าวินาที นักร้องแดงกับฟ้าหมุนหนึ่งรอบ ท้ายคลิปต่อหัวพอดี [[A]] ดูแล้วบอกสองนาทีแรกสดใหม่ดี หลัง ๆ ซ้ำไป ตัดให้สั้นหน่อย [[B]] แคปลงสรุปกิจกรรมช่อง “เวลารับชมเฉลี่ยต่อคน”",
+   "C": "กลุ่มขอปกวารสารชมรม [[C]] ส่ง “แบบฝึกหัดแคลคูลัส” มา [[T]] ถามว่าผิดกลุ่มไหม [[C]] ให้เปิดรูปใหญ่ เป็นปกหุ้มใช้ได้สองด้าน พลิกอีกข้างถึงเจอนักร้อง วันนั้นมีคนทักส่วนตัวขอซื้อแค่ปกเจ็ดคน เจ็ดขนาด",
+   "D": "กลุ่มให้ [[D]] ทำซับเพลงคู่ในเกม สองสาวเพิ่งทะเลาะกัน เนื้อร้องแยกซ้ายขวาตามสีประจำตัว [[Q]] ถามว่าทำไมบรรทัดสุดท้ายเบียดกัน [[D]] ตอบว่า “ข้ามฉากคืนดีกันอีกแล้วสิ เขากอดกันแล้วจะให้ซับแยกบ้านอยู่อีกเหรอ?”",
+   "E": "ใบสมัครชมรมดนตรีของ [[E]] เว้นช่องเพลงโปรดไว้ [[Z]] ถามในกลุ่มว่าบอกชื่อไม่ได้สักเพลงเหรอ [[E]] ตอบ “ถ้ารู้ชื่อก็หาเองได้สิ เพลงโปรดที่ร้องว่า ‘ชี้ร้านไหน’ น่ะหามาเจ็ดปีแล้ว ที่นี่ฮัมให้ฟังได้ไหม?” สิบนาทีต่อมาใบสมัครมีปุ่มอัปโหลดเสียง",
+   "F": "ปฐมนิเทศสองชั่วโมง คืนนั้น [[F]] ลงสารบัญคลิปย้อนหลัง นาทีที่แปด ไลฟ์เปิดตัว นาทีที่สามสิบหก ดราม่า อีกครึ่งนาที ขอโทษ สองนาทีสุดท้าย จบการศึกษา [[AC]] ถามว่าใครจบ [[F]] ส่งคลิปประธานชมรมเร่งเลิกประชุม พรุ่งนี้เช้าต้องสอบป้องกันวิทยานิพนธ์",
+   "G": "คืนก่อนยกตู้เก่าออก [[G]] เปลี่ยนชุดตามที่ขาประจำสมัยก่อนชอบทีละชุด [[H]] ถ่ายลงกลุ่ม ผ่านมาสิบปียังจำได้ว่าชุดไหนของใคร พอเป็นกางเกงว่ายน้ำ ผ้าพันคอ หมวกเชฟ บัญชีที่เงียบมาแปดปีก็โผล่มา “หมวกผิดใบ”",
+   "H": "มอเตอร์ไซค์ [[H]] สตาร์ตไม่ติด เลยรับปากไปสอนเกมดนตรีที่ร้านเก็บเงินซ่อม [[G]] บอกมีงานได้เงินเร็วกว่า ขี่รถส่งของ จบงานรับเงิน [[H]] ถือหมวกกันน็อกไปเอากุญแจรถสำรอง [[G]] ยื่นจอยเกมให้ คืนนั้นเงินครบ ช่างถามว่าถอนออกจากเกมได้ไหม",
+   "I": "หลังงานฉาย [[I]] ส่งตารางจับเวลาร้องของนักร้องเสมือนทั้งหกลงกลุ่มตามเคย [[L]] ท้วงว่าเจ๊ยังมีอีกทั้งท่อน พอย้อนดู บนเวทีเจ๊ยื่นไมค์ให้คนดู ในโรงมี [[L]] คนเดียวที่ร้องต่อได้ ตารางเลยเพิ่มแถวที่เจ็ด",
+   "J": "[[J]] ชวนกลุ่มเกมตู้กับกลุ่ม PJSK มานัดเจอกัน [[D]] อยากคุยเนื้อเรื่องต่อหน้า [[I]] พกการ์ดนักร้องเสมือนมาแลก พนักงานถามจะให้เตรียมกี่ที่ [[J]] กางรายชื่อสองกลุ่ม นับรูปโปรไฟล์ ให้แต่ละคนบอกชื่อในอีกกลุ่ม สุดท้ายยกเลิกที่จองไปครึ่งห้อง",
+   "K": "[[K]] ฝันว่าแบกนักร้องนำหนีออกมา เฝ้าประตูจนมือที่กำผ้าห่มของเธอค่อย ๆ คลาย ได้ยินชื่อชัดตอนใกล้ตื่น ตอนกลางวันคนที่เถียงในกลุ่มว่าเธอแย่งที่นักร้องคนโปรดบนโปสเตอร์ก็คือตัวเอง [[K]] ลบข้อความยาวที่ยังพิมพ์ไม่จบ แล้วถามว่าใครมีเพลงเดี่ยวเธอบ้าง",
+   "L": "กลุ่มจัดงานฉายจะพิมพ์บัตรที่ระลึกลายตัวโปรดแต่ละคน [[L]] ส่งรูปหมู่หกคน โดนตีกลับสองที ครั้งที่สามยังรูปเดิม “ไม่มีรูปเดี่ยวเหรอ?” “มีสิ ตั้งใจถ่ายตอนเขาร้องเดี่ยวเลย” ตามมาด้วยรูปท้ายทอยหกคนแถวหน้า",
+   "M": "ในกลุ่มคุยกันถึงเพลงนักร้องเสมือนภาษาต่างประเทศเพลงแรกที่ท่องได้ [[M]] เพิ่งฮัมท่อนแรกภาษาจีนในห้องเสียง คนในครัวก็ร้องต่อจนจบฮุก ทุกคนขอฟังเรื่องคุณแม่เข้าด้อม แม่เดินเช็ดมือมา “สามปีตอนมัธยมต้นเขาตั้งเพลงนี้ปลุกทุกเช้า ตัวเองไม่เคยตื่นเลยสักครั้ง”",
+   "N": "เถียงกันสองคืนว่าเอนจินเสียงร้องไหนนับเป็นครอบครัวเดียวกัน [[N]] เลยให้สี่เอนจินผลัดกันร้องแล้วให้โหวตแบบไม่บอกชื่อ ผู้ชนะคือเสียงผู้ชายนับ “หนึ่ง สอง สาม สี่” ตอนต้น มีคนถามซื้อคลังเสียงที่ไหน “เขานอนเตียงชั้นบน เดี๋ยวตื่นแล้วจะถามให้”",
+   "O": "[[O]] ดูแลกลุ่มแฟนนักแต่งเพลง ใครเงียบสามเดือนติดโดนเชิญออก พอล้างกลุ่มเสร็จ นักแต่งเพลงคนโปรดส่งคำขอเป็นเพื่อนมา “โทษที ช่วงนี้ปั่นอัลบั้มใหม่” วันนั้นกฎกลุ่มมีเชิงอรรถเพิ่มว่า ออกเพลงหนึ่งเพลงให้นับเป็นคุยเก้าสิบวัน",
+   "P": "ในกลุ่มฮิตรูปแมวหลับพร้อมคำว่า “รอลิงก์ต้นฉบับ” [[P]] ทนรูปแตกจากการส่งต่อไม่ไหว รื้อแชตหกปีจนเจอรูปต้นฉบับ แอดมินถามใครถ่าย “ผม” แล้วแมวล่ะ? [[P]] เปิดกล้อง แมวยังนอนที่เดิม",
+   "Q": "กลางงานฉายเสียงหาย สาวแถวหลังร้องโน้ตสูงต่อจนจบท่อน เลิกงาน [[Q]] ถามทั่วกลุ่มว่านักร้องคัฟเวอร์คนนี้ไลฟ์ที่ไหน เที่ยงคืนเจ้าตัวตอบ “ปกติสี่ทุ่ม ในห้องน้ำ แม่เคาะประตูเมื่อไรก็จบไลฟ์”",
+   "R": "เพลงชมรมเลทมาหนึ่งเดือน [[R]] ส่งเดโมเสียที ฮุกมีแปดคนผลัดกันร้องว่า “เสร็จยัง” คนละจังหวะ น้ำเสียงไม่ซ้ำ ประธานทึ่งว่าจูนกี่รอบ “เจ็ดคนแรกไม่แตะเลย เสียงพวกคุณทวงงาน คนสุดท้ายแม่ถามว่าอาบน้ำเสร็จยัง ตัดนิดหน่อย”",
+   "S": "เริ่มฉายปุ๊บ [[S]] ก็ทักว่าเสียงสะท้อนขวาช้าไปสองจังหวะ ช่างถอดสายลำโพงขวาออก เสียงยังอยู่ ทั้งคู่แนบหูฟังกำแพงครึ่งเพลงแล้วไปเคาะห้องข้าง ๆ “ฉายคอนเดียวกันเหรอ? ช่วยเลื่อนไปข้างหน้าสองจังหวะได้ไหม?”",
+   "T": "[[T]] ส่งภาพวาดยาวลงกลุ่ม คู่โปรดอยู่ซ้ายสุดกับขวาสุด คนถามว่าเลิกจิ้นแล้วเหรอ วันจัดงานพอพันภาพรอบเสากลางโถง สองคนจับมือกันพอดี กลุ่มเร่งขอรูปคู่ด้านหน้า [[T]] ส่งภาพซูมรอยต่อ สิบนิ้วประสานกัน",
+   "U": "เข็มกลัดที่สั่งรวมเหลืออันเดียวไม่มีใครเอา [[U]] เลยเก็บไว้ทับแผ่นกันกระแทกที่ชอบม้วนกลับตอนแพ็ก ติดรูปพัสดุครบสี่สิบรูปในกลุ่ม คืนนั้นจู่ ๆ สามคนเสนอราคาสูง [[U]] ถามว่าทำไมถึงอยากได้ “น้องบ้านเราถ่ายรูปคู่กับน้องคนนั้นก่อนออกเดินทางไง”",
+   "V": "ฉายคอนจบสิบนาทีแล้ว [[V]] ยังบอกในกลุ่มว่าอย่าเพิ่งกลับ ห้องข้าง ๆ ยังตะโกนอังกอร์ ต้องมีฉากพิเศษแน่ [[AB]] แง้มดู จอดำทั้งสองห้อง ซ้ายเงียบขวารับ ขวาเงียบซ้ายรับ ในที่สุดกลุ่มข้าง ๆ ก็ทักมา “ฝั่งพวกคุณนักร้องกลับออกมากี่รอบแล้วเนี่ย?”",
+   "W": "งานรถอิตาฉะใกล้เลิก [[W]] ตามหาป้ายข้างรถสองแผ่นในกลุ่มอย่างร้อนใจ [[AA]] ขุดคลิปตอนบ่ายมาซูมจนเห็นคนยกป้าย [[W]] ขอถอยอีกสิบวินาที ฟังว่าใครสั่ง พอเร่งเสียงก็ได้ยินเสียงตัวเอง “ฝากเก็บสองแผ่นนี่เข้าท้ายรถผมหน่อย บังมุมถ่ายรูป”",
+   "X": "หลังปิดเซิร์ฟแปดปี [[X]] เปิดโหมดฝึกเกมดนตรีเก่าได้แล้ว กลุ่มเร่งขอคลิป เขากลับถามว่าจำได้ไหมว่าเลือกเพลงแล้วค้างแวบหนึ่งหรือเปล่า [[G]] เจอคลิปอัดจอสมัยนั้น ค้างจริง ครึ่งชั่วโมงต่อมา [[X]] ลงบันทึกอัปเดต “แก้ปัญหาเกมเริ่มทันทีหลังเลือกเพลง”",
+   "Y": "[[Y]] รวมบทสัมภาษณ์ประธานเป็นเล่มส่งให้กลุ่มวิจารณ์ [[R]] ว่ามีเวลาขนาดนี้ประธานคงอยากให้ลองแต่งเพลงเอง ตีสอง [[Y]] ส่งเพลงแรกในชีวิตมา ทุกคนเร่งขอเนื้อ เขาอึกอักอยู่นาน “ช่วยสอนวิธีเขียนอ้างอิงบทที่สิบเจ็ดก่อนได้ไหม?”",
+   "Z": "น้องใหม่ถามว่าสาวหมุนต้นหอมในคลิปชื่ออะไร [[Z]] ตอบ “ลองค้นเองสิ” [[AA]] ค้นจริง เจอกระทู้ถามเหมือนกันเป๊ะเมื่อสิบกว่าปีก่อน รูปคนตั้งคุ้นมาก [[Z]] จ้องภาพหน้าจอสักพักแล้วไปหาเพลย์ลิสต์มือใหม่ที่คนอื่นเคยส่งให้ตัวเองตอนนั้นมาให้",
+   "AA": "[[AA]] ซ่อมเสียงงานฉายครั้งแรก ตัดเสียงผัดกับข้าวชั้นล่าง เสียงเลื่อนเก้าอี้ข้าง ๆ เสียงอังกอร์หลงคีย์แถวหลังออกหมด กลุ่มฟังแล้วไม่มีใครยอมรับไฟล์ ต้องส่งต้นฉบับอีกรอบ มีคนเลื่อนไปตอนของลงกระทะ “ฟังสิ ตรงนี้พวกเราเพิ่งมาถึง”",
+   "AB": "งานรวมแฟนที่ [[AB]] จัด เคาน์เตอร์ขายบัตรเงียบจนคนขายหาว แต่ตอนถ่ายรูปหมู่ เจ้าของรถอิตาฉะกับคอสเพลเยอร์ที่ได้บัตรฟรีเบียดกันเต็มเฟรม กลุ่มถามผู้จัดหายไปไหน ช่างภาพส่งต้นฉบับก่อนครอปมา ถึงเห็นเขานั่งยอง ๆ มุมภาพ ดันลังสินค้าที่เต็มปรี่ออกนอกเฟรม",
+   "AC": "[[AC]] อยากนัดทุกฝ่ายมาเคลียร์ใจ แค่เลือกที่นัดก็ทะเลาะกันอีกรอบ พอข่าวรถไฟใต้ดินขึ้นราคา ทุกฝ่ายกดถูกใจให้กัน “สรุปฉันต้องซื้อตั๋วไปฟังแกด่าด้วยเหรอ?” [[AC]] รีบเปิดโหวต มติเอกฉันท์ครั้งแรกในประวัติกลุ่มคือ กลับมาทะเลาะออนไลน์",
+   "AD": "[[AD]] ส่งโปสเตอร์ฉลองที่เหลือแค่ขอบไปกลุ่มข้าง ๆ วันนี้วันเกิดคนในรูปโปรไฟล์เพื่อนแต่เจ้าตัวเงียบ คนข้างเขาตอนตัดเค้กในรูปกลับเป็นเมนใหม่ เถียงกันว่าฉลองให้ใครจนนักวาดมาเอง [[AD]] ถึงใส่ตรงกลางคืน บนเค้กพิมพ์บัตรพนักงานของเพื่อน เขาฉลองวันเกิดให้อายุงานตัวเอง",
+   "AE": "เถียงกันถึงตีหนึ่งว่าควรแนะนำเวอร์ชันไหนให้มือใหม่ [[AE]] บอกว่าฟังครบแล้ว ทุกคนกลั้นหายใจรอ เขาถามว่าใครจัดเพลงสามต่อจากเพลงสอง ช่วงหายใจต่อกันสวยมาก แอดมินเลื่อนแชตย้อนห้าชั่วโมง เพลงเรียงตามขนาดไฟล์",
+   "AF": "[[AF]] โชว์เสื้อฮัปปิแดงที่ซื้อมาแพงลิ่ว ซูมลายหลังแล้วชวนจัดโต๊ะตามลำดับเข้าด้อม เจ้าของเดิมอยู่มานานถามว่ารวมอายุเสื้อด้วยไหม แอดมินบอกรวม พอผังที่นั่งออก [[AF]] รีบทักแอดมินส่วนตัว “ย้ายผมกับเสื้อไปโต๊ะเดียวกันได้ไหม?”"
+  },
+  "data": {
+   "A": [
+    "รุ่นเก๋า Niconico",
+    "เข้าด้อมยุครุ่งเรืองรอบแรก ฟังเพลงเก่าเป็นหลัก จำมุกเก่าเว็บ N ได้เพียบ ในคอมยังเก็บ MV ภาพแตกไว้เป็นชุด สำหรับเขา DECO*27 คือรุ่นกลาง",
+    "เปิดมาก็ถามว่าเข้าด้อมเพราะ “Melt” หรือ “World is Mine” พอบอกว่าไถเจอ “Mesmerizer” เขานิ่งไปนิดแล้วเริ่มเล่าตั้งแต่ระบบสมัครสมาชิกเว็บคอมเมนต์ลอย",
+    "ในรายการโปรดมีคลิปชื่อ “ภาพคมชัดสูง” กดแล้วได้ 360p เปลี่ยนเป็นฉบับกู้ภาพ HD ให้ก็ไม่พอใจ ต้นฉบับวินาทีนี้ต้องมีต้นหอมประกอบจากตัวอักษรลอยจากขวา",
+    "เด็กสมัยนี้รู้จัก ryo กันสักกี่คน?",
+    "เพลงโวคาลอยด์สมัยก่อนถึงมีจิตวิญญาณ",
+    "คิดถึงยุคไร้ธุรกิจ ไร้สงครามแฟนคลับ ไร้เกมมือถือ ส่วนตอนนั้นมีแฟนคลับตีกันไหม เขาเลือกจะลืม",
+    "เพลงที่คนอื่นขุดจากกรุ คุณเรียกว่า “เพลงใหม่ช่วงนี้”"
+   ],
+   "B": [
+    "เด็กโวคาลอยด์เจนอัลฟา",
+    "เข้าด้อมช่วง “Mesmerizer”, “Tetris” และ “Dai Dai Dai Dai Daikirai” กำลังดัง มีแววจิ้นมิกุ × เทโตะ มือถือเต็มไปด้วยมีมคู่นี้",
+    "[[A]] ส่ง MV เก่ามาให้ จ้องภาพนิ่งสี่นาที ลากแถบเวลา เปลี่ยนไปใช้เน็ตมือถือ แล้วถามเบา ๆ “พี่ ฝั่งพี่ภาพมันขยับไหม?”",
+    "หาเพลงด้วยการไถ จำด้วยมีม รู้ว่าใครวาดสาวแดงฟ้าหมุนคู่กัน ใครสลับซ้ายขวา ถามว่าเคยดูคลิปต้นฉบับไหม ดูเก้ารอบติด ตอนนี้ไล่แกะสีหน้าทีละเฟรม",
+    "เพลงนี้แก่กว่าฉันอีกเหรอ?",
+    "ทำไมเพลงที่พี่ว่าไม่มีแอนิเมชัน?",
+    "เจอโวคาลอยด์ทาง Reels, TikTok, YouTube Shorts รู้จัก GUMI, คาไอ ยูกิ, KAFU และซุนดามง แต่ยุคทองที่ [[A]] พูดถึงไม่ได้ผูกพันอะไรด้วยเลย",
+    "คนอื่นจำเพลงจากอินโทร คุณจำจากเฟรมที่เทโตะหันหน้า"
+   ],
+   "C": [
+    "สายโดจินตัวละคร",
+    "รู้จักฮัตสึเนะ มิกุจากเว็บโดจินเป็นหลัก รู้จักโปรดิวเซอร์ไม่กี่คน แต่นักวาดจำแม่น อาจรู้จักยูซึกิ ยูคาริกับเมกุริเนะ ลูกะ เคยฟัง “Rabbit Hole” เพราะคลิปการ์ตูนสั้นอันนั้น",
+    "มีคนส่งรูปเหลือแค่ครึ่งแขนเสื้อมาถามที่มา [[A]] เปิดลิสต์เพลงเก่า [[T]] ไล่ดูนักวาดที่ติดตาม [[C]] บอกชื่ออาร์ตบุ๊ก เลขบูธ และเหตุการณ์ก่อนกับหลังหน้านี้ครบแล้ว",
+    "นัดเจอกันครั้งแรก บอกให้เอาเล่มโปรดมาแลกกันดู ไปถึงงานถึงรู้ว่าหมายถึงโน้ตบุ๊ก สองเล่มที่หิ้วมานอนในกระเป๋าทั้งวัน ขากลับ [[E]] ขึ้นรถขบวนเดียวกัน",
+    "อ้าว ตัวนี้ร้องเพลงได้ด้วยเหรอ?",
+    "ชื่อโปรดิวเซอร์ต้องค้น นักวาดเปลี่ยนบัญชีสามรอบก็ยังจำได้"
+   ],
+   "D": [
+    "สายตัวละครออริจินัล Project SEKAI",
+    "เข้าด้อมผ่าน PJSK จำตัวละคร นักพากย์ ยูนิต การ์ดอีเวนต์และคู่จิ้นได้หมด รู้จักเพลงเยอะแต่ชื่อคนแต่งไม่แน่ บางทีสับสนเพลงแต่งให้เกม เพลงเก่าที่เกมเอามาลง และเพลงคัฟเวอร์",
+    "คนอื่นเปิดเพลงใหม่ฟังทำนอง เขาลงสีเนื้อเพลงแยกตัวละคร สองบรรทัดละประธานไว้ก็พอให้เขากับเพื่อนร่วมเมนปะติดปะต่อเส้นรักข้ามสามอีเวนต์ยูนิต",
+    "[[P]] แก้ปีที่ลงเพลงครั้งแรก เขาขอบคุณแล้วกลับไปเติมในฟิคว่าตัวเอกทั้งสองต่างคนต่างเคยฟังต้นฉบับตั้งแต่เด็ก [[P]] เผลอถามว่าฉากนี้อยู่อีเวนต์ไหน ตั้งแต่นั้นต่างคนต่างแขวนอีกฝ่ายคนละกลุ่ม",
+    "นี่เพลงของไนต์คอร์ดตอนตีหนึ่งไม่ใช่เหรอ?",
+    "ทำไมมิกุคัฟเวอร์เพลงเมนฉัน?",
+    "คู่นี้ไม่มีอะไรในเรื่องรองรับเลย!",
+    "[[A]] เห็นหน้าแล้วความดันขึ้น",
+    "ได้ยินประสานเสียงทีเดียว คุณจับคำใบ้จากยี่สิบบทก่อนได้ครบ"
+   ],
+   "E": [
+    "แฟนมิกุผ่านเน็ต",
+    "แทบรู้จักแค่ฮัตสึเนะ มิกุ เคยฟัง “Senbonzakura” เพลงหมุนต้นหอมกับ “KING” คิดว่า “มิกุเป็นซอฟต์แวร์” คือความรู้ขั้นสูง ใครคุยเรื่องตัวละครต้องโผล่มาสอน",
+    "สุ่มเกิดตามช่องคอมเมนต์ เห็นหางคู่เขียวอมฟ้าก็พิมพ์ “รักแรกวัยเด็ก” มีคนบอกว่าคนละตัวก็รับได้ทันที “แต่เหมือนอยู่นะ”",
+    "ถามเพลงโปรดก็ฮัมสิบกว่าวินาที [[A]] ว่าผิดคีย์ [[B]] ว่าผิดความเร็ว [[Q]] ยืนยันว่าเหมือนคัฟเวอร์หนึ่ง สุดท้าย [[E]] หาเจอในอัลบั้มมือถือ เป็นคลิปเปิดร้านทำผม มุมขวาล่างมีลุงประกาศโปรดัดย้อม",
+    "อ๋อ มิกุ! เคยฟังอันที่ร้องว่า “ชี้ร้านไหน”",
+    "มิกุก็แค่ซอฟต์แวร์ไม่ใช่เหรอ?",
+    "น่าจะคุยกับ [[C]] ได้ยาว",
+    "คุณรู้จักมิกุ แต่มิกุอาจยังนึกไม่ออกว่าคุณฮัมเพลงอะไร"
+   ],
+   "F": [
+    "คนดูวีทูบเบอร์",
+    "“เมนเรารุ่นสาม ดูของที่เพิ่งรับมาเมื่อวานสิ!”",
+    "อยู่กลุ่มสองสัปดาห์ยังไม่มีใครส่งคลิปตัด ทุกคนฉลองครบรอบเดบิวต์ พอถามว่าคืนนี้มีไลฟ์เปิดชุดใหม่ไหม ได้รูปหกชุดไม่ซ้ำกันทันที",
+    "[[G]] บอกต้องปลดล็อกชุดก่อน [[F]] ถามต้องเปย์กี่บาท [[G]] ว่าผ่านระดับปกติรอบเดียวพอ ทั้งคู่อ่านบทสนทนานี้อยู่นานก่อนสรุปพร้อมกันว่าทีมงานฝั่งโน้นเล่นใหญ่จริง ๆ",
+    "ทำไมพวกเธอไม่ดูไลฟ์?",
+    "มิกุไม่ได้ไลฟ์มานานแค่ไหนแล้ว?",
+    "เข้าผิดกลุ่มตั้งแต่ต้น",
+    "เข้าผิดกลุ่ม แต่เป็นคนเดียวที่จำได้ว่ามีคนขอให้หาชื่อเพลง"
+   ],
+   "G": [
+    "รุ่นเก๋า Project DIVA",
+    "เข้าทาง Project DIVA บน PSP, Vita, PS3, PS4 หรือเกมตู้ รู้ทั้งโมดูล MV ชาร์ตและผังปุ่ม เล่าความต่างของ Future Tone กับ Mega39’s ได้ทั้งคืน",
+    "สาธิตอิสระในเกมด้วยชุดมาสคอตต้นหอมใน “Romeo and Cinderella” แล้วเปลี่ยนตัวเอก “World is Mine” เป็น KAITO ใส่กางเกงว่ายน้ำ คุณหัวเราะ เขาบอกเดี๋ยว ยังไม่ได้ใส่แว่นดำ",
+    "PSP ในลิ้นชักเปิดไม่ติดนานแล้ว ปุ่มขวาสี่ปุ่มกดแล้วสัมผัสไม่เหมือนกันสักปุ่ม ถามว่าปุ่มไหนพัง เขาบอกปุ่มทิศทางก็ตีได้ สลับสองมือสิ",
+    "SEGA จะออก Project DIVA ภาคใหม่เมื่อไร?",
+    "ใช้เอนจิน FT เปลี่ยนแค่โมเดลก็เอา",
+    "ถ้ามีซอร์สโค้ดทำเองยังได้",
+    "ไม่ชอบมือถือเพราะไม่มีแรงตอบกลับเหมือนปุ่มจริง",
+    "ภาคใหม่ยังไม่มา เพื่อนที่เคยเล่นด้วยกันมีครอบครัวแล้ว"
+   ],
+   "H": [
+    "สายติดเกมตู้ดนตรี",
+    "เจอเพลงโวคาลอยด์ผ่าน maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin หรือ SOUND VOLTEX จำเพลงด้วย BPM ค่าความยากจริง แพตเทิร์น คนทำชาร์ต จุดพลาดและเปอร์เซ็นต์",
+    "ที่ร้านปิ้งย่าง คุณฮัมครึ่งเพลงเขาบอกไม่เคยฟัง วางตะเกียบแล้วลูบขอบโต๊ะเป็นวงจากซ้ายไปขวา เขาเงยหน้าพรวด “อ๋อ! ตรงนี้แหละที่ทำหลุด SSS+ เมื่อวาน!”",
+    "วันถัดมาชวนไปฟังเพลงใหม่ ถึงร้านซื้อถุงมือก่อน ยืนรอหน้าเครื่องซักผ้าสี่สิบนาที พอถึงคิวเลือกเพลงที่คุณฟังมาแปดปี วันนี้เพิ่งเข้าเกม ชาร์ตม่วงยังไม่มีใครลอง\n\nรอคิว maimai อยู่ก็หยิบมือถือเล่น PJSK หนึ่งตา คุณถามว่า [[J]] ที่นัดไว้ด้วยกันไปไหน เขาเงยหน้า “แอดผมบัญชีไหนไว้นะ?”",
+    "ชอบเพลงโวคาลอยด์เพลงไหนที่สุด?",
+    "“การหายตัวไปของฮัตสึเนะ มิกุ”",
+    "ทำไม?",
+    "เพราะตียาก",
+    "แล้วเนื้อเพลงล่ะ?",
+    "เพิ่งอ่านทีหลัง",
+    "ฟังเพลงแล้วมือนิ่งไม่ได้ โต๊ะกินข้าวโดนฟูลคอมโบไปแล้ว"
+   ],
+   "I": [
+    "สาย Virtual Singer ใน PJSK",
+    "เล่นเพื่อมิกุกับนักร้องเสมือนอีกห้าคน สนการ์ดใหม่ ชุดใหม่ 3DMV และเวอร์ชัน Virtual Singer ทำตาราง Excel วัดปริมาณมิกุในเพลงแต่ละยูนิต",
+    "ทีเซอร์เพลงใหม่มา [[D]] แคปจังหวะสองตัวละครสบตากัน [[I]] แยกหูฟังซ้ายขวาฟังสามรอบ ยืนยันว่าเสียง “อา” ขวาคือลูกะ วันถัดมาฉบับเต็มยืนยันว่าเป็นกีตาร์",
+    "เพื่อนแนะให้ลบตาราง จะได้ไม่โมโหทุกวัน พอลบจริงคนกลุ่มเดิมรีบถามว่ากู้ได้ไหม พรุ่งนี้วันเกิด MEIKO ต้องการไทม์โค้ดตอนกล้องจับเธอเดี่ยว ๆ ด่วน",
+    "ถามคำเดียว มิกุได้ร้องกี่บรรทัด?",
+    "เพลงนี้ไม่มีหกคนนั้นเลยเหรอ?",
+    "รอบนี้มีแต่ตัวละครเกมสี่คนอีกแล้ว?",
+    "เอาต้นฉบับลงด้วยได้ไหม?",
+    "[[D]] ว่าเขาไม่เคารพตัวละครเกม [[A]] ว่าเขาเอาเงินไปให้ PJSK ไม่ถูกใจสักฝั่ง",
+    "เมนคุณร้องสองบรรทัดครึ่ง ครึ่งบรรทัดก็นับ ในตารางเขียนไว้"
+   ],
+   "J": [
+    "สายแข่ง PJSK",
+    "เกมเดียวกับ [[D]] และ [[I]] แต่แทบคุยกันไม่รู้เรื่อง ไม่อ่านบท ไม่จิ้น ไม่รู้ใครร้อง ไม่จำวันเกิด สนแค่ AP, FC, แรงก์ ค่าหน่วง รีเฟรชเรตและอันดับ",
+    "วันเปิดเทอมรูมเมตเห็นแผ่นกันลื่น ปลอกนิ้ว พัดลมจิ๋วกับแป้งฝุ่นบนโต๊ะ ไม่กล้าถามว่ากลางคืนทำอะไร พอปิดไฟก็ได้ยิน แตะ ๆ ๆ ๆ ๆ เงียบ “เวร โน้ตสุดท้ายได้ GREAT”",
+    "คืนจบศึกชิงอันดับ สุ่มเจอ “Hitorinbo Envy” อินโทรดังปุ๊บมือตบอากาศทันที ฟังถึงท่อนที่เกมตัดออก เพิ่งรู้ว่าเพลงนี้ยาวขนาดนี้",
+    "อีเวนต์นี้ของยูนิตไหน?",
+    "ไม่รู้",
+    "แล้วปั่นอันดับทำไม?",
+    "ป้ายชื่อสวย",
+    "เวลาถกเกมตู้กับมือถือใครเจ๋งกว่า จะรอให้ [[H]] พูดจบก่อน สลับบัญชีต้องใช้เวลา",
+    "เนื้อเรื่องอีเวนต์กดข้ามทีเดียว ป้ายอีเวนต์ติดมาสามปี"
+   ],
+   "K": [
+    "สายมิกุบริสุทธิ์",
+    "เมนฮัตสึเนะ มิกุคนเดียว นักร้องคนอื่นมีได้ แต่โปสเตอร์ คอนเสิร์ต เกมและโปรโมชัน มิกุต้องเด่นสุดเสมอ จำชุดกับที่มาได้หมด",
+    "อย่าถามตอนใกล้แยกย้ายว่าชอบมิกุยุคไหน กว่าเขาจะเปิดแบบประกวดสโนว์มิกุครบทุกปี พนักงานคว่ำเก้าอี้บนโต๊ะครบแล้ว",
+    "เคยบ่นว่าตัวเลือกโหวตนักร้องเสมือนคนโปรดไม่ยุติธรรม เลยทำใหม่ มิกุ สโนว์มิกุ ซากุระมิกุ เรซซิ่งมิกุ อื่น ๆ [[L]] กดเข้าไปดูแล้วออกเลย",
+    "แน่นอนว่าเคารพอีกห้าคน",
+    "แต่ทำไม KAITO บนโปสเตอร์นี้ตัวใหญ่จัง?",
+    "นี่งานของมิกุไม่ใช่เหรอ?",
+    "เงื่อนไขจัดภาพมีข้อเดียว ต้นหอมต้องอยู่ตรงกลาง"
+   ],
+   "L": [
+    "สายเมนเดี่ยวอีกห้าคนของ Crypton",
+    "เมนริน เลน ลูกะ MEIKO หรือ KAITO สักคน มีเรื่องคาใจกับ [[K]] มานาน พอรูปฉลองรวมตัวออก สิ่งแรกคือซูมหาเมน",
+    "หน้าชั้นกล่องสุ่ม ใครเปิดได้ตัวไม่ต้องการจะหันมาหาเขาก่อน นานเข้าชื่อที่ใช้เรียกในกลุ่มได้ผลกว่าชื่อบัญชีคือ “คนที่รับเจ๊คราวก่อนยังอยู่ไหม?”",
+    "เจ็บสุดตอนจบคอน เพื่อนคุยถึงอังกอร์กันตลอดทาง เขานั่งยองหน้าฮอลล์เทียบเซ็ตลิสต์เสาร์อาทิตย์ ข่าวดี มีเพลงเดี่ยว ข่าวร้าย มีเมื่อวาน",
+    "ไหนบอกมาหกคน?",
+    "ทำไมมิกุคนเดียวอีกแล้ว?",
+    "เจอ KAITO แล้ว ขวาล่างข้างข้อความลิขสิทธิ์",
+    "รบกับ [[K]] ตั้งแต่ผังโปสเตอร์ถึงแบ่งเพลงคอนเสิร์ต พอเปิดหารของก็ต้องมาช่วยกันคิดว่าจะแบ่งตัวฮิตกับตัวไม่ฮิตยังไง",
+    "คุณหาเมนในรูปหมู่ได้เร็วกว่าบัญชีทางการลงรูปเดี่ยว"
+   ],
+   "M": [
+    "สายโวคาลอยด์ภาษาอื่น",
+    "ชอบขุดเพลงนอกวงการภาษาญี่ปุ่น กดสุ่มก็เจอลั่วเทียนอีร้องจีน SeeU ร้องเกาหลี MAIKA ร้องสเปน AVANNA ร้องอังกฤษ ขอคำแปลเขาส่งลิงก์ทันที ขอให้แปลเองเขาส่งลิงก์เดิมอีกรอบ",
+    "คาราโอเกะเลือกเพลงที่ท่องเนื้อสเปนได้ทั้งเพลง อินโทรจบ จอขึ้นภาษาญี่ปุ่น “ข้ามไหม?” “ไม่ต้อง เอาอยู่” ร้องสเปนจนจบ ตรงกับจอสองคำ “Oh yeah”",
+    "กลับมาเจอกลุ่มโหวตสิบเพลงโวคาลอยด์ในดวงใจ เปลี่ยนภาษาแป้นพิมพ์สามรอบกรอกครบสิบชื่อ มีข้อความส่วนตัวเข้า “โทษที ลืมเขียนว่ารับแต่เพลงภาษาญี่ปุ่น”",
+    "พอ MAIKA ร้องสเปนก็เลิกเป็นโวคาลอยด์เหรอ?",
+    "ทั้งคืนเถียงกันว่าจะนับภาษาเพลงจากคลังเสียง เนื้อร้อง หรือสิ่งที่คนร้องจริงในคาราโอเกะ",
+    "รอบโต๊ะมีสี่ภาษา พร้อมกันหมดตรง “Oh yeah”"
+   ],
+   "N": [
+    "สายฟังเสียงสังเคราะห์ทุกค่าย",
+    "นอกจาก VOCALOID ยังฟัง UTAU, Synthesizer V, CeVIO ชอบคาซาเนะ เทโตะ, KAFU, Stardust และฮานาคุมะ จิฟุยุ เปลี่ยนเอนจินก็ยังฟัง",
+    "เก็บคัฟเวอร์เทโตะสองแบบ แบบหนึ่งแหบเหมือนผ่านวิทยุเก่า อีกแบบลมหายใจแผ่วชิดหู ชอบทั้งคู่ มีคนบอกว่ารุ่นใหม่แทนรุ่นเก่าได้แล้ว คืนนั้นเลยตัดรวมไฮไลต์รุ่นเก่าสี่สิบนาที",
+    "หัวหน้ากลุ่มขอให้จัดหมวดเพลย์ลิสต์ ส่งคืนพร้อมชื่อคลังเสียง เอนจิน คนจูนทุกเพลง หัวหน้าตอบสั้น ๆ “แค่อยากแยกจีนกับญี่ปุ่น”",
+    "ก็ชอบเสียงนี้",
+    "ทำไมต้อง VOCALOID เท่านั้น?",
+    "โวคาลอยด์ที่ว่ารวม UTAU ไหม?",
+    "ข้อสุดท้ายเปิดสงครามนิยามได้สามวัน",
+    "สองหูสี่เอนจิน พักสงครามนิยามก่อน"
+   ],
+   "O": [
+    "สายตามโปรดิวเซอร์",
+    "ชอบตัวคนแต่งกับแนวเพลง จะใช้มิกุ GUMI, KAFU, เทโตะ หรือหันมาร้องเองก็ฟัง เก็บแผ่น รู้จักงานเก่าและนามแฝง",
+    "แปดห้องแรกก็ทัก “เบสแบบนี้คนนั้นแน่” เปิดเครดิต ทายคนแต่งกับเรียบเรียงผิดหมด เลื่อนลงสุด เจอคนนั้นเล่นเบสจริง [[O]] ประกาศว่าตัวเองถูกหมด",
+    "ทุกครั้งที่คนโปรดเปิดโปรเจกต์ใหม่จะลากคนมาฟังเพลงเดบิวต์ น้องใหม่ถามฟังที่ไหน ก้มงมอยู่นานแล้วยื่นแผ่นที่เลิกผลิตไปแล้วให้ ถามว่าที่บ้านยังมีไดรฟ์อ่านแผ่นไหม",
+    "เพลงนี้ใครร้องไม่สำคัญ",
+    "ฟังที่การแต่งเพลง",
+    "งานเก่าของโยเนซุ เคนชิก็ชอบ",
+    "[[K]] ว่า [[O]] ไม่ซื่อสัตย์ต่อมิกุ [[O]] ว่า [[K]] ไม่เข้าใจดนตรี",
+    "โปรดิวเซอร์เปลี่ยนนักร้อง ชื่อ รูปโปรไฟล์ แต่ไม่เปลี่ยนคุณ"
+   ],
+   "P": [
+    "สายต้นฉบับต้องมาก่อน",
+    "จริงจังกับเพลงต้นฉบับ คนร้องคนแรก เวลาลงและเครดิต เห็น “คัฟเวอร์ดีกว่าต้นฉบับ” โผล่ทันที รับไม่ได้ที่สุดเมื่อคนจำคัฟเวอร์เป็นต้นฉบับ",
+    "โฟลเดอร์บุ๊กมาร์กชื่อ “เผื่อมีคนถามอีก” เก็บต้นฉบับ ฉบับลงซ้ำที่ขออนุญาตแล้ว คนแต่งร้องเอง และซับจีนของเพลงเดียวกัน มีลิงก์ตรงถึงคอมเมนต์ที่เคยเถียงกัน",
+    "วันหนึ่งขุดเจอคนใช้รูปเริ่มต้นเมื่อแปดปีก่อน ถามใต้คลิปต้นฉบับว่าทำไมไม่เพราะเท่าคนจริงร้อง กำลังจะตอบแล้วเห็นปุ่มลบข้างคอมเมนต์",
+    "ลิงก์ต้นฉบับล่ะ?",
+    "เคารพเจ้าของงานด้วย",
+    "เพลงนี้มีตั้งแต่ปี 2012 กลายเป็นเพลงปี 2024 ได้ไง?",
+    "ไม่ถูกกับ [[D]] และ [[E]] สุด ๆ แต่เพลงที่ [[B]] ฟังช่วงนี้ตัวเองอาจยังไม่เคยได้ยิน",
+    "คุณส่งลิงก์ต้นฉบับเร็วกว่าน้องใหม่พิมพ์ “ขอชื่อเพลง” จบ"
+   ],
+   "Q": [
+    "สายอุตาอิเตะ",
+    "เข้าทางคลิปร้องคัฟเวอร์ อัลบั้มและนักร้องจริง คุ้นเสียง เทคนิคและคู่ร่วมงาน แยกได้ถึงไลฟ์คนละปี ชอบเพลงแต่บางครั้งไม่ชินเสียงสังเคราะห์",
+    "เก็บเพลงเดียวสิบเจ็ดเวอร์ชัน ขอไฟล์รวม เขาถามเอาครั้งลดสองคีย์ ครั้งร้องคู่ หรือครั้งเข้าเร็วครึ่งจังหวะจนอีกคนขำร้องต่อไม่ไหว",
+    "เวอร์ชันโปรดอยู่แค่ในคลิปตัดไลฟ์ ข้างหน้าปรับไมค์ ข้างหลังขอบคุณของขวัญ ตรงกลางร้องสี่บรรทัด พอคัฟเวอร์จริงลง ไปขอฉบับเต็มของสี่บรรทัดนั้นในคอมเมนต์",
+    "เพลงนี้คนจริงร้องเพราะกว่า",
+    "ยังไม่ชินเสียงอิเล็กทรอนิกส์ในต้นฉบับ",
+    "[[P]] กำลังพิมพ์…\n[[K]] กำลังพิมพ์…\n[[N]] กำลังพิมพ์…\nแอดมินกำลังพิมพ์…",
+    "เสียงหัวเราะที่ฉบับจริงตัดออกคือเหตุผลที่คุณเก็บคลิปไว้"
+   ],
+   "R": [
+    "คนจูนเสียงและทำเพลงตัวจริง",
+    "มีโปรแกรม VOCALOID ในเครื่องจริง ศึกษาหน่วยเสียง พารามิเตอร์ ลมหายใจ ไดนามิก มิกซ์ มาสเตอร์และเรียบเรียง คนอื่นเถียงว่ามิกุรักใคร เขาหาสาเหตุที่ท่อนนี้ฟังเหมือนพูดไม่ชัด",
+    "ตีสองคนในบ้านได้ยินเสียงสาวทะลุกำแพง “กลับมา กลับมา กลับมา” เช้าถึงกล้าถามว่าทะเลาะกันเหรอ เขาว่าจูนคำว่า “กลับ” ยังไม่ได้",
+    "ส่งสองเวอร์ชันให้กลุ่มโหวตว่าอันไหนเป็นธรรมชาติ ชนะขาดสิบเจ็ดต่อสาม กลับไปดูประวัติส่งออก พบว่าส่งไฟล์เดิมสองครั้ง",
+    "มี VSQX ไหม?",
+    "พยัญชนะตรงนี้หนักไปไหม?",
+    "ใครมิกซ์เป็น?",
+    "ใครช่วยอัดกีตาร์หน่อยได้ไหม?",
+    "ตามทฤษฎีตรงวัตถุประสงค์ชมรมดนตรี VOCALOID ที่สุด ในทางปฏิบัติอาจเงียบที่สุด เพราะเรื่องที่คุยกันเขาแทรกไม่ถูก",
+    "เพื่อนรอเพลง คุณรอพยัญชนะตัวเดียวยอมอ่อนข้อ"
+   ],
+   "S": [
+    "สายนักฟัง Hi-Fi",
+    "ซื้อไวนิล ซีดี อัลบั้มความละเอียดสูง เครื่องเล่น หูฟัง ลำโพงและ DAC พิถีพิถันเรื่องไดนามิกมาสเตอร์ ชั้นเสียง มิติกับคุณภาพบันทึก ทนฟังในร้านเกมตู้ไม่ได้",
+    "พาเพื่อนลองหูฟัง เปิดเพลงเก่าเก้าสิบวินาที พนักงานเครียด ทุกท่อนสองมีเสียงซ่าทางซ้าย [[S]] ยิ้ม “ใช่ ตรงนี้แหละ ไฟล์เดิมมี คู่เมื่อกี้ไม่ได้ยิน”",
+    "อยู่จนร้านเกือบปิด ได้คู่ที่ถ่ายทอดตรงต้นฉบับที่สุด กลับถึงบ้านเปิดอีควอไลเซอร์กดเสียงซ่าที่ใช้เวลาทั้งบ่ายหากลับมา",
+    "ฟังนี่ผ่านลำโพงมือถือเหรอ?",
+    "เวอร์ชันนี้บีบไดนามิกเกินไป",
+    "อัดสดกับสตูดิโอคนละเรื่อง",
+    "[[H]] หยิบหูฟังบลูทูธออกมา\n[[S]] ขอตัวกลับ",
+    "คนอื่นมาฟังเพลง คุณมาลดเสียงแอร์ตัวดังสุดในงาน"
+   ],
+   "T": [
+    "สายวาดแฟนอาร์ตและคู่จิ้น",
+    "คล่อง Pixiv, X, LOFTER, AO3 ติดตามความสัมพันธ์ตัวละคร ทำนิยาย วาดรูป จ้างวาดและชิปคู่ เชื่อว่านักร้องเสมือนตีความได้อิสระ",
+    "เพื่อนบ่นว่าเรือเล็กไม่มีอาหารมาปีหนึ่ง [[T]] บอกใจเย็น พรุ่งนี้ส่งเก้ารูป สามรูปแรกคบกัน สามรูปกลางเลิกกัน สามรูปท้ายคบกันชาติที่แล้ว ทั้งเรือสี่คน เย็นนั้นแตกเป็นสองฝ่าย",
+    "[[D]] ถามว่าในต้นฉบับคู่นี้เคยคุยกันไหม [[T]] เติม “ไง” ในบอลลูนคำพูด ตอนนี้เคยแล้ว",
+    "ทำไมต้องมีหลักฐานจากทางการ?",
+    "ก็อยากวาด",
+    "ไม่มีอาหารก็ทำกินเอง",
+    "ครัวเรือเล็กมีคุณคนเดียวจุดเตาเลี้ยงทุกคน"
+   ],
+   "U": [
+    "นักเศรษฐศาสตร์สายของสะสม",
+    "รู้ราคาตลาดเข็มกลัด อะคริลิก ชิกิชิ ของแถม ฮัปปิ ฟิกเกอร์ ตุ๊กตา มองแวบเดียวรู้ราคาป้าย มือสอง ส่วนต่าง และเข็มกลัดที่เพิ่งได้เมื่อวานวันนี้ตกไปเท่าไร",
+    "บอกได้สามราคาทันที ราคาทางการ ราคาซื้อขายล่าสุด ราคาที่บอกทางบ้าน แต่สองปีนี้หมดเท่าไรตอบไม่ได้ มีตารางอยู่ ไม่กล้าลากสูตรบวกลงไปจนสุด",
+    "บอกทุกครั้งว่าจบกรุ๊ปนี้จะออกจากด้อม วันส่งของก็ด่าแผ่นกันกระแทก สาบานจะไม่แบ่งแพ็กให้ใครอีก มืออีกข้างวงสองชิ้นที่อยากได้ในรูปโปรโมตชุดใหม่",
+    "มิกุใบนี้ใครรับ?",
+    "KAITO เก็บเอง",
+    "หารได้แต่ต้องรับพ่วง",
+    "ของถึงประเทศแล้วค่อยเก็บค่าส่งต่างประเทศเพิ่ม",
+    "ผลิตซ้ำแล้วเหรอ เวร",
+    "ราคาป้าย ราคาจริง ราคาที่บ้านรู้ คุณมีสามบัญชี"
+   ],
+   "V": [
+    "สายคอนและเชียร์สด",
+    "งานใหญ่ประจำปีคือ Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony รวมถึงมีตติ้งและงานฉาย รู้ทั้งจับสลาก ระดับบัตร ที่นั่ง การเดินทาง แท่งไฟ ฮัปปิและคำเชียร์",
+    "ศึกษาทางออกล่วงหน้าครึ่งปี ดูผังแล้วบอกได้ว่าเสาไหนบังจอไหน ถามครั้งก่อนนั่งตรงไหน เปิดรูปมืดสนิท ชี้แท่งไฟสามแท่งซ้ายล่าง “พวกเราทั้งนั้น”",
+    "จบงานเสียงแหบ สิบกว่าคนใช้มือใบ้ร้านข้าว ฝั่งตรงข้ามฮัมอินโทร คนที่เมื่อกี้ยังสั่งข้าวไม่ไหวตะโกนเชียร์ข้ามสองเลนจบทั้งท่อน",
+    "ปีนี้ไปงานไหน?",
+    "สุ่มได้ SS ไหม?",
+    "ใครมีบัตรเกินใบหนึ่ง?",
+    "พักโรงแรมไหน?",
+    "คอนจบแล้วไปกินหมูกระทะกันไหม?",
+    "อัลบั้มเต็มไปด้วยรูปหมู่หน้าฮอลล์ [[A]] ว่าติดเชิงพาณิชย์เกินไป [[V]] สงสัยว่า [[A]] ไม่เคยไปดูสดแล้วอวดเก๋าในเน็ตทำไม",
+    "คอนยังไม่เปิดขายบัตร คุณจองร้านหลังงานแล้ว"
+   ],
+   "W": [
+    "สายคอส รถอิตาฉะ ถ่ายรูปและตุ๊กตา",
+    "ชอบพาตัวละครสู่ชีวิตจริง อาจมีชุดมิกุ วิก กล้อง รถติดลายการ์ตูน หรือตุ๊กตา DD ที่ต้องซื้อเสื้อกับเครื่องประดับแยก งบพอให้คนฟังเพลงธรรมดาสงสัยชีวิต",
+    "ช่างภาพขอขยับซ้ายห้าเซนฯ คนคอสขยับ พ่อตุ๊กตาอุ้มลูกขยับ เจ้าของรถลำบากใจเดินไปเอากุญแจ สุดท้ายคนบังกล้องคือคนที่นั่งยองประคองหางคู่",
+    "ถ่ายตั้งแต่บ่ายจนค่ำ ได้ไฟล์ดิบเก้าร้อยกว่ารูป วันถัดมารูปแชร์มากสุดคือคนผ่านทางถ่ายมิกุห้าคนยืนเรียงหน้าร้านสะดวกซื้อรอไมโครเวฟเครื่องเดียว",
+    "วิกนี้สีไม่ใช่",
+    "เอารถเข้าได้ไหม?",
+    "ใครเอาแผ่นสะท้อนแสงมา?",
+    "ลมแรง ผมลูกสาวยุ่งหมดแล้ว",
+    "สร้างผลงานได้จริงเหมือน [[R]] เพียงแต่สิ่งที่ส่งมาคนละเรื่อง",
+    "ถ่ายลูกสองร้อยรูป เพิ่งนึกได้ว่าไม่มีรูปคู่สักใบ"
+   ],
+   "X": [
+    "นักโบราณคดีไอทีและนักอนุรักษ์เกม",
+    "ศึกษาเกมและโปรแกรมที่ปิดบริการ หยุดอัปเดตหรือเลิกขาย ตั้งแต่ VOCALOID รุ่นเก่า Project DIVA ตู้ Miku Flick แอป iOS เก่า จนถึงฟอร์แมตโมเดลและไฟล์ทรัพยากร",
+    "เล่าว่าเด็ก ๆ เคยเล่นเกมจิ้มเนื้อเพลง เขาถามระบบมือถือ สีไอคอน ชื่อมีตัวเลขไหม คุณคิดว่าจะบอกชื่อให้ เขารื้อลิ้นชักหาสายชาร์จแล้ว",
+    "ในที่สุดก็ส่งรูปหน้าจอเริ่มเกมมา ทุกคนปรบมือ เขาบอกอย่าเพิ่งดีใจ คนที่เคยเปิดมาถึงหน้านี้ครั้งก่อนก็คือเขาเอง วันที่บนรูปเจ็ดปีที่แล้ว",
+    "มีรุ่น 64 บิตไหม?",
+    "ใครเก็บตัวติดตั้งเก่าไว้?",
+    "เซิร์ฟเดิมปิดแล้วเหรอ?",
+    "พอร์ตลง Apple Silicon ได้ไหม?",
+    "ให้ AI ช่วยสร้างใหม่คงได้",
+    "คุยกับ [[G]] และ [[R]] ได้ยาว",
+    "เซิร์ฟเกษียณแล้ว หน้าเลือกเพลงยังทำงานกับคุณอยู่"
+   ],
+   "Y": [
+    "แฟน Crypton และฮิโรยูกิ อิโตะ",
+    "รู้ประวัติ Crypton Future Media โมเดลธุรกิจ ระบบอนุญาตใช้สิทธิ์ ชุมชนผู้สร้างสรรค์ และคำพูดผู้บริหารตลอดหลายปี",
+    "มีคนถามวันศุกร์เปิดขายบัตรกี่โมง เขาส่งเสวนาวงการเก้าสิบนาที เน้นดูครึ่งหลัง พอบ่นว่าไม่มีซับจีน [[Y]] แคปบทแปลที่แกะเองจากเสียงมาสี่จอ",
+    "ไปนิทรรศการกับ [[K]] ระหว่าง [[K]] นั่งยองหามุมถ่ายสแตนดี้เท่าตัวจริงสิบนาที [[Y]] ถ่ายบอร์ดประวัติบริษัทข้าง ๆ ครบซ้ายจรดขวา กลับมาทั้งคู่บอกในที่สุดก็เจอไอดอล",
+    "คุณไม่เข้าใจ Crypton เลย",
+    "รู้ไหมอิโตะทำเพื่อครีเอเตอร์แค่ไหน?",
+    "เราควรศึกษาวิธีเติบโตของ Crypton",
+    "แนะนำให้อ่านบทสัมภาษณ์ปีนั้นให้ละเอียด",
+    "[[K]] บอก “กูชอบฮัตสึเนะ มิกุโว้ย ฮิโรยูกิ อิโตะมาเกี่ยวอะไร?”\n\n[[Y]] เตรียมรวบรวม “สรรนิพนธ์ฮิโรยูกิ อิโตะ”",
+    "คนอื่นสะสมการ์ดลิมิเต็ด คุณสะสมต้นฉบับสัมภาษณ์ประธาน"
+   ],
+   "Z": [
+    "ด่านตรวจความบริสุทธิ์ด้อม",
+    "อาจแต่งเพลง จูน วาดรูป เล่นดนตรีไม่เป็น หรือไม่เคยซื้อซอฟต์แวร์แท้ แต่รู้ชัดว่าใครมีสิทธิ์ชอบ VOCALOID ศึกษาปีเข้าด้อม เพลงลับ ต้นฉบับและความบริสุทธิ์ทางวัฒนธรรม",
+    "มือใหม่บอกสามเพลง เขาว่าดังขึ้นหิ้งหมด ขอเพลงไม่ดัง เขาว่าเพลงโปรดไม่อยากให้รู้กันเยอะ พอหาเจอเองก็ถามอีกว่าไปรู้มาจากไหน",
+    "กลัวคนขุดคอมเมนต์สิบปีก่อน ตอนใช้รูปโปรไฟล์เริ่มต้นขอชื่อเพลงใต้คัฟเวอร์ดังสามครั้งติด ครั้งสุดท้ายพ่วงหน้าร้องไห้ยาวเป็นแถว",
+    "แค่นี้ยังไม่รู้?",
+    "เข้าด้อมปีไหน?",
+    "เดี๋ยวนี้ใครก็กล้าเรียกตัวเองว่าแฟน",
+    "พวกคุณนี่แหละทำวงการพัง",
+    "[[Z]] แฝงได้แทบทุกสายตั้งแต่ [[A]] ถึง [[Y]]\n\nยกเว้น [[F]]\n[[F]] ยังงงว่าเกิดอะไรขึ้น",
+    "ข้อสอบเข้ากลุ่มยากจนคุณปฏิเสธบัญชีสำรองตัวเองรอบสามแล้ว"
+   ],
+   "AA": [
+    "ผู้ดูแลหอจดหมายเหตุ",
+    "เก็บคลิปปลิว ซีดีเลิกผลิต MV เก่า บล็อกคนแต่ง ภาพหน้าเว็บและคอนเสิร์ต มีคนส่งภาพเบลอเหลือสองปื้นสี ถามใครยังจำเพลงนี้ได้บ้าง",
+    "โฟลเดอร์ “ชั่วคราว” เก่ากว่าสมาชิกบางคน ทุกครั้งที่บอกขอหาก่อน ทั้งกลุ่มรู้ว่าคืนนี้ไม่ได้นอน ต้องมีอีกเวอร์ชัน เดโมและปกที่ถูกเปลี่ยน",
+    "เคยถามในกลุ่มว่าใครเก็บรูปเก่าไว้บ้าง ทุกคนเงียบกริบ จนเขาเสริมว่า “ของผมมีเคอร์เซอร์มุมขวาบน อยากได้รูปสะอาด” ถึงโล่งใจกัน",
+    "เอาต้นฉบับหรือฉบับแก้?",
+    "มีอีกฉบับลง Niconico สองชั่วโมงแล้วลบ",
+    "ขอค้นฮาร์ดดิสก์ก่อน",
+    "ทั้งกลุ่มยืนทำความเคารพ",
+    "คนกู้ไฟล์ยังต้องมาขอไฟล์จากคุณ"
+   ],
+   "AB": [
+    "ผู้จัดงานเชิงพาณิชย์",
+    "ตั้งแต่ [[A]] ถึง [[Z]] มางานเขาได้หมด ขอแค่ซื้อบัตร",
+    "คนอื่นดูรูปสถานที่แล้วคุยเรื่องไฟ เขานั่งนับปลั๊ก ทุกคนโหวตเอกฉันท์ให้เข้าฟรี แจกของ เชิญแขก เลี้ยงเครื่องดื่ม เขาเปิดโหวตใหม่ คนข้างบนใครจะจ่าย?",
+    "บอกเสมอว่าบรรยากาศสำคัญที่สุด ครึ่งชั่วโมงก่อนเปิดประตู คนโทรมาร้อนใจที่สุดคือเพื่อนที่ดูแลบรรยากาศ ยืนในร้านเครื่องเขียนถามเทปสองหน้าเอาแคบหรือกว้าง",
+    "อย่าเพิ่งเถียง",
+    "บัตรราคาพิเศษหมดวันนี้",
+    "หน้างานมีของลิมิเต็ด",
+    "ใครรู้จักเจ้าของสถานที่?",
+    "ถามว่าชอบมิกุหรือ PJSK\n“ชอบทั้งคู่”\n\nถามว่าชนะหรือแพ้ เขาตอบ “ผมได้กำไร”",
+    "ทั้งสองฝ่ายที่เถียงกันอยู่ในรายชื่อคนซื้อบัตรล่วงหน้าของคุณ"
+   ],
+   "AC": [
+    "นักการเมืองประจำด้อม",
+    "ชอบตั้งกลุ่ม แต่งตั้งแอดมิน ออกแถลงการณ์และไกล่เกลี่ย คุณเพิ่งรู้ว่ามีคนทะเลาะ เขาตั้งกลุ่มผู้บริหารหารือเรื่องนี้แล้ว",
+    "แรกเริ่มตั้งกลุ่มเพราะกลุ่มเดิมกฎเยอะ ผ่านครึ่งปีกฎกลุ่มตัวเองออกฉบับแก้ไข แนบคำชี้แจงเพิ่มเติมว่าควรตีความฉบับแก้ไขรอบที่แล้วอย่างไร",
+    "โหวตเห็นด้วยสิบเจ็ด ไม่เห็นด้วยสิบหก ถามว่าอีกสี่ร้อยคนนับยังไง เขาแก้บรรทัดสุดท้ายจาก “สมาชิกทุกคน” เป็น “สมาชิกจำนวนมาก” แล้วโพสต์",
+    "สหายทั้งหลาย เราต้องสามัคคี",
+    "แอดมินกรุณาพูดให้ตรงกัน",
+    "อย่าให้ผู้ไม่หวังดีปั่นหัว",
+    "งานสำเร็จได้เพราะทุกคนไว้ใจผม",
+    "เพื่อลดจำนวนกลุ่ม คุณตั้งกลุ่มประสานงานขึ้นมาอีกกลุ่ม"
+   ],
+   "AD": [
+    "สายรอดูดราม่า",
+    "ฟังนิดรู้หน่อยทุกอย่าง ชอบดูคนข้างบนทะเลาะกัน พอเรื่องใกล้เงียบก็หิ้วภาพแชตอีกกลุ่มมา",
+    "ชอบรอสองคนบอกฝันดีกันแล้วเสริมว่า “อ้าว ที่แท้คุยกันคนละเรื่องนี่เอง” สิบนาทีต่อมาทั้งคู่กลับมาออนไลน์ เขาเอนหลังเสียบสายชาร์จ",
+    "ครั้งหนึ่งหัวหน้ากลุ่มไล่ถามใครปล่อยภาพ เขารีบเทียบขอบครอปกับเวลาทุกรูป ยิ่งคำนวณยิ่งเงียบ สุดท้ายเปลี่ยนสีกรอบข้อความตัวเอง",
+    "กลุ่มข้าง ๆ บอกของพวกคุณเป็นของก๊อป",
+    "ไม่ได้คิดอะไรนะ",
+    "แค่ส่งต่อเฉย ๆ",
+    "ทำไมยังไม่ตีกันอีก?",
+    "สองฝ่ายเพิ่งจับมือ ภาพแชตคุณไปแข่งจบครึ่งแรกที่กลุ่มข้าง ๆ แล้ว"
+   ],
+   "AE": [
+    "คนฟังธรรมดาจริง ๆ",
+    "เพราะก็ฟัง ไม่เคยสังกัดฝ่ายไหน วันหนึ่งได้ยินเพลงเพราะมากในร้านสะดวกซื้อ กลับบ้านเข้ากลุ่มโวคาลอยด์แล้วส่งเสียงที่อัดไว้",
+    "แบ่งเพลงเป็นฟังตอนปั่นจักรยาน ล้างจาน ก่อนนอน เคยวนเพลงหกนาทีทั้งเดือน เพราะเดินจากบ้านถึงรถไฟใต้ดินหกนาทีพอดี ติดไฟแดงยังทันฟังเอาต์โทรจบ",
+    "ก่อนเข้ากลุ่มแอบเขิน กลัวคำถามพื้นไป ผ่านห้าวินาทีตอบมาแปดคน อุ่นใจว่าด้อมนี้น่ารักจัง พอล้างจานกลับมา แอดมินเริ่มขอหลักฐานแชตจากทั้งสองฝ่ายแล้ว",
+    "ขอถามหน่อย เพลงที่เพิ่งส่งไปชื่ออะไรครับ?",
+    "สามชั่วโมงผ่านไป ข้อความใหม่ 729 ข้อความ",
+    "คุณแค่ถามชื่อเพลง ทำไมถึงขั้นเปลี่ยนหัวหน้ากลุ่มได้?"
+   ],
+   "end0": [
+    "กำลังเถียงว่าเพลงโวคาลอยด์ยุคไหนดีกว่า"
+   ],
+   "end1": [
+    "กำลังเถียงว่า PJSK ทำมิกุพังไหม"
+   ],
+   "end2": [
+    "กำลังเถียงว่าตัวละครไหนโดนลำเอียงใส่"
+   ],
+   "end3": [
+    "กำลังเถียงเรื่องต้นฉบับกับคัฟเวอร์"
+   ],
+   "end4": [
+    "กำลังด่า SEGA"
+   ],
+   "end5": [
+    "ส่งรูปผลเล่น 100.5000%"
+   ],
+   "end6": [
+    "กำลังหาคนมิกซ์เสียง"
+   ],
+   "end7": [
+    "กำลังสงสัยคุณภาพเสียงที่อัดมา"
+   ],
+   "end8": [
+    "บล็อกกันเพราะคู่จิ้น"
+   ],
+   "end9": [
+    "กำลังเร่งเพื่อนจ่ายยอดที่เหลือ"
+   ],
+   "end10": [
+    "เริ่มนัดกินข้าว"
+   ],
+   "end11": [
+    "ส่งรูปรถอิตาฉะของตัวเอง"
+   ],
+   "end12": [
+    "ถามว่าใครเก็บตัวเกมรุ่นเก่าไว้บ้าง"
+   ],
+   "end13": [
+    "โพสต์บทสัมภาษณ์ฮิโรยูกิ อิโตะ"
+   ],
+   "end14": [
+    "กำลังตรวจว่า [[AE]] เข้าด้อมปีไหน"
+   ],
+   "end15": [
+    "กำลังขายบัตร"
+   ],
+   "end16": [
+    "ประกาศปิดแชตห้ามทุกคนพิมพ์"
+   ],
+   "end17": [
+    "ส่งประวัติแชตต่อไปอีกเจ็ดกลุ่ม"
+   ],
+   "topic0": [
+    "เลือกเพลงกริ่งหมดคาบ",
+    "ฝ่ายกระจายเสียงให้เลือกเพลงโวคาลอยด์เป็นกริ่งหมดคาบ เปิดแค่ 30 วินาที ส่งชื่อเพลงพร้อมจุดเริ่มได้ยิ่งดี",
+    "ฝ่ายกระจายเสียงตอบแล้ว “ไม่ทันแล้วครับ เมื่อกี้ลองไมค์ว่า ‘โหล ๆ ๆ’ ดังไปทั้งโรงเรียนแล้ว”"
+   ],
+   "say0A": [
+    "“Melt” ตั้งแต่ต้น ถ้าอินโทรดังแล้วครูร้องตาม จะรู้เลยว่าเมื่อก่อนครูเล่นเว็บไหน"
+   ],
+   "say0B": [
+    "ตัดตอนเทโตะขอความช่วยเหลือใน “Mesmerizer” ใส่ภาพครูประจำชั้นโผล่ประตูหลัง ผมมีไฟล์"
+   ],
+   "say0C": [
+    "“Rabbit Hole” ส่วนวินาทีไหนต้องเปิดภาพแล้วชี้ให้ดู"
+   ],
+   "say0D": [
+    "“Lower” ต้องฉบับมิซึกิกับเอนะ ขอห้านาทีเล่าก่อนว่าทำไมต้องเริ่มตรงนี้"
+   ],
+   "say0E": [
+    "เพลงหมุนต้นหอมก็ได้ ใครมีแบบไม่ปนเสียงเรียกเข้ามือถือบ้าง?"
+   ],
+   "say0F": [
+    "ไลฟ์ร้องเพลงเมื่อคืนตรงสองชั่วโมงเจ็ดนาที แม่เธอเข้ามาเรียกกินข้าวกลางเพลง เหมาะกับกริ่งพักเที่ยงพอดี"
+   ],
+   "say0G": [
+    "เปิด “PoPiPo” ตั้งแต่ต้น อยากเห็นใครยังเดินลงบันไดเป็นเส้นตรงได้"
+   ],
+   "say0H": [
+    "เอา 30 วินาทีท้าย “การหายตัวไปของฮัตสึเนะ มิกุ” กริ่งยังไม่จบก็ต้องเปลี่ยนโต๊ะทั้งห้อง"
+   ],
+   "say0I": [
+    "เขียนเวอร์ชันด้วย รุ่นก่อนขอเพลงคู่มิกุ ฝ่ายกระจายเสียงตัดมา 30 วินาทีที่มิกุไม่ร้องพอดี"
+   ],
+   "say0J": [
+    "“Hitorinbo Envy” หลับตายังรู้ว่าตีถึงไหน เดี๋ยว ทำไมฉบับเต็มมีอีกท่อน?"
+   ],
+   "say0K": [
+    "“World is Mine” ให้ทั้งโรงเรียนได้ยินวันละแปดรอบว่าใครคือเจ้าหญิงอันดับหนึ่งของโลก"
+   ],
+   "say0L": [
+    "เที่ยงเปิด “Sweet Magic” ให้รินร้องจบด้วย คราวก่อนตัดไปอ่านเมนูโรงอาหาร ดันต่อเนียนซะงั้น"
+   ],
+   "say0M": [
+    "เพลงเกาหลีของ SeeU เพลงนั้น เอา 30 วินาทีจากต้นฮุก ถ้าได้ยินท่อนสองแปลว่ากริ่งเสีย"
+   ],
+   "say0N": [
+    "ขอ “Ochame Kinou” ของเทโตะได้ไหม? ถ้าไม่ได้จะไปถามห้องส่งข้าง ๆ ว่ารับคนไหม"
+   ],
+   "say0O": [
+    "เอา “Matryoshka” แล้วเอาช่องคนแต่งเพลงใส่กลับในใบขอเพลงด้วย ใครลบไป?"
+   ],
+   "say0P": [
+    "ใครกรอกฮัตสึเนะ มิกุในช่องนักร้องต้นฉบับของ “KING” อีกแล้ว?"
+   ],
+   "say0Q": [
+    "คัฟเวอร์ “Roki” เอาท่อนสองคนตะโกนใส่กัน ครูฝ่ายปกครองคงนึกว่าลืมปิดไมค์"
+   ],
+   "say0R": [
+    "เลือกเสร็จส่งมา จะเติมคอร์ดจบให้ คราวก่อนกริ่งขาดตรงโดมินันต์เซเวนท์ ใจค้างไปทั้งคาบ"
+   ],
+   "say0S": [
+    "ซ่อมลำโพงพังชั้นสามตึกตะวันออกก่อน อาทิตย์ที่แล้วฟัง “Meltdown” นึกว่าระเบิดจริง"
+   ],
+   "say0T": [
+    "ท่อนร้องคู่ “magnet” พวกเธอจัดการกริ่ง ฉันไปวาดโปสเตอร์รับสมัครทีมกระจายเสียง"
+   ],
+   "say0U": [
+    "ก่อนส่งใบขอเพลงถ่ายมาให้ดูหน่อย อยากเห็นมิกุใต้ตราโรงเรียน น่าทำเข็มกลัดรุ่นลิมิเต็ด"
+   ],
+   "say0V": [
+    "“39” เปิดหน้าต่างแถวสนาม ชั้นบนกับล่างตะโกนรับกันพอดี"
+   ],
+   "say0W": [
+    "“Tell Your World” ล็อกคาบสุดท้ายวันศุกร์ได้ไหม? รอถ่ายรถหน้าประตูโรงเรียนกับเพลงนี้มาครึ่งเทอม"
+   ],
+   "say0X": [
+    "เคยเห็นคอมห้องส่งแล้ว แค่ MP3 พอ อย่าก๊อปตัวติดตั้งเกมดนตรีไปทั้งเกม"
+   ],
+   "say0Y": [
+    "โฆษณา “Tell Your World” ตอนนั้นก็สั้น ให้ฝ่ายกระจายเสียงเล่าแนวคิดเบื้องหลังไปด้วยเลย"
+   ],
+   "say0Z": [
+    "มีเพลงเหมาะมาก แต่เปิดให้สองพันคนได้ยินทีเดียว แล้วจะเอาเพลงลับที่ไหนไปแนะนำคนอื่น?"
+   ],
+   "say0AA": [
+    "เคยใช้ “Black★Rock Shooter” ทั้งเทอมจริง ๆ ยังมีฉบับติดเสียงครูพละเรียกรวมแถว"
+   ],
+   "say0AB": [
+    "ใช้เต็ม 30 วินาทีได้ไหม? ห้าวินาทีแรกยังว่าง ขอประกาศวิธีซื้อบัตรงานพบปะสุดสัปดาห์นี้"
+   ],
+   "say0AC": [
+    "เลือกเพลงประกอบตอนโหวตก่อน ผู้สมัครกริ่งเยอะขนาดนี้ ขานคะแนนก็สองคาบแล้ว"
+   ],
+   "say0AD": [
+    "ส่งคำว่า “เปิดแค่ 30 วินาที” ไปกลุ่มข้าง ๆ เริ่มเดากันแล้วว่าโรงเรียนแบนโปรดิวเซอร์คนไหน"
+   ],
+   "say0AE": [
+    "เปลี่ยนกริ่งเข้าเรียนด้วยได้ไหม? เพลงโปรดฉันโดนใช้จนเริ่มคลื่นไส้แล้ว"
+   ],
+   "topic1": [
+    "คอนเสิร์ตเพิ่มรอบ",
+    "ประกาศเพิ่มรอบแล้ว! คืนวันเสาร์ อีกห้านาทีเปิดขายบัตร ใครไปด้วยกัน?",
+    "ห้านาทีต่อมา ชื่อกลุ่มเปลี่ยนจาก “เสาร์นี้ไปดูมิกุด้วยกัน” เป็น “เสาร์นี้ไปถ่ายรูปหน้าฮอลล์ด้วยกัน”"
+   ],
+   "say1A": [
+    "ถามก่อน ตอนนับถอยหลังเปิดงานยิงคอมเมนต์ลอยได้ไหม? อยากพิมพ์ “ระวังของแรงข้างหน้า”"
+   ],
+   "say1B": [
+    "พาเพื่อนที่ไม่เคยฟังฉบับเต็มไปได้ไหม? เพื่อนคือผมเอง"
+   ],
+   "say1C": [
+    "ไป ตามนักวาดภาพโปรโมตหลักมาหลายปีแล้ว ส่วนเจอเขาได้ไง อย่าถามหน้างาน"
+   ],
+   "say1D": [
+    "หน้าบัตรเขียนแขกรับเชิญปริศนา มุมโปสเตอร์มีสามเหลี่ยมด้วย หรือจะมากันทั้งไนต์คอร์ดตอนตีหนึ่ง?"
+   ],
+   "say1E": [
+    "ถ้าเธออยู่ที่นี่คืนวันเสาร์ แล้วอยู่เมืองข้าง ๆ เวลาเดียวกันได้ไง? คนไหนตัวจริง?"
+   ],
+   "say1F": [
+    "ห้านาทีทันต่อสมาชิกกัปตันไหม? ทำไมรายละเอียดไม่เขียนเรื่องสมาชิกซื้อก่อน"
+   ],
+   "say1G": [
+    "ได้ยิน “Two-Faced Lovers” แล้วอยากกดปุ่ม ขอนั่งที่ที่ศอกไม่โดนคนอื่นได้ไหม?"
+   ],
+   "say1H": [
+    "ร้านข้างฮอลล์มี maimai ตู้เดียว ใครส่งเวลาเลิกคอนลงกลุ่มเกมตู้อีกมีเรื่องแน่"
+   ],
+   "say1I": [
+    "เซ็ตลิสต์คราวก่อนเขียนว่ามาครบหกคน นับรวมโค้งลาแล้วเมนฉันอยู่บนเวทีสี่นาทีแปดวินาที"
+   ],
+   "say1J": [
+    "ไปได้ จบคอนเหลือสิบสองนาทีก่อนปิดอีเวนต์ ทางออกไหนสัญญาณมือถือกลับมาเร็วสุด?"
+   ],
+   "say1K": [
+    "ใครแลกที่นั่งไหม? อยากนั่งตรงที่มิกุสะบัดหางม้าซ้ายมาโดนได้"
+   ],
+   "say1L": [
+    "ตกลงรอบนี้เรียก MEIKO พร้อมกันนะ คราวก่อนตะโกนจบถึงรู้ว่าห้าคนรอบข้างคือเสียงสะท้อนตัวเอง"
+   ],
+   "say1M": [
+    "ไปด้วย! อังกอร์ภาษาสเปนสะกิดด้วย รอบก่อนร้องเวอร์ชันเกาหลีลั่นคนเดียว"
+   ],
+   "say1N": [
+    "เพื่อนถามว่าเทโตะมาไหม ยังพิมพ์อธิบายอยู่เลย พวกเธอคงไม่ได้จ่ายเงินกันเสร็จแล้วนะ?"
+   ],
+   "say1O": [
+    "เคยสัญญากับโปรดิวเซอร์คนนี้ว่าถ้าเพลงเขาขึ้นเวทีใหญ่จะไปฟัง ตอนนั้นเขาไม่ได้บอกว่าบัตรแพงขนาดนี้"
+   ],
+   "say1P": [
+    "มีคนถามที่มาเพลงในตัวอย่าง ผมส่งลิงก์ต้นฉบับ ตอนนี้มีคนต่อคิวข้างหน้าผมเพิ่มเจ็ดคน"
+   ],
+   "say1Q": [
+    "คราวก่อนพี่ข้าง ๆ ร้องเพราะมาก รอบนี้นั่งโซนไหน? อยากฟังอีก"
+   ],
+   "say1R": [
+    "ไป คราวก่อนเขาแยกเล่นกีตาร์สี่ห้องพอดีกับแทร็กที่ฉันแกะไม่ออกมาตลอด"
+   ],
+   "say1S": [
+    "ขอตรงหน้ามิกเซอร์ พวกเธอแย่งแถวหน้าไป คราวก่อนหูซ้ายได้ยินกลองทั้งชุด"
+   ],
+   "say1T": [
+    "ทำของแจกเป็นคู่ คนละครึ่ง ต้องแลกกันถึงครบ คราวก่อนจับคู่ได้สองคู่ คู่แชร์ห้องพักทั้งนั้น"
+   ],
+   "say1U": [
+    "ใครไปต่อคิวซื้อของด้วย? ต้องการคนอุดปากก่อนหลุดคำว่า “เอายกลัง”"
+   ],
+   "say1V": [
+    "รถจองแล้ว ห้องจองแล้ว ร้านข้าวก็จองแล้ว ขาดของเล็กน้อยชิ้นเดียว สิทธิ์เข้างาน"
+   ],
+   "say1W": [
+    "รถผมยัดได้อีกสองคน คนข้างคนขับผมยาวหน่อย หมายถึงตุ๊กตา พวกคุณนั่งหลังนะ"
+   ],
+   "say1X": [
+    "ทำไมเข้าคิวกันแล้ว? ยังเคลียร์ที่อัปเดตแอปในมือถือเก่าที่รับรหัสยืนยันอยู่เลย"
+   ],
+   "say1Y": [
+    "วันเดียวกันมีเสวนาโปรดิวเซอร์ ใครช่วยจองแถวหน้าให้ที ฝั่งคอนผมวิ่งไปเอง"
+   ],
+   "say1Z": [
+    "ยังไม่เปิดขายก็มีมือใหม่ถามคำเชียร์แล้ว? เดี๋ยวส่งเอกสาร อ่านสารบัญก่อน เนื้อหายาวหน่อย"
+   ],
+   "say1AA": [
+    "มีผังคราวก่อน วงแถวที่โดนเสาบังไว้ด้วย เดี๋ยว ทำไมรอบนี้เสาต้นนั้นอยู่โซน VIP?"
+   ],
+   "say1AB": [
+    "ใครรู้จักร้านใกล้ ๆ จุสี่สิบคน? มีบัตรไปดูคอน ไม่มีบัตรมาประชุมทบทวนความผิดพลาดกับผม"
+   ],
+   "say1AC": [
+    "ได้ไปพิมพ์ 1 กดไม่ทันพิมพ์ 2 อย่าส่งเสียง เมื่อกี้นับคลิปกรี๊ดแปดวินาทีเป็นแปดคน"
+   ],
+   "say1AD": [
+    "กลุ่มหนึ่งบอกงานนี้แป้ก อีกกลุ่มว่าหมดในสามวิ เดี๋ยวลากหัวหน้าสองกลุ่มมา พวกเธอกดบัตรก่อน"
+   ],
+   "say1AE": [
+    "กำลังเลือกที่นั่ง เธออยู่โซนไหนนะ? ทำไมฝั่งฉันเทาหมดแล้ว?"
+   ],
+   "topic2": [
+    "เปลี่ยนรูปกลุ่ม",
+    "คืนนี้เปลี่ยนรูปกลุ่ม เงื่อนไขเดียว ย่อเป็นวงกลมจิ๋วแล้วยังดูออกว่านี่กลุ่มโวคาลอยด์",
+    "หัวหน้ากลุ่มอัปรูปใหม่ สองนาทีต่อมามีคนแรกขอเข้ากลุ่มพร้อมข้อความ “ที่นี่รับซื้อของรุ่นสามไหมครับ?”"
+   ],
+   "say2A": [
+    "ใช้ GIF หมุนต้นหอม ปรับคุณภาพกลับไปเหมือนสมัยนั้นแล้ว ใครใช้ AI ทำให้ชัดอีก?"
+   ],
+   "say2B": [
+    "ตัดหน้ามิกุกับเทโตะคนละครึ่งต่อเป็นหน้าเดียวพอดี ทำไมยิ่งมองยิ่งเหมือนขอความช่วยเหลือ?"
+   ],
+   "say2C": [
+    "มีรูปองค์ประกอบดีมาก ครอปถึงไหล่พอ ต้นฉบับขอไม่ส่งในกลุ่มใหญ่"
+   ],
+   "say2D": [
+    "โหวตมิกุจากเซไกที่ไร้ผู้คน ช่องโหวตเลิกเขียนว่า “ตัวขาว ๆ นั่น” ได้ไหม?"
+   ],
+   "say2E": [
+    "ใช้ต้นหอมก็พอไหม? อ๋อ ซ้ำกลุ่มซื้อผักของแม่"
+   ],
+   "say2F": [
+    "ถามนิด ค่ายนี้มีกี่รุ่นกันแน่ ทำไมรูปเดบิวต์ที่แต่ละคนส่งมาไม่เหมือนกันเลย?"
+   ],
+   "say2G": [
+    "ใช้หน้าหยุดเกม Project DIVA เติม SAFE มุมซ้ายบน รับรองเห็นทุกทีใจเต้นแรง"
+   ],
+   "say2H": [
+    "วาดวงกลม ตรงกลางเขียนชื่อเพลง รอบนอกแปดปุ่ม แย่ละ วาดเสร็จทำไมเป็น maimai อีก?"
+   ],
+   "say2I": [
+    "วัดแล้ว รูปหกคนนี้ตัดกลมแล้วเลนเหลือจุกบนหัวนิดเดียว นับว่าออกกล้องไหม?"
+   ],
+   "say2J": [
+    "ทำเหมือนป้ายอีเวนต์ได้ไหม? เขียน TOP 32 พอดีทั้งกลุ่มได้ติด"
+   ],
+   "say2K": [
+    "ทำมาหกแบบ โหวตประชาธิปไตยเลย หลัก ๆ ต่างกันตรงมิกุลืมตาซ้ายหรือตาขวา"
+   ],
+   "say2L": [
+    "ไหนว่าจะผลัดกัน ปีที่แล้วเมนเราได้เดือนกุมภา ทำไมปีนี้ยังกุมภา?"
+   ],
+   "say2M": [
+    "ลั่วเทียนอีกับ SeeU ใช้ไมค์ร่วมกัน ลองย่อแล้ว เหลือหน้าม้าสองหัวกับไมค์หนึ่งตัว"
+   ],
+   "say2N": [
+    "ทำรูปครอบครัวเสียงสังเคราะห์ทั้งวงการ พออัปทำไมเหมือนงาหลากสีหนึ่งจาน?"
+   ],
+   "say2O": [
+    "ใช้ปกอัลบั้มเลยไหม? เข้าด้อมสิบปี เพิ่งรู้ว่าสิ่งที่นึกว่าพระจันทร์มาตลอดคือรูแผ่นซีดี"
+   ],
+   "say2P": [
+    "ใครวาดต้นฉบับ? ตามลายน้ำไปห้าชั้น ชั้นสุดท้ายคือประกาศเปลี่ยนรูปกลุ่มคราวก่อนของเรา"
+   ],
+   "say2Q": [
+    "บอกให้ใช้ปกคัฟเวอร์ “KING” ทำไมส่งรูปเก้าอี้ตัวเดียวกันแต่คนนั่งไม่ซ้ำกันเลย?"
+   ],
+   "say2R": [
+    "เพิ่งจูนคำว่า “สวัสดีทุกคน” ให้เส้นระดับเสียงเป็นรูปยิ้ม รูปใช้ได้ เสียงห้ามเปิดเด็ดขาด"
+   ],
+   "say2S": [
+    "ใช้แผ่นไวนิล กลมอยู่แล้ว ลองโหมดมืดปุ๊บ กลุ่มหาย"
+   ],
+   "say2T": [
+    "วาดเสร็จแล้ว ต้องชิดกันขนาดนี้ไม่งั้นสองสาวโดนครอป ถามว่าตั้งใจไหม? ใช่"
+   ],
+   "say2U": [
+    "อย่าเพิ่งบีบภาพ วงกลมทำเข็มกลัด 58 มม. พอดี ทำไมมีคนถามแล้วว่าแยกรับคนซ้ายได้ไหม?"
+   ],
+   "say2V": [
+    "ใช้รูปหมู่หลังคอน ซูมทะเลไฟเขียวดู แท่งที่ลืมเปลี่ยนถ่านนั่นของผม"
+   ],
+   "say2W": [
+    "ขอสิบนาทีไปขยับรถ รูปเมื่อกี้ย่อแล้วเห็นแค่ผมนั่งยองถ่ายรูปในกระจกมองหลัง"
+   ],
+   "say2X": [
+    "มีไอคอนโปรแกรมเก่า 16 คูณ 16 ก็ยังดูออก ขอหาโปรแกรมดูรูปที่ยังเปิดไฟล์ชนิดนี้ได้ก่อน"
+   ],
+   "say2Y": [
+    "ใช้แบบร่างตัวละครแรกดีไหม? เจอบทสัมภาษณ์อธิบายผมหางคู่ ฝากปักประกาศกลุ่ม แบ่งสองตอน"
+   ],
+   "say2Z": [
+    "ดูออกง่ายไปใครก็เข้ามา เอากลีบเดียวจาก “Senbonzakura” ตอบถูกว่าวินาทีไหนถึงเข้าได้ดีไหม?"
+   ],
+   "say2AA": [
+    "รูปกลุ่มทุกรุ่นอยู่กับผม แยกตามปีแล้ว ในโฟลเดอร์ “รอบนี้ไม่เปลี่ยนแล้วจริง ๆ” ยังมีสิบเก้ารูป"
+   ],
+   "say2AB": [
+    "ที่ว่างใต้วงกลมขอให้สปอนเซอร์ได้ไหม? แค่คำว่า “คลิกที่นี่เพื่อซื้อบัตร”"
+   ],
+   "say2AC": [
+    "ขอให้นักวาดรวมสามรูปคะแนนสูงสุดเป็นรูปเดียว ไม่มีฝ่ายไหนชนะ จะได้ไม่ต้องออกแถลงการณ์สามฉบับ"
+   ],
+   "say2AD": [
+    "หัวหน้าอย่าเพิ่งประกาศคะแนน เพิ่งทักนักวาดสามคนแยกกันว่า “ยินดีด้วยกับที่หนึ่ง”"
+   ],
+   "say2AE": [
+    "ตั้งชื่อกลุ่มฝั่งตัวเองว่า “กลุ่มฟังเพลง” แล้ว ทีนี้เปลี่ยนรูปอะไรก็หาเจอ"
+   ],
+   "q0": [
+    "เพื่อนส่งเสียงอัดสิบห้าวินาทีมาถามว่าเคยฟังไหม ตอบว่าอะไร?",
+    "เคยสิ! เพลงที่ร้อง “ชี้ร้านไหน” ไง!",
+    "เดี๋ยว หลังจากนี้เทโตะต้องหันหน้า",
+    "ฮัมแล้วนึกไม่ออก ขอยืมโต๊ะเคาะสักสองที",
+    "เก่าอยู่นะ ฟังถึงตรงนี้เห็นคอมเมนต์ลอยมาเป็นแถวแล้ว",
+    "ไลฟ์ร้องเพลงรอบไหน? ขอไทม์โค้ด"
+   ],
+   "q1": [
+    "บัญชีทางการลงภาพฉลองรวมทุกคน คุณวางสองนิ้วซูมแล้ว หาใคร?",
+    "หานักวาด เปลี่ยนบัญชีแต่ยังวาดเข่าแบบเดิม",
+    "KAITO อยู่ไหน? อ๋อ ใต้เมนู “บันทึกรูป”",
+    "สองคนนั้นใส่กำไลคู่จากอีเวนต์ที่แล้วอีกแล้ว!",
+    "หาเส้นกลาง มิกุขยับซ้ายกว่าปีก่อนนิดไหม?",
+    "หาที่ว่าง วาดคู่เมนเติมลงไป"
+   ],
+   "q2": [
+    "แถวหน้าฮอลล์คอนเสิร์ตเลี้ยวไปสามมุม คุณกำลัง…",
+    "ถามทีมงานว่าที่ว่างตรงนี้ตั้งได้กี่บูธ",
+    "หวีผมลูกสาว ลมพัดวิกสูงกว่าตัวแล้ว",
+    "ฟังซาวด์เช็กข้าง ๆ ว่าที่นั่งตัวเองจะมีแต่เบสไหม",
+    "ถามเพื่อนทีละคนว่าถึงกี่โมง จองโต๊ะหลังงานด้วย",
+    "แลกเข็มกลัดกับคนข้างหน้า ขาดลายเดียวแล้ว",
+    "ถามคนข้างหน้าว่าขายฮัปปิเก่าไหม หางบัตรยังอยู่หรือเปล่า"
+   ],
+   "q3": [
+    "ระหว่างเดินทางเจอเพลงเดียวห้าเวอร์ชันอีกแล้ว เก็บอันไหน?",
+    "คนแต่งร้องเอง จะได้รู้ว่าเว้นหายใจพอให้ตัวเองไหม",
+    "อันแรก ถึงสถานีแล้ว",
+    "ฉบับสเปนของ MAIKA เปิดญี่ปุ่นก็ยังเผลอร้องเนื้อนี้",
+    "ฉบับนักร้องหลุดขำท่อนสอง ในอัลบั้มตัดไปแล้ว",
+    "ฉบับสี่คลังเสียงผลัดกันร้อง กำลังทายว่าใครลากโน้ตสุดท้าย",
+    "ฉบับต่อ maimai กับ PJSK มือรู้เองว่าตรงไหนเปลี่ยนชาร์ต"
+   ],
+   "q4": [
+    "เจอคอมเมื่อสิบปีก่อน เปิดแล้วทำอะไรก่อน?",
+    "ดูว่า MV ที่ลงสองชั่วโมงแล้วลบยังอยู่ไหม",
+    "ค้นว่าใครในกลุ่มเคยบอก “เกมนี้อยู่ไม่ถึงครึ่งปีแน่”",
+    "เปิดโปรเจกต์ค้างไว้ อืม ยังติดพยัญชนะตัวเดิม",
+    "ลองเข้าเกมเก่าว่าถึงหน้าเลือกเพลงไหม",
+    "กู้เซฟ DIVA จัดโมดูลตั้งสามวันนะ",
+    "สแกนหางบัตรเก่าที่ซื้อเมื่อวาน แยกโฟลเดอร์ตามปีแสดง"
+   ],
+   "q5": [
+    "แอดมินตื่นมาเจอ 729 ข้อความใหม่ อันไหนของคุณ?",
+    "อย่าเพิ่งออก ขอรวมแอดมินตั้งกลุ่มก่อน",
+    "ใครรู้เส้นตัดพันอันดับแรกรอบนี้ขึ้นไปถึงไหนแล้ว?",
+    "อย่าตัดแค่ครึ่งประโยค เจอบทสัมภาษณ์อิโตะนั่นแล้ว",
+    "ลิงก์ต้นฉบับอยู่นี่ แก้คำว่า “นักร้องต้นฉบับ” ในชื่อคลิปด้วย",
+    "เมื่อกี้นับผิด เติมเสียงประสานมิกุในตารางแล้ว"
+   ],
+   "q6": [
+    "คนร่วมโต๊ะบอก “เราก็ชอบมิกุ” คุณตอบอะไรเป็นคำแรก?",
+    "รอเกมใหม่จาก SEGA เหมือนกันเหรอ?",
+    "มีรูปเดี่ยวเธอหกร้อยกว่ารูป พอจัดนิทรรศการมิกุไหม?",
+    "ช่วงนี้ฟังเพลงอะไรเพราะ ๆ บ้าง?",
+    "บอกปีเข้าด้อมก่อน อย่าเพิ่งรีบ มีอีกสองข้อ",
+    "งั้นต้องเคยไถเจอคลิปเต้นคู่เทโตะนี่แน่เลย!",
+    "ทายซิชุดนี้ของปีไหน?"
+   ],
+   "q7": [
+    "เพื่อนในกลุ่มจะทำซีดีแฟนเมดร่วมกัน ยังขาดคน คุณรับงานไหน?",
+    "ถ่ายปก รถมีแล้ว ใครถือแผ่นสะท้อนแสง?",
+    "ขอฟังแยกแทร็กก่อนมิกซ์ อยากจูนใหม่บรรทัดหนึ่ง",
+    "จ้างแต่งเพลง ตามฟังตั้งแต่เขายังใช้ชื่อเก่า",
+    "แยกคิดราคาของแถม ชิกิชิใบนี้ใครรับ?",
+    "เอาหูฟังสามคู่ไปลอง ใช่ ปรับความดังเท่ากันก่อนแน่นอน"
+   ],
+   "q8": [
+    "มีคนตะโกนในกลุ่มว่า “คืนชีพแล้ว!!!” อยากกดเข้าไปเจออะไรที่สุด?",
+    "เมนกลับมาไลฟ์แล้ว เดี๋ยว นี่กลุ่มไหน?",
+    "เกมดนตรีเก่าที่แทบหาตัวติดตั้งไม่ได้กลับมาเล่นได้",
+    "โปรดิวเซอร์ที่ตามใน Niconico จู่ ๆ ก็ลงเพลงใหม่",
+    "ตู้ลิมิเต็ดที่พลาดสองรอบกลับมาอีกแล้ว",
+    "สองนักร้องคัฟเวอร์ที่ไม่ได้ร้องคู่กันนานกลับมาลงเพลงด้วยกัน"
+   ],
+   "q9": [
+    "นัดเจอสุดสัปดาห์ ช่องท้ายใบสมัครเขียนว่า “ความต้องการอื่น ๆ” คุณกรอก…",
+    "ขอเพลงเดี่ยวเต็มเพลงให้ MEIKO สักเพลงได้ไหม?",
+    "ไกลร้านเกมตู้ไหม? งานเลิกน่าจะถึงคิวพอดี",
+    "จะแลกโดจินกับเพื่อนร่วมโต๊ะ ขอบูธติดกันได้ไหม?",
+    "ใครหารห้องไหม? เอาแท่งไฟมาสองชุด",
+    "จะวาดของแจกหน้างาน ใครให้ยืมปากกาสองด้ามได้บ้าง?",
+    "ถ่ายรูปหมู่ขอยืนแถวสมาชิกเก่านะ"
+   ],
+   "q10": [
+    "หัวหน้ากลุ่มยื่นไมค์ให้เลือกเพลงต่อไป คุณบอก…",
+    "“Senbonzakura” ทุกคนน่าจะร้องตามได้",
+    "เพลงเมื่อกี้เปลี่ยนเป็นเวอร์ชัน Virtual Singer ได้ไหม?",
+    "เดี๋ยว เจอคลิปแรกสุดของเพลงนี้แล้ว",
+    "เพลงที่ฮุกมีสี่ภาษา! เก็บท่อนเกาหลีให้ฉันนะ",
+    "ขอ UTAU ได้ไหม? ตกลงก่อน จะได้ไม่เถียงกันอีกสามวัน"
+   ],
+   "q11": [
+    "หัวหน้ากลุ่มตัดสินใจยุบกลุ่ม วินาทีสุดท้ายคุณทำอะไรทัน?",
+    "แคปจอสุดท้าย อีกเจ็ดกลุ่มรอดูตอนจบ",
+    "สำรองไฟล์กลุ่ม แล้วพบว่าลิงก์สำรองที่ปักไว้ก็ต้องกู้",
+    "ส่งบทสัมภาษณ์เรื่องสิทธิ์ใช้งานของ Crypton ให้จบ",
+    "ถามครั้งสุดท้าย พรุ่งนี้เช้าใครมาผลัดปั่นอันดับกับฉันได้?",
+    "เปิดกลุ่มใหม่รับเฉพาะคนรู้จักโวคาลอยด์จริง เตรียมข้อสอบเข้าไว้แล้ว"
+   ],
+   "AF": [
+    "มือใหม่ทุ่มเงินซื้อความเก๋า",
+    "เข้าด้อมสามเดือน รวมอายุของในตู้เสื้อผ้าได้สี่สิบปี ทุ่มซื้อฮัปปิแดง “เสื้อคลุมแดงใหญ่” จาก MIKU EXPO 2019 ASIA เจอน้องใหม่ทีไรถาม “ตอนนั้นนั่งโซนไหนกัน?”",
+    "[[A]] เล่าว่าเลิกคอนแล้วฝนตก เขาก้มลูบปลายแขนเสื้อ “มิน่าตรงนี้มีคราบน้ำ” [[A]] บอก “พูดถึงอีกงานต่างหาก”",
+    "กลัวเจอเจ้าของเดิมที่สุด วันหนึ่งมีคนส่งรูปหมู่หกปีก่อน เขาวงฮัปปิแดงแถวหลัง “เจอแล้ว นี่ผมเอง” ครึ่งนาทีต่อมาเจ้าของเดิมวงคนเดียวกัน",
+    "หางบัตร สายรัดข้อมือ สูจิบัตรวันงาน ขายรวมได้ไหม?",
+    "มีรูปเสื้อตัวนี้ในงานปีนั้นไหม? ถ้าไม่เห็นหน้ายิ่งดี",
+    "[[U]] ตรวจแล้ว เสื้อของแท้",
+    "วันที่คุณเข้าด้อม ฮัปปิเป็นแฟนรุ่นเก๋าแล้ว"
+   ],
+   "say0AF": [
+    "เปิดเพลงที่ปีนั้นเราไปฟังสดสิ เดี๋ยว ขอถามคนขายก่อน"
+   ],
+   "say1AF": [
+    "ใครไปดูคอนอย่างเดียวไม่เก็บหางบัตรบ้าง? รับซื้อ"
+   ],
+   "say2AF": [
+    "ใช้รูปหมู่เก่าเถอะ อย่าเพิ่งครอป ยังหาเสื้อตัวเองไม่เจอ"
+   ],
+   "end18": [
+    "กำลังถามเจ้าของเดิมว่าตอนนั้นตัวเองนั่งโซนไหน"
+   ]
+  },
+  "shelf": [
+   "ธุรกิจของเสียง",
+   "กำเนิดเสียงร้อง",
+   "เวทีและการสร้างสรรค์",
+   "ครบ 18 บท",
+   "อ่านต่อ",
+   "คัดลอกลิงก์บทนี้",
+   "คัดลอกแล้ว"
+  ]
+ },
+ "ms": {
+  "ui": {
+   "V家图鉴": "Panduan Peminat V",
+   "我们都是": "Kita semua ",
+   "V家厨": "peminat Vocaloid",
+   "我们都是V家厨": "Kita semua peminat Vocaloid",
+   "我是V家厨。": "Aku peminat Vocaloid.",
+   "啊，我也是……哈哈。": "Eh, aku pun… haha.",
+   "哇，你们也是？！": "Korang berdua pun sama?!",
+   "我们好好相处吧！": "Jom kita berkawan!",
+   "没问题！": "Boleh!",
+   "然而，这五个人却": "Namun mereka berlima ",
+   "无法成为朋友。": "tak pernah dapat berkawan.",
+   "群聊现场": "Sembang kumpulan",
+   "随机一位": "Peminat rawak",
+   "我的成分": "Campuran aku",
+   "测测我的成分": "Cuba kuiz",
+   "拉个群试试": "Mula sembang",
+   "全部": "Semua",
+   "入坑方式": "Cara bermula",
+   "音游玩家": "Pemain permainan irama",
+   "单推与声库": "Idola & bank suara",
+   "音乐与创作": "Muzik & penciptaan",
+   "同人与线下": "Karya peminat & perjumpaan",
+   "圈内生态": "Dunia peminat",
+   "隐藏角色": "Watak tersembunyi",
+   "搜字母、歌名、梗…": "Huruf, lagu, meme…",
+   "选择分类": "Pilih kategori",
+   "清空搜索": "Kosongkan carian",
+   "互动": "Aktiviti",
+   "语言": "Bahasa",
+   "三个小时后，群里多了729条消息。": "Tiga jam kemudian, 729 mesej baharu.",
+   "所以那首歌到底叫什么？": "Jadi, apa tajuk lagu tadi sebenarnya?",
+   "围观群聊": "Baca sembang",
+   "同好玩梗，测试结果仅供娱乐。": "Dibuat oleh peminat untuk suka-suka. Jangan ambil keputusan kuiz terlalu serius.",
+   "回到开头": "Kembali ke atas",
+   "你是第{n}位访问本站的用户": "Anda pelawat ke-{n}",
+   "正在获取访客编号…": "Mendapatkan nombor pelawat anda…",
+   "计数暂不可用": "Kaunter tidak tersedia",
+   "离线版不计数": "Lawatan luar talian tidak dikira",
+   "重试": "Cuba lagi",
+   "按浏览器首次访问计数，刷新保留原编号。": "Setiap pelayar diberi satu nombor pada lawatan pertama. Muat semula pun nombornya kekal.",
+   "这不就是我吗": "Aku tu!",
+   "查看全部": "Tunjuk semua",
+   "找到 {n} 位群友": "Padanan · {n}",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Huruf dah habis. Ada beberapa peminat lagi yang layak dapat ruangan sendiri.",
+   "查看": "Lihat",
+   "读全文": "Baca lagi",
+   "这个群里暂时没找到。": "Tiada padanan di sini.",
+   "试试在全部群友里找找。": "Cuba cari dalam semua kategori.",
+   "换个关键词，也可以输入群友的字母。": "Cuba perkataan lain atau kod huruf peminat.",
+   "搜索全部分类": "Cari dalam semua kategori",
+   "回到全部群友": "Tunjuk semua peminat",
+   "关闭": "Tutup",
+   "返回上文": "Kembali",
+   "返回结果": "Kembali ke hasil",
+   "回到群聊": "Kembali ke sembang",
+   "再抽一位": "Pilih yang lain",
+   "回到成分": "Kembali ke campuran aku",
+   "上一位": "Sebelumnya",
+   "下一位": "Seterusnya",
+   "已加入成分": "Disimpan",
+   "这不就是我": "Aku tu",
+   "已加入我的成分": "Ditambah ke campuran aku",
+   "已移除": "Dikeluarkan",
+   "移除": "Keluarkan",
+   "你是哪种V家厨？": "Kau peminat Vocaloid jenis mana?",
+   "点一下卡片右上角的爱心。": "Ketik ikon hati di penjuru kanan atas kad.",
+   "可以多选，成分复杂很正常。": "Pilihlah sebanyak mana pun. Kita semua campuran beberapa jenis.",
+   "先测一测": "Cuba kuiz",
+   "仅保存在当前浏览器。": "Hanya disimpan dalam pelayar ini.",
+   "当前浏览器未开启本地保存，刷新后选择将清空。": "Storan setempat dimatikan. Pilihan akan hilang jika halaman dimuat semula.",
+   "复制成分": "Salin campuran aku",
+   "我的V家厨成分": "Campuran peminat Vocaloid aku",
+   "已复制": "Disalin",
+   "选中文字手动复制": "Pilih dan salin teks",
+   "请长按复制": "Tekan lama untuk menyalin",
+   "V家同好群（32）": "Peminat Vocaloid (32)",
+   "三小时后 · 729 条新消息": "3 jam kemudian · 729 mesej baharu",
+   "依然没有人告诉AE这首歌叫什么名字。": "Masih belum ada yang beritahu [[AE]] tajuk lagu itu.",
+   "最后谁找到了？": "Siapa yang jumpa akhirnya?",
+   "最后，F通过听歌识曲找到了答案。": "Akhirnya [[F]] guna aplikasi pengecam lagu.",
+   "F是谁来着？": "Siapa F tadi?",
+   "成分测试": "Kuiz peminat",
+   "上一题": "Sebelumnya",
+   "单选，选最像你的一句": "Pilih yang paling kena dengan diri kau.",
+   "分": "mata",
+   "最像你的群友": "Paling mirip dengan kau",
+   "这三位怎么算出来的？": "Kenapa aku dapat tiga jenis ini?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Setiap jawapan memberi 3, 2 dan 1 mata kepada tiga jenis peminat. Jika seri, keutamaan diberi kepada jenis yang paling kerap mendapat 3 mata, kemudian padanan terkini, kemudian nilai mata padanan itu. Tiga pilihan teratas ini sekadar suka-suka. Ketik huruf untuk profil penuh.",
+   "加入我的成分": "Simpan dalam campuran aku",
+   "让这三位聊聊": "Biar mereka bertiga sembang",
+   "你的V家厨成分": "Campuran peminat Vocaloid kau",
+   "重新测": "Cuba lagi",
+   "保存结果卡": "Simpan kad keputusan",
+   "我的成分  /  TOP 3": "Campuran aku  /  3 TERATAS",
+   "V家图鉴    /    12 道题  ·  32 种群友": "Panduan Peminat V   /   12 soalan · 32 jenis peminat",
+   "仅供娱乐": "Sekadar suka-suka",
+   "图片还没加载好，请返回结果页再试。": "Imej belum sedia. Kembali ke keputusan dan cuba lagi.",
+   "结果卡": "Kad keputusan",
+   "正在生成图片…": "Menjana imej…",
+   "V家厨前三项成分及分数": "Tiga jenis peminat teratas dan mata kau",
+   "点字母看介绍，手机上可长按图片保存。": "Ketik huruf untuk butiran. Pada telefon, tekan lama pada imej untuk menyimpannya.",
+   "下载 PNG": "Muat turun PNG",
+   "清空": "Kosongkan",
+   "随机组局": "Kumpulan rawak",
+   "选 3–5 位，点字母看介绍": "Pilih 3–5 orang. Ketik huruf untuk profil.",
+   "还差 {n} 位": "Pilih {n} orang lagi",
+   "开聊 · {n} 人": "Mula sembang · {n}",
+   "临时群聊 · {n} 人": "Sembang spontan · {n}",
+   "换群友": "Sunting kumpulan",
+   "随机换一桌": "Rombak kumpulan",
+   "已满 5 位，先取消一位。": "Dah lima. Keluarkan seorang dulu.",
+   "已满 5 位。点亮着的名字可以取消选择。": "Kelima-lima tempat dah penuh. Ketik nama yang diserlahkan untuk membatalkan pilihan.",
+   "已满 5 位 · 开聊": "Mula sembang · 5",
+   "群聊番外": "Cerita sampingan",
+   "空耳揭晓": "Apa lirik tadi?",
+   "《六兆年与一夜物语》": "Kisah Enam Trilion Tahun dan Satu Malam",
+   "五位虚拟歌手围在一起看手机。": "Lima penyanyi maya mengerumuni sebuah telefon.",
+   "阅读番外": "Baca cerita sampingan",
+   "累计访问本站的用户共{n}人": "Jumlah pelawat {n}",
+   "正在获取累计访客数…": "Mendapatkan jumlah pelawat…",
+   "刷新累计访客数": "Kemas kini jumlah pelawat"
+  },
+  "pair": "[[H]] dan [[J]] dah masuk. Ada yang minta gambar mereka berdua. Sedang tukar akaun…",
+  "book": [
+   "Karya Pilihan Hiroyuki Itoh",
+   "Kitab Hijau",
+   "Jilid I",
+   "Suntingan Y · Parodi peminat",
+   "Buka buku",
+   "Kulit",
+   "Kandungan",
+   "Kembali ke Y",
+   "Sebelumnya",
+   "Seterusnya",
+   "Sumber",
+   "Catatan penyunting",
+   "Parodi peminat. Tajuk dan catatan ditulis oleh Y. Kisah diolah daripada sumber awam. Petikan disertakan teks asal bahasa Jepun. Terjemahan tidak rasmi.",
+   "Perihal Kepantasan Jari",
+   "Semasa di sekolah menengah, Itoh menaiki kereta api selama sejam setengah ke sekolah. Habis kelas, terus pulang berlatih gitar sendirian. Budak rock waktu itu bersaing macam atlet. Jari pantas saja tak cukup, kena ada aksi untuk dipamerkan. Itoh mula jemu. Komputer pula boleh memainkan apa saja yang diprogramkan. Menarik juga. Bertahun kemudian, seorang penyampai radio ternampak gitar di belakangnya lalu bertanya sama ada dia masih bermain.",
+   "Saya cuma petik sekali-sekala untuk terapi jari.",
+   "[[H]] menyalin ayat itu pada borang ketidakhadiran sekolah. Cikgu nak tahu kenapa terapi perlukan empat puluh token arked.",
+   "Berapa Lama Perjalanan Pergi Balik Sebuah Lagu?",
+   "Itoh dan seorang pemuzik di luar negara kebetulan memiliki peralatan yang sama. Mereka pun nak menggubah lagu bersama. Itoh merakam bahagiannya pada cakera liut lalu mengeposnya melalui mel udara. Kawannya menambah satu bahagian dan menghantarnya semula. Selepas beberapa kali berulang-alik, lagu pun siap. Itoh sendiri dah hampir lupa betapa terujanya dia ketika mula-mula dapat idea itu. Di universiti, barulah dia sedar betapa lambatnya pos apabila dibandingkan dengan kelajuan internet.",
+   "Makan masa berbulan-bulan.",
+   "Kata [[R]], sekarang sesaat saja nak hantar lagu. Bila ditanya berapa lama nak dapat balasan, dia selak semula halaman ini.",
+   "Perihal Iklan Baris",
+   "Sekitar 1988 atau 1989, Itoh bekerja di universiti dan mencipta bunyi dengan papan nada pada waktu lapang. Di kedai buku dia ternampak ruangan iklan baris murah dalam majalah Amerika KEYBOARD, lalu menempah ruang. Setiap hari dua tiga pesanan atau pertanyaan tiba melalui faks atau mel udara. Hasil jualan cukup untuk menampung kos iklan.",
+   "Bunyi terbaik ciptaan saya untuk dijual!",
+   "[[AB]] melipat penjuru halaman pada ayat “menampung kos iklan”.",
+   "Bagaimanakah Bunyi Ladang Jagung?",
+   "Seorang profesor di luar negara bertanya melalui surat sama ada Itoh ada rakaman bunyi api menjilat sebuah ladang jagung yang luas. Itoh mencipta sendiri kesan bunyi itu lalu menghantarnya. Balasannya, itulah bunyi yang dicari, dah pun digunakan dalam sebuah pementasan muzikal, singgahlah kalau datang ke sini. Semuanya dalam bahasa Inggeris. Menurut Itoh, bahasa Inggerisnya waktu itu sekadar cukup untuk menduduki peperiksaan kemasukan.",
+   "Bahasa Inggeris saya menyusul kemudian.",
+   "[[S]] berkeras nak salinan tanpa kehilangan kualiti. Api marak dari kiri ke kanan atau fon kepala dia terbalik?",
+   "Mana Dulu, Syarikat atau Barang?",
+   "Apabila nilai yen naik, menjual bunyi ke luar negara makin merugikan. Beberapa kawan yang pernah menggubah lagu bersama Itoh pula mula berniaga sampel bunyi. Mereka minta dia tolong jual di Jepun. Mereka pos CD dulu, Itoh kirim balik bayaran mengikut jumlah yang terjual. Siang bekerja seperti biasa, waktu lapang jual CD kawan. Menjelang 1995, pertolongan kecil itu dah begitu besar sehingga dia perlu membuka syarikat.",
+   "Tahu-tahu saja saya dah buka syarikat.",
+   "[[U]] tanya dalam kumpulan siapa nak tolong jualkan barang. Sepuluh orang tanya komisen, seorang lagi tanya cara nak bahagi saham nanti.",
+   "Perihal Nada Dering Sepuluh Yen",
+   "Sekitar 2001, pasukan itu memilih tiga empat ratus bunyi daripada kira-kira sejuta sampel untuk dimuat turun ke telefon pada harga sepuluh yen satu. Muat turun melonjak. Dulu pelanggan mereka kebanyakannya golongan profesional. Kini orang biasa pun sanggup beli secebis bunyi dan tunggu orang telefon.",
+   "Memang untung perniagaan ini.",
+   "[[AB]] kembali ke rencana ketiga lalu meratakan penjuru halaman yang dilipat tadi.",
+   "Perihal Membekalkan Lirik kepada Koir",
+   "Menjelang awal 2000-an, nak tubuhkan kugiran dalam komputer pun boleh. Piano, biola, gitar, bes, semuanya ada. Koir boleh menyanyi “ah” atau “uu”. Hulur lirik, terus buntu. Versi beta pensintesis nyanyian yang didengar Itoh masih jauh daripada sempurna, tetapi dia sudah nampak harapan untuk menyanyikan seluruh lirik. Sekali-sekala suara awal itu kedengaran macam mesin. Itu pun dia suka.",
+   "Ada rasa fiksyen sains sikit, menarik juga.",
+   "Demo [[R]] semalam pun cuma ada satu “ah”. Katanya perisian dah lama boleh menyanyi. Liriknya yang belum sampai.",
+   "Usul Menggugurkan “Edisi Profesional”",
+   "Pada 2004, Itoh terfikir nak beri VOCALOID pertama berbahasa Jepun nama yang gah, lebih kurang “Penyanyi Maya 2004 Edisi Profesional”. Kemudian dia ketawa mengenangkan nama yang dirasakannya susah nak laku. Suara dalam kotak itu milik seorang penyanyi, jadi pinjam sajalah namanya. Dia meminta pekerja yang pandai melukis manga mencipta wataknya. Begitulah MEIKO naik rak dan terjual kira-kira 3,000 salinan di Jepun saja.",
+   "Entah kenapa saya rasa susah nak laku (ketawa).",
+   "[[L]] cuba jerit nama cadangan asal itu di konsert. Sampai saja ke “Edisi Profesional”, korus dah habis.",
+   "Laporan Siasatan Penamaan Suara Lelaki",
+   "Untuk penyanyi kedua, pasukan membuka cadangan nama kepada orang ramai. Ada dua tiga ratus pilihan. Orang luar Jepun pun mesti senang menyebutnya dan namanya mesti sedap dipandang di sebelah MEIKO. KAITO menang. Perisian suara lelaki itu dilancarkan pada Februari 2006. Seingat Itoh, waktu itu kira-kira 500 salinan terjual. Mereka tak mengharapkan jualan setanding MEIKO pun, tetapi hasilnya lebih rendah lagi.",
+   "Hampir tak laku langsung.",
+   "Tolong bulatkan “waktu itu”, [[L]]. Cukup, jangan tebalkan lagi. Nanti berlubang kertas tu.",
+   "Di Mana Hendak Dicari Sebuah Suara?",
+   "Ketika mencari suara Hatsune Miku, ada penyanyi bimbang perisian itu akan merampas kerja mereka. Pasukan beralih kepada pelakon suara, tetapi agensi mana yang patut dihubungi pun mereka tak tahu. Seorang pekerja baharu yang masuk tahun itu arif tentang bidang tersebut. Atas nasihatnya, mereka meminjam CD sampel suara. Pegawai yang bertanggungjawab mendengar dari pagi hingga malam.",
+   "Jadi kami ubah pendekatan dan beralih kepada pelakon suara.",
+   "[[Z]] diminta menggariskan “seorang pekerja baharu yang masuk tahun itu”. Nanti keluar dalam ujian masuk kumpulan.",
+   "Pesanan Baharu untuk Perisian Lama",
+   "Hujung 2006, sewaktu Itoh dan rakan sekerja mula merancang Hatsune Miku, pesanan MEIKO yang dah dua tahun di pasaran kembali masuk sedikit demi sedikit. Satu pejabat tertanya-tanya, siapa tiba-tiba teringat dia? Rupanya orang memuat naik video nyanyian MEIKO di Niconico. Hatsune Miku dilancarkan pada 31 Ogos 2007. Selepas itu Itoh dan kakitangannya menonton video baharu setiap hari. Lagu asli dilayan, lagu lawak pun sayang nak dilangkau.",
+   "Mulanya saya tak tahu pun tentang Niconico.",
+   "Mohon [[Z]] benarkan presiden syarikat masuk semula. Kata [[Z]], boleh, hantar dulu tangkap layar tarikh pendaftaran.",
+   "Perihal Sepatah Terima Kasih",
+   "Ada pelukis mendapati karya mereka digunakan dalam video Miku tanpa diminta izin. Menurut Itoh, pasukannya membina piapro supaya pencipta boleh menetapkan sendiri syarat penggunaan. Kemudian dalam kuliah di Kyoto, dia menceritakan bagaimana dia berharap satu karya akan menyambut karya lain.",
+   "Saya harap para peminat yang berkarya saling berterima kasih dan meneruskan rantaian itu, jangan sampai saling membenci.",
+   "Asalnya halaman ini nak diedarkan ke seluruh kumpulan. Fikir punya fikir, saya hantar “terima kasih” dulu kepada kawan yang melukis kulit buku.",
+   "Hubungan Antara Lagu Ketiga dengan Lagu ke-29",
+   "Dalam persembahan tengah hari pesta penghargaan Hari Miku yang terakhir pada 2012, Miku menutup tirai dengan “SPiCa”. Penonton melaungkan namanya. Dia kembali menyanyi tiga lagu. Penonton minta lagi. Maka lagu ketiga, “World Is Mine”, dinyanyikan semula sebagai lagu ke-29. Selepas konsert, Itoh teringat lima tahun sebelumnya. Nama dan rupa Miku pun belum diputuskan. Yang ada cuma cebisan suara yang perlu dicantum.",
+   "Potong dan sambung rakaman suara, berulang kali.",
+   "[[AA]] siap menyusun senarai lagu tetapi kurang satu. Puas menyemak, rupanya hamparan itu membuang entri berulang secara automatik.",
+   "Sekeping Pelekat, Dua Tempat Pertemuan",
+   "Pada 2012, peminat luar negara menulis kepada pasukan Miku untuk menganjurkan perjumpaan. Akaun rasmi Miku membantu mengajak orang datang. Penganjur pula mendapat setimbun pelekat Miku bertulis Mikubook.com untuk diedarkan. Pasukan itu terfikir nak beri setiap pelekat nombor. Balik rumah, masukkan nombor dalam talian dan dapat lencana kenangan hadir. Soal untung, kata Itoh, boleh tunggu.",
+   "Idea perniagaan kita fikir kemudian.",
+   "[[AF]] cuma nak tahu satu perkara. Kalau pelekat dijual semula, siapa yang dikira hadir?",
+   "Ke Mana Miku Patut Pergi?",
+   "Di mana nak adakan MIKU EXPO yang pertama? Pasukan meminta peminat memilih. Lebih 100,000 undi masuk dari serata dunia. Tempahan tempat, visa, sampai makan di belakang pentas pun mereka urus sendiri. Sepuluh tahun kemudian, Itoh masih teringat barisan panjang hingga ke luar lokasi pertama pada 2014. Ada yang menggayakan pakaian tradisional tempatan ala Miku. Ada yang jumpa kemeja-T hijau kebiruan sewarna rambut Miku lalu menyarungkannya di kepala.",
+   "Kami buat semuanya sendiri.",
+   "[[W]] menyelongkar almari dan jumpa baju yang betul-betul sepadan. [[U]] cepat-cepat menahan tangannya. Edisi pertama tu, masih berbungkus!",
+   "Perlukah Pemain Piano Menulis Surat kepada Pembuat Piano?",
+   "Seorang naib canselor bertanya tentang karya terbitan peminat Hatsune Miku. Itoh memberi contoh piano. Siapa yang menggubah lagu dengan piano akan menulis kepada pengeluarnya untuk meminta izin sebelum menerbitkan lagu? Itoh melihat Miku dari sudut seorang pemuzik. Biar pencipta sendiri menentukan karya apa yang akan lahir seterusnya.",
+   "Hatsune Miku ialah perisian untuk menghasilkan muzik, jadi bolehlah dipanggil alat muzik.",
+   "[[Z]] membuang ruangan pengeluar piano daripada borang masuk kumpulan malam itu. Esoknya dimasukkan semula. Dia nak tahu siapa yang menala piano itu.",
+   "Tentang Amalan Berkarya",
+   "Itoh mengagak kalau ditanya terus sama ada nak berniaga, mahasiswa mungkin tak berminat. Dia menukar soalan. Muzik, filem, tarian, ada yang buat kamu begitu asyik? Cuba hasilkan sesuatu dan tunjuk kepada orang. Mereka suka, kamu pun nak buat lagi. Bila mula memikirkan cara nak terus berkarya, mungkin terlintas idea membuka syarikat.",
+   "Menubuhkan perniagaan cuma hasil akhirnya.",
+   "[[R]] menukar nama kumpulan daripada “Jawatankuasa Persediaan Penghasilan Lagu Asli” kepada “Siapa Boleh Dengar Lapan Bar Ini Sekejap?”. Buat pertama kali, folder kumpulan ada bunyi.",
+   "Tentang Percanggahan dalam Nyanyian",
+   "Gitar elektrik pernah dianggap kurang baik berbanding gitar akustik kerana herotan bunyinya. Kemudian pemuzik rock jatuh cinta dengan herotan itu. Ketika membincangkan AI generatif, Itoh teringat sejarah nyanyian sintetik. Mulanya mereka mahu komputer menyanyi bagi pihak manusia. Pendengar pula menyukai bunyi mesin yang tiada pada suara manusia. Apa agaknya bunyi yang akan datang? Dia masih menunggu untuk mendengarnya.",
+   "Mestikah gaya penyampaian yang kita harapkan daripada AI generatif kedengaran seperti manusia?",
+   "Pruf yang dihantar kepada [[K]] dipulangkan dengan satu pindaan. [[Y]] menulis “Kita boleh dengar kesan sintesis di sini”. [[K]] membulatkan “boleh” dan menggantikannya dengan “mujur boleh”."
+  ],
+  "misheard": "si Lan naik",
+  "stories": {
+   "A": "Malam tayangan lagu lama, [[A]] berpesan dalam kumpulan. Nanti rangkap kedua ada komen melintas, “Esok periksa. Habis lagu ni aku tidur.” [[B]] tanya apa keputusan periksa tu. “Cukup-cukup lulus,” jawab [[A]]. Sampai rangkap kedua, muncul komen baharu mengekori komen lama itu. “Esok aku pun periksa. Doakan aku, otai.”",
+   "B": "Kumpulan pengambilan ahli mendesak [[B]] siapkan video promosi. Lima belas saat, dua diva rambut merah dan biru berpusing sekali, penghujung bersambung sempurna dengan permulaan. Komen [[A]], “Dua minit pertama menarik, lepas tu asyik ulang. Pendekkan sikit.” [[B]] tampal tangkap layar itu dalam laporan di bawah “Purata masa tontonan”.",
+   "C": "Kumpulan mencari reka bentuk kulit majalah kelab. [[C]] hantar “Latihan Kalkulus”. [[T]] tanya, tersalah kumpulan ke? [[C]] suruh buka gambar penuh. Rupanya pembalut buku dua muka, sebelah lagi ada gambar diva. Tujuh orang mesej secara peribadi hari itu juga, cuma nak pembalut. Tujuh saiz berlainan.",
+   "D": "Kumpulan minta [[D]] buat sari kata lagu duet dalam permainan. Dua gadis baru bergaduh, lirik ikut warna masing-masing, satu kiri satu kanan. Selepas menonton, [[Q]] tanya kenapa baris akhir rapat sangat. Kata [[D]], “Kau langkau lagi bab mereka berbaik, ya? Orang dah berpeluk, sari kata masih kena duduk berasingan?”",
+   "E": "Dalam borang kelab muzik, [[E]] kosongkan ruangan “Lagu kegemaran”. [[Z]] tanya dalam kumpulan, satu pun tak ingat? Jawab [[E]], “Kalau tahu tajuk, aku boleh cari sendiri. Yang paling aku suka dah tujuh tahun aku cari. Boleh aku senandungkan kat sini?” Sepuluh minit kemudian borang itu ada butang muat naik rakaman.",
+   "F": "Taklimat ahli baharu makan masa dua jam. Malam itu juga [[F]] hantar indeks tayangan semula. Minit kelapan, siaran sulung. Minit ke-36, dikecam. Tiga puluh saat kemudian, mohon maaf. Dua minit terakhir, graduasi. [[AC]] tanya siapa yang tamat belajar. [[F]] hantar klip presiden kelab merayu supaya bersurai. “Esok pagi aku kena pertahankan tesis.”",
+   "G": "Malam sebelum mesin arked lama diangkut pergi, [[G]] pasangkan semula satu demi satu kostum kegemaran pelanggan tetap dulu. [[H]] ambil gambar dan hantar ke kumpulan. Sepuluh tahun berlalu, semua masih kenal siapa punya. Bila seluar renang dipadankan dengan selendang dan topi cef, akaun yang lapan tahun senyap bersuara. “Salah topi.”",
+   "H": "Motor [[H]] tak boleh hidup. Dia nak ajar orang main permainan irama di arked untuk kumpul duit baiki motor. [[G]] kata ada kerja lagi cepat, hantar barang naik motor, terus dibayar. [[H]] dah bawa topi keledar nak ambil kunci motor gantian. [[G]] hulur alat kawalan permainan. Malam itu cukup duit. Mekanik tanya, “Boleh keluarkan duit tu dari permainan tak?”",
+   "I": "Habis tayangan, [[I]] hantar jadual biasa ke kumpulan, berapa saat setiap seorang daripada enam penyanyi maya menyanyi. Kata [[L]], satu rangkap penuh Kakak tak dikira. Mereka undur rakaman. Di layar, Kakak hulur mikrofon kepada penonton. Dalam dewan, cuma [[L]] yang menyambung. Jadual itu dapat baris ketujuh.",
+   "J": "[[J]] nak satukan geng arked dengan kumpulan PJSK untuk perjumpaan. [[D]] nak sembang jalan cerita depan-depan. [[I]] bawa kad penyanyi maya untuk ditukar. Pekerja kedai tanya berapa kerusi. [[J]] bentang dua senarai, kira ikut avatar, kemudian suruh semua beri nama panggilan dari kumpulan sebelah. Akhirnya separuh ruang tempahan dibatalkan.",
+   "K": "Dalam mimpi, [[K]] mendukung penyanyi utama keluar dari kurungan lalu berjaga di pintu sehingga genggamannya pada selimut perlahan-lahan longgar. Hampir terjaga baru dia dengar nama gadis itu. Siang tadi dia sendiri yang bising dalam kumpulan, gadis itu ambil ruang diva kesayangannya dalam poster. [[K]] padam karangan separuh siap dan tanya siapa ada lagu solo gadis itu.",
+   "L": "Tiket kenangan tayangan akan memaparkan watak kegemaran masing-masing. [[L]] hantar gambar berenam. Dua kali ditolak, kali ketiga hantar yang sama. “Tak ada gambar dia seorang?” “Ada, aku ambil khas masa dia nyanyi solo.” Menyusul gambar belakang kepala enam orang barisan depan.",
+   "M": "Kumpulan bercerita tentang lagu pertama penyanyi maya dalam bahasa Cina yang mereka hafal. Baru [[M]] bersenandung dalam sembang suara, orang di dapur dah habiskan satu korus. Semua minta mak cik cerita macam mana mula minat. Mak datang sambil lap tangan. “Tiga tahun sekolah menengah dia buat lagu tu bunyi penggera. Sekali pun dia tak terjaga.”",
+   "N": "Dua malam bertengkar enjin nyanyian sintetik mana yang sekeluarga. [[N]] suruh empat enjin bergilir menyanyi satu baris untuk undian tanpa nama. Pemenangnya suara lelaki mengira “satu, dua, tiga, empat” di permulaan. Mana nak beli bank suara tu? “Dia tidur katil atas aku. Nanti dia bangun aku tanya.”",
+   "O": "[[O]] urus kumpulan peminat komposer. Tiga bulan tak bersuara, keluar. Lepas bersih senarai ahli, permintaan berkawan masuk daripada komposer kesayangannya. “Maaf, sibuk kejar tarikh album baharu.” Hari itu ada tambahan bertulisan kecil dalam peraturan. Satu lagu baharu dikira sembilan puluh hari berbual.",
+   "P": "Gambar kucing mengantuk berkapsyen “Menunggu pautan asal” popular dalam kumpulan. [[P]] tak tahan kualitinya makin teruk setiap kali dikongsi. Dia selak enam tahun mesej dan jumpa gambar asal. Ketua tanya siapa jurugambarnya. “Aku.” Kucingnya? [[P]] buka kamera. Masih tidur di tempat sama.",
+   "Q": "Separuh jalan tayangan, bunyi terputus. Seorang gadis di belakang sambung semua nada tinggi. Selepas tamat, [[Q]] sibuk bertanya dalam kumpulan di mana penyanyi lagu saduran itu bersiaran. Tengah malam baru tuan punya suara membalas. “Biasanya pukul sepuluh malam, dalam bilik air. Mak ketuk pintu, habislah siaran.”",
+   "R": "Lagu kelab lewat sebulan. Akhirnya [[R]] hantar demo. Lapan orang bergilir menyanyi “Dah siap?” dalam korus, seorang satu detik, nafas pun berlainan. Presiden kagum, berapa kali kena tala? “Tujuh yang awal tu mesej suara korang kejar aku, tak usik pun. Yang akhir mak tanya dah siap mandi ke. Yang tu potong sikit.”",
+   "S": "Baru mula tayangan, [[S]] mesej kumpulan, di kanan ada gema lewat dua detik. Jurubunyi cabut wayar kanan. Gema masih ada. Mereka lekap telinga ke dinding selama separuh lagu sebelum mengetuk pintu dewan sebelah. “Korang pun tayang konsert ni? Boleh cepatkan dua detik?”",
+   "T": "[[T]] kongsi lukisan panjang bertandatangan. Pasangan kesayangan terpisah di kedua-dua hujung. Semua tanya dah putus ke? Hari pameran, lukisan dililit pada tiang bulat di lobi. Tangan mereka bertemu. Kumpulan minta gambar depan berdua. [[T]] hantar gambar dekat sambungan kertas. Sepuluh jari bertaut.",
+   "U": "Ada satu lencana belian berkumpulan tak dituntut. [[U]] simpan untuk menindih pembalut gelembung yang asyik bergulung. Dalam empat puluh gambar bungkusan yang dikongsi, semuanya ada lencana itu. Malamnya tiga orang tawar harga tinggi. [[U]] tanya kenapa tiba-tiba suka. “Lencana aku sempat bergambar dengan dia sebelum bertolak.”",
+   "V": "Sepuluh minit selepas tayangan konsert, [[V]] masih suruh semua tunggu. Sebelah masih jerit minta tambah, mesti ada kejutan. [[AB]] jenguk. Kedua-dua layar dah gelap. Kiri habis jerit, kanan sambung. Kanan habis, kiri sambung. Akhirnya kumpulan sebelah mesej, “Dah berapa kali dia naik semula pentas kat sana?”",
+   "W": "Pameran kereta itasha hampir tamat. [[W]] cemas mencari dua papan pameran di sebelah kereta. [[AA]] besarkan rakaman petang sehingga nampak siapa mengangkatnya. [[W]] minta undur sepuluh saat nak dengar siapa suruh. Bila kuatkan bunyi, keluar suaranya sendiri. “Tolong simpan dua ni dalam but kereta aku. Menghalang gambar.”",
+   "X": "Lapan tahun selepas pelayan ditutup, [[X]] berjaya hidupkan mod latihan permainan irama lama. Kumpulan minta video, dia tanya dulu lepas pilih lagu ada tersekat sekejap tak? [[G]] semak rakaman skrin lama. Memang tersekat. Setengah jam kemudian [[X]] hantar nota kemas kini. “Masalah permainan bermula serta-merta selepas pemilihan lagu sudah dibaiki.”",
+   "Y": "[[Y]] jilidkan wawancara presiden dan minta pandangan kumpulan. Kata [[R]], kalau ada masa sebanyak itu, presiden mungkin lebih suka kau tulis lagu sendiri. Pukul dua pagi, [[Y]] hantar lagu asli pertamanya. Semua minta lirik. Lama dia teragak-agak. “Boleh ajar dulu cara tulis rujukan untuk rencana ke-17?”",
+   "Z": "Ahli baharu tanya nama gadis yang menghayun daun bawang dalam video. [[Z]] jawab, “Gunalah carian.” [[AA]] betul-betul cari dan jumpa soalan sebiji sama lebih sedekad dulu. Avatar penanyanya macam kenal. [[Z]] tenung tangkap layar itu seketika, kemudian cari semula senarai lagu pengenalan yang pernah orang beri kepadanya.",
+   "AA": "[[AA]] pulihkan audio tayangan pertama. Bunyi orang menggoreng di bawah, kerusi diseret, jeritan sumbang minta lagu tambahan di belakang, semuanya dibuang. Selepas mendengar, seorang pun tak nak. Terpaksa hantar fail asal. Seseorang seret ke saat makanan masuk kuali. “Dengar tu, kami baru sampai masa ni.”",
+   "AB": "[[AB]] anjur perjumpaan peminat. Kaunter tiket sunyi sampai menguap. Masa gambar berkumpulan, pemilik itasha dan geng kostum bertiket percuma penuh satu bingkai. Kumpulan tanya penganjur mana. Jurugambar hantar gambar asal tanpa dipotong. Baru nampak di penjuru, dia mencangkung menolak kotak besar penuh barangan peminat keluar dari bingkai.",
+   "AC": "[[AC]] ajak puak yang bergaduh bersemuka untuk berdamai. Pilih lokasi pun dah bergaduh lagi. Berita tambang tren naik akhirnya buat semua saling tekan suka. “Aku kena beli tiket nak dengar kau maki aku?” [[AC]] terus buka undian. Keputusan sebulat suara pertama dalam sejarah kumpulan, sambung gaduh dalam talian.",
+   "AD": "[[AD]] hantar bucu poster sambutan ke kumpulan sebelah. Watak dalam avatar seorang ahli menyambut hari jadi, dia senyap. Dalam poster, idola baharu pula teman dia potong kek. Siapa yang diraikan? Riuh sampai pelukis pun masuk. [[AD]] pasang semula bahagian tengah. Kad pekerja ahli itu tercetak atas kek. Dia sambut ulang tahun mula bekerja.",
+   "AE": "Sampai pukul satu pagi kumpulan bergaduh versi mana paling sesuai untuk orang baharu. [[AE]] akhirnya kata semua dah dengar. Semua tahan nafas menunggu pilihannya. “Siapa susun lagu ketiga lepas lagu kedua? Cantik betul sambungan nafas tu.” Pentadbir selak semula lima jam pertengkaran. Lagu disusun ikut saiz fail.",
+   "AF": "[[AF]] tayang kot happi merah yang dibeli mahal, besarkan corak belakang dan cadang tempat duduk jamuan ikut tempoh jadi peminat. Pemilik asal yang dah lama jadi peminat tanya sambil mendaftar, baju pun dikira? Pentadbir kata ya. Sebaik pelan tempat duduk keluar, [[AF]] cepat-cepat mesej pentadbir secara peribadi. “Boleh letak aku semeja dengan baju aku tak?”"
+  },
+  "data": {
+   "A": [
+    "Otai Niconico",
+    "Mula minat semasa ledakan pertama Vocaloid. Banyak dengar lagu lama, hafal jenaka Niconico dan masih menyimpan video muzik beresolusi rendah. Baginya DECO*27 itu generasi pertengahan.",
+    "Baru kenal dah ditanya mula dengan “Melt” atau “World Is Mine”. Kau jawab terjumpa “Mesmerizer” sambil menatal. Dia terdiam lalu mula menerangkan sistem pendaftaran Niconico dari awal.",
+    "Ada video bertajuk “Kualiti Tinggi” dalam kegemarannya. Buka, 360p. Kau gantikan dengan versi HD, dia merungut. Pada saat ini patut ada sebatang daun bawang daripada aksara terbang masuk dari kanan.",
+    "Berapa ramai budak sekarang kenal ryo?",
+    "Vocaloid dulu baru ada jiwa.",
+    "Rindu zaman sebelum ada pengkomersialan, perang peminat dan permainan telefon. Soal perang peminat dulu memang tak ada ke, dia pilih untuk lupa.",
+    "Lagu yang orang korek dari arkib kau panggil “lagu baharu tempoh hari”."
+   ],
+   "B": [
+    "Budak Vocaloid Gen Alfa",
+    "Mula minat masa “Mesmerizer”, “Tetris” dan “Daidaidaidaidaikirai” tengah meletup. Besar kemungkinan peminat pasangan Miku dan Teto. Telefon penuh meme mereka berdua.",
+    "[[A]] hantar video muzik lama. Empat minit gambar watak tak bergerak. Dia seret bar masa, tukar ke data mudah alih, kemudian tanya perlahan, “Bang, kat sana gambar ni bergerak tak?”",
+    "Cari lagu sambil menatal, kenal lagu melalui meme. Siapa lukis si merah dan si biru berpusing, siapa tukar kedudukan mereka, semua dia kenal. Video asal dah tengok? Dah. Sembilan kali berturut-turut, nak kaji mimik muka bingkai demi bingkai.",
+    "Lagu ni lagi tua daripada aku?",
+    "Kenapa lagu kau cakap tu tak ada animasi?",
+    "Kenal Vocaloid melalui Reels, TikTok dan YouTube Shorts. Kenal GUMI, Kaai Yuki, KAFU dan Zundamon juga. Zaman gemilang kata [[A]] tu tak bermakna apa-apa baginya.",
+    "Orang kenal lagu dari intro, kau dari satu bingkai Teto menoleh."
+   ],
+   "C": [
+    "Peminat komik doujin",
+    "Kenal Hatsune Miku terutamanya dari laman komik peminat. Tak berapa kenal penerbit lagu, tapi pelukis memang cam. Mungkin kenal Yuzuki Yukari dan Megurine Luka juga. Pernah dengar “Rabbit Hole” sebab tengok animasi pendek itu.",
+    "Orang hantar cebisan gambar lengan baju tanya sumber. [[A]] buka senarai lagu lama, [[T]] semak pelukis yang diikuti. [[C]] dah sebut nama buku lukisan, nombor gerai serta kejadian sebelum dan selepas halaman itu.",
+    "Pertemuan pertama, semua setuju bawa “notebook” untuk dikongsi. Sampai sana baru tahu maksudnya komputer riba. Dua buku yang dibawanya kekal dalam beg seharian. Masa balik, [[E]] naik bas yang sama.",
+    "Eh, watak ni boleh menyanyi juga?",
+    "Penerbit lagu kena cari dulu. Pelukis tukar akaun tiga kali pun kau cam."
+   ],
+   "D": [
+    "Peminat watak asal Project SEKAI",
+    "Masuk melalui PJSK. Kenal semua watak asal, pelakon suara, unit, ilustrasi kad acara dan pasangan. Banyak tahu lagu Vocaloid, belum tentu kenal penerbitnya. Kadangkala keliru antara lagu tempahan, lagu sedia ada dalam permainan dan nyanyian semula.",
+    "Orang dengar melodi lagu baharu, dia warnakan lirik ikut watak dulu. Dua baris tanpa subjek jelas cukup untuk dia dan geng sehaluan mengupas kisah cinta merentasi tiga acara unit.",
+    "[[P]] betulkan tahun siaran asal. Dia ucap terima kasih dan tambah babak dalam fiksyen peminat, dua watak utama masing-masing pernah dengar lagu asal semasa kecil. [[P]] terlanjur tanya babak itu dari acara mana. Sejak itu masing-masing mengutuk seorang lagi dalam kumpulan berlainan.",
+    "Ini kan lagu Nightcord at 25:00?",
+    "Kenapa Miku nyanyi semula lagu idola aku?",
+    "Pasangan ni langsung tak ada asas dalam cerita!",
+    "Nampak dia saja tekanan darah [[A]] naik.",
+    "Dengar satu harmoni pun kau tangkap bayangan daripada dua puluh bab lepas."
+   ],
+   "E": [
+    "Kenal Miku dari internet",
+    "Hampir cuma kenal Hatsune Miku. Pernah dengar “Senbonzakura”, lagu hayun daun bawang dan “KING”. Anggap “Hatsune Miku itu perisian” ilmu yang mendalam. Bila watak dibincangkan, dia muncul memberi penerangan.",
+    "Muncul sesuka hati di ruangan komen. Nampak dua ikat rambut hijau kebiruan, terus tulis “pujaan zaman kecil aku”. Orang tegur watak dalam gambar lain. Dia selamba tambah, “Tapi seiras juga.”",
+    "Ditanya lagu kegemaran, dia bersenandung lima belas saat. [[A]] kata lari nada, [[B]] kata salah kelajuan, [[Q]] yakin bunyi macam versi nyanyian semula tertentu. Akhirnya [[E]] jumpa dalam galeri sendiri. Video pembukaan kedai rambut, penjuru kanan bawah ada pak cik promosi pakej keriting dan warna.",
+    "Oh, Miku! Aku tahu lagu “si Lan naik” tu.",
+    "Hatsune Miku tu perisian je kan?",
+    "Mungkin banyak persamaan dengan [[C]].",
+    "Kau kenal Miku. Miku masih cuba teka apa yang kau senandungkan."
+   ],
+   "F": [
+    "Penonton VTuber",
+    "“Aku sokong generasi ketiga. Tengok barang yang aku dapat semalam!”",
+    "Dua minggu dalam kumpulan, belum nampak satu klip siaran. Semua meraikan ulang tahun debut. Dia tanya malam ini ada siaran peragaan baju baharu tak, terus dapat enam gambar pakaian berbeza.",
+    "[[G]] jelaskan kena buka kunci dulu baru boleh tukar pakaian. [[F]] tanya kena bagi berapa hadiah. Kata [[G]], lulus tahap biasa sekali dah cukup. Lama mereka meneliti perbualan itu. Kedua-duanya sepakat, pengurusan sebelah sana memang pandai main.",
+    "Kenapa korang tak tengok siaran langsung?",
+    "Dah berapa lama Hatsune Miku tak bersiaran?",
+    "Dari awal tersalah masuk kumpulan.",
+    "Salah kumpulan, tapi kau seorang yang ingat nak tolong carikan lagu."
+   ],
+   "G": [
+    "Peminat setia Project DIVA",
+    "Kenal Project DIVA di PSP, PS Vita, PS3, PS4 atau arked. Hafal modul, video, carta dan susunan butang. Boleh semalaman mengulas perbezaan Future Tone dengan Mega39’s.",
+    "Nak tunjuk betapa bebasnya permainan ini. Dalam “Romeo and Cinderella” dipakaikan kostum maskot daun bawang. Bintang “World Is Mine” pula KAITO berseluar renang. Kau ketawa. Dia kata tunggu, cermin mata hitam belum pakai.",
+    "PSP dalam laci dah lama tak boleh hidup. Cuba tekan, empat butang kanan rasa berbeza. Bila ditanya mana yang rosak, dia kata butang arah pun boleh guna, selang-selikan kedua-dua tangan.",
+    "Bila SEGA nak keluarkan Project DIVA baharu?",
+    "Ambil enjin FT, tukar model pun jadilah.",
+    "Kalau ada kod sumber aku sendiri boleh buat.",
+    "Tak puas tekan telefon sebab tak rasa butang.",
+    "DIVA baharu tak kunjung tiba, kawan sepermainan dulu dah berkeluarga."
+   ],
+   "H": [
+    "Kaki permainan irama arked",
+    "Kenal Vocaloid melalui maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin atau SOUND VOLTEX. Ingat lagu ikut BPM, nilai kesukaran dalaman, pola nota, pereka carta, bahagian susah dan peratus pencapaian.",
+    "Makan barbeku, kau senandungkan separuh lagu dia tak kenal. Kau letak penyepit dan sapu bulatan di tepi meja dari kiri ke kanan. Terus dia angkat muka. “OH! Semalam kat situlah aku terlepas SSS+!”",
+    "Esoknya dia ajak dengar lagu baharu. Singgah kaunter beli sarung tangan dulu. Beratur empat puluh minit depan mesin basuh, baru sampai giliran. Lagu pilihannya dah lapan tahun kau dengar. Baru masuk permainan hari ini. Carta ungu belum siapa cuba.\n\nSambil beratur tunggu maimai, dia main PJSK di telefon. Kau tanya mana [[J]], katanya nak datang juga? Dia angkat muka. “Kau tambah akaun aku yang mana?”",
+    "Lagu Vocaloid kegemaran kau?",
+    "“The Disappearance of Hatsune Miku”.",
+    "Kenapa?",
+    "Susah nak main.",
+    "Lirik?",
+    "Kemudian baru tengok.",
+    "Dengar muzik saja tangan bergerak. Meja makan pun dah dapat kombo penuh."
+   ],
+   "I": [
+    "Peminat Penyanyi Maya PJSK",
+    "Main PJSK demi Hatsune Miku dan lima lagi Penyanyi Maya. Ikuti kad, pakaian, video 3D dan versi Virtual Singer mereka berenam. Ada jadual Excel mengira kandungan Miku setiap lagu unit.",
+    "Teaser lagu baharu keluar. [[D]] tangkap bingkai dua watak bertentang mata. [[I]] dengar saluran kiri dan kanan berasingan tiga kali. Yakin “ah” di kanan suara Megurine Luka. Esoknya keluar versi penuh. Gitar rupanya.",
+    "Semua suruh padam jadual supaya tak sakit hati hari-hari. Dia padam. Siapa dulu tanya boleh pulihkan tak? Geng tadi. Esok hari jadi MEIKO, segera perlukan catatan masa setiap babak dia seorang.",
+    "Aku cuma nak tahu, Miku dapat berapa baris?",
+    "Mana mereka berenam dalam lagu ni?",
+    "Empat watak asal lagi kali ni?",
+    "Boleh masukkan versi asal sekali tak?",
+    "[[D]] rasa dia tak hormat watak asal. [[A]] rasa dia bagi duit kepada PJSK. Dua-dua pihak tak mahu dia.",
+    "Idola kau dapat dua baris setengah. Setengah pun dikira, ada dalam jadual."
+   ],
+   "J": [
+    "Pemain kompetitif PJSK",
+    "Main permainan yang sama dengan [[D]] dan [[I]]. Hampir tiada topik bersama. Tak baca cerita, tak peduli pasangan atau hari jadi watak. Cuma kisah AP, FC, tahap, kelewatan pengesanan, kadar segar semula skrin dan kedudukan.",
+    "Hari pertama di asrama, rakan sebilik nampak alas antigelincir, sarung jari, kipas kecil dan bedak talkum atas meja. Tak berani tanya kegunaannya waktu malam. Lampu dipadam, barulah kedengaran. Tak tak tak tak tak. Senyap. “Aduh, nota akhir dapat GREAT.”",
+    "Tamat mengejar kedudukan, malam itu senarai rawak memainkan “Hitorinbo Envy”. Intro bermula, jarinya menekan udara. Sampai ke bahagian yang dipotong dalam permainan, baru sedar panjang betul lagu ini.",
+    "Acara kali ni unit mana?",
+    "Tak tahu.",
+    "Kenapa kejar kedudukan?",
+    "Gelaran cantik.",
+    "Setiap kali bergaduh arked atau telefon lebih hebat, dia tunggu [[H]] habis bercakap dulu. Tukar akaun ambil masa.",
+    "Cerita acara kau langkau sekali tekan. Gelarannya kau pakai tiga tahun."
+   ],
+   "K": [
+    "Pendukung tegar Hatsune Miku",
+    "Miku dan hanya Miku. Penyanyi maya lain boleh ada, tapi Miku mesti paling menonjol dalam poster, konsert, permainan dan promosi. Setiap rupa Miku serta asal usulnya di hujung jari.",
+    "“Kau suka Miku zaman mana?” Jangan tanya waktu nak bersurai. Bila habis dia tunjuk calon rekaan Snow Miku setiap tahun, pekerja kedai dah terbalikkan semua kerusi atas meja.",
+    "Kumpulan mengundi penyanyi maya kegemaran. Tak puas hati dengan pilihan yang ada, dia buat undian sendiri. Hatsune Miku, Snow Miku, Sakura Miku, Racing Miku, lain-lain. [[L]] buka, tengok, keluar.",
+    "Mestilah aku hormat lima watak lain.",
+    "Tapi kenapa KAITO besar sangat dalam poster ni?",
+    "Ini acara Hatsune Miku kan?",
+    "Syarat tunggal rekaan poster kau, si daun bawang mesti di tengah."
+   ],
+   "L": [
+    "Peminat seorang daripada lima lagi penyanyi Crypton",
+    "Setia pada Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO atau KAITO. Dah lama berdendam dengan [[K]]. Ilustrasi rasmi berkumpulan keluar, terus zum cari idola.",
+    "Orang dapat watak yang tak diingini dalam kotak misteri, terus teringat dia. Lama-lama gelaran ini lebih berkesan daripada nama pengguna dalam kumpulan tempatan. “Yang ambil Kak MEIKO hari tu masih ada?”",
+    "Paling pedih selepas konsert. Kawan lain kenang lagu tambahan, dia mencangkung di pintu bandingkan senarai lagu Sabtu dan Ahad. Berita baik, ada solo. Berita buruk, persembahan semalam.",
+    "Katanya ada enam orang?",
+    "Kenapa Miku seorang lagi?",
+    "Dah jumpa KAITO. Kanan bawah, sebelah notis hak cipta.",
+    "Perang dengan [[K]] melarat dari susun atur poster ke agihan lagu konsert. Beli berkumpulan masih kena bincang cara bahagi barang laris dan kurang laku bersama.",
+    "Kau jumpa idola kau dalam gambar berkumpulan sebelum akaun rasmi sempat siar gambar solo."
+   ],
+   "M": [
+    "Peminat VOCALOID pelbagai bahasa",
+    "Gemar mencari lagu VOCALOID di luar persada Jepun. Main rawak, mungkin dapat Luo Tianyi dalam bahasa Cina, SeeU dalam bahasa Korea, MAIKA dalam bahasa Sepanyol dan AVANNA dalam bahasa Inggeris. Minta terjemahan, senang hati dihantar. Minta dia terjemah sendiri, dia hantar pautan tadi sekali lagi.",
+    "Di karaoke dia pilih lagu yang dihafal dalam bahasa Sepanyol. Intro habis, lirik Jepun muncul. Ada yang tawar nak langkau. “Biarkan, aku boleh.” Habis satu lagu dinyanyi dalam bahasa Sepanyol. Dua perkataan saja sama dengan skrin. “Oh yeah.”",
+    "Balik ke kumpulan, ada undian sepuluh lagu VOCALOID terbaik. Dia taip kesemua tajuk sambil tukar papan kekunci tiga kali. Masuk mesej peribadi. “Maaf, terlupa tulis lagu Jepun saja.”",
+    "Kalau MAIKA nyanyi dalam bahasa Sepanyol, dia dah tak dikira VOCALOID?",
+    "Sepanjang baki malam itu kumpulan berbahas sama ada bahasa lagu ikut bank suara, lirik atau apa yang sebenarnya dinyanyikan di karaoke.",
+    "Empat bahasa semeja. Semua masuk serentak pada “Oh yeah”."
+   ],
+   "N": [
+    "Peminat segala suara sintetik",
+    "Dengar VOCALOID, UTAU, Synthesizer V dan CeVIO. Suka Kasane Teto, KAFU, Stardust dan Hanakuma Chifuyu. Tukar enjin pun dengar juga.",
+    "Ada dua versi lagu ditala semula dengan Teto dalam cakera kerasnya. Satu serak macam radio lama, satu lagi halus sampai terasa nafas di telinga. Dia suka kedua-duanya. Bila orang kata versi baharu boleh gantikan yang lama, malam itu juga dia sunting kompilasi empat puluh minit versi lama.",
+    "Ketua minta kelaskan senarai lagu baharu. Setiap lagu ditanda bank suara, enjin dan penala vokal. Ketua balas, “Aku nak asingkan lagu Cina dengan lagu Jepun je.”",
+    "Aku memang suka suara ni.",
+    "Kenapa mesti VOCALOID?",
+    "UTAU termasuk dalam keluarga V korang tak?",
+    "Soalan terakhir cukup untuk mencetuskan perang takrif tiga hari.",
+    "Sepasang telinga muat empat enjin. Perang takrif tu nanti dululah."
+   ],
+   "O": [
+    "Peminat penerbit lagu",
+    "Minat penerbit dan gaya muziknya. Guna Miku, GUMI, KAFU, Teto atau akhirnya nyanyi sendiri pun tetap ikut. Kumpul album fizikal, kenal karya awal dan nama samaran.",
+    "Baru lapan bar dia kata, “Dengar bes dah tahu siapa.” Semak keterangan, komposer dan penggubah semuanya salah. Tatal senarai kredit sampai bawah. Memang orang itu pemain besnya. [[O]] terus umum semua tekaannya betul.",
+    "Setiap kali penerbit kesayangan mulakan projek baharu, semua diajak dengar lagu sulung. Orang baharu tanya di mana nak dengar. Lama dia mencari lalu hulur CD yang dah tak dicetak. “Rumah kau masih ada pemacu CD?”",
+    "Siapa nyanyi tak penting.",
+    "Aku dengar gubahannya.",
+    "Karya awal Kenshi Yonezu pun aku suka.",
+    "[[K]] anggap [[O]] tak setia kepada Miku. [[O]] anggap [[K]] tak faham muzik.",
+    "Penerbit tukar penyanyi, nama dan avatar. Kau tetap setia."
+   ],
+   "P": [
+    "Pejuang muat naik asal",
+    "Ambil berat lagu asal, penyanyi asal, tarikh siaran dan kredit pencipta. Nampak komen “versi asal kalah dengan yang ini” bawah nyanyian semula, terus sampai. Paling tak tahan nyanyian semula disangka lagu asal.",
+    "Dalam pelayar ada folder “Kalau ada yang tanya lagi”. Lagu asal, salinan berizin, versi nyanyian pencipta, sari kata Cina, malah pautan terus ke komen tempat orang bergaduh, semuanya ada.",
+    "Terjumpa komen lapan tahun lalu. Si dungu beravatar lalai bertanya kenapa lagu asal tak sesedap versi nyanyian manusia. Baru nak balas, perasan ada butang padam di sebelah komen itu.",
+    "Mana pautan asal?",
+    "Hormati pencipta asal.",
+    "Lagu ni dah ada tahun 2012. Macam mana jadi lagu 2024?",
+    "Paling menyampah dengan [[D]] dan [[E]]. Lagu yang [[B]] dengar kebelakangan ini mungkin dia sendiri tak pernah dengar.",
+    "Kau hantar pautan asal sebelum orang baharu habis taip “apa tajuk lagu?”."
+   ],
+   "Q": [
+    "Peminat utaite",
+    "Kenal Vocaloid menerusi video utattemita, album nyanyian semula dan penyanyi manusia. Cam warna suara, gaya dan rakan duet, malah rakaman langsung berlainan tahun pun boleh bezakan. Suka lagu Vocaloid, kadang-kadang kurang serasi dengan suara sintetik.",
+    "Simpan tujuh belas versi satu lagu. Minta dihantar sekali gus, dia tanya nak versi turun dua nada, duet atau yang seorang masuk korus awal setengah detik dan seorang lagi ketawa sampai tak boleh menyanyi?",
+    "Paling suka versi dalam satu klip siaran langsung. Awalnya uji mikrofon, akhirnya ucap terima kasih atas hadiah. Tengah-tengah sempat nyanyi empat baris. Bila versi rasmi keluar, dia minta empat baris tadi dijadikan versi penuh.",
+    "Aku rasa lagu ni lebih sedap manusia nyanyi.",
+    "Bunyi elektronik versi asal tu aku kurang biasa.",
+    "[[P]] sedang menaip…\n[[K]] sedang menaip…\n[[N]] sedang menaip…\nPentadbir sedang menaip…",
+    "Gelak yang dipotong daripada versi rasmi itulah sebab kau simpan rakaman."
+   ],
+   "R": [
+    "Penala vokal dan penerbit muzik sebenar",
+    "Memang ada penyunting VOCALOID dalam komputer. Kaji fonem, parameter, nafas, dinamik, adunan, pemasteran dan susunan muzik. Orang berdebat sama ada Miku cinta watak tertentu, dia kaji kenapa sebutan lirik tak jelas.",
+    "Pukul dua pagi, keluarga dengar suara perempuan di sebalik dinding mengulang “balik, balik, balik”. Esok pagi masa sarapan akhirnya ada yang tanya bergaduh dengan dia ke? Katanya bunyi “ba” masih tak jadi.",
+    "Pagi itu hantar dua versi untuk undian bunyi paling semula jadi. Keputusan jelas, tujuh belas lawan tiga. Semak rekod eksport, fail yang sama dihantar dua kali.",
+    "Ada VSQX?",
+    "Konsonan ni terlalu kuat ke?",
+    "Siapa pandai mengadun audio?",
+    "Siapa boleh tolong main gitar?",
+    "Secara teori, dialah paling menepati matlamat penubuhan kelab muzik VOCALOID. Dalam kumpulan mungkin paling senyap, sebab topik orang lain dia tak tahu nak menyampuk macam mana.",
+    "Semua tunggu kau siapkan lagu. Kau tunggu satu konsonan mengalah."
+   ],
+   "S": [
+    "Penghayat hi-fi",
+    "Beli piring hitam, CD, album digital resolusi tinggi, pemain muzik, fon kepala, pembesar suara dan penyahkod. Cerewet tentang julat dinamik rakaman induk, lapisan muzik, ruang dan mutu rakaman. Tak tahan dengar lagu di arked.",
+    "Bawa kawan uji fon kepala dengan lagu Vocaloid lama sepanjang sembilan puluh saat. Jurujual gelisah, setiap rangkap kedua ada bunyi berkeriut di kiri. [[S]] puas hati. “Ha, itulah. Memang ada dalam fail asal. Yang tadi tak dengar pun.”",
+    "Hampir kedai tutup baru jumpa yang paling tepat menghasilkan semula bunyi. Balik rumah terus buka penyama bunyi dan rendahkan bunyi berkeriut yang dicari sepanjang petang tadi.",
+    "Korang dengar guna pembesar suara telefon je?",
+    "Versi ni terlampau dimampatkan.",
+    "Rakaman langsung dengan studio lain sama sekali.",
+    "[[H]] keluarkan fon telinga Bluetooth.\n[[S]] memilih untuk pergi.",
+    "Orang datang dengar lagu, kau datang hapuskan hingar pendingin hawa paling bising."
+   ],
+   "T": [
+    "Pelukis peminat dan penyokong pasangan",
+    "Biasa di pixiv, X, LOFTER dan AO3. Ikut hubungan watak, hasilkan karya, tempah lukisan dan padankan watak. Baginya penyanyi maya bebas ditafsirkan.",
+    "Kawan mengeluh dah setahun tiada santapan untuk peminat pasangan terpencil. [[T]] suruh bertenang. Esoknya siap sembilan lukisan, tiga bercinta, tiga berpisah, tiga bercinta dalam kehidupan lampau. Peminat cuma empat orang, malam itu berpecah dua puak.",
+    "[[D]] tanya dua watak itu pernah bercakap dalam cerita asal tak? [[T]] berhenti sekejap dan tambah “Hai” dalam belon dialog. Sekarang dah pernah.",
+    "Kenapa mesti ada bukti rasmi?",
+    "Sebab aku nak lukis.",
+    "Tak ada santapan, aku masak sendiri.",
+    "Seluruh geng pasangan terpencil bergantung pada dapur kau seorang."
+   ],
+   "U": [
+    "Ahli ekonomi barangan peminat",
+    "Arif harga lencana, akrilik, papan ilustrasi, bonus, kot happi, figura dan anak patung. Sekilas tahu harga asal, harga terpakai, kenaikan dan berapa banyak harga lencana yang kau terima semalam dah jatuh hari ini.",
+    "Boleh sebut tiga harga tanpa berfikir. Harga rasmi, harga jualan terakhir, harga yang diberitahu kepada keluarga. Cuma tak tahu jumlah belanja dua tahun ini. Ada hamparan, tapi tak berani tarik formula jumlah ke bawah.",
+    "Setiap kali beli berkumpulan katanya kali terakhir. Barang sampai, sambil menyumpah takkan bungkus barang orang lagi dia dah bulatkan dua pilihan sendiri pada poster projek baharu.",
+    "Siapa nak ambil Miku ni?",
+    "KAITO aku simpan.",
+    "Boleh kongsi, tapi kena ambil satu set.",
+    "Kos penghantaran antarabangsa bayar bila dah sampai sini.",
+    "Celaka, keluar edisi ulangan pula?",
+    "Harga rasmi, harga jualan, harga untuk keluarga. Tiga buku kira-kira."
+   ],
+   "V": [
+    "Kaki konsert dan sorakan",
+    "Tahun berputar mengelilingi Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, perjumpaan dan tayangan tempatan. Arif cabutan tiket, kategori harga, tempat duduk, perjalanan, batang cahaya, happi dan sorakan.",
+    "Enam bulan awal dah kaji pintu keluar. Dari pelan tempat duduk boleh tunjuk tiang mana halang skrin mana. Tanya dulu duduk di mana, dia tunjuk tiga batang cahaya di kiri bawah gambar gelap. “Itu geng kita.”",
+    "Habis konsert semua serak. Belasan orang guna isyarat tangan nak pilih tempat makan. Ada yang mulakan intro di seberang jalan. Orang yang tak larat sebut nama lauk tadi jerit seluruh sorakan merentasi dua lorong.",
+    "Tahun ni pergi yang mana?",
+    "Dapat SS masa cabutan?",
+    "Ada sesiapa terlebih satu tiket?",
+    "Kali ni menginap di hotel mana?",
+    "Lepas konsert, jom lepak kat mamak?",
+    "Galeri penuh gambar dengan kawan kumpulan di luar dewan. [[A]] kata dia terlalu komersial. [[V]] kata [[A]] tak pergi konsert pun, sibuk berlagak otai dalam talian.",
+    "Tiket belum dijual, restoran lepas konsert dah kau tempah."
+   ],
+   "W": [
+    "Peminat cosplay, itasha, fotografi dan anak patung",
+    "Suka membawa watak ke dunia nyata. Mungkin ada kostum dan rambut palsu Miku, kamera, kereta itasha atau anak patung DD yang perlu baju dan aksesori sendiri. Belanjanya buat pendengar biasa persoalkan hidup.",
+    "Jurugambar kata kiri lima sentimeter. Pelakon kostum bergerak, pemilik patung dukung patungnya ke kiri, pemilik kereta serba salah ambil kunci. Rupanya yang halang kamera ialah orang mencangkung pegang dua ikat rambut palsu.",
+    "Bergambar dari petang sampai gelap, dapat lebih sembilan ratus fail asal. Esoknya paling banyak dikongsi gambar spontan orang lalu. Lima Miku beratur depan kedai serbaneka menunggu satu ketuhar gelombang mikro.",
+    "Warna rambut palsu ni tak betul.",
+    "Kereta boleh masuk sini?",
+    "Ada bawa pemantul cahaya?",
+    "Angin kuat sangat, habis kusut rambut anak aku.",
+    "Ada hasil kerja nyata macam [[R]], cuma produknya jauh berbeza.",
+    "Dua ratus gambar anak, baru sedar satu pun tak ada gambar bersama."
+   ],
+   "X": [
+    "Ahli arkeologi teknologi dan pemelihara permainan",
+    "Kaji perisian dan permainan yang dihentikan khidmat, kemas kini atau jualannya. Antaranya penyunting VOCALOID lama, Project DIVA Arcade, Miku Flick, aplikasi iOS lama, format model dan fail sumber.",
+    "Kau cerita pernah main permainan ketik lirik masa kecil. Dia tanya sistem telefon, warna ikon dan ada nombor dalam nama tak. Kau ingat dia nak beritahu tajuk. Dia dah geledah laci cari pengecas.",
+    "Akhirnya dia hantar gambar skrin permulaan. Semua tepuk tangan, dia kata jangan seronok dulu. Kali terakhir berjaya sampai skrin ini pun dia sendiri, tujuh tahun lalu.",
+    "Ada versi 64 bit?",
+    "Siapa masih simpan fail pemasangan dulu?",
+    "Pelayan asal dah tutup?",
+    "Boleh alih ke Apple Silicon?",
+    "Rasanya boleh bina semula dengan bantuan AI.",
+    "Banyak bahan sembang dengan [[G]] dan [[R]].",
+    "Pelayan dah bersara, menu pilih lagu masih bekerja dengan kau."
+   ],
+   "Y": [
+    "Peminat tegar Crypton dan Hiroyuki Itoh",
+    "Hafal sejarah Crypton Future Media, model perniagaan, sistem pelesenan, ekosistem pencipta dan kenyataan pengurusan sejak dulu.",
+    "Orang tanya tiket mula dijual pukul berapa Jumaat ini. Dia hantar syarahan industri sembilan puluh minit dan pesan tumpu pada separuh kedua. Orang kata tiada sari kata Cina, [[Y]] terus hantar empat tangkap layar terjemahannya sendiri.",
+    "Pergi pameran bersama [[K]]. [[K]] mencangkung sepuluh minit cari sudut depan papan watak saiz sebenar. [[Y]] ambil gambar setiap inci papan sejarah syarikat sebelahnya. Dua-dua balik kata akhirnya jumpa idola.",
+    "Kau langsung tak faham Crypton.",
+    "Kau tahu berapa banyak jasa Hiroyuki Itoh kepada pencipta?",
+    "Kita patut belajar daripada falsafah pembangunan Crypton.",
+    "Saya sarankan semua teliti wawancara tempoh hari.",
+    "Kata [[K]], “Sial, aku minat Hatsune Miku. Bila pula aku minat Hiroyuki Itoh?”\n\n[[Y]] sedang menyusun Karya Pilihan Hiroyuki Itoh.",
+    "Orang kumpul kad terhad, kau kumpul teks asal wawancara presiden."
+   ],
+   "Z": [
+    "Penjaga pintu Vocaloid",
+    "Mungkin tak pernah menggubah, menala vokal, melukis, main gitar atau beli perisian tulen. Satu perkara dia amat pasti, siapa layak minat Vocaloid. Bidang kajian utama ialah tahun mula minat, lagu kurang dikenali, versi asal dan ketulenan peminat.",
+    "Orang baharu sebut tiga lagu. Katanya semua dah masuk dewan kemasyhuran. Diminta cadang lagu kurang terkenal, katanya tak nak terlalu ramai kenal lagu kesayangan. Bila orang itu jumpa sendiri, dia datang tanya tahu dari mana.",
+    "Paling takut komen sedekad dulu dikorek. Masa itu dia beravatar lalai dan tiga kali berturut-turut minta tajuk lagu di bawah video nyanyian semula popular. Yang terakhir siap sederet muka menangis.",
+    "Ini pun tak tahu?",
+    "Kau mula minat tahun bila?",
+    "Sekarang sesiapa pun berani mengaku peminat V.",
+    "Koranglah yang rosakkan Vocaloid.",
+    "[[Z]] boleh wujud dalam hampir semua jenis dari [[A]] sampai [[Y]].\n\nKecuali [[F]].\n[[F]] masih tak faham apa yang berlaku.",
+    "Soalan masuk kumpulan kau terlalu susah. Akaun kedua sendiri kau tolak tiga kali."
+   ],
+   "AA": [
+    "Penjaga arkib peminat",
+    "Simpan banyak video yang pautannya dah mati, CD habis cetak, video muzik awal, blog pencipta, tangkap layar laman dan rakaman konsert. Seseorang hantar gambar kabur tinggal dua tompok warna, tanya masih ingat lagu ini tak.",
+    "Ada folder “Sementara” di cakera keras, usianya melebihi sesetengah ahli. Bila dia kata nak cari sekejap, semua tahu malam ini tak tidur. Mesti ada versi lain, demo dan kulit yang diganti.",
+    "Pernah dia tanya siapa simpan satu gambar lama. Kumpulan terus senyap. Baru lega bila dia tambah, “Yang aku punya ada penunjuk tetikus kat kanan atas. Nak cari yang bersih.”",
+    "Nak versi asal atau pembetulan?",
+    "Ada satu versi dipadam dua jam selepas naik Niconico dulu.",
+    "Aku periksa cakera keras kejap.",
+    "Seluruh kumpulan tabik hormat.",
+    "Orang yang pulihkan arkib pun cari kau untuk pulihkan arkib."
+   ],
+   "AB": [
+    "Penganjur acara komersial",
+    "Semua dari [[A]] hingga [[Z]] boleh datang. Asalkan beli tiket.",
+    "Orang tengok gambar tempat acara bincang lampu, dia membongkok kira soket. Semua sebulat suara mahu masuk percuma, bonus, tetamu khas dan minuman. Dia buka undian baharu. Siapa antara tadi sanggup bayar?",
+    "Selalu kata suasana paling penting. Setengah jam sebelum pintu dibuka, panggilan paling cemas datang daripada kawan yang urus suasana. Dia di kedai alat tulis, nak beli pita dua muka lebar atau sempit?",
+    "Jangan gaduh dulu.",
+    "Tiket harga awal tamat hari ini.",
+    "Ada barang edisi terhad di lokasi juga.",
+    "Ada kenal orang yang urus tempat?",
+    "Tanya dia suka Hatsune Miku atau PJSK.\n“Dua-dua.”\n\nTanya dia menang atau kalah. Jawabnya, “Aku untung.”",
+    "Kedua-dua puak yang bergaduh ada dalam senarai pembeli tiket awal kau."
+   ],
+   "AC": [
+    "Ahli politik dunia peminat",
+    "Gemar menubuhkan kumpulan, melantik pentadbir, mengeluarkan kenyataan dan mendamaikan puak. Orang baru tahu ada pergaduhan, dia dah tubuhkan kumpulan pengurusan khas untuk membincangkannya.",
+    "Sebab asal buka kumpulan mudah saja, kumpulan lama terlalu banyak peraturan. Enam bulan kemudian keluar peraturan baharu beserta lampiran cara mentafsir pindaan terdahulu dengan betul.",
+    "Undian semua ahli, tujuh belas setuju, enam belas bantah. Orang tanya bagaimana empat ratus orang lagi? Dia tukar “seluruh ahli” pada akhir pengumuman kepada “ramai ahli” lalu hantar.",
+    "Rakan seperjuangan, kita mesti bersatu.",
+    "Semua pentadbir sila selaraskan kenyataan.",
+    "Jangan terpengaruh dengan orang yang ada agenda tersembunyi.",
+    "Acara ini berjaya berkat kepercayaan kalian terhadap saya.",
+    "Untuk kurangkan bilangan kumpulan, kau buka satu kumpulan penyelarasan."
+   ],
+   "AD": [
+    "Kaki tengok drama",
+    "Dengar sikit semua, tahu sikit semua. Hobi utama melihat jenis peminat tadi bertembung. Setiap kali pertikaian hampir reda, dia bawa tangkap layar dari kumpulan lain.",
+    "Paling suka mencelah sebaik dua orang ucap selamat malam. “Oh, rupanya korang bincang benda berlainan.” Sepuluh minit kemudian dua-dua muncul semula. Dia bersandar dan pasang pengecas telefon.",
+    "Ketua pernah tanya siapa bocorkan tangkap layar. Dia pantas bandingkan tepi potongan dan masa setiap gambar. Makin dikira makin senyap. Akhirnya tukar warna gelembung mesej sendiri.",
+    "Kumpulan sebelah kata yang korang punya cetak rompak.",
+    "Aku tak maksudkan apa-apa.",
+    "Aku cuma panjangkan mesej.",
+    "Kenapa belum gaduh lagi?",
+    "Dua pihak baru bersalam, tangkap layar kau di sebelah dah habis separuh masa pertama."
+   ],
+   "AE": [
+    "Pendengar biasa yang betul-betul biasa",
+    "Lagu sedap, dia dengar. Tak pernah masuk mana-mana kem tadi. Suatu hari dengar lagu menarik di kedai serbaneka. Balik rumah masuk kumpulan V dan hantar rakaman.",
+    "Hanya tiga kategori lagu, kayuh basikal, basuh pinggan, sebelum tidur. Pernah ulang lagu enam minit sebulan sebab dari rumah ke stesen tren tepat enam minit berjalan kaki. Kalau lampu merah, sempat dengar penutup.",
+    "Mulanya malu takut soalan terlalu mudah. Lima saat dapat lapan jawapan, dia terharu baiknya peminat di sini. Selesai basuh pinggan, pentadbir dah minta rekod perbualan kedua-dua pihak.",
+    "Tumpang tanya, apa tajuk lagu yang dihantar tadi?",
+    "Tiga jam berlalu. Kumpulan bertambah 729 mesej.",
+    "Kau cuma tanya tajuk lagu, macam mana ketua kumpulan pun dah bertukar?"
+   ],
+   "end0": [
+    "sedang bertengkar zaman Vocaloid mana yang terbaik."
+   ],
+   "end1": [
+    "sedang bertengkar sama ada PJSK merosakkan Hatsune Miku."
+   ],
+   "end2": [
+    "sedang bertengkar siapa paling dianakemaskan."
+   ],
+   "end3": [
+    "sedang bertengkar tentang versi asal dan nyanyian semula."
+   ],
+   "end4": [
+    "sedang menyumpah SEGA."
+   ],
+   "end5": [
+    "berkongsi tangkap layar markah 100.5000%."
+   ],
+   "end6": [
+    "sedang mencari jurutera adunan audio."
+   ],
+   "end7": [
+    "mempersoalkan mutu bunyi rakaman itu."
+   ],
+   "end8": [
+    "saling menyekat kerana pasangan watak."
+   ],
+   "end9": [
+    "sedang mengejar baki bayaran pesanan."
+   ],
+   "end10": [
+    "mula mengatur makan malam."
+   ],
+   "end11": [
+    "berkongsi gambar kereta itashanya."
+   ],
+   "end12": [
+    "bertanya siapa masih simpan perisian klien lama."
+   ],
+   "end13": [
+    "berkongsi wawancara Hiroyuki Itoh."
+   ],
+   "end14": [
+    "menyiasat tahun [[AE]] mula minat Vocaloid."
+   ],
+   "end15": [
+    "sedang menjual tiket."
+   ],
+   "end16": [
+    "mengumumkan seluruh kumpulan dibisukan."
+   ],
+   "end17": [
+    "memanjangkan rekod sembang kepada tujuh kumpulan lain."
+   ],
+   "topic0": [
+    "Pilih loceng tamat kelas",
+    "Unit penyiaran sekolah minta kita pilih lagu Vocaloid untuk loceng tamat kelas. Tiga puluh saat saja. Beri tajuk dan kalau boleh titik mula.",
+    "Unit penyiaran dah jawab. “Dah terlambat. Bunyi ‘helo, helo, helo’ masa uji mikrofon tadi dah kedengaran satu sekolah.”"
+   ],
+   "say0A": [
+    "“Melt” dari awal. Kalau cikgu terus nyanyi masa intro, aku tahu laman mana dia layari dulu."
+   ],
+   "say0B": [
+    "“Mesmerizer” masa Teto minta tolong, padankan dengan cikgu kelas jenguk pintu belakang. Aku ada rakamannya."
+   ],
+   "say0C": [
+    "“Rabbit Hole”. Nak beritahu saat mana kena bagi aku tengok gambar sambil tunjuk."
+   ],
+   "say0D": [
+    "“Lower” versi Mizuki dan Ena. Bagi lima minit aku terangkan kenapa mesti mula dari sini."
+   ],
+   "say0E": [
+    "Lagu hayun daun bawang cukup. Siapa ada versi tanpa nada dering telefon?"
+   ],
+   "say0F": [
+    "Siaran karaoke semalam pada 2:07:00. Tengah nyanyi mak dia masuk panggil makan. Sesuai untuk loceng makan tengah hari."
+   ],
+   "say0G": [
+    "“PoPiPo” dari awal. Nak tengok siapa masih boleh jalan lurus masa turun tangga."
+   ],
+   "say0H": [
+    "Tiga puluh saat akhir “The Disappearance of Hatsune Miku”. Belum habis bunyi loceng dah kena tukar meja satu kelas."
+   ],
+   "say0I": [
+    "Tulis versi dulu. Tahun lepas minta duet Miku, mereka pilih tiga puluh saat yang dia tak nyanyi."
+   ],
+   "say0J": [
+    "“Hitorinbo Envy”. Pejam mata pun tahu dah sampai mana dalam carta. Eh, versi penuh ada satu rangkap lagi?"
+   ],
+   "say0K": [
+    "“World Is Mine”. Lapan kali sehari satu sekolah diingatkan siapa puteri nombor satu dunia."
+   ],
+   "say0L": [
+    "Tengah hari main “Sweet Magic”. Kali ni biar Rin habis nyanyi. Hari tu terus masuk menu kantin, boleh tahan lancar."
+   ],
+   "say0M": [
+    "Lagu Korea SeeU tu, tiga puluh saat dari mula korus. Kalau dengar rangkap kedua, loceng rosak."
+   ],
+   "say0N": [
+    "Boleh minta “Ochame Kinou” oleh Kasane Teto? Kalau tak, aku tanya unit penyiaran sebelah ada kekosongan tak."
+   ],
+   "say0O": [
+    "“Matryoshka”. Masukkan semula ruangan komposer pada borang permintaan. Siapa buang?"
+   ],
+   "say0P": [
+    "Siapa lagi yang tulis Hatsune Miku sebagai penyanyi asal “KING” pada borang?"
+   ],
+   "say0Q": [
+    "Nyanyian semula “ROKI” masa dua orang saling menjerit. Cikgu disiplin mesti sangka mikrofon terlupa ditutup."
+   ],
+   "say0R": [
+    "Dah pilih bagi aku. Aku tambah kord penyelesaian di hujung. Hari tu terpotong pada kord ketujuh dominan, satu kelas aku tak tenang."
+   ],
+   "say0S": [
+    "Baiki dulu pembesar suara rosak tingkat tiga blok timur. Minggu lepas main “Meltdown”, aku ingat meletup betul."
+   ],
+   "say0T": [
+    "Bahagian duet “magnet”. Korang urus loceng, aku lukis poster pengambilan ahli unit penyiaran."
+   ],
+   "say0U": [
+    "Ambil gambar borang sebelum hantar. Nak tengok rupa Miku bawah lencana sekolah. Boleh buat lencana pin eksklusif."
+   ],
+   "say0V": [
+    "“39”. Buka tingkap sebelah padang, atas bawah boleh berbalas sorakan."
+   ],
+   "say0W": [
+    "“Tell Your World”. Tetapkan waktu akhir Jumaat boleh? Dah setengah penggal aku tunggu nak rakam kereta depan pagar sekolah dengan lagu ni."
+   ],
+   "say0X": [
+    "Aku pernah tengok komputer bilik siaran. Beri MP3 cukup. Jangan salin seluruh fail pemasangan permainan irama pula."
+   ],
+   "say0Y": [
+    "Iklan lama “Tell Your World” pun pendek. Suruh unit penyiaran perkenalkan sekali falsafah penciptaannya."
+   ],
+   "say0Z": [
+    "Aku ada lagu sesuai. Kalau terus dua ribu orang dengar, nanti lagu mana aku nak cadang sebagai lagu kurang terkenal?"
+   ],
+   "say0AA": [
+    "Dulu memang satu penggal guna “Black★Rock Shooter”. Aku ada versi sekali dengan cikgu sukan jerit suruh berkumpul."
+   ],
+   "say0AB": [
+    "Guna habis tiga puluh saat? Nampak lima saat awal kosong. Boleh umum cara beli tiket perjumpaan hujung minggu?"
+   ],
+   "say0AC": [
+    "Pilih muzik latar undian dulu. Calon loceng banyak sangat, baca keputusan pun makan dua waktu kelas."
+   ],
+   "say0AD": [
+    "Aku hantar “tiga puluh saat saja” ke kumpulan sebelah. Dah mula teka penerbit mana disenaraihitamkan sekolah."
+   ],
+   "say0AE": [
+    "Boleh tukar loceng mula kelas sekali? Dah nak muak dengan lagu kegemaran aku."
+   ],
+   "topic1": [
+    "Konsert tambahan",
+    "Dah rasmi, ada persembahan tambahan malam Sabtu! Lima minit lagi jualan tiket bermula. Siapa nak ikut?",
+    "Lima minit kemudian, nama kumpulan bertukar daripada “Sabtu Kita Tengok Miku” kepada “Sabtu Kita Bergambar Depan Pintu Konsert”."
+   ],
+   "say1A": [
+    "Nak tanya, masa kira detik pembukaan boleh hantar komen bergerak tak? Aku nak tulis “Bersedia, lepas ni gempak!”"
+   ],
+   "say1B": [
+    "Boleh bawa kawan yang tak pernah dengar lagu penuh? Kawan tu aku."
+   ],
+   "say1C": [
+    "Aku ikut. Dah bertahun aku ikut pelukis poster utama. Macam mana mula ikut, nanti jangan tanya."
+   ],
+   "say1D": [
+    "Laman tiket tulis tetamu misteri. Ada segi tiga di bucu poster. Mungkinkah seluruh Nightcord at 25:00?"
+   ],
+   "say1E": [
+    "Kalau dia di sini malam Sabtu, macam mana di bandar sebelah pun ada serentak? Mana satu yang betul?"
+   ],
+   "say1F": [
+    "Lima minit cukup nak sambung keahlian Kapten? Tak nampak pun prajualan ahli dalam keterangan."
+   ],
+   "say1G": [
+    "Dengar “Two-Faced Lovers” terus gatal jari nak tekan butang. Boleh bagi tempat siku aku tak kena orang?"
+   ],
+   "say1H": [
+    "Arked dekat dewan ada SATU mesin maimai. Siapa kongsi waktu tamat konsert dalam kumpulan arked lagi memang cari pasal."
+   ],
+   "say1I": [
+    "Senarai lagu dulu kata enam-enam muncul. Campur tunduk sebelum tirai tutup, idola aku di pentas empat minit lapan saat."
+   ],
+   "say1J": [
+    "Boleh pergi. Konsert tamat dua belas minit sebelum acara permainan berakhir. Pintu mana paling cepat dapat isyarat telefon?"
+   ],
+   "say1K": [
+    "Siapa nak tukar tempat? Nak duduk cukup dekat sampai ikatan rambut kiri Miku boleh sapu aku."
+   ],
+   "say1L": [
+    "Kali ni kita jerit MEIKO sama-sama, ya? Dulu habis jerit baru sedar lima suara keliling tu gema aku sendiri."
+   ],
+   "say1M": [
+    "Aku ikut! Kalau lagu tambahan bahasa Sepanyol, siku aku sikit. Hari tu aku terpekik versi Korea."
+   ],
+   "say1N": [
+    "Kawan tanya Teto datang tak. Aku tengah taip penjelasan. Korang dah bayar ke?"
+   ],
+   "say1O": [
+    "Dah janji dengan penerbit ni nak datang bila lagunya naik pentas besar. Masa tu dia tak cakap pula harga tiket macam ni."
+   ],
+   "say1P": [
+    "Orang tanya sumber lagu treler. Aku balas dengan pautan asal. Sekarang depan aku bertambah tujuh orang dalam barisan."
+   ],
+   "say1Q": [
+    "Abang sebelah aku hari tu sedap betul suara. Kali ni dia duduk bahagian mana? Nak dengar lagi."
+   ],
+   "say1R": [
+    "Aku pergi. Dulu gitar yang puas aku cuba tiru tu dimainkan berasingan empat bar."
+   ],
+   "say1S": [
+    "Aku nak betul-betul di depan meja adunan. Korang rebut barisan depanlah. Konsert lepas telinga kiri aku dengar satu set dram."
+   ],
+   "say1T": [
+    "Aku buat hadiah percuma dua bahagian. Seorang dapat separuh, kena cari pasangan untuk lengkapkan. Dulu jadi dua pasangan. Pasangan kongsi bilik."
+   ],
+   "say1U": [
+    "Siapa nak beratur beli barangan sekali? Aku perlukan orang tutup mulut aku sebelum terkeluar “satu kotak besar”."
+   ],
+   "say1V": [
+    "Kenderaan, bilik, restoran dah tempah. Tinggal satu benda kecil. Kebenaran masuk."
+   ],
+   "say1W": [
+    "Kereta aku muat dua lagi. Rambut penumpang depan panjang sikit. Anak patung maksud aku. Korang berdua duduk belakang."
+   ],
+   "say1X": [
+    "Macam mana korang dah beratur? Aku masih kosongkan ruang telefon lama penerima kod pengesahan untuk kemas kini aplikasi."
+   ],
+   "say1Y": [
+    "Hari tu ada forum penerbit juga. Siapa boleh simpan tempat depan untuk aku? Bab lari ke konsert aku urus sendiri."
+   ],
+   "say1Z": [
+    "Belum jual tiket orang baharu dah tanya sorakan? Tunggu aku hantar dokumen. Baca isi kandungan dulu, teks utamanya panjang sikit."
+   ],
+   "say1AA": [
+    "Aku ada pelan tempat duduk dahulu siap bulatkan barisan terlindung tiang. Eh, kali ni tiang itu masuk VIP?"
+   ],
+   "say1AB": [
+    "Siapa kenal restoran dekat sini muat empat puluh orang? Ada tiket pergi konsert, yang tak ada datang sesi muhasabah aku."
+   ],
+   "say1AC": [
+    "Taip 1 kalau jadi pergi, 2 kalau terlepas tiket. Jangan hantar suara. Jeritan lapan saat tadi aku kira lapan orang."
+   ],
+   "say1AD": [
+    "Satu kumpulan kata pasti sepi, satu lagi kata tiga saat habis dijual. Aku jemput dua ketua masuk, korang rebut tiket dulu."
+   ],
+   "say1AE": [
+    "Aku tengah pilih tempat. Kau kata bahagian mana? Kenapa semua dah kelabu?"
+   ],
+   "topic2": [
+    "Tukar ikon kumpulan",
+    "Malam ini kita tukar ikon. Satu syarat, bila dikecilkan jadi bulatan pun mesti cam ini kumpulan V.",
+    "Ketua muat naik ikon baharu. Dua minit kemudian permohonan pertama masuk. “Tumpang tanya, sini ada yang nak beli barang generasi ketiga?”"
+   ],
+   "say2A": [
+    "Guna GIF hayun daun bawang. Dah aku turunkan mutu gambar macam dulu. Siapa tajamkan balik dengan AI?"
+   ],
+   "say2B": [
+    "Aku potong separuh muka Miku dan separuh muka Teto jadi satu muka penuh. Kenapa makin tengok makin macam minta tolong?"
+   ],
+   "say2C": [
+    "Aku ada gambar cantik susun aturnya. Potong paras bahu cukup. Yang asal tak payah kongsi dalam kumpulan besar."
+   ],
+   "say2D": [
+    "Aku undi Miku dari Empty SEKAI. Boleh jangan tulis “yang putih tu” lagi dalam pilihan undian?"
+   ],
+   "say2E": [
+    "Guna daun bawang saja? Eh, sama macam kumpulan beli sayur mak aku."
+   ],
+   "say2F": [
+    "Nak tanya, agensi korang ada berapa generasi sebenarnya? Gambar debut yang dikongsi semua lain-lain."
+   ],
+   "say2G": [
+    "Guna skrin jeda Project DIVA. Tambah SAFE di kiri atas. Tengok sekali pun jantung berdegup kencang."
+   ],
+   "say2H": [
+    "Lukis bulatan, tulis tajuk lagu di tengah, letak lapan butang di luar. Alamak, kenapa jadi maimai lagi?"
+   ],
+   "say2I": [
+    "Aku dah ukur. Potong gambar berenam ni jadi bulat, Kagamine Len tinggal sejambul rambut. Kira muncul tak?"
+   ],
+   "say2J": [
+    "Buat macam gelaran acara boleh? Tulis TOP 32, semua ahli boleh pakai."
+   ],
+   "say2K": [
+    "Enam rekaan untuk undian demokratik dah siap. Beza utama mata Miku yang terbuka, kiri atau kanan."
+   ],
+   "say2L": [
+    "Kata nak gilir ikon. Tahun lepas idola aku dapat Februari. Tahun ni kenapa Februari lagi?"
+   ],
+   "say2M": [
+    "Luo Tianyi dan SeeU kongsi mikrofon. Dah cuba kecilkan. Tinggal dua jambul dan satu mikrofon."
+   ],
+   "say2N": [
+    "Aku buat gambar keluarga semua suara sintetik. Kenapa lepas muat naik macam sepinggan bijan warna-warni?"
+   ],
+   "say2O": [
+    "Guna kulit album boleh? Sepuluh tahun jadi peminat baru sedar benda yang aku sangka bulan tu lubang CD."
+   ],
+   "say2P": [
+    "Siapa pelukis asal? Lima lapis tera air aku ikut, terakhir jumpa pengumuman kita tukar ikon dulu."
+   ],
+   "say2Q": [
+    "Aku cadang gambar depan nyanyian semula “KING”. Kenapa semua hantar orang berlainan duduk di kerusi sama?"
+   ],
+   "say2R": [
+    "Dah tala “hai semua” supaya lengkung nadanya berbentuk senyuman. Gambar boleh guna, audio jangan sekali-kali pasang."
+   ],
+   "say2S": [
+    "Piring hitam. Memang dah bulat. Cuba mod gelap, terus hilang kumpulan."
+   ],
+   "say2T": [
+    "Lukisan siap. Dua-dua kena rapat macam ni supaya tak terpotong. Aku sengaja ke? Ya."
+   ],
+   "say2U": [
+    "Jangan mampatkan dulu. Bulat-bulat ni sesuai buat lencana 58 mm. Kenapa dah ada tanya boleh ambil watak kiri saja?"
+   ],
+   "say2V": [
+    "Guna gambar berkumpulan lepas konsert. Zum lautan hijau tu, batang cahaya yang terlupa tukar bateri tu aku."
+   ],
+   "say2W": [
+    "Beri sepuluh minit aku alih kereta. Gambar tadi lepas dikecilkan cuma nampak aku mencangkung ambil gambar dalam cermin sisi."
+   ],
+   "say2X": [
+    "Aku ada ikon aplikasi lama, 16 × 16 pun kenal. Tunggu aku cari perisian yang masih boleh buka format itu."
+   ],
+   "say2Y": [
+    "Apa kata lakaran awal watak? Aku jumpa wawancara tentang dua ikat rambut tu. Tolong letak dalam pengumuman kumpulan, ada dua bahagian."
+   ],
+   "say2Z": [
+    "Terlalu mudah kenal, siapa pun boleh masuk. Potong sekeping kelopak “Senbonzakura”, kena teka saat keberapa baru boleh masuk?"
+   ],
+   "say2AA": [
+    "Semua ikon lama aku simpan ikut tahun. Folder “Kali ini betul-betul terakhir” pun ada sembilan belas gambar."
+   ],
+   "say2AB": [
+    "Ruang kosong bawah bulatan tu boleh beri penaja? Empat perkataan saja, klik sini beli tiket."
+   ],
+   "say2AC": [
+    "Pelukis, gabungkan tiga gambar paling banyak tanda suka. Kalau tiga-tiga tak menang, tak perlu keluar tiga kenyataan."
+   ],
+   "say2AD": [
+    "Ketua, jangan umum dulu. Aku baru mesej tiga pelukis berasingan, “Tahniah tempat pertama.”"
+   ],
+   "say2AE": [
+    "Aku dah namakan kumpulan ni “Yang dengar lagu tu” di telefon aku. Tukar apa pun aku boleh cari."
+   ],
+   "q0": [
+    "Kawan hantar rakaman lima belas saat, tanya pernah dengar tak. Kau jawab apa?",
+    "Pernah! Yang “si Lan naik” tu!",
+    "Kejap, lepas ni Teto patut menoleh.",
+    "Tak cam kau senandungkan. Pinjam meja, aku ketuk sikit.",
+    "Lagu lama ni. Dah terbayang komen melintas di skrin.",
+    "Siaran karaoke mana? Bagi masa tepat."
+   ],
+   "q1": [
+    "Akaun rasmi kongsi ilustrasi sambutan semua watak. Dua jari dah atas skrin. Cari siapa?",
+    "Pelukis. Tukar akaun, cara lukis lutut tetap sama.",
+    "Mana KAITO? Oh, bawah menu “Simpan imej”.",
+    "Dua orang tu pakai lagi gelang sepadan acara lepas?!",
+    "Garis tengah. Miku ke kiri sikit berbanding tahun lepas ke?",
+    "Ruang kosong nak lukis pasangan idola aku."
+   ],
+   "q2": [
+    "Barisan luar dewan konsert dah membelok tiga kali. Kau sibuk…",
+    "Tanya petugas berapa gerai muat di ruang kosong tu.",
+    "Sikat rambut anak. Rambut palsunya ditiup angin lebih tinggi daripada dia.",
+    "Dengar uji bunyi sebelah, agak sama ada tempat aku cuma dapat dengar bes.",
+    "Tanya bila semua sampai dan tempah meja makan lepas konsert.",
+    "Tukar lencana dengan orang depan. Kurang satu rekaan lagi.",
+    "Tanya orang depan nak jual happi lama tu sekali dengan keratan tiket tak."
+   ],
+   "q3": [
+    "Dalam perjalanan ke tempat kerja jumpa lima versi lagu sama lagi. Simpan yang mana?",
+    "Nyanyian penerbit sendiri. Nak tahu cukup tak ruang dia tarik nafas dalam lagu ciptaannya.",
+    "Yang pertama. Dah sampai stesen aku.",
+    "Versi Sepanyol MAIKA. Aku asyik nyanyi lirik tu bila pasang versi Jepun.",
+    "Yang utaite ketawa masa rangkap kedua. Dalam album dah dipotong.",
+    "Versi empat bank suara bergilir. Aku teka siapa ambil nada panjang terakhir.",
+    "Gabungan potongan maimai dan PJSK. Jari aku tahu bila nak tukar carta."
+   ],
+   "q4": [
+    "Jumpa komputer berusia sepuluh tahun. Lepas hidupkan, buat apa dulu?",
+    "Cari video yang dipadam dua jam selepas dimuat naik.",
+    "Cari siapa dalam kumpulan cakap “Permainan ni takkan tahan enam bulan”.",
+    "Buka projek terbengkalai. Ya, masih sangkut pada konsonan tu.",
+    "Tengok klien lama masih boleh masuk menu lagu tak.",
+    "Pulihkan simpanan DIVA. Tiga hari aku suai padan modul tu.",
+    "Imbas keratan tiket lama yang dibeli semalam dan susun ikut tahun konsert."
+   ],
+   "q5": [
+    "Pentadbir bangun tidur, ada 729 mesej baharu. Mana satu kau hantar?",
+    "Jangan keluar dulu, biar aku kumpulkan pentadbir.",
+    "Ada tahu ambang 1,000 teratas acara ni dah naik berapa?",
+    "Jangan potong separuh ayat. Aku jumpa wawancara Hiroyuki Itoh tu.",
+    "Ini pautan asal. Tolong betulkan “penyanyi asal” di tajuk.",
+    "Salah kira tadi. Harmoni Miku dah aku tambah ke jadual."
+   ],
+   "q6": [
+    "Orang semeja cakap “Aku pun minat Hatsune Miku”. Apa ayat pertama kau?",
+    "Kau pun tunggu SEGA keluarkan permainan baharu?",
+    "Aku ada lebih enam ratus gambar solo dia. Cukup buat pameran Miku?",
+    "Ada dengar lagu sedap kebelakangan ni?",
+    "Mula-mula, tahun bila kau mula minat? Tenang, ada dua soalan lagi.",
+    "Mesti pernah nampak video dia menari dengan Teto ni!",
+    "Teka pakaian aku ni dari tahun mana."
+   ],
+   "q7": [
+    "Kumpulan nak hasilkan CD peminat, kurang seorang lagi. Kau buat bahagian mana?",
+    "Fotografi kulit album. Kereta aku ada. Siapa pegang pemantul cahaya?",
+    "Biar aku dengar trek berasingan sebelum diadun. Nak tala semula satu baris.",
+    "Tempah lagu. Aku dengar karya dia sejak nama samaran dulu.",
+    "Kira harga bonus berasingan. Siapa nak papan ilustrasi ni?",
+    "Bawa tiga pasang fon kepala untuk uji dengar. Ya, aku samakan aras bunyi dulu."
+   ],
+   "q8": [
+    "Orang jerit “HIDUP BALIK!!!” dalam kumpulan. Apa paling kau harap bila buka?",
+    "Idola aku akhirnya bersiaran semula. Eh, aku kat kumpulan mana?",
+    "Permainan irama lama tu berjalan lagi. Fail pemasangan pun hampir pupus.",
+    "Penerbit yang aku ikut di Niconico dulu tiba-tiba muat naik lagu baharu.",
+    "Cabutan kad terhad yang aku terlepas dua kali diulang lagi.",
+    "Dua utaite yang lama tak berduet keluarkan lagu bersama."
+   ],
+   "q9": [
+    "Perjumpaan hujung minggu. Ruangan akhir borang, “Permintaan lain”. Kau tulis…",
+    "Boleh simpan satu lagu solo penuh untuk MEIKO?",
+    "Jauh dari arked tak? Habis nanti agak-agak sampai giliran aku.",
+    "Nak tukar doujin dengan kawan semeja. Boleh gerai kami bersebelahan?",
+    "Siapa nak kongsi bilik? Aku bawa dua set batang cahaya.",
+    "Nak lukis hadiah percuma di lokasi. Siapa boleh pinjamkan dua pen?",
+    "Masa gambar berkumpulan letak aku sebaris dengan otai."
+   ],
+   "q10": [
+    "Ketua hulur mikrofon, minta kau pilih lagu seterusnya. Kau kata…",
+    "“Senbonzakura”. Yang ni mesti semua boleh ikut.",
+    "Lagu tadi, boleh tukar ke versi Virtual Singer?",
+    "Kejap, aku jumpa muat naik terawal lagu ni.",
+    "Yang korus empat bahasa tu. Bahagian Korea untuk aku!",
+    "Boleh minta UTAU? Putuskan dulu, nanti bergaduh tiga hari lagi."
+   ],
+   "q11": [
+    "Ketua nak bubarkan kumpulan. Apa kau buat pada saat akhir?",
+    "Ambil tangkap layar terakhir. Tujuh kumpulan lain tunggu kesudahan.",
+    "Sandarkan fail kumpulan. Pautan sandaran yang disemat pun perlu sandaran.",
+    "Habiskan perkongsian wawancara tentang pelesenan Crypton.",
+    "Tanya kali terakhir, esok pagi siapa masih boleh bergilir kejar kedudukan dengan aku?",
+    "Buka kumpulan khas untuk orang yang betul-betul faham Vocaloid dan siapkan soalan kelayakan."
+   ],
+   "AF": [
+    "Orang baharu yang beli status otai",
+    "Baru tiga bulan, tapi almari berisi empat puluh tahun sejarah peminat. Beli mahal kot happi “Jubah Merah Besar” MIKU EXPO 2019 ASIA. Setiap pendatang disambut dengan “Dulu kau duduk bahagian mana?”",
+    "[[A]] teringat hujan lepas konsert. Dia pegang hujung lengan. “Patutlah ada kesan air.” Kata [[A]], “Aku cerita konsert lain.”",
+    "Paling takut terserempak dengan penjual. Orang kongsi gambar berkumpulan enam tahun lalu. Dia bulatkan satu happi merah di belakang. “Jumpa aku!” Tiga puluh saat kemudian pemilik asal bulatkan orang sama.",
+    "Keratan tiket, gelang dan buku program boleh beli satu set?",
+    "Ada gambar baju ni masa konsert? Kalau boleh tak nampak muka.",
+    "[[U]] dah semak. Baju itu tulen.",
+    "Happi kau dah jadi otai sebelum kau mula minat."
+   ],
+   "say0AF": [
+    "Pasang yang aku dengar secara langsung tahun tu. Kejap, aku tanya penjual dulu."
+   ],
+   "say1AF": [
+    "Ada pergi semata-mata nak tengok persembahan? Aku beli keratan tiket."
+   ],
+   "say2AF": [
+    "Guna gambar kumpulan lama. Jangan potong dulu, aku belum jumpa baju aku."
+   ],
+   "end18": [
+    "sedang bertanya penjual di mana dia sendiri duduk dulu."
+   ]
+  },
+  "shelf": [
+   "Perniagaan bunyi",
+   "Lahirnya suara nyanyian",
+   "Di pentas dan di studio",
+   "18 rencana",
+   "Teruskan membaca",
+   "Salin pautan rencana",
+   "Disalin"
+  ]
+ },
+ "id": {
+  "ui": {
+   "V家图鉴": "Panduan Penggemar V",
+   "我们都是": "Kita semua ",
+   "V家厨": "penggemar Vocaloid",
+   "我们都是V家厨": "Kita semua penggemar Vocaloid",
+   "我是V家厨。": "Aku penggemar Vocaloid.",
+   "啊，我也是……哈哈。": "Eh, aku juga… haha.",
+   "哇，你们也是？！": "Lho, kalian berdua juga?!",
+   "我们好好相处吧！": "Yuk, kita temenan!",
+   "没问题！": "Oke!",
+   "然而，这五个人却": "Tapi kelima orang ini ",
+   "无法成为朋友。": "tak pernah bisa berteman.",
+   "群聊现场": "Obrolan grup",
+   "随机一位": "Penggemar acak",
+   "我的成分": "Racikanku",
+   "测测我的成分": "Ikut kuis",
+   "拉个群试试": "Bikin grup",
+   "全部": "Semua",
+   "入坑方式": "Awal kenal",
+   "音游玩家": "Pemain gim ritme",
+   "单推与声库": "Idola & bank suara",
+   "音乐与创作": "Musik & kreasi",
+   "同人与线下": "Karya penggemar & acara",
+   "圈内生态": "Dunia penggemar",
+   "隐藏角色": "Karakter tersembunyi",
+   "搜字母、歌名、梗…": "Huruf, lagu, meme…",
+   "选择分类": "Pilih kategori",
+   "清空搜索": "Hapus pencarian",
+   "互动": "Aktivitas",
+   "语言": "Bahasa",
+   "三个小时后，群里多了729条消息。": "Tiga jam kemudian, 729 pesan baru.",
+   "所以那首歌到底叫什么？": "Jadi, judul lagunya apa, sih?",
+   "围观群聊": "Baca obrolan",
+   "同好玩梗，测试结果仅供娱乐。": "Dari penggemar, buat seru-seruan. Hasil kuisnya jangan dibawa serius.",
+   "回到开头": "Kembali ke atas",
+   "你是第{n}位访问本站的用户": "Kamu pengunjung ke-{n}",
+   "正在获取访客编号…": "Mengambil nomor pengunjungmu…",
+   "计数暂不可用": "Penghitung tidak tersedia",
+   "离线版不计数": "Kunjungan luring tidak dihitung",
+   "重试": "Coba lagi",
+   "按浏览器首次访问计数，刷新保留原编号。": "Setiap peramban mendapat satu nomor saat kunjungan pertama. Memuat ulang halaman tidak mengubah nomornya.",
+   "这不就是我吗": "Aku banget!",
+   "查看全部": "Tampilkan semua",
+   "找到 {n} 位群友": "Hasil · {n}",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Hurufnya habis. Masih ada beberapa penggemar yang pantas dapat entri sendiri.",
+   "查看": "Lihat",
+   "读全文": "Baca selengkapnya",
+   "这个群里暂时没找到。": "Tidak ada yang cocok di sini.",
+   "试试在全部群友里找找。": "Coba cari di semua kategori.",
+   "换个关键词，也可以输入群友的字母。": "Coba kata lain atau kode huruf penggemar.",
+   "搜索全部分类": "Cari di semua kategori",
+   "回到全部群友": "Tampilkan semua penggemar",
+   "关闭": "Tutup",
+   "返回上文": "Kembali",
+   "返回结果": "Kembali ke hasil",
+   "回到群聊": "Kembali ke obrolan",
+   "再抽一位": "Pilih yang lain",
+   "回到成分": "Kembali ke racikanku",
+   "上一位": "Sebelumnya",
+   "下一位": "Berikutnya",
+   "已加入成分": "Tersimpan",
+   "这不就是我": "Aku banget",
+   "已加入我的成分": "Ditambahkan ke racikanku",
+   "已移除": "Dihapus",
+   "移除": "Hapus",
+   "你是哪种V家厨？": "Kamu tipe penggemar Vocaloid yang mana?",
+   "点一下卡片右上角的爱心。": "Ketuk hati di pojok kanan atas kartu.",
+   "可以多选，成分复杂很正常。": "Pilih sebanyak yang kamu mau. Kita semua campuran beberapa tipe.",
+   "先测一测": "Ikut kuis",
+   "仅保存在当前浏览器。": "Hanya tersimpan di peramban ini.",
+   "当前浏览器未开启本地保存，刷新后选择将清空。": "Penyimpanan lokal nonaktif. Pilihanmu hilang kalau halaman dimuat ulang.",
+   "复制成分": "Salin racikanku",
+   "我的V家厨成分": "Racikan tipe penggemar Vocaloid-ku",
+   "已复制": "Disalin",
+   "选中文字手动复制": "Pilih dan salin teks",
+   "请长按复制": "Tekan lama untuk menyalin",
+   "V家同好群（32）": "Penggemar Vocaloid (32)",
+   "三小时后 · 729 条新消息": "3 jam kemudian · 729 pesan baru",
+   "依然没有人告诉AE这首歌叫什么名字。": "Masih belum ada yang kasih tahu [[AE]] judul lagunya.",
+   "最后谁找到了？": "Akhirnya siapa yang nemu?",
+   "最后，F通过听歌识曲找到了答案。": "Ujung-ujungnya [[F]] pakai aplikasi pengenal lagu.",
+   "F是谁来着？": "F siapa tadi?",
+   "成分测试": "Kuis penggemar",
+   "上一题": "Sebelumnya",
+   "单选，选最像你的一句": "Pilih yang paling mirip kamu.",
+   "分": "poin",
+   "最像你的群友": "Paling mirip kamu",
+   "这三位怎么算出来的？": "Kok aku dapat tiga tipe ini?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Setiap jawaban memberi tiga tipe masing-masing 3, 2, dan 1 poin. Kalau seri, yang lebih sering dapat 3 poin diutamakan, lalu yang cocok paling akhir, lalu yang bobot kecocokan terakhirnya lebih tinggi. Tiga besar ini cuma buat seru-seruan. Ketuk huruf untuk melihat profil lengkap.",
+   "加入我的成分": "Simpan ke racikanku",
+   "让这三位聊聊": "Ajak ketiganya ngobrol",
+   "你的V家厨成分": "Racikan tipe penggemar Vocaloid-mu",
+   "重新测": "Ulangi",
+   "保存结果卡": "Simpan kartu hasil",
+   "我的成分  /  TOP 3": "Racikanku  /  3 BESAR",
+   "V家图鉴    /    12 道题  ·  32 种群友": "Panduan Penggemar V   /   12 pertanyaan · 32 tipe penggemar",
+   "仅供娱乐": "Buat seru-seruan",
+   "图片还没加载好，请返回结果页再试。": "Gambar belum siap. Kembali ke hasil dan coba lagi.",
+   "结果卡": "Kartu hasil",
+   "正在生成图片…": "Membuat gambar…",
+   "V家厨前三项成分及分数": "Tiga tipe penggemar teratasmu beserta skornya",
+   "点字母看介绍，手机上可长按图片保存。": "Ketuk huruf untuk melihat detail. Di ponsel, tekan lama gambar untuk menyimpannya.",
+   "下载 PNG": "Unduh PNG",
+   "清空": "Kosongkan",
+   "随机组局": "Grup acak",
+   "选 3–5 位，点字母看介绍": "Pilih 3–5 orang. Ketuk huruf untuk melihat profil.",
+   "还差 {n} 位": "Pilih {n} orang lagi",
+   "开聊 · {n} 人": "Mulai obrolan · {n}",
+   "临时群聊 · {n} 人": "Obrolan dadakan · {n}",
+   "换群友": "Edit grup",
+   "随机换一桌": "Acak anggota",
+   "已满 5 位，先取消一位。": "Sudah lima. Keluarkan satu dulu.",
+   "已满 5 位。点亮着的名字可以取消选择。": "Kelima tempat sudah terisi. Ketuk nama yang disorot untuk membatalkan pilihan.",
+   "已满 5 位 · 开聊": "Mulai obrolan · 5",
+   "群聊番外": "Cerita sampingan",
+   "空耳揭晓": "Tadi liriknya apa?",
+   "《六兆年与一夜物语》": "Kisah Enam Triliun Tahun dan Satu Malam",
+   "五位虚拟歌手围在一起看手机。": "Lima penyanyi virtual mengerubungi sebuah ponsel.",
+   "阅读番外": "Baca cerita sampingan",
+   "累计访问本站的用户共{n}人": "Total pengunjung {n}",
+   "正在获取累计访客数…": "Mengambil jumlah pengunjung…",
+   "刷新累计访客数": "Perbarui jumlah pengunjung"
+  },
+  "pair": "[[H]] dan [[J]] sudah masuk. Ada yang minta foto mereka berdua. Sedang ganti akun…",
+  "book": [
+   "Karya Pilihan Hiroyuki Itoh",
+   "Kitab Hijau",
+   "Jilid I",
+   "Disunting oleh Y · Parodi penggemar",
+   "Buka buku",
+   "Sampul",
+   "Daftar isi",
+   "Kembali ke Y",
+   "Sebelumnya",
+   "Berikutnya",
+   "Sumber",
+   "Catatan penyunting",
+   "Parodi penggemar. Judul dan catatan ditulis oleh Y. Kisah disadur dari sumber publik. Kutipan dilengkapi teks asli berbahasa Jepang. Terjemahan tidak resmi.",
+   "Perihal Kecepatan Jari",
+   "Semasa SMA, Itoh naik kereta satu setengah jam ke sekolah. Usai kelas dia langsung pulang untuk berlatih gitar sendirian. Anak rock saat itu bersaing layaknya atlet. Jari lincah saja belum cukup, harus punya trik buat dipamerkan. Itoh jenuh. Kalau pakai komputer, apa pun yang diprogram bisa dimainkan. Menarik juga. Bertahun-tahun kemudian, seorang penyiar radio melihat gitar di belakangnya dan bertanya apa dia masih suka bermain.",
+   "Saya cuma sesekali memetiknya buat sedikit terapi jari.",
+   "[[H]] menyalin kalimat itu ke surat izin tidak masuk sekolah. Guru ingin tahu kenapa terapi butuh empat puluh koin dingdong.",
+   "Berapa Lama Sebuah Lagu Pergi Pulang?",
+   "Itoh dan musisi di luar negeri kebetulan punya peralatan yang sama. Mereka pun sepakat menggarap lagu bersama. Itoh menyimpan bagiannya di disket lalu mengirimkannya lewat pos udara. Temannya menambahkan satu bagian lalu mengirimkannya kembali. Setelah beberapa kali bolak-balik, lagunya jadi. Itoh nyaris lupa betapa antusiasnya dia waktu ide itu muncul. Begitu menjajal kecepatan internet di kampus, baru terasa betapa lamanya menunggu kiriman pos.",
+   "Bisa berbulan-bulan.",
+   "Kata [[R]], sekarang kirim lagu cuma sedetik. Ditanya berapa lama nunggu balasan, dia buka lagi halaman ini.",
+   "Perihal Sebuah Iklan Baris",
+   "Sekitar 1988 atau 1989, Itoh bekerja di kampus dan mengisi waktu luang dengan merancang bunyi lewat kibor. Di toko buku ia menemukan majalah Amerika KEYBOARD. Tarif iklan barisnya murah. Ia pun memasang iklan. Tiap hari ada dua tiga pesanan atau pertanyaan masuk lewat faks atau pos udara. Hasil penjualan cukup untuk menutup biaya iklan.",
+   "Bunyi terbaik buatan saya, dijual!",
+   "[[AB]] melipat sudut halaman tepat di bagian “menutup biaya iklan”.",
+   "Seperti Apa Bunyi Ladang Jagung?",
+   "Seorang profesor di luar negeri menyurati Itoh. Adakah bunyi api melahap ladang jagung yang luas? Itoh membuat sendiri efek suaranya dan mengirimkannya. Surat balasan mengatakan bunyinya persis yang dicari, sudah dipakai dalam pentas musikal, dan silakan mampir kalau kebetulan ke sini. Mereka berkirim surat dalam bahasa Inggris. Menurut Itoh sendiri, kemampuan bahasa Inggrisnya saat itu sebatas bekal ikut ujian masuk.",
+   "Bahasa Inggrisnya menyusul.",
+   "[[S]] ngotot minta salinan tanpa kompresi yang mengurangi mutu suara. Apinya menjalar dari kiri ke kanan atau dia pakai headphone terbalik?",
+   "Mana Dulu, Perusahaan atau Dagangan?",
+   "Yen menguat, menjual bunyi ke luar negeri makin merugikan. Teman-teman yang dulu menggubah lagu bareng Itoh mulai berbisnis sampel suara dan minta tolong dijualkan di Jepang. Mereka mengirim CD dulu, Itoh menyetor sesuai jumlah yang laku. Siang tetap bekerja, waktu senggang jualan CD teman. Pada 1995, bantuan kecil itu sudah berkembang begitu besar hingga ia perlu mendirikan perusahaan.",
+   "Tahu-tahu saya sudah mendirikan perusahaan.",
+   "[[U]] tanya di grup siapa yang mau dititipi dagangan. Sepuluh orang tanya komisi, satu lagi tanya nanti pembagian sahamnya gimana.",
+   "Perihal Nada Dering Sepuluh Yen",
+   "Sekitar 2001, timnya memilih tiga sampai empat ratus bunyi dari sekitar sejuta sampel untuk diunduh ke ponsel, sepuluh yen per bunyi. Jumlah unduhan melonjak. Dulu yang beli kebanyakan kalangan profesional. Kini orang biasa pun mau beli satu bunyi lalu menunggu ditelepon.",
+   "Nah, ini bisnis yang menguntungkan.",
+   "[[AB]] membuka lagi tulisan ketiga dan merapikan sudut halaman yang tadi dilipat.",
+   "Perihal Membagikan Lirik kepada Paduan Suara",
+   "Awal 2000-an, bikin band di komputer tinggal pilih. Piano, biola, gitar, bas, semua ada. Paduan suara bisa menyanyikan “a” atau ganti ke “u”. Begitu dikasih lirik, mentok. Versi beta teknologi sintesis nyanyian yang didengar Itoh masih jauh dari sempurna, tapi sudah terbayang suatu hari komputer bisa menyanyikan lirik utuh. Suara generasi awal kadang masih terdengar seperti mesin. Ia malah menyukainya.",
+   "Ada nuansa fiksi ilmiahnya, itu juga seru.",
+   "Demo kiriman [[R]] kemarin juga cuma berbunyi “a”. Katanya perangkat lunaknya sudah lama bisa nyanyi. Liriknya yang belum dikirim.",
+   "Usul Menghapus “Edisi Profesional”",
+   "Pada 2004, Itoh sempat mempertimbangkan nama megah untuk VOCALOID berbahasa Jepang pertama, kira-kira “Penyanyi Virtual 2004 Edisi Profesional”. Belakangan ia tertawa mengenang nama yang rasanya susah laku itu. Kalau suara dalam kotaknya milik seorang penyanyi, kenapa tidak pinjam namanya sekalian? Seorang karyawan yang jago menggambar manga diminta membuat karakternya. Begitulah MEIKO masuk toko dan terjual sekitar 3.000 kopi di Jepang saja.",
+   "Entah kenapa rasanya bakal susah laku (tertawa).",
+   "[[L]] mencoba meneriakkan usul nama awal itu di konser. Begitu sampai “Edisi Profesional”, bagian refreinnya sudah lewat.",
+   "Laporan Penyelidikan Penamaan Suara Pria",
+   "Untuk penyanyi kedua, tim membuka sayembara nama. Ada dua sampai tiga ratus usul. Namanya mesti mudah diucapkan orang asing dan enak dilihat kalau ditulis berdampingan dengan MEIKO. KAITO terpilih. Perangkat lunak suara pria itu dipasarkan mulai Februari 2006. Seingat Itoh, waktu itu terjual sekitar 500 kopi. Sejak awal mereka tak berharap bisa menyamai MEIKO. Hasilnya ternyata masih di bawah perkiraan.",
+   "Nyaris tidak laku.",
+   "Tolong lingkari “waktu itu”, [[L]]. Sudah, jangan ditebalkan terus, nanti kertasnya bolong.",
+   "Ke Mana Mencari Sebuah Suara?",
+   "Saat mencari suara Hatsune Miku, beberapa penyanyi khawatir perangkat lunak itu akan merebut pekerjaan mereka. Tim beralih ke pengisi suara, tapi agensi mana yang harus dihubungi saja mereka tak tahu. Ada karyawan baru yang masuk tahun itu dan kenal betul bidang ini. Atas sarannya, tim meminjam CD sampel suara dan penanggung jawabnya menyimak dari pagi hingga malam.",
+   "Jadi kami mengubah pendekatan dan beralih ke pengisi suara.",
+   "Harap [[Z]] menggarisbawahi “karyawan baru yang masuk tahun itu”. Bakal keluar di ujian masuk grup berikutnya.",
+   "Pesanan Baru untuk Perangkat Lunak Lama",
+   "Akhir 2006, ketika Itoh dan timnya baru mulai merancang Hatsune Miku, pesanan untuk MEIKO yang sudah dua tahun beredar kembali berdatangan sedikit demi sedikit. Sekantor bertanya-tanya, siapa tiba-tiba teringat dia? Usut punya usut, orang-orang mengunggah video MEIKO bernyanyi di Niconico. Hatsune Miku rilis pada 31 Agustus 2007. Itoh dan stafnya kemudian menonton unggahan baru setiap hari. Lagu orisinal disimak, lagu kocak pun sayang dilewatkan.",
+   "Awalnya saya bahkan tidak tahu ada Niconico.",
+   "Mohon [[Z]] mengizinkan direktur masuk grup lagi. Kata [[Z]], boleh, kirim tangkapan layar tanggal daftar dulu.",
+   "Perihal Sepatah Terima Kasih",
+   "Sejumlah ilustrator mendapati gambar mereka dipasang di video Miku tanpa dimintai izin. Menurut Itoh, timnya membuat piapro agar kreator bisa menetapkan sendiri syarat penggunaan karya. Kelak dalam kuliah di Kyoto, ia menceritakan bagaimana ia berharap satu karya bisa diteruskan oleh kreator berikutnya.",
+   "Saya ingin ada rantai ucapan terima kasih di antara para penggemar yang berkarya, jangan sampai mereka saling membenci.",
+   "Tadinya halaman ini mau dibagikan ke seluruh grup. Dipikir-pikir, saya kirim “terima kasih” dulu ke teman yang menggambar sampul.",
+   "Hubungan Lagu Ketiga dengan Lagu Kedua Puluh Sembilan",
+   "Pada pertunjukan siang perayaan Hari Miku yang terakhir tahun 2012, Miku menutup penampilan dengan “SPiCa”. Penonton memanggil namanya. Ia kembali membawakan tiga lagu. Penonton minta tambah lagi. Lagu ketiga, “World Is Mine”, pun diulang sebagai lagu ke-29. Seusai konser, Itoh teringat lima tahun silam. Nama dan rupa Miku saja belum diputuskan. Yang ada cuma potongan-potongan suara yang perlu disambung.",
+   "Potong dan sambung suara, begitu terus.",
+   "[[AA]] selesai menyusun daftar lagu, kok kurang satu? Lama diperiksa, rupanya tabelnya otomatis membuang entri ganda.",
+   "Satu Stiker, Dua Tempat Bertemu",
+   "Pada 2012, penggemar luar negeri bersurat ke tim Miku karena ingin mengadakan temu penggemar. Akun resmi Miku ikut mengundang orang. Panitia menerima setumpuk stiker Miku bertuliskan Mikubook.com untuk dibagikan. Tim sempat terpikir memberi nomor pada tiap stiker. Pulang ke rumah, masukkan nomornya di situs, dapat lencana kenang-kenangan hadir di acara itu. Soal keuntungan, kata Itoh, bisa menunggu.",
+   "Ide bisnisnya kita pikirkan nanti.",
+   "[[AF]] cuma bertanya satu hal. Kalau stikernya dijual lagi, yang terhitung hadir siapa?",
+   "Ke Mana Miku Harus Pergi?",
+   "Di mana MIKU EXPO perdana diadakan? Tim menyerahkan pilihan kepada penggemar. Lebih dari 100.000 suara masuk dari seluruh dunia. Pemesanan tempat, visa, sampai makanan di belakang panggung mereka urus sendiri. Sepuluh tahun kemudian, Itoh masih ingat antrean mengular sampai keluar lokasi pertama pada 2014. Ada yang memodifikasi pakaian tradisional setempat ala Miku. Ada pula yang mencari kaus hijau kebiruan sewarna rambut Miku lalu menyarungkannya di kepala.",
+   "Kami mengerjakan semuanya sendiri.",
+   "[[W]] mengobrak-abrik lemari dan menemukan kaus yang warnanya pas. [[U]] langsung menahan tangannya. Itu cetakan pertama, masih segel!",
+   "Perlukah Pianis Menyurati Pabrik Piano?",
+   "Seorang rektor bertanya soal karya turunan Hatsune Miku. Itoh mengambil contoh piano. Kalau seseorang menggubah lagu dengan piano dan ingin merilisnya, siapa yang akan menyurati pabrik pianonya dulu untuk minta izin? Itoh memandang Miku dari sisi pemusik. Biarlah kreator sendiri yang menentukan karya apa yang akan lahir berikutnya.",
+   "Hatsune Miku adalah perangkat lunak untuk membuat musik, jadi bisa dibilang alat musik.",
+   "Malam itu [[Z]] menghapus kolom pabrik piano dari formulir masuk grup. Besoknya dipasang lagi. Dia ingin tahu siapa yang menyetem pianonya.",
+   "Tentang Praktik Berkarya",
+   "Itoh menduga kalau mahasiswa langsung ditanya mau jadi pengusaha atau tidak, sambutannya bakal dingin. Ia ganti pertanyaan. Musik, film, menari, adakah yang bikin kalian asyik sampai lupa waktu? Coba bikin sesuatu lalu tunjukkan ke orang. Mereka senang, kalian pun ingin bikin lagi. Saat mulai mencari cara supaya bisa terus berkarya, siapa tahu terpikir untuk mendirikan perusahaan.",
+   "Merintis usaha itu cuma hasil akhirnya.",
+   "[[R]] mengganti nama grup “Panitia Persiapan Produksi Lagu Orisinal” menjadi “Ada yang Sempat Dengar Delapan Birama Ini?”. Untuk pertama kalinya ada suara di folder berkas grup.",
+   "Tentang Kontradiksi dalam Nyanyian",
+   "Gitar elektrik pernah dianggap kalah dari gitar akustik gara-gara distorsi. Belakangan musisi rock justru jatuh cinta pada distorsi itu. Saat membahas AI generatif, Itoh teringat perjalanan suara sintetis. Dulu mereka ingin komputer bisa bernyanyi menggantikan manusia. Pendengar justru menyukai sentuhan mekanis yang tak ada dalam suara manusia. Seperti apa bunyi berikutnya? Ia masih menunggu untuk mendengarnya.",
+   "Apa ekspresi yang kita harapkan dari AI generatif harus selalu terdengar seperti manusia?",
+   "Naskah uji cetak sampai ke tangan [[K]] dan kembali dengan satu koreksi. [[Y]] menulis “Kita bisa mendengar jejak sintesis di sini”. [[K]] melingkari “bisa” dan menggantinya dengan “untung masih bisa”."
+  ],
+  "misheard": "si Ira naik",
+  "stories": {
+   "A": "Malam pemutaran lagu lawas, [[A]] kasih bocoran di grup. Di bait kedua bakal lewat komentar, “Besok ujian. Habis ini tidur.” [[B]] tanya, ujian waktu itu gimana? “Lulus mepet,” jawab [[A]]. Pas bait kedua, tepat di belakang tulisan lama itu, melintas satu baris baru. “Besok aku juga ujian. Minta restu, Kak.”",
+   "B": "Grup perekrutan anggota menagih video promosi ke [[B]]. Lima belas detik, dua diva berambut merah dan biru berputar sekali, ujungnya nyambung mulus ke awal. Komentar [[A]], “Dua menit pertama sih segar, habis itu agak berulang. Potong dikit deh.” [[B]] menempelkan tangkapan layarnya di laporan kegiatan, kolom “Rata-rata durasi tonton”.",
+   "C": "Grup mencari desain sampul majalah klub. [[C]] mengirim “Latihan Soal Kalkulus”. “Salah grup, ya?” tanya [[T]]. [[C]] menyuruh semua orang buka gambar penuh. Ternyata sampul lepas bolak-balik, dibalik baru kelihatan sang diva. Hari itu tujuh orang japri cuma minta sampulnya. Tujuh ukuran berbeda.",
+   "D": "Grup minta [[D]] bikin takarir lagu duet dalam gim. Kedua gadis baru bertengkar, liriknya di kiri dan kanan, sesuai warna masing-masing. Habis uji tayang, [[Q]] tanya kenapa baris terakhir dempet banget. Kata [[D]], “Kamu lewatin lagi adegan mereka baikan, ya? Orangnya udah pelukan, takarirnya masih harus pisah ranjang?”",
+   "E": "Di formulir klub musik, [[E]] mengosongkan kolom “Lagu favorit”. [[Z]] tanya di grup, satu pun nggak bisa nyebutin? Jawab [[E]], “Kalau tahu judulnya sih bisa kucari sendiri. Yang paling kusuka udah tujuh tahun kucari. Boleh senandungin di sini?” Sepuluh menit kemudian formulirnya punya tombol unggah rekaman.",
+   "F": "Orientasi anggota baru berlangsung dua jam. Malamnya [[F]] langsung kirim penanda waktu rekaman ke grup. Menit kedelapan, siaran debut. Menit ke-36, kena hujat. Tiga puluh detik kemudian, klarifikasi dan minta maaf. Dua menit terakhir, kelulusan. [[AC]] tanya siapa yang lulus. [[F]] kirim cuplikan ketua klub memohon rapat segera bubar. “Besok pagi aku sidang skripsi.”",
+   "G": "Malam sebelum mesin arkade lama diangkut, [[G]] memasang lagi satu per satu setelan favorit pelanggan tetap dulu. [[H]] memotret dan mengirimnya ke grup. Sudah sepuluh tahun, semua masih hafal punya siapa. Begitu celana renang dipasangkan dengan syal dan topi koki, akun yang delapan tahun diam tiba-tiba muncul. “Salah topi.”",
+   "H": "Motor [[H]] mogok. Dia mau ngajari orang main gim ritme di arkade buat mengumpulkan ongkos servis. [[G]] bilang ada kerjaan lebih cepat, antar barang naik motor, sampai langsung dibayar. [[H]] menenteng helm mau ambil kunci motor cadangan. [[G]] menyodorkan stik gim. Malam itu uangnya terkumpul. Kata montir, “Bisa dicairin dari gimnya nggak?”",
+   "I": "Usai nonton bareng, [[I]] mengirim tabel langganan ke grup, berapa detik masing-masing dari enam penyanyi virtual kebagian nyanyi. [[L]] protes, satu bait penuh punya Kakak kelewat. Mereka memutar ulang rekaman. Di layar, Kakak menyodorkan mikrofon ke penonton. Di ruang nobar cuma [[L]] yang menyambung. Tabelnya dapat baris ketujuh.",
+   "J": "[[J]] mengusulkan kopdar gabungan grup arkade dan PJSK. [[D]] ingin ngobrol langsung soal cerita, [[I]] bawa kartu penyanyi virtual buat ditukar. Pegawai tempat acara tanya perlu berapa kursi. [[J]] membentangkan dua daftar, menghitung foto profil, lalu minta semua menyebut nama akun di grup satunya. Akhirnya setengah ruangan batal dipesan.",
+   "K": "Dalam mimpi, [[K]] menggendong vokalis utama keluar dari sekapan lalu berjaga di pintu sampai tangan gadis itu perlahan mengendur dari selimut. Menjelang bangun baru terdengar namanya. Tadi siang dia sendiri yang ribut di grup, menuduh gadis itu menyerobot tempat diva kesayangannya di poster. [[K]] menghapus draf panjangnya dan bertanya siapa punya lagu solo gadis itu.",
+   "L": "Grup nobar mau bikin tiket kenang-kenangan bergambar karakter favorit masing-masing. [[L]] mengirim foto berenam. Dua kali ditolak, kali ketiga kirim itu lagi. “Nggak ada foto dia sendirian?” “Ada, khusus kupotret pas dia nyanyi solo.” Menyusul foto enam kepala penonton barisan depan dari belakang.",
+   "M": "Grup membahas lagu penyanyi virtual berbahasa Mandarin pertama yang mereka hafal. Baru [[M]] bersenandung di obrolan suara, dari dapur ada yang menyambung sampai habis refrein. Semua minta Tante cerita awal jadi penggemar. Ibu datang sambil mengelap tangan. “Tiga tahun SMP dia pakai lagu itu buat alarm. Sekali pun dia sendiri nggak pernah bangun.”",
+   "N": "Dua malam debat mesin sintesis vokal mana yang masih satu keluarga. [[N]] bikin empat mesin bergiliran menyanyikan satu baris untuk dipilih tanpa tahu namanya. Suara terbanyak jatuh ke pria yang menghitung “satu dua tiga empat” di awal. Ada yang tanya bank suaranya beli di mana. “Dia tidur di ranjang atasku. Nanti kutanya kalau udah bangun.”",
+   "O": "[[O]] mengelola grup penggemar komposer. Aturannya, tiga bulan tak bersuara langsung dikeluarkan. Setelah bersih-bersih anggota, masuk permintaan pertemanan dari komposer favoritnya. “Maaf, belakangan ngejar tenggat album baru.” Hari itu muncul catatan kecil di aturan grup. Rilis satu lagu baru setara aktif ngobrol sembilan puluh hari.",
+   "P": "Di grup lagi ramai gambar kucing mengantuk bertuliskan “Menunggu tautan asli”. [[P]] nggak tahan gambarnya makin buram setiap dibagikan. Enam tahun riwayat obrolan dia sisir sampai ketemu aslinya. Ketua tanya siapa fotografernya. “Aku.” Kucingnya? [[P]] menyalakan kamera. Masih tidur di tempat yang sama.",
+   "Q": "Di tengah nobar, suara mendadak mati. Seorang cewek di belakang menyambung semua nada tingginya. Sepulang acara, [[Q]] keliling grup mencari tahu penyanyi cover itu biasa siaran di mana. Tengah malam orangnya baru membalas. “Biasanya jam sepuluh malam di kamar mandi. Begitu Ibu ketuk pintu, siaran selesai.”",
+   "R": "Lagu klub molor sebulan. Akhirnya [[R]] mengirim demo. Di refrein, delapan orang bergantian menyanyikan “Udah belum?” satu orang satu ketuk, tarikan napas pun beda-beda. Ketua kagum, berapa kali nyetel vokalnya? “Tujuh pertama nggak kuapa-apain, itu pesan suara kalian nagih lagu. Yang terakhir Ibu nanya aku udah selesai mandi belum. Kupotong dikit.”",
+   "S": "Nobar baru mulai, [[S]] bilang di grup sebelah kanan ada gema terlambat dua ketuk. Petugas audio mencabut kabel kanan. Gema tetap ada. Keduanya menempelkan telinga ke dinding selama setengah lagu lalu mengetuk pintu ruang sebelah. “Kalian juga muter konser ini? Boleh majuin dua ketuk?”",
+   "T": "[[T]] mengirim gambar gulung bertanda tangan ke grup. Pasangan favoritnya ditempatkan di kedua ujung. Semua tanya apa sudah putus. Saat pameran, gulungan itu dililitkan ke pilar bundar di lobi. Tangan keduanya pas bertemu. Grup minta foto berdua dari depan. [[T]] mengirim foto jarak dekat sambungan kertas. Sepuluh jari bertaut.",
+   "U": "Sisa satu pin pesanan kolektif nggak ada yang mau. [[U]] menyimpannya buat menindih plastik gelembung yang menggulung terus. Di empat puluh foto paket yang diunggah, pin itu selalu ikut. Malamnya tiga orang menawar mahal. [[U]] tanya kok mendadak suka? “Punyaku sebelum berangkat sempat foto bareng dia.”",
+   "V": "Sepuluh menit setelah nobar konser selesai, [[V]] masih melarang orang pulang. Sebelah masih teriak minta encore, pasti ada kejutan. [[AB]] mengintip. Kedua layar sudah hitam. Kiri selesai teriak, kanan menyambung. Kanan selesai, kiri menyambung. Akhirnya grup sebelah kirim pesan. “Di sana udah berapa kali mereka balik ke panggung, sih?”",
+   "W": "Pameran itasha hampir bubar. [[W]] panik mencari dua papan pajangan di samping mobil. [[AA]] memperbesar rekaman sore tadi sampai kelihatan siapa yang mengangkatnya. [[W]] minta mundur sepuluh detik untuk dengar siapa yang nyuruh. Volume dinaikkan, terdengar suaranya sendiri. “Tolong simpan dua ini di bagasiku. Ngalangin foto.”",
+   "X": "Delapan tahun setelah server ditutup, [[X]] berhasil menjalankan mode latihan gim ritme lama. Grup menagih rekaman. Dia malah tanya, dulu habis pilih lagu sempat macet sebentar nggak? [[G]] menemukan rekaman layar lama. Memang macet. Setengah jam kemudian [[X]] mengirim catatan pembaruan. “Memperbaiki masalah permainan langsung dimulai setelah memilih lagu.”",
+   "Y": "[[Y]] membukukan wawancara sang direktur dan meminta saran di grup. Kata [[R]], kalau punya waktu sebanyak itu, mungkin direktur lebih suka kamu bikin lagu sendiri. Jam dua pagi, [[Y]] menyerahkan lagu orisinal pertamanya. Semua menagih lirik. Lama dia ragu. “Boleh ajarin dulu format sitasi tulisan ketujuh belas?”",
+   "Z": "Anak baru tanya nama cewek yang memutar daun bawang di video. [[Z]] menjawab, “Pakai fitur pencarian.” [[AA]] benar-benar mencari dan menemukan pertanyaan persis sama belasan tahun lalu. Foto profil penanyanya familier. [[Z]] memandangi tangkapan layar itu sebentar, lalu mencari lagi daftar lagu pemula yang dulu diberikan orang kepadanya.",
+   "AA": "[[AA]] memperbaiki rekaman nobar pertama. Suara orang menggoreng di bawah, kursi digeser, teriakan encore fals di belakang, semua dibuang. Setelah mendengar, tak satu pun anggota mau menerima. Terpaksa dikirim ulang berkas asli. Seseorang menggeser ke detik bahan makanan masuk wajan. “Dengar, kami baru datang waktu itu.”",
+   "AB": "[[AB]] mengadakan temu penggemar. Loket tiket sepi sampai bikin menguap. Pas foto bersama, pemilik itasha dan cosplayer bertiket gratis malah memenuhi bingkai. Grup tanya panitianya kok nggak kelihatan? Fotografer mengirim foto asli sebelum dipotong. Baru terlihat di pojok, dia jongkok mendorong kardus penuh pernak-pernik keluar bingkai.",
+   "AC": "[[AC]] ingin mendamaikan kubu yang bertikai lewat pertemuan langsung. Menentukan tempat saja grup ribut lagi. Begitu ada kabar tarif kereta naik, semua kubu akhirnya saling memberi tanda suka. “Jadi aku mesti beli tiket buat dengerin kamu maki aku?” [[AC]] langsung buka jajak pendapat. Keputusan bulat pertama sepanjang sejarah grup, lanjut ribut daring.",
+   "AD": "[[AD]] mengirim potongan pinggir poster perayaan ke grup sebelah. Karakter di foto profil seorang anggota ulang tahun, dia bungkam. Di poster justru idola barunya yang menemani potong kue. Ribut soal siapa yang dirayakan sampai ilustratornya ikut muncul. Baru [[AD]] memasang bagian tengah. Di kue tercetak kartu pegawai anggota itu. Dia merayakan ulang tahun masuk kerja.",
+   "AE": "Grup ribut sampai jam satu pagi soal versi terbaik buat pemula. [[AE]] akhirnya bilang sudah dengar semua. Semua menahan napas menunggu pilihan. “Siapa yang naruh lagu ketiga setelah lagu kedua? Sambungan napasnya pas banget.” Admin menelusuri lima jam perdebatan. Urutannya berdasarkan ukuran berkas.",
+   "AF": "[[AF]] memamerkan happi merah yang dibeli mahal, memperbesar corak belakangnya dan mengusulkan tempat duduk acara makan diurutkan berdasarkan senioritas. Pemilik asli yang sudah lama jadi penggemar ikut daftar dan iseng bertanya, bajunya dihitung juga? Kata admin, iya. Begitu denah keluar, [[AF]] buru-buru japri admin. “Bisa semeja sama bajuku nggak?”"
+  },
+  "data": {
+   "A": [
+    "Sesepuh Niconico",
+    "Masuk saat ledakan pertama Vocaloid. Kebanyakan dengar lagu lawas, hafal segudang lelucon Niconico, masih menyimpan klip video buram di komputer. Buat dia DECO*27 itu generasi tengah.",
+    "Baru kenal langsung tanya awalnya suka gara-gara “Melt” atau “World Is Mine”. Kamu jawab nemu “Mesmerizer” waktu gulir beranda. Dia bengong lalu mulai menjelaskan sistem pendaftaran Niconico dari awal.",
+    "Di favoritnya ada video berjudul “Kualitas Tinggi”. Dibuka, 360p. Kamu ganti versi restorasi HD, dia malah protes. Di detik ini harusnya ada sebatang daun bawang dari simbol teks melayang masuk dari kanan.",
+    "Berapa banyak anak sekarang yang masih kenal ryo?",
+    "Vocaloid dulu baru ada jiwanya.",
+    "Kangen zaman sebelum komersialisasi, perang penggemar dan gim ponsel. Soal dulu beneran nggak ada perang penggemar, dia sengaja lupa.",
+    "Lagu yang digali orang dari arsip kamu sebut “lagu baru kemarin”."
+   ],
+   "B": [
+    "Anak Vocaloid Gen Alfa",
+    "Masuk waktu “Mesmerizer”, “Tetris” dan “Daidaidaidaidaikirai” viral. Kemungkinan besar menjodohkan Miku dan Teto. Ponselnya penuh meme mereka berdua.",
+    "[[A]] kirim klip musik lawas. Empat menit gambar karakternya diam. Dia geser bilah putar, pindah ke data seluler, lalu hati-hati bertanya, “Bang, di sana gambarnya gerak nggak?”",
+    "Cari lagu sambil gulir beranda, kenal lagu lewat meme. Siapa yang menggambar si merah dan biru berputar, siapa yang menukar posisi mereka, dia tahu. Sudah lihat unggahan asli? Sudah, sembilan kali beruntun, lagi membedah ekspresi per bingkai.",
+    "Lagu ini lebih tua dari aku?",
+    "Kok lagu yang kamu bilang itu nggak ada animasinya?",
+    "Kenal Vocaloid lewat Reels, TikTok dan YouTube Shorts. Juga kenal GUMI, Kaai Yuki, KAFU dan Zundamon. Nggak punya kenangan soal zaman keemasan versi [[A]].",
+    "Orang kenal lagu dari intro, kamu dari satu bingkai Teto menoleh."
+   ],
+   "C": [
+    "Pencinta komik doujin",
+    "Kenal Hatsune Miku terutama dari situs komik penggemar. Produser lagu cuma kenal beberapa, tapi ilustrator langsung hafal. Mungkin kenal Yuzuki Yukari dan Megurine Luka juga. Pernah dengar “Rabbit Hole” karena nonton animasi pendek itu.",
+    "Ada yang kirim potongan gambar lengan baju menanyakan sumber. [[A]] buka daftar lagu lama, [[T]] cek ilustrator yang diikuti. [[C]] sudah menyebut judul buku gambar, nomor stan serta kejadian sebelum dan sesudah halaman itu.",
+    "Kopdar pertama, semua sepakat bawa notebook buat saling berbagi. Sampai sana baru tahu maksudnya laptop. Dua buku bawaannya seharian tetap di tas. Pulangnya [[E]] naik bus yang sama.",
+    "Oh, karakter ini juga bisa nyanyi?",
+    "Nama produser harus kamu cari dulu. Ilustrator ganti tiga akun pun kamu kenal."
+   ],
+   "D": [
+    "Penggemar karakter orisinal Project SEKAI",
+    "Masuk lewat PJSK. Kenal semua karakter orisinal, pengisi suara, unit, ilustrasi kartu acara dan pasangan. Hafal banyak lagu Vocaloid, belum tentu tahu produsernya. Kadang tertukar lagu pesanan, lagu yang dimasukkan ke gim dan lagu cover.",
+    "Orang mendengarkan melodi lagu baru, dia mewarnai lirik sesuai karakter dulu. Dua baris yang subjeknya kurang jelas cukup buat dia dan sesama penggemar merangkai kisah cinta sepanjang tiga acara unit.",
+    "[[P]] mengoreksi tahun unggahan pertama. Dia berterima kasih, pulang lalu menambah adegan di fanfiksi bahwa kedua tokoh utama pernah mendengar lagu asli saat kecil. [[P]] keceplosan tanya adegan itu dari acara yang mana. Sejak itu mereka saling menyindir di grup masing-masing.",
+    "Ini lagunya Nightcord at 25:00, kan?",
+    "Kenapa Miku malah bikin cover lagu idolaku?",
+    "Pasangan ini nggak ada dasarnya di cerita!",
+    "Lihat dia saja tensi [[A]] naik.",
+    "Sekali dengar mereka nyanyi bareng, kamu menangkap petunjuk dari dua puluh bab sebelumnya."
+   ],
+   "E": [
+    "Kenal Miku dari internet",
+    "Praktis cuma kenal Hatsune Miku. Pernah dengar “Senbonzakura”, lagu putar daun bawang dan “KING”. Merasa “Hatsune Miku itu perangkat lunak” pengetahuan tingkat tinggi. Tiap ada bahasan karakter dia muncul memberi pencerahan.",
+    "Muncul acak di kolom komentar. Lihat rambut kuncir dua hijau kebiruan, tulis “gebetan masa kecilku”. Dikasih tahu itu karakter lain, santai menambahkan, “Mirip sih.”",
+    "Ditanya lagu favorit, dia bersenandung lima belas detik. [[A]] bilang nadanya meleset, [[B]] bilang temponya salah, [[Q]] yakin mirip salah satu cover. Akhirnya [[E]] menemukannya di galeri sendiri. Video pembukaan salon, di kanan bawah ada bapak-bapak promosi paket keriting dan cat rambut.",
+    "Oh, Miku! Aku tahu yang “si Ira naik” itu.",
+    "Bukannya Hatsune Miku cuma perangkat lunak?",
+    "Mungkin nyambung banget sama [[C]].",
+    "Kamu kenal Miku. Miku mungkin masih menebak lagu yang kamu senandungkan."
+   ],
+   "F": [
+    "Penonton VTuber",
+    "“Aku dukung generasi ketiga. Nih, lihat pernak-pernik yang kudapat kemarin!”",
+    "Dua minggu di grup belum ada yang mengirim klip siaran. Semua merayakan ulang tahun debut. Begitu tanya malam ini ada siaran kostum baru nggak, langsung dapat enam gambar baju berbeda.",
+    "[[G]] bilang harus buka kunci dulu buat ganti baju. [[F]] tanya harus kirim berapa hadiah. Kata [[G]], cukup tamatkan tingkat normal sekali. Lama mereka mengkaji percakapan itu. Keduanya sepakat, pengelola sebelah jago juga mainnya.",
+    "Kok kalian nggak nonton siaran langsung?",
+    "Sudah berapa lama Hatsune Miku nggak siaran?",
+    "Dari awal salah masuk grup.",
+    "Salah grup, tapi cuma kamu yang ingat bantu carikan lagu."
+   ],
+   "G": [
+    "Veteran setia Project DIVA",
+    "Masuk lewat Project DIVA di PSP, PS Vita, PS3, PS4 atau arkade. Hafal modul, video, bagan not dan pengaturan tombol. Bisa semalaman menjelaskan beda Future Tone dan Mega39’s.",
+    "Mau pamer sebebas apa gim ini. “Romeo and Cinderella” dipasangi kostum maskot daun bawang. Bintang “World Is Mine” diganti KAITO bercelana renang. Kamu tertawa. Tunggu dulu, katanya, kacamata hitamnya belum dipasang.",
+    "PSP di laci sudah lama mati. Begitu ditekan, empat tombol kanan rasanya beda semua. Ditanya mana yang rusak, dia bilang tombol arah juga bisa dipakai, tinggal selang-seling dua tangan.",
+    "Kapan SEGA rilis Project DIVA baru?",
+    "Pakai mesin FT terus ganti model juga boleh.",
+    "Kalau ada kode sumbernya aku bisa bikin sendiri.",
+    "Main di ponsel kurang puas, nggak terasa menekan tombol.",
+    "DIVA baru belum datang, teman main dulu sudah berkeluarga."
+   ],
+   "H": [
+    "Pecandu gim ritme arkade",
+    "Kenal Vocaloid lewat maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin atau SOUND VOLTEX. Ingat lagu dari BPM, nilai kesulitan internal, pola not, pembuat bagan, bagian susah dan persentase pencapaian.",
+    "Di tempat bakaran kamu senandungkan setengah lagu, dia belum pernah dengar. Kamu taruh sumpit dan sapu melingkar sepanjang tepi meja dari kiri ke kanan. Kepalanya langsung terangkat. “OH! Bagian itu yang bikin aku gagal SSS+ kemarin!”",
+    "Besoknya dia ajak dengar lagu baru. Mampir dulu ke kasir beli sarung tangan. Antre empat puluh menit di depan mesin cuci baru kebagian giliran. Dia pilih lagu yang sudah delapan tahun kamu dengar. Hari ini baru masuk gim. Belum ada yang coba bagan ungunya.\n\nSambil antre maimai dia main PJSK di ponsel. Kamu tanya [[J]] mana, katanya mau ikut? Dia mendongak. “Kamu nambahin akun aku yang mana?”",
+    "Lagu Vocaloid favoritmu?",
+    "“The Disappearance of Hatsune Miku”.",
+    "Kenapa?",
+    "Susah dimainkan.",
+    "Liriknya?",
+    "Belakangan baru kubaca.",
+    "Begitu musik menyala tanganmu nggak bisa diam. Meja makan sudah kamu kombo penuh."
+   ],
+   "I": [
+    "Penggemar Penyanyi Virtual PJSK",
+    "Main PJSK demi Hatsune Miku dan lima Penyanyi Virtual lain. Mengikuti kartu baru, kostum, video 3D dan versi Virtual Singer mereka berenam. Punya tabel Excel menghitung kadar Miku di tiap lagu unit.",
+    "Cuplikan lagu baru rilis. [[D]] mengambil tangkapan layar saat dua karakter beradu pandang. [[I]] mendengarkan kanal kiri dan kanan terpisah tiga kali. Yakin “ah” di kanan suara Megurine Luka. Besoknya versi lengkap rilis. Ternyata gitar.",
+    "Semua menyuruh hapus tabel supaya nggak kesal tiap hari. Begitu dihapus, tebak siapa yang pertama tanya bisa dipulihkan nggak. Mereka juga. Besok MEIKO ulang tahun, perlu penanda waktu setiap adegan solonya segera.",
+    "Aku cuma tanya, Miku kebagian berapa baris?",
+    "Mana mereka berenam di lagu ini?",
+    "Empat karakter orisinal lagi kali ini?",
+    "Bisa sekalian masukin versi aslinya?",
+    "[[D]] menganggap dia nggak menghormati karakter orisinal. [[A]] menganggap dia menyumbang uang ke PJSK. Dua-duanya nggak menginginkan dia.",
+    "Idolamu nyanyi dua setengah baris. Setengah juga dihitung, ada di tabel."
+   ],
+   "J": [
+    "Pemain kompetitif PJSK",
+    "Main gim yang sama dengan [[D]] dan [[I]]. Hampir nggak ada bahan obrolan. Nggak baca cerita, nggak menjodohkan karakter, nggak ingat ulang tahun. Cuma peduli AP, FC, peringkat, jeda penilaian, laju penyegaran layar dan posisi papan skor.",
+    "Hari pertama di asrama, teman sekamar melihat alas antiselip, sarung jari, kipas kecil dan bedak tabur di meja. Nggak berani tanya buat apa malam-malam. Begitu lampu mati baru terdengar. Tak tak tak tak tak. Hening. “Anjir, not terakhir dapat GREAT.”",
+    "Malam usai mengejar peringkat, pemutar acak memutar “Hitorinbo Envy”. Begitu intro terdengar, jarinya refleks mengetuk udara. Sampai bagian yang dipotong dalam gim, baru sadar ternyata lagunya sepanjang ini.",
+    "Acara kali ini unit siapa?",
+    "Nggak tahu.",
+    "Kenapa ngejar peringkat?",
+    "Gelarnya keren.",
+    "Begitu grup ribut arkade atau ponsel lebih bergengsi, dia selalu menunggu [[H]] selesai bicara dulu. Ganti akun butuh waktu.",
+    "Cerita acara dilewati sekali ketuk. Gelarnya dipakai tiga tahun."
+   ],
+   "K": [
+    "Pemuja murni Hatsune Miku",
+    "Miku dan hanya Miku. Penyanyi virtual lain boleh ada, tapi Miku harus paling menonjol di poster, konser, gim dan promosi. Semua penampilan Miku beserta asalnya di luar kepala.",
+    "“Kamu suka Miku zaman kapan?” Jangan tanya menjelang bubar. Begitu dia selesai menunjukkan semua calon desain Snow Miku dari tahun ke tahun, pegawai toko sudah membalik semua kursi ke atas meja.",
+    "Grup mengadakan pemilihan penyanyi virtual favorit. Kurang puas dengan pilihannya, dia bikin jajak pendapat sendiri. Hatsune Miku, Snow Miku, Sakura Miku, Racing Miku, lainnya. [[L]] buka, lihat, keluar.",
+    "Tentu aku menghormati lima karakter lain.",
+    "Tapi kenapa KAITO gede banget di poster ini?",
+    "Ini acaranya Hatsune Miku, kan?",
+    "Syarat tunggal tata letak poster buatmu, si daun bawang tepat di tengah."
+   ],
+   "L": [
+    "Penggemar salah satu dari lima penyanyi Crypton lain",
+    "Setia pada Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO atau KAITO. Sudah lama menyimpan dendam pada [[K]]. Begitu ilustrasi resmi semua karakter rilis, langsung perbesar cari idola.",
+    "Orang buka kotak kejutan dapat karakter yang nggak diinginkan, langsung ingat dia. Lama-lama di grup lokal ada panggilan yang lebih ampuh dari nama akun. “Yang waktu itu mau nampung Kak MEIKO masih ada?”",
+    "Paling pedih sepulang konser. Teman-teman mengenang encore, dia jongkok di pintu membandingkan daftar lagu Sabtu dan Minggu. Kabar baik, ada solo. Kabar buruk, di pertunjukan kemarin.",
+    "Katanya ada enam orang?",
+    "Kok cuma Miku lagi?",
+    "KAITO ketemu. Kanan bawah, sebelah keterangan hak cipta.",
+    "Perang dengan [[K]] merembet dari komposisi poster sampai pembagian lagu konser. Pas beli kolektif tetap harus rembukan membagi barang laris dan sepi peminat.",
+    "Kamu menemukan idolamu di foto bersama sebelum akun resmi sempat mengunggah foto solo."
+   ],
+   "M": [
+    "Penggemar VOCALOID lintas bahasa",
+    "Gemar menggali lagu VOCALOID di luar ranah Jepang. Putar acak bisa dapat Luo Tianyi berbahasa Mandarin, SeeU berbahasa Korea, MAIKA berbahasa Spanyol dan AVANNA berbahasa Inggris. Minta terjemahan, dia senang hati mengirimnya. Minta terjemahkan sendiri, dikirim lagi tautan tadi.",
+    "Di karaoke dia pilih lagu yang dihafal dalam bahasa Spanyol. Intro selesai, lirik Jepang muncul. Ada yang menawarkan untuk melewati lagunya. “Biarin, aku bisa.” Dia nyanyikan seluruhnya dalam bahasa Spanyol. Cuma dua kata yang sama dengan layar. “Oh yeah.”",
+    "Balik ke grup ada jajak pendapat sepuluh lagu VOCALOID terbaik. Dia ketik semua judul sambil ganti papan ketik tiga kali. Masuk pesan pribadi. “Maaf, lupa bilang khusus lagu Jepang.”",
+    "Kalau MAIKA nyanyi bahasa Spanyol, dia berhenti jadi VOCALOID?",
+    "Sisa malam itu grup berdebat bahasa lagu ditentukan bank suara, lirik atau apa yang benar-benar dinyanyikan di karaoke.",
+    "Empat bahasa semeja. Semua masuk bareng di “Oh yeah”."
+   ],
+   "N": [
+    "Penggemar segala suara sintetis",
+    "Selain VOCALOID juga dengar UTAU, Synthesizer V dan CeVIO. Suka Kasane Teto, KAFU, Stardust dan Hanakuma Chifuyu. Ganti mesin tetap didengar.",
+    "Di diska kerasnya ada dua versi lagu yang disetel ulang memakai Teto. Satu serak seperti lewat radio tua, satu lagi lembut seolah bernapas di telinga. Dua-duanya dia suka. Ada yang bilang versi baru bisa menggantikan yang lama. Malam itu juga dia bikin kompilasi empat puluh menit versi lama.",
+    "Ketua minta daftar lagu baru dikelompokkan. Tiap lagu ditandai bank suara, mesin dan penyetel vokal. Ketua membalas, “Aku cuma mau misahin lagu Mandarin sama Jepang.”",
+    "Aku memang suka suara ini.",
+    "Kenapa harus VOCALOID?",
+    "Keluarga V yang kalian maksud termasuk UTAU nggak?",
+    "Pertanyaan terakhir cukup buat memicu perang definisi tiga hari.",
+    "Sepasang telinga menampung empat mesin. Perang definisi nanti dulu."
+   ],
+   "O": [
+    "Penggemar produser lagu",
+    "Suka produser dan gaya musik khasnya. Dia pakai Miku, GUMI, KAFU, Teto, sampai akhirnya nyanyi sendiri pun tetap diikuti. Koleksi album fisik, tahu karya awal dan berbagai nama samaran.",
+    "Baru delapan birama sudah bilang, “Dengar basnya aja ketahuan siapa.” Buka deskripsi, komposer dan penata musik salah semua. Gulir kredit sampai bawah. Pemain basnya memang orang itu. [[O]] langsung mengumumkan tebakannya benar semua.",
+    "Setiap produser favorit memulai proyek baru, semua diajak dengar lagu debut. Anak baru tanya dengarnya di mana. Setelah lama mencari, dia menyodorkan CD yang sudah lama berhenti dicetak. “Di rumah masih punya pemutar CD?”",
+    "Siapa yang nyanyi nggak penting.",
+    "Aku dengar komposisinya.",
+    "Karya awal Kenshi Yonezu pun aku suka.",
+    "[[K]] merasa [[O]] nggak setia pada Miku. [[O]] merasa [[K]] nggak paham musik.",
+    "Produser berganti penyanyi, nama samaran dan avatar. Kamu tetap setia."
+   ],
+   "P": [
+    "Pembela mutlak unggahan asli",
+    "Serius soal lagu asli, penyanyi pertama, tanggal unggah dan kredit pencipta. Lihat komentar “versi asli kalah sama cover ini” langsung datang. Paling nggak tahan cover dikira versi asli.",
+    "Punya folder markah “Kalau ada yang tanya lagi”. Unggahan asli, unggahan ulang berizin, versi nyanyian pencipta, takarir Mandarin, sampai tautan langsung ke komentar tempat orang pernah ribut, semua ada.",
+    "Suatu hari menemukan komentar delapan tahun lalu. Ada orang beravatar bawaan bertanya di unggahan asli kenapa kalah enak dari versi manusia. Baru mau membalas, terlihat tombol hapus di samping komentar itu.",
+    "Mana tautan aslinya?",
+    "Tolong hormati pencipta asli.",
+    "Lagu ini ada sejak 2012. Kok jadi lagu 2024?",
+    "Paling sebal pada [[D]] dan [[E]]. Lagu yang didengar [[B]] belakangan ini mungkin dia sendiri belum pernah dengar.",
+    "Kamu kirim tautan asli lebih cepat dari anak baru mengetik “judul lagu dong”."
+   ],
+   "Q": [
+    "Penggemar utaite",
+    "Kenal Vocaloid lewat video utattemita, album cover dan penyanyi manusia. Hafal warna suara, gaya bernyanyi dan riwayat kolaborasi. Bisa membedakan rekaman panggung dari tahun berbeda. Suka lagu Vocaloid, kadang kurang cocok dengan suara sintetis.",
+    "Simpan tujuh belas versi satu lagu. Diminta kirim sekaligus, dia tanya mau versi turun dua nada, duet atau yang masuk refrein kecepetan setengah ketuk lalu temannya tertawa sampai nggak bisa nyanyi?",
+    "Versi favorit hanya ada di cuplikan siaran. Awalnya tes mikrofon, akhirnya ucapan terima kasih atas hadiah, tengahnya empat baris lagu. Setelah cover resmi diunggah dia minta versi lengkap empat baris tadi.",
+    "Lagu ini bagiku lebih enak dinyanyikan manusia.",
+    "Suara elektronik aslinya agak asing di telinga.",
+    "[[P]] sedang mengetik…\n[[K]] sedang mengetik…\n[[N]] sedang mengetik…\nAdmin sedang mengetik…",
+    "Tawa yang dipotong dari versi resmi justru alasanmu menyimpan rekamannya."
+   ],
+   "R": [
+    "Penyetel vokal dan produser musik sungguhan",
+    "Di komputernya benar-benar terpasang editor VOCALOID. Mengutak-atik fonem, parameter, napas, dinamika, pencampuran audio, mastering dan aransemen. Saat yang lain membahas siapa yang dicintai Miku, dia mencari tahu kenapa pengucapan lirik ini nggak jelas.",
+    "Jam dua pagi keluarga mendengar suara cewek dari balik tembok mengulang “pulang, pulang, pulang”. Saat sarapan akhirnya ada yang bertanya mereka sedang bertengkar ya? Katanya bunyi “pu” belum pas.",
+    "Paginya kirim dua versi untuk dipilih mana yang lebih alami. Hasil tegas, tujuh belas lawan tiga. Cek riwayat ekspor, ternyata berkas yang sama dikirim dua kali.",
+    "Ada VSQX?",
+    "Konsonan ini terlalu keras nggak?",
+    "Siapa bisa mixing?",
+    "Ada yang bisa bantu main gitar?",
+    "Di atas kertas paling sesuai tujuan pendirian klub musik VOCALOID. Kenyataannya mungkin paling pendiam karena nggak tahu cara nimbrung di topik yang lain.",
+    "Grup menunggu kamu menyerahkan lagu, kamu menunggu satu konsonan menyerah."
+   ],
+   "S": [
+    "Penikmat audio hi-fi",
+    "Beli piringan hitam, CD, album digital resolusi tinggi, pemutar, headphone, pengeras suara dan dekoder. Rewel soal rentang dinamis rekaman induk, lapisan aransemen, kesan ruang dan kualitas rekaman. Paling nggak tahan dengar musik di arkade.",
+    "Ajak teman mencoba headphone dengan lagu Vocaloid lawas sembilan puluh detik. Penjual gugup karena tiap bait kedua ada bunyi kresek di kiri. [[S]] puas. “Nah, ini. Memang ada di berkas aslinya. Yang tadi nggak kedengaran.”",
+    "Hampir toko tutup baru dapat yang paling akurat mereproduksi suara. Sampai rumah langsung buka ekualiser dan meredam bunyi kresek yang dicari seharian tadi.",
+    "Kalian dengar ini lewat pengeras suara ponsel aja?",
+    "Kompresi versi ini keterlaluan.",
+    "Rekaman panggung dan studio beda jauh.",
+    "[[H]] mengeluarkan earphone Bluetooth.\n[[S]] memilih pergi.",
+    "Orang datang dengar musik, kamu datang meredam dengung AC paling berisik."
+   ],
+   "T": [
+    "Ilustrator fanart dan penjodoh karakter",
+    "Akrab dengan pixiv, X, LOFTER dan AO3. Mengikuti hubungan karakter, membuat karya, memesan ilustrasi dan memasangkan tokoh. Menurutnya penyanyi virtual bebas ditafsirkan.",
+    "Teman sesama penggemar mengeluh setahun nggak dapat asupan untuk pasangan sepi peminat. [[T]] bilang tenang. Besoknya jadi sembilan gambar, tiga pacaran, tiga putus, tiga pacaran di kehidupan lampau. Penggemarnya cuma empat orang, malam itu pecah dua kubu.",
+    "[[D]] tanya apa keduanya pernah ngobrol di cerita asli. [[T]] berhenti menggambar sebentar, menambahkan “Hai” di balon dialog. Sekarang pernah.",
+    "Kenapa harus ada bukti resmi?",
+    "Karena aku mau gambar.",
+    "Nggak ada asupan, aku masak sendiri.",
+    "Satu fandom pasangan langka bergantung pada dapurmu seorang."
+   ],
+   "U": [
+    "Ekonom pernak-pernik fandom",
+    "Hafal harga pin, akrilik, shikishi, bonus, happi, figur dan boneka. Sekilas tahu harga resmi, bekas, kenaikan dan berapa turunnya harga pin yang baru kamu terima kemarin.",
+    "Bisa langsung menyebut tiga harga. Harga resmi, harga transaksi terakhir, harga yang dilaporkan ke keluarga. Cuma nggak tahu total belanja dua tahun ini. Tabelnya ada, belum berani menarik rumus penjumlahan ke bawah.",
+    "Tiap beli kolektif bilang habis ini pensiun. Hari pengiriman, sambil memaki plastik gelembung dan bersumpah nggak mau lagi membungkus pesanan orang, dia sudah melingkari dua incarannya di poster proyek baru.",
+    "Siapa mau ambil Miku ini?",
+    "KAITO buatku.",
+    "Boleh patungan asal ambil sepaket.",
+    "Ongkir internasional menyusul setelah sampai sini.",
+    "Anjir, dicetak ulang?",
+    "Harga resmi, harga transaksi, harga buat keluarga. Tiga pembukuan berbeda."
+   ],
+   "V": [
+    "Langganan konser dan pemandu sorak",
+    "Setahun berputar di sekitar Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, temu penggemar dan nobar lokal. Paham undian tiket, kategori harga, kursi, perjalanan, tongkat cahaya, happi dan seruan penyemangat.",
+    "Enam bulan sebelumnya sudah meneliti pintu keluar. Dari denah bisa tunjuk tiang mana menghalangi layar mana. Ditanya terakhir duduk di mana, dia buka foto gelap gulita dan menunjuk tiga tongkat cahaya di kiri bawah. “Itu geng kita.”",
+    "Konser usai suara serak. Belasan orang pakai isyarat tangan untuk menentukan tempat makan. Seseorang di seberang jalan memulai intro. Yang tadi tak sanggup menyebut menu mendadak meneriakkan seluruh yel-yel melintasi dua lajur.",
+    "Tahun ini nonton yang mana?",
+    "Dapat SS di undian?",
+    "Ada yang punya satu tiket lebih?",
+    "Kali ini nginep di hotel mana?",
+    "Habis konser, makan nasi goreng di kaki lima, yuk?",
+    "Galeri penuh foto bareng teman grup di luar gedung. [[A]] bilang dia terlalu komersial. [[V]] bilang [[A]] ke konser saja nggak pernah, di internet sok senior.",
+    "Tiket belum dijual, restoran sepulang konser sudah kamu pesan."
+   ],
+   "W": [
+    "Cosplayer, pemilik itasha, fotografer dan kolektor boneka",
+    "Senang membawa karakter ke dunia nyata. Mungkin punya kostum dan wig Miku, kamera, mobil itasha atau boneka DD yang perlu baju dan aksesori tersendiri. Anggarannya bikin pendengar biasa mempertanyakan hidup.",
+    "Fotografer bilang geser lima sentimeter ke kiri. Cosplayer bergeser, pemilik boneka menggendong bonekanya ke kiri, pemilik mobil serba salah mengambil kunci. Ternyata yang menghalangi kamera orang yang jongkok menyangga dua kuncir.",
+    "Pemotretan dari sore sampai gelap menghasilkan lebih dari sembilan ratus foto mentah. Besoknya yang paling banyak dibagikan justru jepretan orang lewat. Lima Miku berjejer di depan minimarket, mengantre satu microwave.",
+    "Warna wig ini salah.",
+    "Lokasinya bisa dimasuki mobil?",
+    "Ada yang bawa reflektor?",
+    "Anginnya kencang banget, rambut anakku berantakan.",
+    "Sama-sama menghasilkan karya nyata seperti [[R]], tapi hasil keduanya beda jauh.",
+    "Dua ratus foto anakmu, baru ingat belum punya satu pun foto berdua."
+   ],
+   "X": [
+    "Arkeolog teknologi dan pelestari gim",
+    "Meneliti perangkat lunak dan gim yang layanan, pembaruan atau penjualannya sudah dihentikan. Termasuk editor VOCALOID lama, Project DIVA Arcade, Miku Flick, aplikasi iOS lawas, berbagai format model dan berkas sumber.",
+    "Kamu cerita pernah main gim ketuk lirik waktu kecil. Dia bertanya sistem operasi ponsel, warna ikon dan apa ada angka di judul. Kamu pikir dia mau kasih tahu namanya. Dia sudah mengubek laci cari pengisi daya.",
+    "Akhirnya dia kirim gambar layar awal. Semua tepuk tangan, dia bilang jangan senang dulu. Terakhir kali sampai layar ini juga dia sendiri, tujuh tahun lalu.",
+    "Ada versi 64 bit?",
+    "Siapa masih simpan berkas instalasinya?",
+    "Server asli sudah tutup?",
+    "Bisa dipindahkan ke Apple Silicon?",
+    "Kayaknya bisa direkonstruksi pakai bantuan AI.",
+    "Banyak bahan obrolan dengan [[G]] dan [[R]].",
+    "Server sudah pensiun, menu pilih lagu masih bekerja untukmu."
+   ],
+   "Y": [
+    "Penggemar berat Crypton dan Hiroyuki Itoh",
+    "Hafal sejarah Crypton Future Media, model bisnis, sistem lisensi, ekosistem kreator dan pernyataan pimpinan dari tahun ke tahun.",
+    "Ada yang tanya penjualan tiket Jumat mulai jam berapa. Dia kirim ceramah industri sembilan puluh menit dan minta perhatikan paruh kedua. Begitu ada yang bilang nggak ada takarir Mandarin, [[Y]] langsung kirim empat tangkapan layar transkrip terjemahannya sendiri.",
+    "Ke pameran bareng [[K]]. [[K]] jongkok sepuluh menit mencari sudut foto di depan pajangan karakter seukuran manusia. [[Y]] memotret seluruh panel sejarah perusahaan di sampingnya. Sepulangnya keduanya bilang akhirnya ketemu idola.",
+    "Kamu sama sekali nggak paham Crypton.",
+    "Tahu seberapa besar jasa Hiroyuki Itoh bagi kreator?",
+    "Kita perlu belajar dari filosofi pengembangan Crypton.",
+    "Saya sarankan semua membaca baik-baik wawancara waktu itu.",
+    "Kata [[K]], “Anjir, yang kusuka Hatsune Miku. Sejak kapan aku suka Hiroyuki Itoh?”\n\n[[Y]] bersiap menyusun Karya Pilihan Hiroyuki Itoh.",
+    "Orang mengoleksi kartu terbatas, kamu mengoleksi teks asli wawancara direktur."
+   ],
+   "Z": [
+    "Penjaga gerbang Vocaloid",
+    "Belum tentu bisa menggubah lagu, menyetel vokal, menggambar, bermain gitar atau pernah beli perangkat lunak asli. Satu hal yang dia tahu pasti, siapa yang berhak menyukai Vocaloid. Penelitian utamanya tahun bergabung, lagu langka, unggahan asli dan kemurnian penggemar.",
+    "Anak baru menyebut tiga lagu. Katanya sudah masuk daftar lagu legendaris semua. Diminta merekomendasikan lagu langka, dia bilang nggak ingin terlalu banyak orang tahu lagu kesukaannya. Begitu anak baru menemukan sendiri, dia balik tanya tahu dari mana.",
+    "Paling takut komentar sepuluh tahun lalu digali. Waktu itu dengan avatar bawaan dia tiga kali berturut-turut menulis “judul lagu dong” di bawah cover populer. Yang terakhir pakai sederet emoji menangis.",
+    "Begini aja nggak tahu?",
+    "Kamu masuk tahun berapa?",
+    "Sekarang siapa aja berani ngaku penggemar V.",
+    "Kalian yang merusak Vocaloid.",
+    "[[Z]] bisa muncul di hampir semua tipe dari [[A]] sampai [[Y]].\n\nKecuali [[F]].\n[[F]] masih belum paham ada apa.",
+    "Soal masuk grupmu kelewat sulit. Akun cadangan sendiri sudah tiga kali kamu tolak."
+   ],
+   "AA": [
+    "Arsiparis fandom",
+    "Menyimpan banyak unggahan yang tautannya mati, CD tak dicetak lagi, video lawas, blog kreator, tangkapan layar situs dan rekaman konser. Seseorang mengirim gambar buram tinggal dua bercak warna dan bertanya siapa masih ingat lagunya.",
+    "Ada folder “Sementara” di diska keras yang lebih tua dari sebagian anggota grup. Begitu dia bilang mau cari sebentar, semua tahu malam ini nggak tidur. Pasti ada versi lain, demo dan sampul yang diganti.",
+    "Pernah dia tanya siapa masih simpan satu gambar lama. Grup mendadak hening. Semua baru lega ketika dia menambahkan, “Punyaku ada kursor di kanan atas, mau cari yang bersih.”",
+    "Mau versi asli atau revisi?",
+    "Ada juga versi yang dihapus dua jam setelah diunggah ke Niconico.",
+    "Kucek dulu diska kerasnya.",
+    "Seisi grup memberi hormat.",
+    "Orang yang memulihkan arsip pun minta bantuanmu memulihkan arsipnya."
+   ],
+   "AB": [
+    "Penyelenggara acara komersial",
+    "Semua dari [[A]] sampai [[Z]] boleh datang. Asal beli tiket.",
+    "Yang lain melihat foto lokasi membahas pencahayaan, dia membungkuk menghitung stopkontak. Semua sepakat masuk gratis, dapat bonus, undang bintang tamu dan minuman ditanggung. Dia buka jajak pendapat baru. Siapa dari kalian yang mau bayar?",
+    "Katanya yang terpenting suasana. Setengah jam sebelum pintu dibuka, telepon paling panik datang dari teman penanggung jawab suasana. Dia di toko alat tulis, selotip bolak-baliknya mau yang lebar atau sempit?",
+    "Jangan ribut dulu.",
+    "Hari terakhir tiket harga perkenalan.",
+    "Ada pernak-pernik eksklusif di lokasi juga.",
+    "Ada kenalan pengelola tempat?",
+    "Tanya dia suka Hatsune Miku atau PJSK.\n“Dua-duanya.”\n\nTanya dia menang atau kalah. Jawabnya, “Aku untung.”",
+    "Dua kubu yang ribut sama-sama masuk daftar pembeli tiket awalmu."
+   ],
+   "AC": [
+    "Politikus fandom",
+    "Hobi membuat grup, mengangkat admin, menerbitkan pernyataan dan mendamaikan kubu. Orang baru dengar ada keributan, dia sudah membentuk grup pengurus khusus untuk membahasnya.",
+    "Alasan bikin grup awalnya sederhana. Grup lama terlalu banyak aturan. Enam bulan kemudian terbit revisi peraturan, lengkap dengan lampiran cara memahami revisi sebelumnya dengan benar.",
+    "Pemungutan suara seluruh anggota, tujuh belas setuju, enam belas menolak. Ada yang tanya empat ratus orang lain bagaimana? Dia mengganti “seluruh anggota” di akhir pengumuman jadi “banyak anggota”, lalu kirim.",
+    "Kawan-kawan, kita harus bersatu.",
+    "Para admin harap satu suara.",
+    "Jangan terpancing oknum berkepentingan.",
+    "Acara ini berhasil berkat kepercayaan kalian kepada saya.",
+    "Demi mengurangi jumlah grup, kamu bikin satu grup koordinasi."
+   ],
+   "AD": [
+    "Pemburu drama",
+    "Dengar sedikit dari segala jenis musik, tahu sedikit soal apa saja. Hobi utama menonton tipe-tipe di atas berseteru. Tiap perdebatan hampir reda dia bawa tangkapan layar dari grup lain.",
+    "Paling suka menyela begitu dua orang saling mengucapkan selamat malam. “Oh, rupanya dari tadi kalian ngomongin dua hal berbeda.” Sepuluh menit kemudian keduanya daring lagi. Dia bersandar dan mencolokkan pengisi daya.",
+    "Ketua pernah mengusut siapa yang membocorkan tangkapan layar. Dia cepat membandingkan batas potongan dan waktu tiap gambar. Makin dihitung makin diam. Akhirnya mengganti warna gelembung pesannya sendiri.",
+    "Grup sebelah bilang punya kalian bajakan.",
+    "Aku nggak bermaksud apa-apa.",
+    "Aku cuma meneruskan.",
+    "Kok belum ribut juga?",
+    "Kedua kubu baru berjabat tangan, tangkapan layarmu di sebelah sudah selesai babak pertama."
+   ],
+   "AE": [
+    "Pendengar biasa dalam arti sebenarnya",
+    "Lagu enak ya didengar. Belum pernah masuk kubu mana pun tadi. Suatu hari mendengar lagu bagus di minimarket. Pulang, masuk grup V dan mengirim rekaman.",
+    "Hanya tiga kategori lagu, buat bersepeda, cuci piring dan menjelang tidur. Pernah mengulang lagu enam menit selama sebulan karena jalan kaki dari rumah ke stasiun tepat enam menit. Kalau kena lampu merah bisa dengar penutupnya.",
+    "Awalnya malu takut pertanyaannya terlalu sederhana. Lima detik sudah delapan balasan, dia terharu betapa baiknya fandom ini. Selesai cuci piring, admin sudah meminta riwayat obrolan kedua pihak.",
+    "Permisi, judul lagu yang dikirim tadi apa, ya?",
+    "Tiga jam berlalu. Grup bertambah 729 pesan.",
+    "Kamu cuma tanya judul lagu, kok ketua grup sampai ganti?"
+   ],
+   "end0": [
+    "sedang meributkan era Vocaloid mana yang terbaik."
+   ],
+   "end1": [
+    "sedang meributkan apakah PJSK merusak Hatsune Miku."
+   ],
+   "end2": [
+    "sedang meributkan siapa yang paling dianakemaskan."
+   ],
+   "end3": [
+    "sedang meributkan versi asli dan cover."
+   ],
+   "end4": [
+    "sedang memaki SEGA."
+   ],
+   "end5": [
+    "mengirim tangkapan layar skor 100.5000%."
+   ],
+   "end6": [
+    "sedang mencari penata mixing."
+   ],
+   "end7": [
+    "mempertanyakan kualitas audio rekaman itu."
+   ],
+   "end8": [
+    "saling memblokir gara-gara pasangan karakter."
+   ],
+   "end9": [
+    "sedang menagih pelunasan pesanan."
+   ],
+   "end10": [
+    "mulai mengatur makan malam."
+   ],
+   "end11": [
+    "mengunggah foto mobil itasha miliknya."
+   ],
+   "end12": [
+    "bertanya siapa masih menyimpan klien lama."
+   ],
+   "end13": [
+    "membagikan wawancara Hiroyuki Itoh."
+   ],
+   "end14": [
+    "menyelidiki tahun [[AE]] mulai suka Vocaloid."
+   ],
+   "end15": [
+    "sedang menjual tiket."
+   ],
+   "end16": [
+    "mengumumkan pembisuan seluruh grup."
+   ],
+   "end17": [
+    "meneruskan riwayat obrolan ke tujuh grup lain."
+   ],
+   "topic0": [
+    "Pilih bel istirahat",
+    "Radio sekolah minta kita pilih lagu Vocaloid buat bel istirahat. Cuma tiga puluh detik. Sebut judul dan kalau bisa detik mulainya.",
+    "Balasan radio sekolah sudah masuk. “Telat. Tadi pas tes mikrofon bunyi ‘halo halo halo’ sudah kedengaran satu sekolah.”"
+   ],
+   "say0A": [
+    "“Melt” dari awal. Begitu intro mulai guru ikut nyanyi, aku langsung tahu situs yang dia buka dulu."
+   ],
+   "say0B": [
+    "“Mesmerizer” pas Teto minta tolong, pasangkan dengan wali kelas nongol di pintu belakang. Videonya aku punya."
+   ],
+   "say0C": [
+    "“Rabbit Hole” aja. Mau kasih tahu detik tepatnya mesti lihat gambar sambil nunjuk."
+   ],
+   "say0D": [
+    "“Lower” versi Mizuki dan Ena. Kasih aku lima menit buat menjelaskan kenapa harus mulai dari sini."
+   ],
+   "say0E": [
+    "Lagu putar daun bawang cukup. Ada yang punya versi tanpa nada dering ponsel?"
+   ],
+   "say0F": [
+    "Siaran karaoke semalam di 2:07:00. Tengah nyanyi ibunya masuk memanggil makan, pas buat bel makan siang."
+   ],
+   "say0G": [
+    "“PoPiPo” dari awal. Mau lihat siapa masih bisa jalan lurus waktu turun tangga."
+   ],
+   "say0H": [
+    "Tiga puluh detik terakhir “The Disappearance of Hatsune Miku”. Bel belum selesai meja sekelas sudah harus diganti."
+   ],
+   "say0I": [
+    "Cantumkan versi dulu. Angkatan sebelumnya minta duet Miku, radio sekolah malah pilih tiga puluh detik pas dia nggak nyanyi."
+   ],
+   "say0J": [
+    "“Hitorinbo Envy”. Merem pun tahu bagannya sampai mana. Eh, versi lengkap masih ada satu bait lagi?"
+   ],
+   "say0K": [
+    "“World Is Mine”. Delapan kali sehari satu sekolah diingatkan siapa putri nomor satu dunia."
+   ],
+   "say0L": [
+    "Siang putar “Sweet Magic”. Biar Rin selesai nyanyi. Dulu dipotong ke menu kantin malah mulus juga."
+   ],
+   "say0M": [
+    "Lagu Korea SeeU itu, tiga puluh detik dari awal refrein. Kalau dengar bait kedua berarti belnya rusak."
+   ],
+   "say0N": [
+    "Boleh minta “Ochame Kinou” punya Kasane Teto? Kalau nggak, kutanya radio sebelah buka lowongan nggak."
+   ],
+   "say0O": [
+    "“Matryoshka”. Sekalian balikin kolom komposer di formulir permintaan lagu. Siapa yang hapus?"
+   ],
+   "say0P": [
+    "Siapa lagi yang mengisi “penyanyi asli” lagu “KING” dengan Hatsune Miku di formulir?"
+   ],
+   "say0Q": [
+    "Cover “ROKI” pas dua orangnya saling teriak. Guru piket bakal mengira mikrofon lupa dimatikan."
+   ],
+   "say0R": [
+    "Kalau sudah pilih kirim ke aku. Kutambahkan akor penyelesaian di akhir. Bel kemarin putus di akor dominan tujuh, satu jam pelajaran aku nggak tenang."
+   ],
+   "say0S": [
+    "Benerin dulu pengeras suara lantai tiga gedung timur. Minggu lalu dengar “Meltdown” kukira beneran meledak."
+   ],
+   "say0T": [
+    "Bagian duet “magnet”. Kalian urus bel, aku gambar poster perekrutan anggota radio sekolah."
+   ],
+   "say0U": [
+    "Fotokan formulir sebelum diserahkan. Mau lihat Miku dicetak di bawah logo sekolah. Lumayan buat pin edisi sekolah."
+   ],
+   "say0V": [
+    "“39”. Buka jendela yang menghadap lapangan, lantai atas dan bawah pas buat adu yel-yel."
+   ],
+   "say0W": [
+    "“Tell Your World”. Bisa dijadwalkan tetap jam terakhir Jumat? Setengah semester aku menunggu musik ini buat merekam mobil di gerbang."
+   ],
+   "say0X": [
+    "Komputer ruang siaran pernah kulihat. Kasih MP3 cukup. Jangan salin seluruh berkas instalasi gim ritme kalian."
+   ],
+   "say0Y": [
+    "Iklan lama “Tell Your World” juga pendek. Suruh radio sekolah sekaligus memperkenalkan gagasan di balik karyanya."
+   ],
+   "say0Z": [
+    "Aku punya lagu cocok. Tapi kalau dua ribu orang sekaligus dengar, nanti lagu langka mana lagi yang bisa kurekomendasikan?"
+   ],
+   "say0AA": [
+    "Dulu memang satu semester pakai “Black★Rock Shooter”. Masih kusimpan versi dengan guru olahraga teriak suruh kumpul."
+   ],
+   "say0AB": [
+    "Tiga puluh detiknya dipakai semua? Lima detik awal sepertinya kosong. Boleh umumkan cara beli tiket kopdar akhir pekan?"
+   ],
+   "say0AC": [
+    "Pilih musik latar pemungutan suara dulu. Calon lagunya kebanyakan, baca hasilnya saja makan dua jam pelajaran."
+   ],
+   "say0AD": [
+    "Kuteruskan “cuma tiga puluh detik” ke grup sebelah. Mereka sudah menebak produser mana yang diboikot sekolah."
+   ],
+   "say0AE": [
+    "Sekalian ganti bel masuk boleh? Lagu favoritku dipakai terus sampai mulai bikin mual."
+   ],
+   "topic1": [
+    "Konser tambahan",
+    "Sudah resmi ada jadwal tambahan Sabtu malam! Lima menit lagi penjualan tiket dibuka. Siapa ikut?",
+    "Lima menit kemudian nama grup berubah dari “Sabtu Nonton Miku Bareng” jadi “Sabtu Foto Bareng di Depan Lokasi Konser”."
+   ],
+   "say1A": [
+    "Tanya dulu, pas hitung mundur pembukaan bisa kirim komentar melintas nggak? Mau tulis “Awas, habis ini pecah!”"
+   ],
+   "say1B": [
+    "Boleh bawa teman yang belum pernah dengar lagu lengkap? Temannya aku."
+   ],
+   "say1C": [
+    "Aku ikut. Sudah bertahun-tahun mengikuti ilustrator poster utamanya. Kenal dari mana, nanti di sana jangan tanya."
+   ],
+   "say1D": [
+    "Laman tiket bilang bintang tamu misterius. Pojok poster ada segitiga. Mungkinkah seluruh Nightcord at 25:00?"
+   ],
+   "say1E": [
+    "Kalau Sabtu malam dia di sini, kok di kota sebelah ada juga di waktu yang sama? Yang asli mana?"
+   ],
+   "say1F": [
+    "Lima menit cukup buat perpanjang langganan Kapten? Kok di deskripsi nggak ada prajualan anggota?"
+   ],
+   "say1G": [
+    "Dengar “Two-Faced Lovers” jari langsung gatal mau pencet tombol. Bisa dapat tempat yang sikuku nggak nyenggol orang?"
+   ],
+   "say1H": [
+    "Arkade dekat lokasi cuma punya SATU mesin maimai. Awas kalau ada yang kirim jam bubar ke grup arkade lagi."
+   ],
+   "say1I": [
+    "Daftar lagu dulu bilang keenamnya tampil. Termasuk membungkuk di akhir, idolaku ada di panggung empat menit delapan detik."
+   ],
+   "say1J": [
+    "Bisa datang. Dari konser bubar sampai acara gim selesai ada dua belas menit. Pintu keluar mana paling cepat dapat sinyal?"
+   ],
+   "say1K": [
+    "Ada yang mau tukar kursi? Aku ingin duduk dalam jangkauan kibasan kuncir kiri Miku."
+   ],
+   "say1L": [
+    "Kali ini teriak MEIKO bareng, ya. Terakhir kali habis teriak baru sadar lima suara di sekelilingku itu gemaku sendiri."
+   ],
+   "say1M": [
+    "Aku ikut! Kalau encore bahasa Spanyol, senggol aku. Terakhir aku malah nyanyi versi Korea keras-keras."
+   ],
+   "say1N": [
+    "Teman tanya Teto datang nggak. Aku lagi mengetik penjelasan. Kalian jangan-jangan sudah selesai bayar?"
+   ],
+   "say1O": [
+    "Aku janji ke produser ini bakal datang kalau lagunya dibawakan di panggung besar. Dulu dia nggak bilang tiketnya bakal semahal ini."
+   ],
+   "say1P": [
+    "Ada yang tanya lagu di cuplikan asalnya dari mana. Kubalas dengan tautan asli. Sekarang antrean di depanku bertambah tujuh orang."
+   ],
+   "say1Q": [
+    "Mas sebelahku waktu itu suaranya bagus banget. Kali ini duduk di bagian mana? Mau dengar dia nyanyi lagi."
+   ],
+   "say1R": [
+    "Aku ikut. Dulu bagian gitar yang nggak bisa-bisa kucari nadanya dimainkan sendirian empat birama di panggung."
+   ],
+   "say1S": [
+    "Aku mau persis di depan meja mixing. Kalian rebutan baris depan aja. Konser lalu satu set drum masuk telinga kiriku."
+   ],
+   "say1T": [
+    "Aku bikin suvenir gratis dua bagian. Masing-masing dapat separuh, harus tukeran biar lengkap. Dulu terbentuk dua pasangan gara-gara ini. Pasangan patungan kamar."
+   ],
+   "say1U": [
+    "Siapa mau antre beli pernak-pernik bareng? Butuh orang yang bisa membekap mulutku sebelum aku bilang “sekardus”."
+   ],
+   "say1V": [
+    "Kendaraan sudah dipesan, kamar sudah, restoran juga. Tinggal satu hal kecil. Hak masuk."
+   ],
+   "say1W": [
+    "Mobilku muat dua orang lagi. Penumpang depan rambutnya agak panjang. Maksudku bonekanya. Kalian berdua di belakang."
+   ],
+   "say1X": [
+    "Kok kalian sudah antre? Aku masih mengosongkan ruang ponsel lama penerima kode verifikasi buat memperbarui aplikasi."
+   ],
+   "say1Y": [
+    "Hari itu juga ada diskusi panel produser. Tolong amankan kursi depan buatku, urusan lari ke konser bisa sendiri."
+   ],
+   "say1Z": [
+    "Tiket belum dijual anak baru sudah tanya yel-yel? Sebentar kukirim dokumen. Baca daftar isi dulu, teks utamanya agak panjang."
+   ],
+   "say1AA": [
+    "Aku punya denah lama lengkap dengan baris yang terhalang tiang dilingkari. Eh, kali ini tiangnya masuk area VIP?"
+   ],
+   "say1AB": [
+    "Siapa tahu restoran dekat sini yang muat empat puluh orang? Pemegang tiket nonton konser, yang nggak dapat ikut sesi introspeksi denganku."
+   ],
+   "say1AC": [
+    "Ketik 1 kalau jadi pergi, 2 kalau kehabisan. Jangan kirim suara. Jeritan delapan detik tadi kuhitung delapan orang."
+   ],
+   "say1AD": [
+    "Satu grup bilang bakal sepi, grup lain bilang tiga detik habis. Kuundang dua ketuanya, kalian rebutan tiket dulu."
+   ],
+   "say1AE": [
+    "Aku lagi pilih kursi. Katamu kamu di bagian mana? Kok punyaku abu-abu semua?"
+   ],
+   "topic2": [
+    "Ganti ikon grup",
+    "Malam ini kita ganti ikon grup. Satu syarat, diperkecil jadi lingkaran pun orang tahu ini grup V.",
+    "Ketua mengunggah ikon baru. Dua menit kemudian masuk permintaan bergabung pertama. “Permisi, di sini ada yang nampung pernak-pernik generasi ketiga?”"
+   ],
+   "say2A": [
+    "Pakai GIF putar daun bawang itu. Kualitasnya sudah kuturunkan seperti dulu. Siapa yang menjernihkan lagi pakai AI?"
+   ],
+   "say2B": [
+    "Kupotong setengah wajah Miku dan setengah Teto jadi satu wajah utuh. Kok makin dilihat makin mirip minta tolong?"
+   ],
+   "say2C": [
+    "Aku punya yang komposisinya bagus banget. Potong sebahu cukup. Aslinya nggak usah kukirim ke grup besar."
+   ],
+   "say2D": [
+    "Aku pilih Miku dari Empty SEKAI. Di pilihan suara jangan ditulis “yang putih itu” lagi, dong."
+   ],
+   "say2E": [
+    "Pakai daun bawangnya aja gimana? Oh, sama kayak grup belanja sayur ibuku."
+   ],
+   "say2F": [
+    "Cuma penasaran, agensi kalian ada berapa generasi sih? Kok tiap orang kirim gambar debut berbeda?"
+   ],
+   "say2G": [
+    "Pakai layar jeda Project DIVA. Tambah SAFE di kiri atas. Dijamin tiap lihat grup langsung deg-degan."
+   ],
+   "say2H": [
+    "Gambar lingkaran, tulis judul lagu di tengah, delapan tombol di luar. Waduh, kok jadinya maimai lagi?"
+   ],
+   "say2I": [
+    "Sudah kuukur. Foto berenam ini kalau dipotong bulat, Kagamine Len tinggal sejambul. Tetap dihitung tampil?"
+   ],
+   "say2J": [
+    "Bikin mirip gelar acara boleh? Tulis TOP 32, segrup bisa pasang."
+   ],
+   "say2K": [
+    "Sudah kubuat enam desain buat dipilih secara demokratis. Bedanya terutama mata Miku yang terbuka, kiri atau kanan."
+   ],
+   "say2L": [
+    "Katanya ikon bergiliran. Tahun lalu idolaku kebagian Februari, kenapa tahun ini Februari lagi?"
+   ],
+   "say2M": [
+    "Luo Tianyi dan SeeU berbagi mikrofon. Oke, sudah kucoba kecilkan. Tinggal dua poni sama mikrofon."
+   ],
+   "say2N": [
+    "Kubuat potret keluarga semua penyanyi sintetis. Kok diunggah malah seperti sepiring wijen warna-warni?"
+   ],
+   "say2O": [
+    "Pakai sampul album aja boleh? Sepuluh tahun masuk fandom baru sadar yang selama ini kukira bulan itu lubang CD."
+   ],
+   "say2P": [
+    "Siapa ilustrator aslinya? Lima lapis tanda air kutelusuri, yang terakhir pengumuman grup kita ganti ikon dulu."
+   ],
+   "say2Q": [
+    "Kusarankan gambar sampul cover “KING”. Kenapa semua kirim kursi yang sama diduduki orang berbeda?"
+   ],
+   "say2R": [
+    "Baru kusetel “halo semua” supaya kurva nadanya membentuk senyum. Gambarnya boleh dipakai, audionya jangan diputar."
+   ],
+   "say2S": [
+    "Piringan hitam. Sudah bulat dari sananya. Kucoba mode gelap, grupnya hilang."
+   ],
+   "say2T": [
+    "Gambar beres. Mereka harus sedempet ini supaya nggak terpotong. Sengaja nggak? Iya."
+   ],
+   "say2U": [
+    "Jangan dikompres dulu. Bulat pas buat pin 58 mm. Kok sudah ada yang tanya bisa ambil karakter kirinya saja?"
+   ],
+   "say2V": [
+    "Pakai foto bareng sepulang konser. Perbesar lautan cahaya hijau itu. Yang lupa ganti baterai itu aku."
+   ],
+   "say2W": [
+    "Beri waktu sepuluh menit buat geser mobil. Foto tadi kalau diperkecil cuma kelihatan aku jongkok motret di kaca spion."
+   ],
+   "say2X": [
+    "Ada ikon aplikasi lama yang tetap bisa dikenali di 16 × 16. Tunggu kucari pembuka gambar yang masih mendukung format itu."
+   ],
+   "say2Y": [
+    "Gimana kalau sketsa awal karakter? Aku menemukan wawancara soal dua kuncir itu. Tolong taruh di pengumuman grup, ada dua bagian."
+   ],
+   "say2Z": [
+    "Terlalu gampang dikenali, siapa saja bisa masuk. Potong satu kelopak dari “Senbonzakura”, harus benar tebak detiknya baru boleh masuk?"
+   ],
+   "say2AA": [
+    "Semua ikon grup dari dulu ada padaku, diurutkan per tahun. Folder “Kali Ini Beneran Terakhir” saja isinya sembilan belas gambar."
+   ],
+   "say2AB": [
+    "Ruang kosong bawah lingkaran boleh buat sponsor? Cuma empat kata, klik di sini beli."
+   ],
+   "say2AC": [
+    "Para ilustrator tolong gabungkan tiga gambar dengan tanda suka terbanyak. Kalau nggak ada yang menang, nggak perlu menerbitkan tiga pernyataan."
+   ],
+   "say2AD": [
+    "Ketua, jangan umumkan hasil dulu. Aku baru japri tiga ilustrator masing-masing “Selamat juara satu”."
+   ],
+   "say2AE": [
+    "Sudah kuganti nama grup di ponselku jadi “Yang Dengerin Lagu”. Ganti apa pun tetap bisa kutemukan."
+   ],
+   "q0": [
+    "Teman kirim rekaman lima belas detik dan tanya pernah dengar nggak. Jawab apa?",
+    "Pernah! Yang “si Ira naik” itu!",
+    "Sebentar, habis ini Teto harusnya menoleh.",
+    "Senandungmu belum kebayang. Pinjam meja buat ketuk-ketuk dulu.",
+    "Lagu lawas itu. Sudah terbayang komentar melintas di layar.",
+    "Siaran karaoke yang mana? Kirim penanda waktunya."
+   ],
+   "q1": [
+    "Akun resmi mengunggah ilustrasi perayaan semua karakter. Dua jarimu sudah menempel di layar. Cari siapa?",
+    "Ilustratornya. Ganti akun, cara gambar lutut tetap sama.",
+    "Mana KAITO? Oh, di bawah menu “Simpan gambar”.",
+    "Mereka berdua pakai lagi gelang kembaran acara kemarin?!",
+    "Garis tengah. Miku agak geser ke kiri dibanding tahun lalu nggak?",
+    "Tempat kosong buat menggambar pasangan idolaku."
+   ],
+   "q2": [
+    "Antrean di luar gedung konser sudah tiga kali berbelok. Kamu sibuk…",
+    "Tanya petugas berapa stan muat di lahan kosong itu.",
+    "Menyisir rambut anakku. Wignya tertiup angin sampai lebih tinggi dari badannya.",
+    "Menyimak cek suara di sebelah untuk menebak apa di kursiku nanti cuma kedengaran bas.",
+    "Menanyakan jam kedatangan semua orang lalu pesan meja sepulang konser.",
+    "Tukar pin dengan orang di depan. Kurang satu desain lagi.",
+    "Tanya orang depan apa happi lawasnya dijual sekalian sobekan tiket."
+   ],
+   "q3": [
+    "Di perjalanan kerja ketemu lima versi lagu yang sama lagi. Simpan yang mana?",
+    "Versi produsernya nyanyi sendiri. Mau tahu dia kasih dirinya cukup jeda napas nggak.",
+    "Yang pertama. Sudah sampai tujuan.",
+    "Cover bahasa Spanyol MAIKA. Tiap putar versi Jepang aku tetap nyanyi lirik itu.",
+    "Yang utaite-nya ketawa di bait kedua. Di album sudah dipotong.",
+    "Versi empat bank suara bergiliran. Lagi menebak siapa yang ambil nada panjang terakhir.",
+    "Gabungan potongan maimai dan PJSK. Jariku hafal harus ganti bagan di mana."
+   ],
+   "q4": [
+    "Kamu menemukan komputer sepuluh tahun lalu. Begitu menyala, apa yang dilakukan dulu?",
+    "Cek apa masih ada video yang dihapus dua jam setelah diunggah.",
+    "Cari siapa di grup yang bilang “Gim ini nggak bakal tahan enam bulan”.",
+    "Buka proyek yang belum selesai. Yup, masih mentok di konsonan itu.",
+    "Lihat apa klien lama masih bisa masuk menu pilih lagu.",
+    "Pulihkan data DIVA. Tiga hari aku menyusun modul itu.",
+    "Pindai sobekan tiket lawas yang kubeli kemarin dan urutkan berdasarkan tahun konser."
+   ],
+   "q5": [
+    "Admin bangun dan menemukan 729 pesan baru. Mana yang kamu kirim?",
+    "Jangan ada yang keluar dulu, kubikin grup admin sebentar.",
+    "Ada yang tahu batas 1.000 besar acara ini sudah naik sampai mana?",
+    "Jangan potong separuh kalimat. Wawancara Hiroyuki Itoh itu ketemu.",
+    "Ini unggahan asli. Tolong koreksi “penyanyi asli” di judul.",
+    "Salah hitung tadi. Harmoni Miku sudah kutambahkan ke tabel."
+   ],
+   "q6": [
+    "Orang yang semeja bilang “Aku juga suka Hatsune Miku”. Apa kalimat pertamamu?",
+    "Kamu juga menunggu SEGA rilis gim baru?",
+    "Aku punya enam ratus lebih gambar solo dia. Cukup buat pameran Miku?",
+    "Belakangan dengar lagu bagus apa?",
+    "Pertama, kamu masuk tahun berapa? Santai, habis itu masih dua pertanyaan.",
+    "Pasti pernah lihat video dia joget bareng Teto ini!",
+    "Tebak pakaianku dari tahun berapa."
+   ],
+   "q7": [
+    "Grup mau bikin CD bersama, kurang satu orang. Kamu pegang bagian apa?",
+    "Pemotretan sampul. Mobil ada. Siapa pegang reflektor?",
+    "Sebelum mixing biar aku dengar tiap trek. Mau setel ulang satu baris.",
+    "Pesan lagu. Aku sudah dengar karyanya sejak nama samaran lama.",
+    "Hitung harga tiap bonus terpisah. Siapa mau shikishi ini?",
+    "Bawa tiga headphone buat uji dengar. Iya, volumenya kusamakan dulu."
+   ],
+   "q8": [
+    "Ada yang teriak “HIDUP LAGI!!!” di grup. Apa yang paling kamu harapkan saat membukanya?",
+    "Idolaku akhirnya siaran lagi. Eh, aku di grup mana?",
+    "Gim ritme lawas itu jalan lagi. Berkas instalasinya saja hampir punah.",
+    "Produser yang dulu kuikuti di Niconico tiba-tiba mengunggah lagu baru.",
+    "Gacha terbatas yang kulewatkan dua kali akhirnya balik lagi.",
+    "Dua utaite yang sudah lama nggak duet merilis lagu bersama."
+   ],
+   "q9": [
+    "Kopdar akhir pekan. Kolom terakhir formulir berbunyi “Permintaan lain”. Kamu menulis…",
+    "Bisa sisakan satu lagu solo utuh untuk MEIKO?",
+    "Jauh dari arkade nggak? Pas bubar harusnya pas giliranku.",
+    "Mau tukar doujin dengan teman sebangku. Bisa dapat stan bersebelahan?",
+    "Ada yang mau patungan kamar? Aku bawa dua set tongkat cahaya.",
+    "Mau gambar suvenir gratis di lokasi. Siapa bisa pinjamkan dua pulpen?",
+    "Pas foto bersama, taruh aku di barisan anggota lama."
+   ],
+   "q10": [
+    "Ketua grup menyodorkan mikrofon agar kamu memilih lagu berikutnya. Kamu bilang…",
+    "“Senbonzakura”. Yang ini pasti semua bisa ikut nyanyi.",
+    "Lagu tadi, bisa ganti ke versi Virtual Singer?",
+    "Tunggu, aku menemukan unggahan paling awal lagu ini.",
+    "Yang refreinnya empat bahasa itu. Bagian Korea buatku!",
+    "Boleh minta UTAU? Sepakati dulu supaya nggak ribut tiga hari lagi."
+   ],
+   "q11": [
+    "Ketua memutuskan membubarkan grup. Apa yang kamu lakukan di detik terakhir?",
+    "Ambil tangkapan layar terakhir. Tujuh grup lain menunggu akhir ceritanya.",
+    "Cadangkan berkas grup. Ternyata tautan cadangan yang disematkan juga perlu cadangan.",
+    "Tuntaskan kiriman wawancara soal lisensi Crypton.",
+    "Tanya terakhir kali, besok pagi siapa masih mau bergiliran mengejar peringkat denganku?",
+    "Bikin grup khusus yang benar-benar paham Vocaloid dan siapkan ujian masuk."
+   ],
+   "AF": [
+    "Anak baru yang membeli senioritas",
+    "Baru tiga bulan masuk, isi lemari sudah empat puluh tahun sejarah fandom. Bayar mahal untuk happi “Jubah Merah Besar” MIKU EXPO 2019 ASIA. Menyapa setiap pendatang dengan “Waktu itu kamu duduk di bagian mana?”",
+    "[[A]] mengenang hujan sepulang konser. Dia meraba ujung lengan. “Pantas ada noda air.” Kata [[A]], “Maksudku konser lain.”",
+    "Paling takut ketemu penjualnya. Ada yang mengunggah foto bersama enam tahun lalu. Dia melingkari happi merah di belakang. “Ketemu aku!” Tiga puluh detik kemudian pemilik asli melingkari orang yang sama.",
+    "Sobekan tiket, gelang dan buku acara bisa dibeli sepaket?",
+    "Ada foto baju ini waktu konser? Kalau bisa tanpa wajah.",
+    "[[U]] sudah cek. Jaketnya asli.",
+    "Happi-mu sudah jadi sesepuh sebelum kamu masuk."
+   ],
+   "say0AF": [
+    "Putar yang kudengar langsung tahun itu. Sebentar, kutanya penjualnya."
+   ],
+   "say1AF": [
+    "Ada yang cuma mau nonton pertunjukan? Sobekan tiketnya kubeli."
+   ],
+   "say2AF": [
+    "Pakai foto grup lama. Jangan dipotong dulu, jaketku belum ketemu."
+   ],
+   "end18": [
+    "sedang menanyai penjual dulu dia sendiri duduk di mana."
+   ]
+  },
+  "shelf": [
+   "Bisnis suara",
+   "Lahirnya suara nyanyian",
+   "Di panggung dan di studio",
+   "18 tulisan",
+   "Lanjutkan membaca",
+   "Salin tautan tulisan",
+   "Disalin"
+  ]
+ },
+ "pt": {
+  "ui": {
+   "V家图鉴": "Guia de fãs de V",
+   "我们都是": "Somos todos ",
+   "V家厨": "fãs de Vocaloid",
+   "我们都是V家厨": "Somos todos fãs de Vocaloid",
+   "我是V家厨。": "Sou fã de Vocaloid.",
+   "啊，我也是……哈哈。": "Ah, eu também… haha.",
+   "哇，你们也是？！": "Ué, vocês também?!",
+   "我们好好相处吧！": "Vamos ser amigos!",
+   "没问题！": "Fechado!",
+   "然而，这五个人却": "E mesmo assim esses cinco ",
+   "无法成为朋友。": "nunca virariam amigos.",
+   "群聊现场": "Conversa do grupo",
+   "随机一位": "Sortear fã",
+   "我的成分": "Meu mix",
+   "测测我的成分": "Fazer o teste",
+   "拉个群试试": "Criar grupo",
+   "全部": "Todos",
+   "入坑方式": "Primeiros passos",
+   "音游玩家": "Jogos de ritmo",
+   "单推与声库": "Favoritos e vozes",
+   "音乐与创作": "Música e criação",
+   "同人与线下": "Arte e encontros",
+   "圈内生态": "Vida de fã",
+   "隐藏角色": "Perfis secretos",
+   "搜字母、歌名、梗…": "Letra, música, meme…",
+   "选择分类": "Escolher categoria",
+   "清空搜索": "Limpar busca",
+   "互动": "Atividades",
+   "语言": "Idioma",
+   "三个小时后，群里多了729条消息。": "Três horas depois, 729 mensagens novas.",
+   "所以那首歌到底叫什么？": "Afinal, como se chama a música?",
+   "围观群聊": "Ler conversa",
+   "同好玩梗，测试结果仅供娱乐。": "De fã para fã, só por diversão. Não leve o teste tão a sério.",
+   "回到开头": "Voltar ao topo",
+   "你是第{n}位访问本站的用户": "Seu número de visitante é {n}",
+   "正在获取访客编号…": "Buscando seu número…",
+   "计数暂不可用": "Contador indisponível",
+   "离线版不计数": "A versão offline não conta visitas",
+   "重试": "Tentar de novo",
+   "按浏览器首次访问计数，刷新保留原编号。": "Cada navegador recebe um número na primeira visita e o mantém ao atualizar a página.",
+   "这不就是我吗": "Sou eu!",
+   "查看全部": "Ver todos",
+   "找到 {n} 位群友": "Resultados · {n}",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Acabaram as letras, mas ainda tem gente que merece um perfil.",
+   "查看": "Ver",
+   "读全文": "Ler mais",
+   "这个群里暂时没找到。": "Nada por aqui.",
+   "试试在全部群友里找找。": "Tente buscar em todas as categorias.",
+   "换个关键词，也可以输入群友的字母。": "Tente outra palavra ou a letra de um fã.",
+   "搜索全部分类": "Buscar em todas as categorias",
+   "回到全部群友": "Ver todos os fãs",
+   "关闭": "Fechar",
+   "返回上文": "Voltar",
+   "返回结果": "Voltar aos resultados",
+   "回到群聊": "Voltar à conversa",
+   "再抽一位": "Sortear outro",
+   "回到成分": "Voltar ao meu mix",
+   "上一位": "Anterior",
+   "下一位": "Próximo",
+   "已加入成分": "Salvo",
+   "这不就是我": "Sou eu",
+   "已加入我的成分": "Adicionado ao meu mix",
+   "已移除": "Removido",
+   "移除": "Remover",
+   "你是哪种V家厨？": "Que tipo de fã de Vocaloid é você?",
+   "点一下卡片右上角的爱心。": "Toque no coração no canto superior direito do cartão.",
+   "可以多选，成分复杂很正常。": "Escolha quantos quiser. Todo mundo é uma mistura.",
+   "先测一测": "Fazer o teste",
+   "仅保存在当前浏览器。": "Fica salvo só neste navegador.",
+   "当前浏览器未开启本地保存，刷新后选择将清空。": "O armazenamento local está desativado. Atualizar a página apaga suas escolhas.",
+   "复制成分": "Copiar meu mix",
+   "我的V家厨成分": "Meu mix de fã de Vocaloid",
+   "已复制": "Copiado",
+   "选中文字手动复制": "Selecione e copie o texto",
+   "请长按复制": "Mantenha o dedo pressionado para copiar",
+   "V家同好群（32）": "Fãs de Vocaloid (32)",
+   "三小时后 · 729 条新消息": "3 horas depois · 729 mensagens novas",
+   "依然没有人告诉AE这首歌叫什么名字。": "E até agora ninguém disse a [[AE]] o nome da música.",
+   "最后谁找到了？": "Quem descobriu no fim?",
+   "最后，F通过听歌识曲找到了答案。": "No fim, [[F]] usou um aplicativo de reconhecimento de música.",
+   "F是谁来着？": "Quem era F mesmo?",
+   "成分测试": "Teste de fã",
+   "上一题": "Anterior",
+   "单选，选最像你的一句": "Escolha o que mais parece com você.",
+   "分": "pts",
+   "最像你的群友": "Seu perfil mais próximo",
+   "这三位怎么算出来的？": "Por que esses três?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Cada resposta dá 3, 2 e 1 ponto a três perfis, nessa ordem. Em caso de empate, vale quem recebeu 3 pontos mais vezes, depois o acerto mais recente e seu peso. É só diversão. Toque nas letras para conhecer os três perfis.",
+   "加入我的成分": "Salvar no meu mix",
+   "让这三位聊聊": "Pôr os três para conversar",
+   "你的V家厨成分": "Seu mix de fã de Vocaloid",
+   "重新测": "Refazer",
+   "保存结果卡": "Salvar cartão",
+   "我的成分  /  TOP 3": "Meu mix  /  TOP 3",
+   "V家图鉴    /    12 道题  ·  32 种群友": "Guia de fãs de V   /   12 perguntas · 32 perfis",
+   "仅供娱乐": "Só por diversão",
+   "图片还没加载好，请返回结果页再试。": "A imagem ainda não ficou pronta. Volte ao resultado e tente de novo.",
+   "结果卡": "Cartão de resultado",
+   "正在生成图片…": "Criando imagem…",
+   "V家厨前三项成分及分数": "Seus três perfis principais e suas pontuações",
+   "点字母看介绍，手机上可长按图片保存。": "Toque nas letras para ver os perfis. No celular, mantenha a imagem pressionada para salvar.",
+   "下载 PNG": "Baixar PNG",
+   "清空": "Limpar",
+   "随机组局": "Sortear grupo",
+   "选 3–5 位，点字母看介绍": "Escolha de 3 a 5. Toque nas letras para ver os perfis.",
+   "还差 {n} 位": "Escolha mais {n}",
+   "开聊 · {n} 人": "Abrir conversa · {n}",
+   "临时群聊 · {n} 人": "Grupo temporário · {n}",
+   "换群友": "Editar grupo",
+   "随机换一桌": "Trocar turma",
+   "已满 5 位，先取消一位。": "Já são cinco. Tire alguém primeiro.",
+   "已满 5 位。点亮着的名字可以取消选择。": "As cinco vagas estão ocupadas. Toque em um nome em destaque para retirar.",
+   "已满 5 位 · 开聊": "Abrir conversa · 5",
+   "群聊番外": "Extra do grupo",
+   "空耳揭晓": "O que dizia a letra?",
+   "《六兆年与一夜物语》": "Seis trilhões de anos e a história de uma noite",
+   "五位虚拟歌手围在一起看手机。": "Cinco cantores virtuais em volta de um celular.",
+   "阅读番外": "Ler extra",
+   "累计访问本站的用户共{n}人": "Já passaram por aqui {n} visitantes",
+   "正在获取累计访客数…": "Buscando o total de visitantes…",
+   "刷新累计访客数": "Atualizar o total de visitantes"
+  },
+  "pair": "[[H]] e [[J]] entraram no grupo. Pediram uma foto dos dois juntos. Trocando de conta…",
+  "book": [
+   "Obras escolhidas de Hiroyuki Itoh",
+   "A Bíblia Verde",
+   "Volume I",
+   "Edição de Y · Paródia de fã",
+   "Abrir o livro",
+   "Capa",
+   "Sumário",
+   "Voltar a Y",
+   "Anterior",
+   "Próxima",
+   "Fonte",
+   "Nota da edição",
+   "Paródia de fã. Y criou os títulos e as notas. Os textos recontam relatos públicos. Os trechos citados vêm com o original em japonês. As traduções não são oficiais.",
+   "Sobre a velocidade dos dedos",
+   "Na época do colégio, Itoh ia de trem para a escola. Uma hora e meia de viagem. Voltava direto para casa para treinar guitarra sozinho. Os jovens roqueiros competiam como atletas. Além de tocar rápido, era bom ter uns truques na manga. Itoh se cansou. Soube que um computador podia tocar o que ele programasse e gostou da ideia. Anos depois, numa entrevista de rádio, viram uma guitarra atrás dele e perguntaram se ainda tocava.",
+   "De vez em quando pego nela, só para fazer uma fisioterapia nos dedos.",
+   "[[H]] copiou a frase na justificativa da falta. O professor quis saber por que a fisioterapia exigia quarenta fichas de fliperama.",
+   "Sobre o tempo de ida e volta de uma música",
+   "Itoh e um amigo do exterior usavam o mesmo equipamento. Resolveram compor juntos. Itoh gravava sua parte num disquete e mandava por correio aéreo. O amigo acrescentava um trecho e mandava de volta. Depois de algumas viagens, a música ficava pronta e o entusiasmo inicial já tinha passado. Só ao ver a internet funcionando na universidade Itoh descobriu que dava para pular a espera.",
+   "Levava meses.",
+   "[[R]] diz que hoje basta um segundo para enviar. Quando perguntam quanto demora para receber a resposta, ele volta a esta página.",
+   "A questão de um pequeno anúncio",
+   "Por volta de 1988 ou 1989, Itoh trabalhava numa universidade e criava timbres no teclado nas horas vagas. Numa livraria, viu que os classificados da revista americana KEYBOARD eram baratos. Publicou um anúncio. Chegavam duas ou três consultas ou encomendas por dia, por fax ou correio aéreo. Feitas as contas, a receita mal pagava o anúncio.",
+   "Vendo meus melhores timbres!",
+   "[[AB]] dobrou a ponta da página em “mal pagava o anúncio”.",
+   "Que som deve fazer um milharal?",
+   "Um professor de outro país escreveu procurando o ruído de fogo avançando por um imenso milharal. Itoh produziu o efeito e enviou. Era exatamente o que o professor queria. Já estava num musical e, se Itoh passasse por lá, que aparecesse para uma visita. Toda a correspondência foi em inglês. Itoh disse que, de início, só sabia o suficiente para o vestibular.",
+   "O inglês veio depois.",
+   "[[S]] quer ouvir sem compressão para saber se o fogo foi da esquerda para a direita ou se colocou os fones ao contrário.",
+   "Sobre o que veio primeiro, a empresa ou a mercadoria",
+   "Com a alta do iene, vender timbres para o exterior dava cada vez menos retorno. Amigos que tinham composto com Itoh agora vendiam bibliotecas de sons e pediram ajuda com as vendas no Japão. Mandavam os CDs e ele repassava o valor do que vendesse. De dia mantinha o emprego. No tempo livre vendia os discos. Em 1995, o favor tinha crescido tanto que precisou abrir uma empresa.",
+   "Foi meio que o rumo das coisas que me levou a abrir a empresa.",
+   "[[U]] perguntou quem topava vender em consignação. Dez pessoas perguntaram pela comissão e uma quis negociar a futura participação na empresa.",
+   "Sobre o toque de dez ienes",
+   "Por volta de 2001, a equipe escolheu trezentos ou quatrocentos sons entre quase um milhão. Cada download para celular custava dez ienes. As vendas dispararam. Antes os compradores eram quase todos profissionais. Agora qualquer pessoa comprava um som e esperava que alguém ligasse.",
+   "Que negócio vantajoso!",
+   "[[AB]] voltou ao terceiro texto e desdobrou a ponta da página.",
+   "Sobre entregar a letra a um coral",
+   "No início do século já dava para montar uma banda no computador. Tinha piano, violino, guitarra e baixo. Na hora de cantar, o coral sabia fazer “ah” e até “uh”. Entregar a letra não adiantava nada. Ao ouvir uma versão de teste da síntese vocal, Itoh percebeu que, apesar das limitações, um dia ela cantaria cada palavra. Até achou graça no toque mecânico da voz.",
+   "Pensei que aquele ar de ficção científica também tinha sua graça.",
+   "A demo de ontem de [[R]] também só tinha um “ah”. Ele disse que o software já resolveu o problema. O letrista ainda não.",
+   "Proposta para suprimir a palavra “Profissional”",
+   "Em 2004, Itoh pensou em dar ao primeiro VOCALOID em japonês um nome pomposo, algo como “Cantor Virtual 2004 Edição Profissional”. Depois contou, rindo, que só de ouvir o nome já achava que não ia vender. Como a caixa guardava uma voz humana, usaram o nome da cantora que a emprestou. Um funcionário que desenhava mangás criou a personagem. MEIKO vendeu cerca de três mil cópias só no Japão.",
+   "Por algum motivo, não achava que fosse vender (risos).",
+   "[[L]] tentou gritar o nome antigo num show. Quando chegou a “Profissional”, já tinha acabado o refrão.",
+   "Relatório sobre a escolha do nome de uma voz masculina",
+   "Para o segundo cantor, a equipe pediu sugestões ao público. Entre duzentas e trezentas opções, buscaram uma que estrangeiros pudessem pronunciar e que ficasse bem escrita ao lado de MEIKO. Venceu KAITO. O programa saiu em fevereiro de 2006 e, segundo Itoh, vendeu na época cerca de quinhentas cópias. Esperavam menos que MEIKO, mas não tão pouco.",
+   "Não vendia nada.",
+   "[[L]], circule “na época”. Pronto, chega de passar o lápis, o papel vai rasgar.",
+   "Onde procurar uma voz",
+   "Na busca por uma voz para Hatsune Miku, alguns cantores temiam perder trabalho para o programa. A equipe pensou em dubladores, mas nem sabia a que agência recorrer. Uma pessoa recém-contratada conhecia o ramo. Seguindo suas dicas, conseguiram CDs com amostras. O responsável passou o dia ouvindo vozes.",
+   "Então mudamos de ideia e voltamos a atenção para os dubladores.",
+   "[[Z]], sublinhe “uma pessoa recém-contratada”. Vai cair na próxima prova de admissão do grupo.",
+   "Novos pedidos de um programa antigo",
+   "No fim de 2006, quando Itoh e os colegas começavam a imaginar Hatsune Miku, voltaram a chegar pedidos de MEIKO, lançada dois anos antes. Quem tinha se lembrado dela? Descobriram que alguém postara vídeos de músicas com a voz dela no Niconico. Hatsune Miku saiu em 31 de agosto de 2007. Depois disso, Itoh e a equipe conferiam as novidades todos os dias. Ouviam as inéditas e nem pulavam as piadas musicais.",
+   "No começo eu nem conhecia o Niconico.",
+   "Devolva ao presidente o acesso ao grupo, [[Z]]. Tudo bem, diz [[Z]], mas primeiro mande um print com a data de cadastro.",
+   "Sobre um agradecimento",
+   "Um artista descobriu que tinham usado sua ilustração num vídeo da Miku sem perguntar. Itoh contou que a equipe criou o piapro para que cada artista pudesse definir as condições de uso. Mais tarde, numa aula em Kyoto, falou do tipo de colaboração em cadeia que gostaria de ver.",
+   "Quero que os fãs que criam agradeçam uns aos outros, que a gratidão passe adiante sem dar lugar à hostilidade.",
+   "Eu ia mandar esta página ao grupo inteiro. Antes, mandei um “obrigado” a quem desenhou a capa.",
+   "A relação entre a terceira e a vigésima nona música",
+   "Na matinê da última edição do Miku’s Day Thanksgiving, em 2012, Miku se despediu depois de “SPiCa”. A plateia chamou por ela e ganhou mais três músicas. Pediu outro bis. “World is Mine”, a terceira do repertório, voltou como a vigésima nona. Depois do show, Itoh lembrou que cinco anos antes ela ainda não tinha nome nem aparência definidos. Só trechos de áudio para editar.",
+   "Recortar e colar trechos de voz sem parar.",
+   "Faltava uma música na lista de [[AA]]. Depois de muito procurar, descobriu que a planilha eliminava duplicatas automaticamente.",
+   "Um adesivo, dois pontos de encontro",
+   "Em 2012, fãs de outros países escreveram à equipe querendo organizar encontros. A conta oficial da Miku ajudou a divulgar e os organizadores receberam adesivos da cantora com o endereço Mikubook.com. A equipe cogitou numerá-los. De volta a casa, cada participante poderia digitar seu código e ganhar uma medalha virtual de presença. Como ganhar dinheiro com isso podia ficar para depois.",
+   "As ideias de negócio a gente pensa depois.",
+   "[[AF]] só quis saber de uma coisa. Se o adesivo mudar de mãos, quem foi ao encontro?",
+   "A questão de para onde levar Miku",
+   "Onde fazer a primeira MIKU EXPO? A equipe perguntou aos fãs e recebeu mais de cem mil votos do mundo todo. Do aluguel do espaço aos vistos e às refeições nos bastidores, cuidaram de tudo. Dez anos depois, Itoh se lembrava da fila que saía do recinto na estreia em 2014. Havia quem adaptasse roupas tradicionais ao estilo da Miku e quem pusesse na cabeça uma camiseta turquesa da cor do cabelo dela.",
+   "Fizemos tudo por conta própria.",
+   "[[W]] revirou o armário e achou a cor perfeita. [[U]] segurou sua mão a tempo. Aquela era da primeira edição, ainda lacrada.",
+   "Quem toca piano precisa escrever à fábrica?",
+   "O reitor perguntou sobre as criações de fãs da Miku. Itoh propôs pensar num piano. Quem compõe uma música ao piano vai escrever ao fabricante para pedir licença antes de lançá-la? Ele via a Miku do ponto de vista de quem faz música e queria deixar nas mãos dos criadores a escolha do que viria a seguir.",
+   "Hatsune Miku é um programa para fazer música, então podemos dizer que é um instrumento.",
+   "[[Z]] tirou naquela noite a pergunta sobre a fábrica de pianos do formulário de entrada. No dia seguinte, pôs outra no lugar. Queria saber quem tinha afinado o piano.",
+   "Sobre a prática da criação",
+   "Itoh imaginava que perguntar na universidade quem queria abrir uma empresa não renderia grande coisa. Preferia perguntar o que fazia cada aluno perder a noção do tempo. Música, cinema, dança? Faça algo e mostre. Se alguém gostar, você vai querer repetir. Quando começar a pensar em como manter aquilo, talvez surja a ideia de abrir uma empresa.",
+   "Abrir uma empresa é apenas o resultado.",
+   "[[R]] mudou o nome do grupo de “Comissão Preparatória de Composição Autoral” para “Alguém pode ouvir estes oito compassos?”. Pela primeira vez havia som nos arquivos do grupo.",
+   "Sobre as contradições da voz cantada",
+   "A guitarra elétrica tinha um problema. Perto do violão, saía perdendo pela distorção. Aí os roqueiros se apaixonaram justamente por ela. Falando de IA generativa, Itoh lembrou a história das vozes sintéticas. Queriam que o computador cantasse como uma pessoa. O público adorou o toque de máquina que garganta nenhuma tinha. Que som virá agora? Ele quer ouvir.",
+   "Será que a expressão que esperamos da IA generativa precisa mesmo ser humana?",
+   "Na prova do livro, [[K]] fez uma única emenda. Onde [[Y]] escrevera “Aqui dá para ouvir que a voz é sintética”, [[K]] acrescentou “Ainda bem que” no começo."
+  ],
+  "misheard": "tira daí",
+  "stories": {
+   "A": "Na sessão de clássicos, [[A]] avisou que no segundo verso ia passar um comentário antigo na tela. “Tenho prova amanhã. Só mais essa e vou dormir.” [[B]] perguntou se tinha passado. “Por pouco”, disse [[A]]. Chegou o verso e, logo atrás do comentário, veio um novo. “Também tenho prova amanhã. Manda sorte, veterano!”",
+   "B": "Cobraram de [[B]] o vídeo de recrutamento. Quinze segundos, uma volta das cantoras azul e vermelha e o fim emendava no começo. [[A]] achou os primeiros dois minutos criativos, o resto repetitivo. Sugeriu encurtar. [[B]] anexou o print ao relatório, no campo “Tempo médio de visualização”.",
+   "C": "O grupo pediu capas para o fanzine. [[C]] mandou “Exercícios de Cálculo”. [[T]] perguntou se tinha errado de grupo. [[C]] pediu que ampliassem. Era uma sobrecapa reversível, com a cantora do outro lado. Sete pessoas perguntaram no privado se dava para comprar só a sobrecapa. Sete tamanhos diferentes.",
+   "D": "[[D]] legendou um dueto do jogo para o grupo. As meninas tinham brigado. Cada letra ficava de um lado, na cor de quem cantava. [[Q]] perguntou por que as duas últimas falas ficavam juntinhas. [[D]] suspirou. “Pulou a cena da reconciliação de novo? Elas já estão se abraçando e as legendas têm que morar separadas?”",
+   "E": "Na inscrição do clube, [[E]] deixou a música favorita em branco. [[Z]] perguntou no grupo se não sabia o nome de nenhuma. “As que sei eu acho sozinho”, disse [[E]]. “Faz sete anos que procuro a favorita. Posso cantarolar aqui?” Dez minutos depois, o formulário ganhou um botão para anexar áudio.",
+   "F": "A apresentação para calouros durou duas horas. [[F]] indexou a gravação naquela noite. Aos oito minutos, estreia ao vivo. Aos 36, polêmica. Trinta segundos depois, pedido de desculpas. Nos dois minutos finais, despedida dos palcos. [[AC]] perguntou quem tinha encerrado a carreira. [[F]] mandou o corte do presidente pedindo para encerrar a reunião porque defendia a tese de manhã.",
+   "G": "Na véspera de retirarem a máquina, [[G]] foi escolhendo os figurinos favoritos de cada veterano. [[H]] filmou para o grupo. Mesmo dez anos depois, todos reconheciam de quem era cada combinação. Quando surgiu a sunga com cachecol e chapéu de chef, um perfil calado havia oito anos reapareceu. “O chapéu tá errado.”",
+   "H": "A moto de [[H]] não pegava. Ia dar aulas de ritmo no fliperama para pagar o conserto. [[G]] sugeriu um bico mais rápido, fazer entregas de moto e receber na hora. [[H]] chegou de capacete para pegar a chave da reserva. [[G]] lhe deu um controle. À noite já tinha a quantia. O mecânico perguntou se dava para sacar o dinheiro do jogo.",
+   "I": "Após a exibição, [[I]] mandou a planilha habitual com os segundos cantados por cada um dos seis cantores virtuais. [[L]] reclamou que faltava um trecho inteiro da diva mais velha. Voltaram a gravação. Ela estendeu o microfone à plateia. Na sala de cinema, só [[L]] respondeu. A planilha ganhou uma sétima linha.",
+   "J": "[[J]] marcou um encontro entre o grupo do fliperama e o de PJSK. [[D]] queria conversar sobre o enredo ao vivo. [[I]] levou cards de cantores virtuais para trocar. Quantas cadeiras? [[J]] contou os avatares das duas listas e pediu que cada um dissesse seu apelido no outro grupo. Cancelou metade da reserva.",
+   "K": "[[K]] sonhou que carregava uma vocalista em perigo nas costas. Ficou de guarda à porta até a mão dela soltar aos poucos o cobertor. Só ouviu seu nome ao acordar. Era a garota que, na discussão sobre o pôster, ele acusara de roubar o lugar da sua diva. [[K]] apagou o textão pela metade e perguntou se alguém tinha um solo dela.",
+   "L": "Para o ingresso de lembrança, cada fã devia mandar uma foto do personagem favorito. [[L]] mandou seis juntos. Devolveram duas vezes. Na terceira, a mesma foto. “Não tirou nenhuma só dele?” “Tirei, na hora do solo.” Mandou uma foto com as nucas das seis pessoas da frente.",
+   "M": "O grupo lembrou a primeira música em outro idioma que decorou. [[M]] começou uma em chinês e alguém na cozinha completou o refrão inteiro. Todos quiseram saber como a senhora virou fã. A mãe veio enxugando as mãos. “Foi o despertador dele por três anos de escola. Ele mesmo não acordou uma vez sequer.”",
+   "N": "Duas noites de discussão e ninguém decidia quais sintetizadores eram da mesma família. [[N]] pôs quatro para cantar uma frase cada e abriu votação às cegas. Ganhou a voz masculina que contava “um, dois, três, quatro”. Onde comprar o banco de voz? “Ele dorme na cama de cima. Pergunto quando acordar.”",
+   "O": "[[O]] administra o grupo de fãs de um compositor. Três meses sem falar, rua. Depois da faxina, o compositor favorito pediu para entrar de novo. “Desculpa, correria com o álbum novo.” A regra ganhou uma nota de rodapé. Cada música lançada vale noventa dias de conversa.",
+   "P": "O grupo adorava um gato sonolento com a legenda “Esperando o link do original”. Cansado da perda de qualidade a cada repostagem, [[P]] vasculhou seis anos de mensagens até achar a foto. Quem tirou? “Eu.” E o gato? [[P]] ligou a câmera. Ainda dormia no mesmo lugar.",
+   "Q": "No meio da exibição, o som caiu. Uma garota no fundo acertou todos os agudos. Depois, [[Q]] quis saber no grupo onde a cantora fazia as lives de covers. À meia-noite chegou a resposta. “Geralmente às dez da noite, no banheiro. Encerro quando minha mãe bate na porta.”",
+   "R": "Um mês atrasado, [[R]] mandou a prévia do hino do clube. No refrão, oito vozes se alternavam cantando “já acabou?”, uma por tempo. Quantos ajustes? “As sete primeiras são os áudios de vocês me cobrando. Só cortei um pouco a última, minha mãe perguntando se eu tinha acabado o banho.”",
+   "S": "Mal começou a sessão e [[S]] avisou no grupo que havia eco à direita, dois tempos de atraso. Desligaram a caixa direita. O eco continuou. Passaram meia música com o ouvido na parede e bateram à porta da sala ao lado. “Vocês também estão vendo esse show? Dá para adiantar dois tempos?”",
+   "T": "Na faixa de autógrafos que [[T]] mostrou no grupo, seu casal favorito estava separado, um em cada ponta. Acabou o romance? No dia da exposição enrolaram a faixa numa coluna redonda. Os dois ficaram de mãos dadas. Pediram uma foto de frente com o casal. [[T]] mandou um close da emenda. Dedos entrelaçados.",
+   "U": "Sobrou um broche na compra coletiva. [[U]] ficou com ele para segurar a ponta do plástico-bolha. Apareceu nas quarenta fotos dos pacotes. À noite, três pessoas ofereceram uma fortuna. [[U]] quis saber por que tanto interesse de repente. “É que o meu tirou uma foto de despedida com ele.”",
+   "V": "Dez minutos depois da exibição, [[V]] dizia no grupo para não irem embora. A sala ao lado ainda pedia bis, devia haver surpresa. [[AB]] espiou. As duas telas estavam apagadas. Quando a esquerda parava, a direita começava. Enfim chegou uma mensagem da outra sala. “Quantos bis já teve aí?”",
+   "W": "No fim da exposição de carros decorados, [[W]] pediu ajuda para achar duas placas sumidas. [[AA]] ampliou o vídeo até dar para ver quem as levou. [[W]] pediu para voltar dez segundos e descobrir quem deu a ordem. Ouviu a própria voz. “Põe essas duas no meu porta-malas? Estão atrapalhando a foto.”",
+   "X": "Oito anos depois do fim do serviço, [[X]] conseguiu rodar o modo de treino do velho jogo de ritmo. Pediram vídeo. Ele quis saber se a máquina travava um pouco ao escolher a música. [[G]] achou uma gravação. Travava. Meia hora depois, [[X]] publicou a atualização. “Corrigido o erro que fazia a partida começar imediatamente após a seleção.”",
+   "Y": "[[Y]] reuniu entrevistas do presidente num livro e pediu opiniões. [[R]] disse que o presidente talvez preferisse que ele usasse o tempo para compor. Às duas da manhã, [[Y]] postou sua primeira música autoral. Pediram a letra. Depois de hesitar bastante, perguntou se alguém podia ensinar primeiro como citar o capítulo dezessete.",
+   "Z": "Um novato perguntou quem era a menina girando o alho-poró no vídeo. “Use a busca”, disse [[Z]]. [[AA]] usou. Achou a mesma pergunta feita mais de dez anos antes por um avatar familiar. [[Z]] ficou olhando o print e foi buscar a playlist de iniciação que alguém lhe mandara naquele dia.",
+   "AA": "[[AA]] limpou o áudio da primeira sessão do grupo. Tirou a fritura do restaurante de baixo, a cadeira arrastada e o bis desafinado da última fila. Ninguém quis uma cópia. Mandou o original. Alguém voltou até o chiado da frigideira. “Ouçam. Foi bem aí que a gente chegou.”",
+   "AB": "[[AB]] organizou um encontro. A bilheteria dava sono, mas a foto mal comportava os cosplayers e donos de carros decorados que ganharam convites. Cadê o organizador? Só na foto sem corte acharam o coitado num canto, agachado, empurrando para fora do quadro caixas cheias de produtos.",
+   "AC": "[[AC]] chamou as facções para fazer as pazes pessoalmente. Só para decidir o lugar, brigaram de novo. Quando subiu a tarifa do metrô, todos começaram a curtir a mesma mensagem. “Ainda tenho que pagar ingresso pra ouvir você me xingar?” [[AC]] abriu uma votação. Pela primeira vez houve unanimidade. A briga seria online.",
+   "AD": "[[AD]] soltou no grupo vizinho só as bordas de um cartaz de aniversário. Nada sobre a aniversariante do avatar do colega. Quem cortava o bolo com ele era a nova favorita. A briga atraiu até o ilustrador. Só então [[AD]] devolveu o meio do cartaz. No bolo estava impresso o crachá do rapaz. Ele comemorava o próprio aniversário de empresa.",
+   "AE": "À uma da manhã ainda discutiam qual versão seria melhor para iniciantes. “Ouvi todas”, disse [[AE]]. O grupo prendeu a respiração. “Quem pôs a terceira faixa depois da segunda? Essa respiração emenda perfeitamente.” O administrador voltou cinco horas na conversa. Os arquivos estavam em ordem de tamanho.",
+   "AF": "[[AF]] exibiu o happi vermelho caríssimo, ampliou a estampa das costas e propôs distribuir os lugares do jantar por tempo de fandom. O antigo dono, veterano, perguntou se contava a idade da roupa. Contava. Saiu o mapa das mesas e [[AF]] chamou o administrador no privado. “Dá para me pôr na mesma mesa que a roupa?”"
+  },
+  "data": {
+   "A": [
+    "Veterano do Niconico",
+    "Entrou na primeira onda do Vocaloid. Ouve quase só clássicos, sabe as piadas antigas do Niconico e guarda videoclipes em baixíssima resolução. Para ele, DECO*27 é da geração do meio.",
+    "Já chega perguntando se você começou com “Melt” ou “World is Mine”. Você diz que esbarrou em “Mesmerizer”. Ele pisca e decide começar explicando como funcionava o cadastro no site de comentários voadores.",
+    "Tem um favorito chamado “ALTA QUALIDADE”. É 360p. Você oferece a restauração em HD e ele recusa. No original, bem nesse segundo, entrava pela direita um alho-poró feito de caracteres.",
+    "Quantos jovens hoje sabem quem é ryo?",
+    "Antigamente o Vocaloid tinha alma.",
+    "Morre de saudade dos tempos sem comércio, guerras de fãs ou jogos de celular. Sobre haver ou não guerras de fãs já naquela época, a memória é seletiva.",
+    "A música que desenterraram você ainda chama de lançamento."
+   ],
+   "B": [
+    "Fã da geração Alfa",
+    "Chegou na febre de “Mesmerizer”, “Tetris” e “Daidaidaidaidaikirai”. Provavelmente torce por Miku e Teto como casal. O celular é só figurinha das duas.",
+    "[[A]] manda um clipe antigo. Quatro minutos olhando uma ilustração parada. Ele arrasta a barrinha, troca o Wi-Fi pelos dados móveis e por fim pergunta baixinho se aí a imagem se mexe.",
+    "Descobre músicas rolando a tela e reconhece pelos memes. Sabe quem desenhou as duas girando e quem inverteu seus lugares. Viu o vídeo original? Nove vezes seguidas. Está revendo quadro a quadro para recortar expressões.",
+    "Essa música é mais velha que eu?!",
+    "Por que essa aí não tem animação?",
+    "Veio pelos Reels, TikTok e YouTube Shorts. Também conhece GUMI, Kaai Yuki, KAFU e Zundamon. A era de ouro de [[A]] não lhe diz nada.",
+    "Os outros reconhecem a intro. Você reconhece o quadro em que Teto vira a cabeça."
+   ],
+   "C": [
+    "Fã dos doujinshi",
+    "Conheceu Hatsune Miku em sites de quadrinhos de fãs. Conhece poucos produtores, mas acerta o ilustrador de primeira. Talvez conheça Yuzuki Yukari e Megurine Luka. Ouviu “Rabbit Hole” por causa daquela animação.",
+    "Mandaram meia manga de camisa pedindo a fonte. [[A]] abriu a playlist de clássicos, [[T]] foi olhar quem seguia, [[C]] já tinha dado o nome da coletânea, o número do estande e o que acontecia antes e depois daquela página.",
+    "No primeiro encontro combinaram de levar uns livrinhos. Os outros apareceram com notebooks. Os dois volumes dele ficaram na mochila o dia inteiro. Na volta, [[E]] pegou o mesmo ônibus.",
+    "Ué, essa personagem também canta?",
+    "Precisa pesquisar quem produziu. O desenhista você reconhece até na quarta conta."
+   ],
+   "D": [
+    "Fã dos personagens originais de Project SEKAI",
+    "Veio pelo PJSK. Conhece o elenco original, os dubladores, grupos, cards e casais. Sabe muita música, nem sempre o produtor. Às vezes confunde encomenda, faixa licenciada e cover.",
+    "Você ouve a melodia. Ele já separou a letra por personagem e cor. Duas frases com sujeito oculto rendem a ele e aos amigos um arco romântico que atravessa três eventos do grupo.",
+    "[[P]] corrigiu a data da primeira postagem. Ele agradeceu e emendou a fanfic. Os dois protagonistas já tinham ouvido o original na infância, cada um no seu canto. [[P]] perguntou em qual evento isso aconteceu. Desde então, cada um expõe o outro num grupo diferente.",
+    "Essa não é do Nightcord at 25:00?",
+    "Por que a Miku fez cover da música da minha favorita?",
+    "Esse casal não tem base nenhuma no enredo!",
+    "A pressão de [[A]] sobe só de vê-lo.",
+    "Num dueto você ouviu o que os vinte capítulos anteriores estavam preparando."
+   ],
+   "E": [
+    "Conhece a Miku da internet",
+    "Praticamente só conhece Hatsune Miku. Já ouviu “Senbonzakura”, a música do alho-poró e “KING”. Acha que “Miku é um software” é conhecimento avançado e sempre aparece para explicar quando falam de personagens.",
+    "Surge do nada nos comentários. Viu duas marias-chiquinhas turquesa, já escreve “minha paixão de infância”. Avisam que é outra personagem. “Mas que parece, parece.”",
+    "Pedem a favorita. Cantarola quinze segundos. [[A]] diz que está fora do tom, [[B]] que o tempo está errado e [[Q]] reconhece um cover. Por fim [[E]] acha no celular. Era o vídeo de inauguração de um salão. No canto, um senhor anunciava um pacote de permanente e tintura.",
+    "Ah, a Miku! Conheço aquela do “tira daí”.",
+    "Mas a Miku não é só um programa?",
+    "Provavelmente se daria bem com [[C]].",
+    "Você conhece a Miku. A Miku ainda tenta reconhecer o que você cantarolou."
+   ],
+   "F": [
+    "Fã de VTubers",
+    "“Minha favorita é da terceira geração. Olha o que chegou ontem!”",
+    "Está há duas semanas no grupo esperando um corte de live. Todo mundo comemora a estreia. Pergunta se hoje tem revelação de figurino e recebe seis fotos com roupas diferentes.",
+    "[[G]] explica que tem de desbloquear as roupas. [[F]] pergunta quantos presentes precisa mandar. [[G]] diz que basta passar uma vez no normal. Releem a conversa e chegam à mesma conclusão. A equipe do outro lado sabe mesmo como prender o público.",
+    "Ninguém aqui assiste às lives?",
+    "Faz quanto tempo que a Miku não entra ao vivo?",
+    "Entrou no grupo errado desde o início.",
+    "Errou de grupo e foi o único que lembrou de procurar a música."
+   ],
+   "G": [
+    "Veterano de Project DIVA",
+    "Veio pelo Project DIVA de PSP, Vita, PS3, PS4 ou fliperama. Domina módulos, clipes, mapas e botões. Passa a noite explicando as diferenças entre Future Tone e Mega39’s.",
+    "Mostra a liberdade do jogo. Fantasia de alho-poró em “Romeo and Cinderella”, depois KAITO de sunga em “World is Mine”. Você ri. “Espera. Faltam os óculos escuros.”",
+    "O PSP na gaveta já nem liga. Os quatro botões da direita têm quatro resistências diferentes. Você pergunta qual está quebrado. Ele diz que dá para jogar no direcional também. É só alternar as mãos.",
+    "Quando a SEGA lança outro Project DIVA?",
+    "Por mim, trocava os modelos e aproveitava o motor do FT.",
+    "Com o código-fonte eu mesmo fazia.",
+    "Sente falta dos botões físicos no celular.",
+    "Enquanto você esperava o próximo DIVA, seus parceiros de jogo formaram família."
+   ],
+   "H": [
+    "Viciado em ritmo no fliperama",
+    "Conheceu Vocaloid no maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin e SOUND VOLTEX. Decora músicas por BPM, dificuldade real, padrões, autor do mapa, trecho difícil e porcentagem.",
+    "Na churrascaria você cantarola sem sucesso. Larga os hashis e desliza as mãos pela borda da mesa num círculo. Ele levanta a cabeça. “Ah! Foi justamente aí que perdi o SSS+ ontem!”",
+    "Chama você para ouvir uma novidade. Compra luvas no balcão. Quarenta minutos de fila na máquina de lavar depois, escolhe uma música que você ouve há oito anos. Entrou hoje. Ninguém tocou o mapa roxo ainda.\n\nNa fila do maimai, joga PJSK no celular. Você pergunta por que [[J]] não chegou para o encontro. “Qual das minhas contas você adicionou?”",
+    "Qual sua música favorita de Vocaloid?",
+    "The Disappearance of Hatsune Miku.",
+    "Por quê?",
+    "É difícil de jogar.",
+    "E a letra?",
+    "Vi depois.",
+    "Suas mãos não param. Já fez full combo na mesa do jantar."
+   ],
+   "I": [
+    "Fã dos cantores virtuais do PJSK",
+    "Joga por Hatsune Miku e pelos outros cinco cantores virtuais. Segue cards, roupas, clipes 3D e versões Virtual Singer. Calcula no Excel o teor de Miku das músicas de cada grupo.",
+    "Sai a prévia. [[D]] captura o instante em que duas personagens trocam olhares. [[I]] ouve cada canal três vezes e jura que aquele “ah” à direita é Megurine Luka. No dia seguinte sai a faixa completa. Era a guitarra.",
+    "O grupo o convence a apagar a planilha para parar de passar raiva. Mal apaga, os mesmos amigos pedem para recuperar. Amanhã é aniversário da MEIKO. Precisam da lista de todos os planos em que ela aparece sozinha.",
+    "Uma pergunta só. Quantas linhas sobraram para a Miku?",
+    "Cadê os seis nessa música?",
+    "Outra vez só os quatro originais?",
+    "Dá para incluir a versão original também?",
+    "Para [[D]], desrespeita os originais. Para [[A]], dá dinheiro ao PJSK. Não agrada a ninguém.",
+    "Sua favorita cantou duas linhas e meia. A meia está na planilha."
+   ],
+   "J": [
+    "Competidor de PJSK",
+    "Joga o mesmo jogo que [[D]] e [[I]]. Assunto em comum, quase nenhum. Pula o enredo, não acompanha casais, vozes ou aniversários. Só AP, FC, ranque, latência, taxa de atualização e classificação.",
+    "No primeiro dia de aula, o colega vê na mesa tapete antiderrapante, dedeiras, ventilador e talco. Prefere não perguntar. Depois de apagarem as luzes, ouve tacatacataca. Silêncio. “Droga, um GREAT na última nota!”",
+    "Depois da maratona do evento, o aleatório escolhe “Hitorinbo Envy”. No primeiro acorde ele toca o ar por reflexo. Quando chega ao trecho cortado no jogo, percebe pela primeira vez como a música é comprida.",
+    "De qual grupo é o evento?",
+    "Sei lá.",
+    "Por que disputar o topo, então?",
+    "O título é bonito.",
+    "Na briga entre fliperama e celular ele sempre deixa [[H]] falar primeiro. Trocar de conta leva tempo.",
+    "Pula o evento num toque e usa o título por três anos."
+   ],
+   "K": [
+    "Purista da Hatsune Miku",
+    "Só tem olhos para Miku. Tudo bem haver outros cantores, desde que ela reine em pôsteres, shows, jogos e campanhas. Sabe a origem de cada visual.",
+    "Nunca pergunte de qual fase da Miku ele gosta perto da hora de fechar. Quando terminar de mostrar os desenhos finalistas de cada Snow Miku, as cadeiras já estarão em cima das mesas.",
+    "Achou injusta a enquete sobre o melhor cantor virtual e fez outra. Hatsune Miku, Snow Miku, Sakura Miku, Racing Miku, outros. [[L]] abriu, olhou e saiu.",
+    "Claro que respeito os outros cinco.",
+    "Mas por que o KAITO está tão grande nesse pôster?",
+    "O evento não é da Miku?",
+    "Só pede uma coisa ao designer. O alho-poró bem no centro."
+   ],
+   "L": [
+    "Fã de um dos outros cinco da Crypton",
+    "Só quer ver Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO ou KAITO. Tem contas antigas com [[K]]. Sai uma arte coletiva e já dá zoom para achar seu favorito.",
+    "Quando alguém tira de uma caixa surpresa um personagem que não queria, procura por ele. Ganhou um apelido que funciona melhor que o nome de usuário. “Ainda tá aí aquele que ficava com as MEIKO?”",
+    "O fim do show dói. Os amigos falam do bis e ele compara agachado na porta as listas de sábado e domingo. Boa notícia, teve solo. Má notícia, foi ontem.",
+    "Não eram seis?",
+    "Só a Miku de novo?",
+    "Achei o KAITO no canto inferior direito, junto aos créditos.",
+    "Briga com [[K]] por espaço nos cartazes e no repertório. Na compra em grupo, os dois precisam negociar como dividir os itens disputados e os encalhados.",
+    "Você acha seu favorito na foto coletiva antes que a conta oficial publique o retrato individual."
+   ],
+   "M": [
+    "Fã de VOCALOID em outros idiomas",
+    "Adora descobrir músicas fora do circuito japonês. No aleatório vêm Luo Tianyi em chinês, SeeU em coreano, MAIKA em espanhol e AVANNA em inglês. Se pedir tradução ele manda. Se pedir que ele traduza, manda o link de novo.",
+    "No karaokê escolhe uma que sabe de cor em espanhol. Acaba a introdução e aparece a letra em japonês. “Pode deixar, eu sei.” Canta tudo em espanhol. A voz dele e a tela coincidem em exatas duas palavras. “Oh yeah.”",
+    "De volta ao grupo, vê a eleição das dez melhores músicas de VOCALOID. Digita dez títulos, troca de teclado três vezes. Mensagem privada. “Desculpa, esqueci de dizer que só valem as em japonês.”",
+    "Se a MAIKA canta em espanhol, deixa de ser VOCALOID?",
+    "Passam a noite discutindo se o idioma depende do banco de voz, da letra ou do que o pessoal cantou no karaokê.",
+    "Quatro idiomas à mesa. Todo mundo entra junto no “Oh yeah”."
+   ],
+   "N": [
+    "Fã de síntese vocal em geral",
+    "Além de VOCALOID, ouve UTAU, Synthesizer V e CeVIO. Adora Kasane Teto, KAFU, Stardust e Hanakuma Chifuyu. Segue a voz até quando muda de motor.",
+    "Guarda duas versões com Teto. Uma rouca como rádio antigo, outra tão suave que se sente a respiração na orelha. Adora as duas. Alguém diz que a nova aposentou a antiga. Naquela noite monta uma seleção de quarenta minutos da antiga.",
+    "Pedem que classifique a playlist. Devolve cada música com banco de voz, motor e responsável pelo ajuste. “Eu só queria separar chinês e japonês.”",
+    "Eu só gosto dessa voz.",
+    "Por que precisa ser VOCALOID?",
+    "Quando falam em V, inclui UTAU?",
+    "A última pergunta rende três dias de debate sobre definições.",
+    "Dois ouvidos, quatro motores. As definições podem esperar."
+   ],
+   "O": [
+    "Fã de produtor",
+    "Segue o produtor e seu estilo. Miku, GUMI, KAFU, Teto ou o próprio compositor cantando, vai ouvir do mesmo jeito. Compra discos e conhece os trabalhos antigos e pseudônimos.",
+    "Oito compassos e já reconhece o baixo. Errou o compositor e o arranjador. Lá no fim dos créditos, quem tocou o baixo foi mesmo o sujeito. [[O]] declara que acertou tudo.",
+    "A cada projeto novo leva alguém para ouvir a faixa de estreia do produtor. Onde escutar? Baixa os olhos, estende um disco esgotado e pergunta se ainda tem leitor de CD em casa.",
+    "Pouco importa quem canta.",
+    "Eu ouço a composição.",
+    "Também gosto das músicas antigas do Kenshi Yonezu.",
+    "Para [[K]], [[O]] traiu Miku. Para [[O]], [[K]] não entende de música.",
+    "Seu produtor trocou de cantor, nome e avatar. Você ficou."
+   ],
+   "P": [
+    "Defensor do original",
+    "Leva a sério a primeira versão, a voz original, data e autoria. Diga que o cover é melhor e ele aparece. Confundir cover e original é imperdoável.",
+    "Pasta de favoritos “Para a próxima vez que perguntarem”. Original, republicação autorizada, versão na voz do autor, legendas em chinês e até o link direto para a discussão nos comentários.",
+    "Revendo uma página antiga, acha um idiota de avatar padrão perguntando há oito anos por que a versão humana é mais bonita. Vai responder e nota o botão “Excluir” ao lado do comentário.",
+    "Cadê o link do original?",
+    "Respeitem a autoria.",
+    "Essa música é de 2012. Como virou lançamento de 2024?",
+    "Não aguenta [[D]] e [[E]]. Mas talvez nem ele conheça as últimas músicas de [[B]].",
+    "Seu link para o original chega antes de terminarem de digitar “qual é a música?”."
+   ],
+   "Q": [
+    "Fã de utaite e covers",
+    "Chegou pelas versões cantadas por gente de verdade, pelos discos de covers e pelos vídeos de utattemita. Conhece timbres, técnicas e parcerias. Distingue shows de anos diferentes de ouvido. Adora as músicas, às vezes estranha a voz sintética.",
+    "Guarda dezessete versões da mesma música. Você pede um arquivo e ele pergunta se quer a de dois tons abaixo, o dueto ou aquela em que um entrou meio tempo antes no refrão e o outro riu tanto que não conseguiu continuar.",
+    "A melhor versão só existe num corte de live. Teste de microfone no começo, agradecimentos pelos presentes no fim. Quatro versos no meio. Quando sai o cover oficial, vai pedir nos comentários uma versão completa daqueles quatro versos.",
+    "Na voz de uma pessoa fica melhor.",
+    "Estranho um pouco o som eletrônico do original.",
+    "[[P]] está digitando…\n[[K]] está digitando…\n[[N]] está digitando…\nA administração está digitando…",
+    "Você salvou aquela versão justamente pela risada que cortaram na oficial."
+   ],
+   "R": [
+    "Quem de fato produz e ajusta vozes",
+    "Tem mesmo um editor de VOCALOID instalado. Estuda fonemas, parâmetros, respiração, dinâmica, mixagem, masterização e arranjo. Enquanto discutem por quem Miku se apaixonou, tenta entender por que ela engoliu metade de uma palavra.",
+    "Às duas da manhã, a família ouve uma menina repetir “volta, volta, volta” do outro lado da parede. No café da manhã perguntam se brigaram. Ele explica que o “vol” ainda não saiu direito.",
+    "Posta duas versões para o grupo escolher a mais natural. Dezessete a três, vitória clara. Confere o histórico de exportações. Mandou o mesmo arquivo duas vezes.",
+    "Tem o VSQX?",
+    "Essa consoante não está forte demais?",
+    "Quem sabe mixar?",
+    "Alguém pode gravar uma guitarra para mim?",
+    "Em teoria, é a razão de existir do clube de música. Na prática, talvez seja a pessoa mais calada. Não sabe nem por onde entrar nos assuntos da turma.",
+    "O grupo espera sua música. Você espera uma consoante ceder."
+   ],
+   "S": [
+    "Audiófilo hi-fi",
+    "Compra vinil, CD, áudio de alta resolução, tocadores, fones, caixas e conversores. Exige dinâmica na master, camadas no arranjo, espacialidade e qualidade de gravação. Ouvir música no fliperama é uma tortura.",
+    "Na loja, testa os fones com um clássico de noventa segundos. O vendedor fica nervoso com um chiado à esquerda na segunda estrofe. [[S]] sorri. “É esse! Está no arquivo. No outro fone não apareceu.”",
+    "Fica até quase fechar e escolhe os fones mais fiéis. Em casa abre o equalizador para remover o chiado que passou a tarde tentando recuperar.",
+    "Vocês ouvem isso no alto-falante do celular?",
+    "Comprimiram demais a dinâmica dessa versão.",
+    "Ao vivo e no estúdio são mundos diferentes.",
+    "[[H]] tira os fones Bluetooth do bolso.\n[[S]] vai embora.",
+    "Os outros ouvem a música. Você tenta cancelar o ruído do ar-condicionado mais barulhento da sala."
+   ],
+   "T": [
+    "Artista de fãs e fã de casais",
+    "Vive entre Pixiv, X, LOFTER e AO3. Acompanha relações, produz fanart, aceita encomendas e torce por casais. Para ele, cada um imagina os cantores virtuais como quiser.",
+    "Alguém reclama que esse casal obscuro está há um ano sem novidades. [[T]] pede calma. No dia seguinte entrega nove desenhos. Três de namoro, três de separação, três de namoro na vida passada. Os quatro fãs se dividem em duas facções na mesma noite.",
+    "[[D]] pergunta se os dois chegaram a se falar na obra original. [[T]] para, acrescenta um balão com “oi”. Agora já falaram.",
+    "Por que precisa ser oficial?",
+    "Porque quero desenhar.",
+    "Se ninguém fizer, faço eu.",
+    "Se o seu casal raro tem o que comer, é porque você cozinha para todo mundo."
+   ],
+   "U": [
+    "Economista dos colecionáveis",
+    "Sabe a cotação de broches, acrílicos, cartões ilustrados, brindes, happis, miniaturas e bonecas. Bate o olho e dá o preço original, o de revenda, o ágio e quanto desvalorizou desde ontem o broche que acabou de chegar.",
+    "Sabe três preços de cor. Oficial, última venda e o que contou em casa. Só não sabe quanto gastou em dois anos. Tem uma planilha. Nunca teve coragem de arrastar a fórmula da soma até o fim.",
+    "A cada compra coletiva promete que vai parar. No dia do envio xinga o plástico-bolha e jura que nunca mais separa pedidos. Na arte do próximo lançamento já circulou os dois que quer.",
+    "Quem fica com essa Miku?",
+    "KAITO fica comigo.",
+    "Pode entrar no pedido, mas tem que levar o pacote.",
+    "Acertamos o frete internacional quando chegar.",
+    "Relançaram isso? Puta merda.",
+    "Preço oficial, de venda e o que a família sabe. Três contabilidades."
+   ],
+   "V": [
+    "Fã de shows e torcida",
+    "O ano gira em torno de Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, encontros e exibições. Conhece sorteios, setores, viagens, bastões de luz, happis e gritos da plateia.",
+    "Seis meses antes já sabe as saídas e que coluna tapa qual tela. Você pergunta onde sentou no último show. Ele abre uma foto escura e aponta três luzes no canto inferior esquerdo. “Aí está a nossa turma.”",
+    "Sai rouco. Mais de dez pessoas tentam combinar o jantar por gestos. Do outro lado da rua alguém cantarola a introdução. Aquele que não conseguia nem pedir comida grita a resposta inteira da torcida por cima de duas faixas de trânsito.",
+    "Qual show vamos ver este ano?",
+    "Conseguiu setor SS no sorteio?",
+    "Sobrou ingresso para alguém?",
+    "Qual hotel desta vez?",
+    "Bora comer um lanche na chapa depois do show?",
+    "Só tem fotos com a turma na porta do evento. [[A]] acha comercial demais. [[V]] quer saber como [[A]] posa de veterano sem nunca ir a um show.",
+    "Você reservou o restaurante da saída antes da venda de ingressos."
+   ],
+   "W": [
+    "Cosplay, carros decorados, fotos e bonecas",
+    "Gosta de trazer personagens para a vida real. Pode ter roupa e peruca da Miku, câmera, um itasha ou uma boneca DD com guarda-roupa e acessórios próprios. O investimento assusta quem só ouve música.",
+    "O fotógrafo pede cinco centímetros para a esquerda. O cosplayer se mexe, a pessoa com a boneca também. O dono do carro suspira e volta para buscar as chaves. Quem estava atrapalhando era a pessoa agachada segurando as marias-chiquinhas.",
+    "Fotografam até escurecer. Chegam mais de novecentos arquivos. No dia seguinte a foto mais compartilhada é de um pedestre. Cinco Mikus na loja de conveniência, esperando o mesmo micro-ondas.",
+    "Essa peruca está na cor errada.",
+    "Dá para entrar de carro?",
+    "Alguém trouxe rebatedor?",
+    "Esse vento acabou com o cabelo da minha filha.",
+    "Como [[R]], entrega algo concreto. Os resultados são bem diferentes.",
+    "Duzentas fotos da sua filha e nenhuma de vocês dois juntos."
+   ],
+   "X": [
+    "Arqueólogo de jogos e programas",
+    "Estuda jogos e programas sem serviço, atualização ou venda. Editores antigos de VOCALOID, Project DIVA de fliperama, Miku Flick, aplicativos antigos de iOS, formatos de modelos e arquivos de recursos.",
+    "Você lembra de um jogo de infância em que tocava nas sílabas. Ele pergunta o sistema do celular, a cor do ícone e se o título tinha número. Você espera o nome. Ele já está remexendo a gaveta atrás do cabo.",
+    "Enfim manda a tela de abertura. Todos aplaudem. Ele pede calma. A última pessoa a chegar a essa tela também foi ele. Carimbo de data de sete anos atrás.",
+    "Tem versão de 64 bits?",
+    "Alguém guardou o instalador da época?",
+    "Desligaram o servidor original?",
+    "Dá para portar para Apple Silicon?",
+    "Acho que dá para reconstruir com ajuda de IA.",
+    "Tem muito assunto com [[G]] e [[R]].",
+    "O servidor se aposentou. A seleção de músicas ainda trabalha para você."
+   ],
+   "Y": [
+    "Fã da Crypton e de Hiroyuki Itoh",
+    "Conhece a trajetória da Crypton Future Media, o modelo de negócios, as licenças, a comunidade de criação e anos de pronunciamentos da direção.",
+    "Perguntam a que horas abrem as vendas na sexta. Ele posta uma palestra de noventa minutos e recomenda a segunda metade. Reclamam que não tem legenda. [[Y]] manda quatro telas da tradução que fez de ouvido.",
+    "Vai à exposição com [[K]]. Enquanto [[K]] procura dez minutos pelo melhor ângulo do painel da Miku em tamanho real, [[Y]] fotografa a cronologia da empresa de ponta a ponta. Os dois voltam dizendo que finalmente viram seu ídolo.",
+    "Você não conhece a Crypton.",
+    "Sabe o que Hiroyuki Itoh já fez por quem cria?",
+    "Devíamos aprender com a filosofia da Crypton.",
+    "Recomendo a leitura atenta da entrevista da época.",
+    "[[K]] diz “Pô, eu sou fã da Miku. Quem falou em Hiroyuki Itoh?”\n\n[[Y]] prepara as Obras escolhidas de Hiroyuki Itoh.",
+    "Os outros colecionam cards limitados. Você, transcrições de entrevistas do presidente."
+   ],
+   "Z": [
+    "Fiscal do fandom de Vocaloid",
+    "Talvez não componha, ajuste vozes, desenhe, toque ou tenha comprado o programa. Sabe com certeza quem pode gostar de VOCALOID. Estuda o ano de entrada, músicas obscuras, versões originais e pureza cultural.",
+    "Um novato cita três faixas. Famosas demais. Pede uma raridade. Ele prefere manter a favorita em segredo. Quando o novato descobre sozinho, ele quer saber quem contou.",
+    "Tem pavor de desenterrarem seus comentários de dez anos atrás. De avatar padrão, perguntou três vezes o nome da música num cover popular. A última com uma fileira de carinhas chorando.",
+    "Nem isso você sabe?",
+    "Entrou quando?",
+    "Agora qualquer um se diz fã de V.",
+    "Foi gente como vocês que acabou com o Vocaloid.",
+    "[[Z]] pode aparecer em quase todas as turmas de [[A]] a [[Y]].\n\nMenos na de [[F]].\n[[F]] ainda não entendeu o que aconteceu.",
+    "Sua prova de entrada é tão difícil que você já recusou a própria conta alternativa três vezes."
+   ],
+   "AA": [
+    "Arquivista da história",
+    "Guarda postagens apagadas, discos esgotados, clipes antigos, blogs, capturas de sites e vídeos de shows. Alguém manda dois borrões de cor e pergunta se alguém lembra daquela música.",
+    "A pasta “Temporário” é mais velha do que parte do grupo. Quando ele diz que precisa procurar, ninguém dorme. Sempre tem outra versão, uma prévia e a capa substituída.",
+    "Uma vez perguntou se alguém tinha uma imagem antiga. Silêncio absoluto. “A minha tem o cursor do mouse no canto superior direito. Queria uma limpa.” Suspiro coletivo.",
+    "Quer a original ou a corrigida?",
+    "Tem outra que ficou duas horas no Niconico e foi apagada.",
+    "Vou olhar no HD.",
+    "O grupo inteiro presta continência.",
+    "Até quem recupera arquivos pede ajuda a você."
+   ],
+   "AB": [
+    "Organizador de eventos comerciais",
+    "De [[A]] a [[Z]], todo mundo pode ir. É só comprar ingresso.",
+    "Veem fotos do local e discutem as luzes. Ele conta as tomadas. A votação aprova por unanimidade entrada grátis, brindes, convidados e bebidas por conta da casa. Ele abre outra enquete. Qual dos presentes quer pagar a conta?",
+    "Vive dizendo que o mais importante é o clima. Meia hora antes da abertura, a ligação mais urgente vem do amigo responsável pelo clima, direto da papelaria. Fita dupla face estreita ou larga?",
+    "Parem de brigar um minuto.",
+    "O primeiro lote acaba hoje.",
+    "Tem produtos exclusivos no local.",
+    "Alguém conhece o pessoal do espaço?",
+    "Prefere Miku ou PJSK?\n“Gosto dos dois.”\n\nPergunte se ganhou ou perdeu. Ele responde “Lucrei.”",
+    "Os dois lados da briga estão na lista do primeiro lote."
+   ],
+   "AC": [
+    "Político do fandom",
+    "Monta grupos, nomeia moderadores, publica notas e articula acordos. Quando você descobre que houve briga, ele já criou um grupo de gestão só para discutir o caso.",
+    "Criou o grupo porque o antigo tinha regras demais. Seis meses depois publica o regulamento revisto, com anexo explicando como interpretar a revisão anterior.",
+    "Na votação geral, dezessete a favor e dezesseis contra. E os outros quatrocentos? Ele troca “todos os membros” por “muitos membros” na última linha e publica.",
+    "Camaradas, precisamos de união.",
+    "Peço que a moderação alinhe o discurso.",
+    "Cuidado com quem quer provocar.",
+    "O sucesso deste evento se deve à confiança que vocês depositaram em mim.",
+    "Para diminuir o número de grupos, você criou um grupo de coordenação."
+   ],
+   "AD": [
+    "Só veio pela treta",
+    "Ouve e sabe um pouco de tudo. Adora ver os tipos acima brigando. Quando a discussão está morrendo, traz um print de outro grupo.",
+    "Espera os dois darem boa-noite e solta “Ah, então cada um estava falando de uma coisa”. Dez minutos depois, os dois estão online. Ele se recosta e põe o celular para carregar.",
+    "O administrador quis saber quem vazou os prints. Ele conferiu os cortes e horários de cada imagem e foi ficando cada vez mais quieto. No fim mudou a cor dos próprios balões de conversa.",
+    "No outro grupo dizem que isso aí é pirata.",
+    "Não estou insinuando nada.",
+    "Só repassei.",
+    "Cadê a briga?",
+    "Eles mal apertaram as mãos e seu print já jogou o primeiro tempo no grupo ao lado."
+   ],
+   "AE": [
+    "Alguém que só ouve música",
+    "Gostou, ouviu. Não se juntou a nenhuma das facções. Escutou uma música linda numa loja de conveniência, entrou em casa num grupo de Vocaloid e mandou a gravação.",
+    "Suas categorias são pedalando, lavando louça e antes de dormir. Repetiu uma faixa de seis minutos durante um mês. Era o tempo de ir de casa até o metrô. Com o sinal fechado, dava para ouvir até o finalzinho.",
+    "Tinha vergonha de fazer uma pergunta boba. Oito respostas em cinco segundos. Que gente boa! Quando voltou da pia, a administração já estava pedindo os históricos dos dois lados.",
+    "Por favor, como se chama a música que mandei?",
+    "Três horas depois, 729 novas mensagens.",
+    "Você só perguntou o nome da música. Como conseguiram até trocar de administrador?"
+   ],
+   "end0": [
+    "Discutem qual foi a melhor época do Vocaloid."
+   ],
+   "end1": [
+    "Discutem se o PJSK acabou com a Miku."
+   ],
+   "end2": [
+    "Discutem o tratamento dado aos personagens."
+   ],
+   "end3": [
+    "Discutem sobre originais e covers."
+   ],
+   "end4": [
+    "Está xingando a SEGA."
+   ],
+   "end5": [
+    "Mandou um print com 100,5000%."
+   ],
+   "end6": [
+    "Está procurando alguém para mixar."
+   ],
+   "end7": [
+    "Duvida da qualidade do áudio."
+   ],
+   "end8": [
+    "Bloquearam um ao outro por causa de um casal."
+   ],
+   "end9": [
+    "Está cobrando o restante do pagamento."
+   ],
+   "end10": [
+    "Começou a organizar o jantar."
+   ],
+   "end11": [
+    "Postou uma foto do próprio carro decorado."
+   ],
+   "end12": [
+    "Pergunta se alguém guardou a versão antiga do jogo."
+   ],
+   "end13": [
+    "Postou uma entrevista de Hiroyuki Itoh."
+   ],
+   "end14": [
+    "Investiga em que ano [[AE]] virou fã."
+   ],
+   "end15": [
+    "Está vendendo ingressos."
+   ],
+   "end16": [
+    "Silenciou o grupo inteiro."
+   ],
+   "end17": [
+    "Encaminhou a conversa para outros sete grupos."
+   ],
+   "topic0": [
+    "Escolha do sinal da escola",
+    "A rádio da escola deixou a gente escolher trinta segundos de uma música de Vocaloid para o fim da aula. Mandem o nome e, se possível, o minuto exato.",
+    "A rádio respondeu. “Tarde demais. A escola inteira já ouviu o ‘alô, alô, alô’ do teste de som.”"
+   ],
+   "say0A": [
+    "“Melt” desde o começo. Se o professor cantar junto, já sei que site frequentava."
+   ],
+   "say0B": [
+    "O trecho de “Mesmerizer” em que Teto pede socorro, com o professor espiando pela porta de trás. Tenho o vídeo."
+   ],
+   "say0C": [
+    "“Rabbit Hole”. Para dizer o segundo exato preciso ver as imagens e ir apontando."
+   ],
+   "say0D": [
+    "“Lower”, na versão de Mizuki e Ena. Me deem cinco minutos para explicar por que tem que começar bem aqui."
+   ],
+   "say0E": [
+    "A do alho-poró mesmo. Alguém tem uma cópia sem o toque do celular por cima?"
+   ],
+   "say0F": [
+    "Duas horas e sete da live de ontem. A mãe entrou no meio da música chamando para comer. Perfeito para o almoço."
+   ],
+   "say0G": [
+    "“PoPiPo” desde o início. Quero ver quem desce a escada em linha reta."
+   ],
+   "say0H": [
+    "Os últimos trinta segundos de “The Disappearance of Hatsune Miku”. Antes de acabar já vamos ter que trocar todas as carteiras."
+   ],
+   "say0I": [
+    "Escrevam a versão. Ano passado pediram um dueto com a Miku e cortaram justo os trinta segundos sem ela."
+   ],
+   "say0J": [
+    "“Hitorinbo Envy”. De olhos fechados sei onde estou no mapa. Espera, a versão completa tem mais essa parte?"
+   ],
+   "say0K": [
+    "“World is Mine”. Oito vezes por dia a escola inteira vai ouvir quem é a princesa número um do mundo."
+   ],
+   "say0L": [
+    "“Sweet Magic” ao meio-dia. Deixem a Rin terminar. Da última vez emendou no cardápio da cantina e até combinou."
+   ],
+   "say0M": [
+    "Aquela da SeeU em coreano, trinta segundos a partir do refrão. Se tocar a segunda estrofe, o sinal quebrou."
+   ],
+   "say0N": [
+    "Pode “Ochame Kinou” da Teto? Senão vou ver se a rádio da outra escola está recrutando."
+   ],
+   "say0O": [
+    "“Matryoshka”. E devolvam o campo de compositor ao formulário. Quem tirou?"
+   ],
+   "say0P": [
+    "Quem colocou Hatsune Miku de novo como intérprete original de “KING”?"
+   ],
+   "say0Q": [
+    "Um cover de “Roki”, quando os dois berram um com o outro. A direção vai achar que esqueceram o microfone ligado."
+   ],
+   "say0R": [
+    "Mandem a escolhida que eu fecho com um acorde. O último sinal parou na sétima da dominante e levei a aula toda para me recuperar."
+   ],
+   "say0S": [
+    "Consertem a caixa do terceiro andar da ala leste. Semana passada tocou “Meltdown” e achei que tinha explodido mesmo."
+   ],
+   "say0T": [
+    "O dueto de “magnet”. Vocês cuidam do sinal. Vou desenhar o cartaz de recrutamento da rádio."
+   ],
+   "say0U": [
+    "Me mandem foto do pedido antes de entregar. Quero ver como fica a Miku embaixo do brasão. Dá um broche exclusivo da escola."
+   ],
+   "say0V": [
+    "“39”. Abram as janelas para a quadra e um andar pode responder ao outro."
+   ],
+   "say0W": [
+    "“Tell Your World”, sempre no fim da sexta? Estou há meio semestre esperando essa trilha para filmar o carro no portão."
+   ],
+   "say0X": [
+    "Conheço o computador da rádio. Basta um MP3. Não copiem o jogo de ritmo inteiro para lá."
+   ],
+   "say0Y": [
+    "O comercial de “Tell Your World” era curtinho. Dá para a rádio explicar também a filosofia de criação."
+   ],
+   "say0Z": [
+    "Tenho uma perfeita, mas se duas mil pessoas ouvirem, que raridade vou recomendar depois?"
+   ],
+   "say0AA": [
+    "Já usaram “Black★Rock Shooter” um semestre inteiro. Tenho a versão com o professor de educação física mandando formar fila."
+   ],
+   "say0AB": [
+    "Os trinta segundos estão livres? Posso usar os cinco primeiros para anunciar os ingressos do encontro de sábado?"
+   ],
+   "say0AC": [
+    "Precisamos de uma trilha para a votação. Tem tanta candidata que a apuração vai levar duas aulas."
+   ],
+   "say0AD": [
+    "Mandei “só trinta segundos” ao outro grupo. Já estão tentando descobrir qual produtor a direção censurou."
+   ],
+   "say0AE": [
+    "Aproveita e troca o sinal de entrada? Já estou enjoando da minha música favorita."
+   ],
+   "topic1": [
+    "Show extra",
+    "Confirmaram mais uma sessão! Sábado à noite. Vendas em cinco minutos. Quem vem?",
+    "Cinco minutos depois, “Sábado vamos ver a Miku” virou “Sábado vamos tirar foto na entrada do show”."
+   ],
+   "say1A": [
+    "Dá para comentar na tela na contagem regressiva? Quero mandar “preparem-se!”."
+   ],
+   "say1B": [
+    "Posso levar alguém que nunca ouviu uma música inteira? Esse alguém sou eu."
+   ],
+   "say1C": [
+    "Vou. Sigo o artista do pôster há anos. Só não perguntem lá como descobri o trabalho dele."
+   ],
+   "say1D": [
+    "O site anuncia convidado surpresa e tem um triângulo no canto do cartaz. Será que vem o Nightcord inteiro?"
+   ],
+   "say1E": [
+    "Se ela está aqui sábado à noite e na cidade ao lado na mesma hora, qual é a verdadeira?"
+   ],
+   "say1F": [
+    "Dá tempo de renovar minha assinatura em cinco minutos? Não vi a pré-venda de membros."
+   ],
+   "say1G": [
+    "Quando toca “Two-Faced Lovers”, começo a apertar botões. Tem lugar onde meus cotovelos não acertem ninguém?"
+   ],
+   "say1H": [
+    "Só tem um maimai lá perto. Quem divulgar a hora da saída no grupo do fliperama vai se ver comigo."
+   ],
+   "say1I": [
+    "Na última vez prometeram os seis. Contando a reverência final, meu favorito ficou quatro minutos e oito segundos no palco."
+   ],
+   "say1J": [
+    "Vou. Entre o fim do show e o fim do evento sobram doze minutos. Em qual saída o sinal de celular volta primeiro?"
+   ],
+   "say1K": [
+    "Alguém troca de lugar? Quero sentar onde a maria-chiquinha esquerda da Miku passa raspando."
+   ],
+   "say1L": [
+    "Dessa vez vamos gritar MEIKO juntos, hein. Na outra percebi tarde que as cinco vozes em volta eram meu eco."
+   ],
+   "say1M": [
+    "Tô dentro! Se o bis for em espanhol, me cutuquem. Da última vez cantei a versão coreana a plenos pulmões."
+   ],
+   "say1N": [
+    "Um amigo perguntou se a Teto vem. Estou digitando a explicação. Vocês já pagaram?!"
+   ],
+   "say1O": [
+    "Prometi ao produtor que iria quando a música dele chegasse ao palco grande. Ele não avisou o preço da entrada."
+   ],
+   "say1P": [
+    "Perguntaram a fonte da música do trailer e mandei o original. Agora tem mais sete pessoas na minha frente."
+   ],
+   "say1Q": [
+    "O cara do lado cantava muito bem. Em que setor vai ficar desta vez? Queria ouvir de novo."
+   ],
+   "say1R": [
+    "Vou. Na última tocaram isolados quatro compassos da guitarra que eu não conseguia tirar de ouvido."
+   ],
+   "say1S": [
+    "Quero ficar em frente à mesa de som. Podem disputar a primeira fila. Da última vez ouvi a bateria inteira no ouvido esquerdo."
+   ],
+   "say1T": [
+    "Fiz brindes em duas metades. Tem que achar outra pessoa e trocar para completar. Já formei duas duplas assim. Para dividir o hotel."
+   ],
+   "say1U": [
+    "Quem vai à fila da lojinha comigo? Preciso que tapem minha boca antes que eu peça uma caixa inteira."
+   ],
+   "say1V": [
+    "Transporte, quarto e restaurante reservados. Só falta um pequeno detalhe. Poder entrar."
+   ],
+   "say1W": [
+    "Cabem mais dois no carro. Quem vai na frente tem o cabelo comprido. É a boneca. Vocês vão atrás."
+   ],
+   "say1X": [
+    "Como já entraram na fila? Ainda estou liberando espaço no celular antigo que recebe o código para atualizar o aplicativo."
+   ],
+   "say1Y": [
+    "Tem uma mesa de produtores no mesmo dia. Guardem um lugar na frente para mim. Até o show eu vou correndo."
+   ],
+   "say1Z": [
+    "Já tem novato perguntando os gritos da torcida? Vou mandar um documento. Comecem pelo índice, o texto é longo."
+   ],
+   "say1AA": [
+    "Tenho o mapa antigo com as fileiras atrás da coluna marcadas. Espera, agora a coluna virou VIP?"
+   ],
+   "say1AB": [
+    "Alguém conhece um lugar para quarenta pessoas perto dali? Quem não conseguir ingresso vem à minha reunião de autocrítica."
+   ],
+   "say1AC": [
+    "Quem vai manda 1, quem ficou sem manda 2. Sem áudios. Acabei de contar um grito de oito segundos como oito pessoas."
+   ],
+   "say1AD": [
+    "Um grupo diz que vai flopar. Outro que esgota em três segundos. Vou chamar os dois administradores. Podem comprar."
+   ],
+   "say1AE": [
+    "Estou escolhendo. Qual era seu setor? Por que ficou tudo cinza?"
+   ],
+   "topic2": [
+    "Outro avatar para o grupo",
+    "Hoje à noite trocamos de avatar. Só uma regra. Mesmo num círculo minúsculo tem que dar para reconhecer um grupo de Vocaloid.",
+    "O administrador mudou a imagem. Dois minutos depois, o primeiro pedido para entrar. “Vocês compram produtos da terceira geração?”"
+   ],
+   "say2A": [
+    "O GIF do alho-poró. Já restaurei a qualidade ruim da época. Quem deixou nítido com IA de novo?"
+   ],
+   "say2B": [
+    "Cortei metade da Miku e metade da Teto. Juntas dão um rosto. Por que parece cada vez mais um pedido de socorro?"
+   ],
+   "say2C": [
+    "Tenho uma de composição perfeita. É só cortar nos ombros. Prefiro não mandar a original no grupo grande."
+   ],
+   "say2D": [
+    "Voto na Miku do SEKAI Vazio. Dá para parar de escrever “a de branco” na enquete?"
+   ],
+   "say2E": [
+    "Só o alho-poró já serve. Ah, fica igual ao grupo de feira da minha mãe."
+   ],
+   "say2F": [
+    "Quantas gerações tem essa agência? Cada um manda uma foto de estreia diferente."
+   ],
+   "say2G": [
+    "Uma pausa do Project DIVA. Ponham um SAFE no alto à esquerda para acelerar o coração de quem olhar."
+   ],
+   "say2H": [
+    "Um círculo, uma música no meio e oito botões na borda. Droga. Desenhei o maimai outra vez."
+   ],
+   "say2I": [
+    "Fiz as contas. Cortando a foto dos seis em círculo, do Len sobra um tufo de cabelo. Conta como participação?"
+   ],
+   "say2J": [
+    "Pode parecer título de evento? TOP 32. Serve para todo mundo."
+   ],
+   "say2K": [
+    "Fiz seis opções. Vamos votar democraticamente. A diferença é basicamente qual olho da Miku está aberto."
+   ],
+   "say2L": [
+    "Não íamos fazer rodízio? Meu favorito ficou com fevereiro ano passado. Fevereiro de novo?"
+   ],
+   "say2M": [
+    "Luo Tianyi e SeeU dividindo o microfone. Reduzi aqui. Agora são duas franjas e um microfone."
+   ],
+   "say2N": [
+    "Fiz um retrato de família das vozes sintéticas. Por que parece um prato de gergelim colorido quando envio?"
+   ],
+   "say2O": [
+    "Pode ser a capa do disco? Faz dez anos que sou fã e só agora vi que a lua era o furo do CD."
+   ],
+   "say2P": [
+    "Quem desenhou? Segui cinco marcas-d’água e cheguei ao nosso último aviso de troca de avatar."
+   ],
+   "say2Q": [
+    "Sugeri a capa de um cover de “KING”. Por que todo mundo mandou a mesma cadeira com uma pessoa diferente?"
+   ],
+   "say2R": [
+    "Ajustei a curva de afinação de “oi, pessoal” até virar um sorriso. Usem a imagem. Pelo amor de Deus, não toquem o áudio."
+   ],
+   "say2S": [
+    "Um vinil já é redondo. Testei no modo escuro. O grupo sumiu."
+   ],
+   "say2T": [
+    "Terminei o desenho. As duas precisam ficar coladinhas para caber. Se fiz de propósito? Fiz."
+   ],
+   "say2U": [
+    "Não comprimam ainda. Esse círculo dá um broche de 58 mm. Já querem comprar só a da esquerda?"
+   ],
+   "say2V": [
+    "A foto da saída. Ampliem a mancha verde. O bastão que ficou sem pilha é o meu."
+   ],
+   "say2W": [
+    "Dez minutos para eu mover o carro. Na miniatura anterior só apareço eu agachado no retrovisor tirando a foto."
+   ],
+   "say2X": [
+    "Tenho um ícone antigo que dá para reconhecer até em 16 por 16. Vou procurar um programa que ainda abra o formato."
+   ],
+   "say2Y": [
+    "Que tal o primeiro desenho da personagem? Achei uma entrevista explicando as duas marias-chiquinhas. Fixem no grupo em duas partes."
+   ],
+   "say2Z": [
+    "Se reconhecerem fácil, entra qualquer um. Uma pétala de “Senbonzakura” e só entra quem acertar o segundo exato."
+   ],
+   "say2AA": [
+    "Guardo todos os avatares por ano. Só na pasta “Agora é definitivo” há dezenove."
+   ],
+   "say2AB": [
+    "Dá para reservar o espaço embaixo do círculo ao patrocinador? Uma frase curta, “Compre seu ingresso aqui”."
+   ],
+   "say2AC": [
+    "Juntem as três imagens mais votadas. Ninguém vence e não precisamos soltar três comunicados."
+   ],
+   "say2AD": [
+    "Não divulgue os votos ainda. Acabei de dar parabéns pelo primeiro lugar aos três artistas em separado."
+   ],
+   "say2AE": [
+    "Mudei o nome aqui para “aquele grupo de música”. Agora acho vocês com qualquer foto."
+   ],
+   "q0": [
+    "Um amigo manda quinze segundos de áudio e pergunta se você conhece. O que responde?",
+    "Sim! Aquela do “tira daí”!",
+    "Espera, a Teto vira a cabeça logo depois.",
+    "Cantarolando não reconheci. Empresta a mesa para eu bater o ritmo.",
+    "Essa é antiga. Já vejo uma fileira de comentários passando na tela.",
+    "Qual live de canto? Manda o minuto."
+   ],
+   "q1": [
+    "Saiu uma arte comemorativa com o elenco completo. Dois dedos na tela. Quem você procura?",
+    "Quem desenhou. Mudou de conta, mas desenha joelhos do mesmo jeito.",
+    "Cadê o KAITO? Ah, debaixo do menu “Salvar imagem”.",
+    "As duas estão com as pulseiras combinando do último evento de novo?!",
+    "A linha do meio. A Miku foi mais para a esquerda este ano?",
+    "Um espacinho para desenhar a outra metade do meu casal."
+   ],
+   "q2": [
+    "A fila do show já fez três curvas. O que você está fazendo?",
+    "Perguntando quantos estandes cabem no espaço vazio.",
+    "Penteando minha filha. O vento levantou a peruca mais alto que ela.",
+    "Ouvindo a passagem de som para saber se no meu lugar só vai dar para ouvir os graves.",
+    "Confirmando as chegadas e reservando mesa para depois.",
+    "Trocando broches com quem está na frente. Só falta um.",
+    "Perguntando se vendem aquele happi antigo e se ainda têm o canhoto do ingresso."
+   ],
+   "q3": [
+    "No caminho para o trabalho aparecem cinco versões da mesma música. Qual você salva?",
+    "A cantada pelo produtor. Quero ver se deixou pausas suficientes para respirar.",
+    "A primeira. Já cheguei.",
+    "O cover em espanhol da MAIKA. Vivo cantando essa letra sobre a versão japonesa.",
+    "A em que o cantor cai na risada na segunda estrofe. Cortaram no disco.",
+    "O revezamento de quatro vozes. Estou tentando adivinhar quem segurou a última nota.",
+    "A montagem das versões de maimai e PJSK. Meus dedos sabem onde trocar de mapa."
+   ],
+   "q4": [
+    "Você encontra um computador de dez anos atrás. O que faz ao ligar?",
+    "Procuro o clipe que apagaram duas horas depois de postar.",
+    "Vejo quem disse “esse jogo não dura seis meses”.",
+    "Abro o projeto inacabado. Ótimo, ainda travei na mesma consoante.",
+    "Testo se o programa antigo chega à seleção de músicas.",
+    "Recupero o save do DIVA. Levei três dias montando os figurinos.",
+    "Digitalizo o ingresso antigo que comprei ontem e crio uma pasta pelo ano do show."
+   ],
+   "q5": [
+    "A moderação acorda e encontra 729 mensagens. Qual é a sua?",
+    "Calma, não saiam. Vou montar um grupo com os moderadores.",
+    "Alguém sabe a pontuação para ficar entre os mil primeiros agora?",
+    "Não cortem a frase. Achei a entrevista de Hiroyuki Itoh.",
+    "Aqui vai o original. Corrijam “intérprete original” no título, por favor.",
+    "Contei errado. Acrescentei a segunda voz da Miku na planilha."
+   ],
+   "q6": [
+    "Alguém à sua mesa diz “Também gosto da Miku”. O que você responde?",
+    "Também está esperando a SEGA lançar um jogo novo?",
+    "Mais de seiscentas fotos só dela dão para montar uma exposição?",
+    "O que ouviu de bom ultimamente?",
+    "Primeiro, em que ano virou fã? Calma, só faltam duas perguntas.",
+    "Então já deve ter visto ela dançando com a Teto!",
+    "Adivinha de que ano é o meu figurino."
+   ],
+   "q7": [
+    "O grupo vai lançar um CD independente. Que parte você assume?",
+    "A foto da capa. Tenho o carro. Quem segura o rebatedor?",
+    "Quero ouvir as pistas separadas antes da mixagem e ajustar uma frase.",
+    "Encomendar a música. Eu já ouvia o cara com o pseudônimo antigo.",
+    "Dividir os brindes. Quem fica com o cartão ilustrado?",
+    "Testar com três fones. Sim, vou igualar o volume antes."
+   ],
+   "q8": [
+    "Alguém grita “VOLTOU!!!” no grupo. O que você quer encontrar?",
+    "Uma live da minha favorita. Espera, em que grupo estou?",
+    "Voltou a funcionar aquele jogo cujo instalador quase sumiu.",
+    "Um lançamento do produtor que eu seguia no Niconico.",
+    "A volta dos cards limitados que perdi duas vezes.",
+    "A dupla que não gravava junta há séculos lançou um cover."
+   ],
+   "q9": [
+    "A inscrição do encontro de sábado termina com “Outros pedidos”. Você escreve…",
+    "Dá para deixar a MEIKO cantar um solo inteiro?",
+    "É longe do fliperama? Na hora da saída já deve ser a minha vez.",
+    "Vou trocar fanzines. Podemos ficar em mesas vizinhas?",
+    "Alguém divide quarto? Levo dois kits de bastões de luz.",
+    "Vou desenhar brindes na hora. Alguém empresta duas canetas?",
+    "Na foto, me ponham na fila dos veteranos."
+   ],
+   "q10": [
+    "O administrador passa o microfone para você escolher a próxima. O que pede?",
+    "“Senbonzakura”. Essa todo mundo deve saber cantar.",
+    "A mesma de agora, mas na versão Virtual Singer.",
+    "Esperem, achei a primeira postagem dessa música.",
+    "A do refrão em quatro idiomas. Deixem a parte em coreano comigo!",
+    "Pode pedir UTAU? Melhor decidir antes de brigar três dias."
+   ],
+   "q11": [
+    "O grupo vai acabar. O que você faz no último segundo?",
+    "Print da última tela. Sete grupos esperam o desfecho.",
+    "Backup dos arquivos. Descubro que até o link de recuperação precisa ser recuperado.",
+    "Termino de postar a entrevista sobre as licenças da Crypton.",
+    "Pergunto uma última vez quem pode revezar comigo no ranking amanhã cedo.",
+    "Abro um grupo só para quem entende mesmo de Vocaloid e preparo a prova de entrada."
+   ],
+   "AF": [
+    "O novato que compra um passado de veterano",
+    "Três meses no fandom e quarenta anos de experiência no armário. Pagou caro no famoso happi vermelho da MIKU EXPO 2019 ASIA. Sempre que entra alguém, pergunta “Em que setor vocês ficaram naquela vez?”",
+    "[[A]] lembra que choveu na saída. Ele apalpa a manga e diz que agora entende a mancha de água. “Eu estava falando de outro show”, diz [[A]].",
+    "Morre de medo de encontrar o antigo dono. Postaram uma foto de seis anos atrás. Ele circulou um happi vermelho lá atrás. “Me achei!” Trinta segundos depois o antigo dono circulou a mesma pessoa.",
+    "Vende o canhoto, a pulseira e o programa juntos?",
+    "Tem foto da roupa no dia do show? De preferência sem rosto.",
+    "[[U]] conferiu. A roupa é autêntica.",
+    "Quando você entrou, seu happi já era veterano."
+   ],
+   "say0AF": [
+    "Aquela que ouvi ao vivo naquele ano. Peraí, vou perguntar ao vendedor."
+   ],
+   "say1AF": [
+    "Alguém vai só pelo show e não quer guardar o ingresso? Eu compro."
+   ],
+   "say2AF": [
+    "Usem a foto antiga. Não cortem ainda, não achei a minha roupa."
+   ],
+   "end18": [
+    "Confirma com o antigo dono em qual setor ele próprio se sentou naquele ano."
+   ]
+  },
+  "shelf": [
+   "O negócio dos sons",
+   "Nasce uma voz",
+   "Palco e criação",
+   "18 textos",
+   "Continuar a leitura",
+   "Copiar link do capítulo",
+   "Link copiado"
+  ]
+ },
+ "ru": {
+  "ui": {
+   "V家图鉴": "Гид по фандому",
+   "我们都是": "Все мы ",
+   "V家厨": "фанаты вокалоидов",
+   "我们都是V家厨": "Все мы фанаты вокалоидов",
+   "我是V家厨。": "Я фанат вокалоидов.",
+   "啊，我也是……哈哈。": "О, я тоже… Ха-ха.",
+   "哇，你们也是？！": "Ого, и вы тоже?!",
+   "我们好好相处吧！": "Давайте дружить!",
+   "没问题！": "По рукам!",
+   "然而，这五个人却": "И всё же этим пятерым ",
+   "无法成为朋友。": "не суждено подружиться.",
+   "群聊现场": "Тем временем в чате",
+   "随机一位": "Случайный фанат",
+   "我的成分": "Мой микс",
+   "测测我的成分": "Пройти тест",
+   "拉个群试试": "Собрать чат",
+   "全部": "Все",
+   "入坑方式": "Как всё началось",
+   "音游玩家": "Ритм-игры",
+   "单推与声库": "Любимцы и банки голосов",
+   "音乐与创作": "Музыка и творчество",
+   "同人与线下": "Фанатское творчество и встречи",
+   "圈内生态": "Жизнь фандома",
+   "隐藏角色": "Секретные персонажи",
+   "搜字母、歌名、梗…": "Буква, песня, мем…",
+   "选择分类": "Выбрать раздел",
+   "清空搜索": "Очистить поиск",
+   "互动": "Развлечения",
+   "语言": "Язык",
+   "三个小时后，群里多了729条消息。": "Через три часа в чате 729 новых сообщений.",
+   "所以那首歌到底叫什么？": "Так как всё-таки зовётся эта песня?",
+   "围观群聊": "Заглянуть в чат",
+   "同好玩梗，测试结果仅供娱乐。": "Шутки для своих. Не принимайте тест всерьёз.",
+   "回到开头": "Наверх",
+   "你是第{n}位访问本站的用户": "Вы посетитель № {n}",
+   "正在获取访客编号…": "Получаем ваш номер…",
+   "计数暂不可用": "Счётчик недоступен",
+   "离线版不计数": "Вне сети визиты не считаются",
+   "重试": "Повторить",
+   "按浏览器首次访问计数，刷新保留原编号。": "При первом визите браузер получает номер. При обновлении он сохраняется.",
+   "这不就是我吗": "Так это же я!",
+   "查看全部": "Показать всех",
+   "找到 {n} 位群友": "Найдено · {n}",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Все 26 букв кончились, а ещё несколько фанатов заслуживают отдельной статьи.",
+   "查看": "Открыть",
+   "读全文": "Читать дальше",
+   "这个群里暂时没找到。": "Здесь никого не нашли.",
+   "试试在全部群友里找找。": "Поищите во всех разделах.",
+   "换个关键词，也可以输入群友的字母。": "Попробуйте другое слово или код фаната.",
+   "搜索全部分类": "Искать во всех разделах",
+   "回到全部群友": "Ко всем фанатам",
+   "关闭": "Закрыть",
+   "返回上文": "Назад",
+   "返回结果": "К результатам",
+   "回到群聊": "В чат",
+   "再抽一位": "Ещё один",
+   "回到成分": "К моему миксу",
+   "上一位": "Назад",
+   "下一位": "Далее",
+   "已加入成分": "В миксе",
+   "这不就是我": "Это я",
+   "已加入我的成分": "Добавлено в микс",
+   "已移除": "Убрано",
+   "移除": "Убрать",
+   "你是哪种V家厨？": "А вы какой фанат вокалоидов?",
+   "点一下卡片右上角的爱心。": "Нажмите на сердечко в правом верхнем углу карточки.",
+   "可以多选，成分复杂很正常。": "Выбирайте хоть несколько. Мы все понемногу сборная солянка.",
+   "先测一测": "Пройти тест",
+   "仅保存在当前浏览器。": "Сохраняется только в этом браузере.",
+   "当前浏览器未开启本地保存，刷新后选择将清空。": "Локальное хранилище отключено. При обновлении выбор пропадёт.",
+   "复制成分": "Скопировать микс",
+   "我的V家厨成分": "Мой фанатский микс",
+   "已复制": "Скопировано",
+   "选中文字手动复制": "Выделите текст и скопируйте",
+   "请长按复制": "Удерживайте для копирования",
+   "V家同好群（32）": "Фанаты вокалоидов (32)",
+   "三小时后 · 729 条新消息": "Через три часа · 729 новых сообщений",
+   "依然没有人告诉AE这首歌叫什么名字。": "А [[AE]] так никто и не сказал, как называется песня.",
+   "最后谁找到了？": "Так кто её нашёл?",
+   "最后，F通过听歌识曲找到了答案。": "В итоге [[F]] нашёл её через приложение для распознавания музыки.",
+   "F是谁来着？": "Напомните, кто такой F?",
+   "成分测试": "Тест для фанатов",
+   "上一题": "Назад",
+   "单选，选最像你的一句": "Выберите одну фразу, которая вам ближе всего.",
+   "分": "балл.",
+   "最像你的群友": "На кого вы похожи",
+   "这三位怎么算出来的？": "Как выбрали эту тройку?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Каждый ответ даёт трём типам по 3, 2 и 1 баллу. При равенстве важнее число трёхбалльных ответов, затем последнее совпадение и его вес. Тройка лидеров просто для забавы. Нажмите на букву, чтобы прочитать описание.",
+   "加入我的成分": "Добавить в микс",
+   "让这三位聊聊": "Познакомить троих",
+   "你的V家厨成分": "Ваш фанатский микс",
+   "重新测": "Пройти ещё раз",
+   "保存结果卡": "Сохранить карточку",
+   "我的成分  /  TOP 3": "Мой микс  /  ТОП-3",
+   "V家图鉴    /    12 道题  ·  32 种群友": "Гид по фандому  /  12 вопросов · 32 типажа",
+   "仅供娱乐": "Ради забавы",
+   "图片还没加载好，请返回结果页再试。": "Картинка ещё не готова. Вернитесь к результатам и повторите попытку.",
+   "结果卡": "Карточка результата",
+   "正在生成图片…": "Готовим картинку…",
+   "V家厨前三项成分及分数": "Три ваших главных типажа и их баллы",
+   "点字母看介绍，手机上可长按图片保存。": "Нажмите на букву для описания. На телефоне удерживайте картинку для сохранения.",
+   "下载 PNG": "Скачать PNG",
+   "清空": "Очистить",
+   "随机组局": "Случайный состав",
+   "选 3–5 位，点字母看介绍": "Выберите 3–5 человек. Нажмите на букву для описания.",
+   "还差 {n} 位": "Осталось выбрать · {n}",
+   "开聊 · {n} 人": "Начать чат · {n}",
+   "临时群聊 · {n} 人": "Временный чат · {n}",
+   "换群友": "Сменить состав",
+   "随机换一桌": "Перемешать",
+   "已满 5 位，先取消一位。": "Уже пятеро. Сначала уберите кого-нибудь.",
+   "已满 5 位。点亮着的名字可以取消选择。": "Все пять мест заняты. Нажмите на выделенное имя, чтобы убрать его.",
+   "已满 5 位 · 开聊": "Все пятеро в сборе · Начать",
+   "群聊番外": "Истории из чата",
+   "空耳揭晓": "Что же там пели?",
+   "《六兆年与一夜物语》": "«Шесть триллионов лет и история одной ночи»",
+   "五位虚拟歌手围在一起看手机。": "Пять виртуальных певцов склонились над телефоном.",
+   "阅读番外": "Читать историю",
+   "累计访问本站的用户共{n}人": "Всего посетителей {n}",
+   "正在获取累计访客数…": "Уточняем число посетителей…",
+   "刷新累计访客数": "Обновить число посетителей"
+  },
+  "pair": "В чат вошли [[H]] и [[J]]. Кто-то попросил их сфотографироваться вместе. Идёт смена аккаунта…",
+  "book": [
+   "Избранные труды Хироюки Ито",
+   "Зелёная библия",
+   "Том первый",
+   "Под редакцией Y · Фанатская пародия",
+   "Читать",
+   "Обложка",
+   "Содержание",
+   "Вернуться к Y",
+   "Назад",
+   "Далее",
+   "Источник",
+   "От редактора",
+   "Фанатская пародия. Заголовки и примечания сочинил Y. Истории пересказаны по открытым источникам. К цитатам прилагается японский оригинал. Переводы неофициальные.",
+   "К вопросу о беглости пальцев",
+   "Старшеклассник Ито полтора часа добирался до школы на поезде. После уроков сразу домой, разучивать партии на гитаре. Юные рокеры соревновались как спортсмены, кто быстрее сыграет да каким приёмом блеснёт. Ито это надоело. Куда заманчивее компьютер, который сам сыграет, что запрограммируешь. Спустя годы радиоведущая заметила у него за спиной гитару. Играет ли он до сих пор?",
+   "Беру разве что для разминки пальцев, в порядке реабилитации.",
+   "[[H]] вписал это в объяснительную за прогул. Учитель спросил, зачем на реабилитацию сорок жетонов для игровых автоматов.",
+   "О сроках доставки песни туда и обратно",
+   "У Ито и его зарубежного друга оказалась одинаковая аппаратура. Решили вместе сочинить пьесу. Ито отправлял свою партию на дискете авиапочтой. Друг добавлял свою и слал обратно. Через несколько рейсов пьеса была готова, а от первого азарта и следа не осталось. Оценив в университете скорость интернета, Ито понял, сколько времени они могли сэкономить.",
+   "На это уходят месяцы.",
+   "[[R]] говорит, сейчас трек уходит за секунду. На вопрос, когда ждать ответа, снова открыл эту страницу.",
+   "К вопросу о частном объявлении",
+   "В 1988-м или 1989-м Ито работал в университете, а на досуге создавал тембры на синтезаторе. В книжном ему попался американский журнал KEYBOARD. Объявления стоили недорого, и он дал своё. Ежедневно факсом или авиапочтой приходило два-три запроса о ценах или заказа. Выручки как раз хватило на объявление.",
+   "Продаю лучшие свои тембры!",
+   "На словах «как раз хватило» [[AB]] загнул уголок страницы.",
+   "Как должно звучать кукурузное поле?",
+   "Преподаватель из-за рубежа написал Ито, нет ли у него звука пожара, бегущего по огромному полю кукурузы. Ито сам сделал эффект и отослал. В ответ пришла благодарность. Звук подошёл идеально, его взяли в мюзикл, будет в тех краях, пусть заходит. Вся переписка шла по-английски, хотя Ито, по его словам, хватало знаний разве что на вступительный экзамен.",
+   "Английский пришёл потом.",
+   "[[S]] требует версию без потерь. Надо понять, огонь шёл слева направо или он наушники задом наперёд надел.",
+   "Что первично, фирма или товар?",
+   "Иена росла, торговать звуками за рубеж становилось всё убыточнее. А друзья Ито, с которыми он сочинял музыку, занялись сэмплами и попросили помочь со сбытом у него на родине. Присылали диски, Ито переводил деньги за проданные. Днём работал как обычно, вечерами торговал. К 1995 году ради этой дружеской услуги пришлось открывать фирму.",
+   "Так по ходу дела и завёл себе фирму.",
+   "[[U]] спросил в чате, кто возьмёт товар на реализацию. Десять человек спросили про комиссию, один про долю в будущем предприятии.",
+   "О звонке за десять иен",
+   "Примерно в 2001 году из миллиона звуков отобрали три-четыре сотни для загрузки на телефон по десять иен за штуку. Скачивания взлетели. Раньше звуки покупали в основном профи. Теперь любой мог купить один и ждать, пока кто-нибудь позвонит.",
+   "До чего выгодное дело!",
+   "[[AB]] вернулся к третьей статье и разгладил уголок.",
+   "О вручении хору сборника текстов",
+   "К началу века для оркестра в компьютере имелось всё, от рояля и скрипки до гитары и баса. Хор тоже мог спеть «а-а» или даже «у-у». А вот дашь ему слова, и всё. Пробная версия синтеза пения была далека от идеала, но Ито уже представлял себе целые песни со словами. Проступавшие порой машинные нотки казались ему любопытными.",
+   "Есть в этом что-то от фантастики. Тоже интересно.",
+   "Вчера в демо [[R]] тоже пели одно «а-а». Говорит, с программой давно всё решено. Слова ещё не прислали.",
+   "Предложение опустить слово «Профессиональный»",
+   "В 2004-м Ито хотел громко назвать первый японский VOCALOID чем-то вроде «Виртуальный певец 2004. Профессиональная версия». Потом смеялся, что с таким названием никто не купит. Раз уж в коробке человеческий голос, взяли имя певицы и попросили сотрудника, умевшего рисовать мангу, нарисовать героиню. Так появилась MEIKO. В одной Японии разошлось около трёх тысяч копий.",
+   "Что-то мне казалось, что не пойдёт (смеётся).",
+   "[[L]] попробовал прокричать старое имя на концерте. На «Профессиональной версии» припев уже кончился.",
+   "Доклад об итогах выбора имени для мужского голоса",
+   "Для второго певца объявили конкурс имён. Из двух-трёх сотен вариантов искали такой, чтобы и иностранцам легко выговорить, и рядом с MEIKO на бумаге красиво смотрелся. Победил KAITO. Программа вышла в феврале 2006-го. По воспоминаниям Ито, тогда купили штук пятьсот. Догнать MEIKO и не ждали, но рассчитывали на большее.",
+   "Совсем не продавался.",
+   "Просим [[L]] обвести слово «тогда». Достаточно. Ещё раз обведёте, бумагу протрёте.",
+   "Где искать голос",
+   "Подбирая голос Мику Хацунэ, столкнулись с опасениями певиц, что программа отнимет у них работу. Решили искать среди сэйю. Даже в какое агентство идти, не знали. Зато знал новичок, принятый в том году. По его совету раздобыли диски с пробами голосов. Ответственный слушал их с утра до вечера.",
+   "Тогда мы сменили подход и обратились к актёрам озвучки.",
+   "Просим [[Z]] подчеркнуть «новичок, принятый в том году». Это будет на следующем вступительном экзамене в чат.",
+   "О новых заказах на старую программу",
+   "В конце 2006-го, когда Ито с коллегами только задумывали Мику, снова пошли заказы на двухлетнюю уже MEIKO. Кто вдруг о ней вспомнил? Оказалось, кто-то выложил на Niconico видео с её песней. 31 августа 2007 года вышла Мику Хацунэ. Ито с сотрудниками теперь ежедневно проверяли новые ролики. Слушали авторские песни, да и шуточные пропускать было жалко.",
+   "Сперва я даже не знал о существовании Niconico.",
+   "Просим [[Z]] вернуть директору доступ в чат. [[Z]] согласен. Для начала пусть пришлёт скрин с датой регистрации.",
+   "Об одном спасибо",
+   "Художники замечали свои рисунки в роликах с Мику. Согласия никто не спрашивал. Ито вспоминал, что так появился piapro, где авторы сами задают условия использования. На лекции в Киото он рассказал, какой видит эстафету творчества.",
+   "Хочется, чтобы фанаты, которые творят, благодарили друг друга и передавали эту благодарность дальше, без взаимной ненависти.",
+   "Эту страницу собирались разослать всему чату. Поразмыслив, сначала написали «спасибо» другу, который рисовал обложку.",
+   "О взаимосвязи третьей песни и двадцать девятой",
+   "На дневном концерте последнего фестиваля благодарности в День Мику в 2012 году Мику спела «SPiCa» и поклонилась. Зал скандировал её имя. Она вернулась на три песни. Зал опять потребовал бис. Так третья песня «World is Mine» прозвучала и двадцать девятой. А Ито вспомнил, как пять лет назад ещё не было ни имени, ни облика, одни отрывки голоса для монтажа.",
+   "Без конца резать и склеивать фрагменты голоса",
+   "[[AA]] сверил сет-лист. Одной песни не хватало. Долго искал, пока не заметил в таблице галочку «Удалять дубликаты».",
+   "Одна наклейка, две площадки",
+   "В 2012 году зарубежные фанаты писали команде, что хотят устроить встречу. Официальный аккаунт Мику помогал созвать народ, организаторам присылали пачку наклеек с Мику и адресом Mikubook.com для раздачи. Обдумывали даже номера на наклейках. Введёшь дома на сайте и получишь значок участника. Как заработать, по словам Ито, можно решить потом.",
+   "Коммерческую сторону продумаем позже.",
+   "[[AF]] спросил только одно. Если наклейку перепродали, кто из двоих считается участником встречи?",
+   "Куда отправить Мику",
+   "Где провести первую MIKU EXPO? Голосовали фанаты. Со всего мира пришло свыше ста тысяч голосов. Зал, визы, даже еда за кулисами легли на команду. Через десять лет Ито вспоминал первую очередь в 2014-м. Хвост тянулся на улицу. Кто-то переделал национальный костюм под Мику. Кто-то натянул на голову бирюзовую футболку в цвет её волос.",
+   "Всё делали сами.",
+   "[[W]] перерыл весь шкаф и нашёл нужный цвет. [[U]] перехватил его руку. Это же невскрытый первый тираж!",
+   "Обязан ли пианист писать на фортепианную фабрику?",
+   "Когда ректор спросил Ито о творчестве по мотивам Мику, тот заговорил о фортепиано. Кто, сочинив пьесу на рояле, перед изданием сперва пишет на фабрику за разрешением? Он смотрел на Мику глазами музыканта. Что создавать дальше, пусть решают сами авторы.",
+   "Мику Хацунэ — программа для создания музыки, можно сказать, музыкальный инструмент.",
+   "[[Z]] ночью убрал из вступительной анкеты вопрос о фабрике. Утром вернул. Интересно же, кто рояль настраивал.",
+   "О творческой практике",
+   "Если спросить студентов, хотят ли они создать фирму, Ито готов поспорить, что получишь от ворот поворот. Он заходит с другого конца. Музыка, кино, танцы, что вас по-настоящему увлекает? Сделайте немного сами, покажите людям. Увидите их радость и захотите ещё. А когда задумаетесь, на что продолжать, может прийти мысль о фирме.",
+   "Свой бизнес — всего лишь результат.",
+   "[[R]] переименовал чат «Подготовительный комитет по созданию авторской песни» в «Кому не лень послушать восемь тактов?». Впервые в истории чата в файлах появился звук.",
+   "О противоречиях певческого голоса",
+   "У электрогитары была беда. Звук искажался, акустическая на её фоне выигрывала. А рокеры полюбили именно искажения. Говоря о генеративном ИИ, Ито вспомнил путь вокального синтеза. Хотели, чтобы компьютер спел за человека, а публика полюбила машинную нотку, которой нет у человека в горле. Каков будет следующий звук? Ему не терпится услышать.",
+   "Разве выразительные средства, которых ждут от генеративного ИИ, непременно должны быть человеческими?",
+   "[[K]] вернул корректуру с единственной правкой. [[Y]] написал «Здесь можно расслышать следы синтеза». [[K]] зачеркнул «можно» и вписал «к счастью, можно»."
+  ],
+  "misheard": "сыра дай",
+  "stories": {
+   "A": "Вечер старых клипов. [[A]] предупредил, что на втором куплете проплывёт коммент «Завтра экзамен, дослушаю и спать». [[B]] спросил, как сдал. [[A]] ответил, еле-еле. Во втором куплете за старой строкой поплыла новая. «Мне завтра тоже сдавать. Благослови, сэмпай».",
+   "B": "От [[B]] требовали ролик для набора в клуб. Пятнадцать секунд, красная и бирюзовая певицы делают оборот, конец точно стыкуется с началом. [[A]] похвалил первые две минуты, дальше повторяется, лучше сократить. [[B]] приложил скрин отзыва к отчёту в графе «Среднее время просмотра».",
+   "C": "На конкурс обложек клубного журнала [[C]] прислал «Задачник по матанализу». «Чатом ошибся?» — спросил [[T]]. [[C]] попросил открыть в полном размере. Суперобложка двусторонняя, певица с изнанки. За день в личку пришло семь заказов на одну обложку без журнала. В семи разных размерах.",
+   "D": "[[D]] попросили сделать субтитры к игровому дуэту. Девушки только поссорились, строки по краям, каждая своим цветом. [[Q]] спросил, чего в конце всё слиплось. [[D]] вздохнул. «Ты опять сцену примирения пропустил? Они уже обнялись, а субтитрам жить врозь?»",
+   "E": "В анкете музыкального клуба [[E]] пропустил поле «Любимая песня». «Ни одной не назовёшь?» — спросил [[Z]]. «Знаю название, сам найду, — ответил [[E]]. — А любимую, где поют „сыра дай“, ищу семь лет. Тут можно напеть?» Через десять минут в анкете появилась кнопка «Загрузить запись».",
+   "F": "Знакомство с клубом шло два часа. Ночью [[F]] выложил таймкоды. Восьмая минута — дебютный стрим. Тридцать шестая — скандал. Через полминуты — извинения. Последние две минуты — выпуск. «Кто выпускается?» — спросил [[AC]]. [[F]] скинул нарезку. Глава клуба гонит всех домой, у него завтра защита диплома.",
+   "G": "Вечером перед вывозом старого автомата [[G]] перебрал любимые наряды завсегдатаев. [[H]] снял и выложил. Даже десять лет спустя узнавали, где чей. На плавках с шарфом и поварским колпаком ожила молчавшая восемь лет аватарка. «Колпак не тот».",
+   "H": "У [[H]] не заводился мотоцикл. Решил подзаработать на ремонт, обучая ритм-играм в зале автоматов. [[G]] предложил быстрее, развозить заказы на мотоцикле, платят сразу. [[H]] пришёл со шлемом за ключами от запасного. [[G]] вручил ему геймпад. Уже вечером денег хватало. Механик спросил, можно ли их вывести из игры.",
+   "I": "После показа [[I]] выложил привычную таблицу, сколько секунд пел каждый из шести виртуальных певцов. [[L]] заметил, что у старшей ещё целый куплет. Перемотали. На сцене она протянула микрофон залу. В кинотеатре подхватил один [[L]]. В таблице появилась седьмая строка.",
+   "J": "[[J]] решил свести чат игровых автоматов с чатом PJSK. [[D]] хотел обсудить сюжет вживую, [[I]] принёс карточки виртуальных певцов на обмен. Сколько оставить стульев? [[J]] разложил оба списка, сверил аватарки, попросил назвать ники в другом чате. Половину зала сняли с брони.",
+   "K": "Во сне [[K]] вынес на спине пленную солистку и сторожил дверь, пока она понемногу разжимала вцепившиеся в одеяло пальцы. Лишь перед пробуждением расслышал её имя. Это же он днём спорил в чате, что она потеснила его любимицу на афише. [[K]] стёр недописанную простыню и спросил, у кого есть её соло.",
+   "L": "Для памятных билетов на показ попросили фото любимого героя. [[L]] прислал общее фото шестерых. Дважды вернули. На третий раз то же фото. «А сольного нет?» «Есть, специально снимал, пока он пел один». Следом пришло фото шести затылков в первом ряду.",
+   "M": "Вспоминали первую выученную наизусть песню виртуального певца на другом языке. [[M]] напел в голосовом чате начало на китайском. Из кухни подхватили весь припев. Маму попросили рассказать, как она стала фанаткой. Подошла, вытирая руки. «Три года в средней школе у него это на будильнике стояло. Сам ни разу не проснулся».",
+   "N": "Два вечера спорили, какие движки синтеза пения считать роднёй. [[N]] дал четырём движкам по строчке и устроил слепое голосование. Победил мужской голос, считавший в начале «раз, два, три, четыре». Где купить банк? «Он спит на верхней койке. Проснётся, спрошу».",
+   "O": "В фан-чате композитора [[O]] удалял тех, кто молчит три месяца. После чистки пришла заявка в друзья от любимого композитора. «Извините, сдавал новый альбом». В правилах появилась сноска. Выпуск одной песни засчитывается за девяносто дней общения.",
+   "P": "По чату гулял сонный кот с подписью «Жду ссылку на оригинал». [[P]] не вынес потери качества при пересылках. Перерыл шесть лет переписки, нашёл исходник. Админ спросил, чей снимок. «Мой». А кот где? [[P]] включил камеру. Кот спал на том же месте.",
+   "Q": "Посреди показа пропал звук. Девушка с заднего ряда вытянула все высокие ноты. Весь вечер [[Q]] выспрашивал, где стримит эта каверщица. К полуночи отозвалась она сама. «Обычно в десять вечера, в ванной. Как мама постучит, заканчиваю эфир».",
+   "R": "Гимн клуба опоздал на месяц. Наконец [[R]] выложил демо. В припеве восемь разных голосов по очереди спрашивали «Ну что, всё?», каждый в свою долю. Сколько же возни с настройкой! «Первые семь не трогал, это ваши голосовые с напоминаниями. Последний чуток подрезал. Мама спрашивала, вылез ли я из ванны».",
+   "S": "Едва начался показ, [[S]] написал, что справа эхо ровно на две доли позже. Звукач отключил правую колонку. Эхо осталось. Простояв полпесни ухом к стене, оба постучались в соседний зал. «Вы тоже этот концерт смотрите? Можете на две доли вперёд перемотать?»",
+   "T": "[[T]] выложил длинный свиток с рисунками. Один из любимой пары у левого края, второй у правого. Расстались? На выставке свитком обернули колонну в фойе. Двое взялись за руки. Чат потребовал фото обоих анфас. [[T]] прислал крупный план стыка. Пальцы переплетены.",
+   "U": "В общем заказе остался ничейный значок. [[U]] забрал его и при упаковке прижимал им сворачивающуюся пузырчатую плёнку. Он попал на все сорок фото посылок в чате. Вечером трое предложили за него хорошие деньги. [[U]] спросил, с чего вдруг. «Мой же с ним перед отъездом сфотографировался».",
+   "V": "Через десять минут после показа концерта [[V]] всё просил в чате не расходиться. За стенкой кричат «На бис!», наверняка будет бонус. [[AB]] заглянул в оба зала. Экраны тёмные. Слева отскандируют, справа подхватят, потом опять слева. Из соседнего чата наконец спросили, сколько раз у них там уже выходили на бис.",
+   "W": "Под конец выставки итася [[W]] срочно искал в чате два пропавших стенда у своей машины. [[AA]] увеличил дневную запись, пока не стало видно, кто унёс. [[W]] попросил отмотать секунд десять и послушать, кто приказал. Прибавили звук. Его собственный голос. «Уберите эти два ко мне в багажник, пожалуйста, кадр загораживают».",
+   "X": "Через восемь лет после закрытия серверов [[X]] запустил тренировочный режим старой ритм-игры. Чат требовал видео. А он спрашивал, зависала ли игра на секунду после выбора песни. [[G]] нашёл старую запись экрана. Точно, зависала. Через полчаса [[X]] опубликовал список изменений. «Исправлена ошибка, из-за которой игра начиналась сразу после выбора песни».",
+   "Y": "[[Y]] собрал интервью директора в книгу и попросил отзывов. [[R]] заметил, что директор наверняка предпочёл бы, чтобы тот за это время сам сочинил песню. В два ночи [[Y]] выложил первую собственную песню. Попросили слова. Долго мялся. «А можно сперва объяснить, как оформить цитату из семнадцатой статьи?»",
+   "Z": "Новичок спросил, кто та девушка, что крутит луком в клипе. [[Z]] ответил «Поиск в помощь». [[AA]] и правда поискал. Нашёл тот же вопрос десятилетней давности, аватар знакомый. [[Z]] поглядел на скрин и откопал тот самый плейлист для начинающих, что ему тогда прислали.",
+   "AA": "[[AA]] почистил запись первого показа. Убрал шипение сковородки снизу, скрип стула рядом, фальшивое «На бис!» с заднего ряда. Послушали в чате. Никому не надо. Пришлось снова выложить оригинал. Кто-то перемотал на первый шкворчащий звук. «Слышите? Тут мы как раз вошли».",
+   "AB": "На встрече, которую устроил [[AB]], кассиры зевали от скуки. Зато кадр заполнили владельцы итася и косплееры с бесплатными билетами. А организатор где? Фотограф прислал необрезанный оригинал. В уголке на корточках сидел виновник торжества и выталкивал из кадра полную коробку мерча.",
+   "AC": "[[AC]] хотел собрать фракции и помирить лично. Передрались уже на выборе места. После новости о подорожании метро начали лайкать друг друга. «Мне ещё платить за то, чтобы выслушать твои оскорбления?» [[AC]] тут же устроил голосование. Первое единогласное решение в истории чата — ругаться онлайн.",
+   "AD": "[[AD]] кинул соседям края праздничного постера. У девушки с аватарки участника день рождения, а он молчит. На афише торт с ним режет новая любимица. Чей праздник? Доспорились до прихода художника. [[AD]] вернул серединку. На торте красовался рабочий пропуск самого участника. Он отмечал день рождения своего трудового стажа.",
+   "AE": "До часу ночи спорили, с какой версии лучше начать знакомство. Наконец [[AE]] написал, что прослушал всё. Чат замер в ожидании выбора. «Кто поставил третью сразу за второй? Как там красиво дыхание совпадает!» Админ отмотал пять часов споров. Файлы шли по размеру.",
+   "AF": "[[AF]] похвастался дорогим красным хаппи, увеличил рисунок на спине и предложил рассесться за ужином по стажу в фандоме. Прежний хозяин из старожилов спросил, стаж одежды тоже считается? Админ кивнул. Увидев рассадку, [[AF]] написал ему в личку. «А можно меня и куртку за один стол?»"
+  },
+  "data": {
+   "A": [
+    "Ветеран Niconico",
+    "Пришёл на первой волне вокалоидов, слушает старые песни. Помнит мемы Niconico, бережёт клипы в низком разрешении. Для него DECO*27 уже среднее поколение.",
+    "С порога спрашивает, с чего ты начал, «Melt» или «World is Mine». Услышав, что в ленте попался «Mesmerizer», на секунду замирает и начинает с правил регистрации на сайте с бегущими комментариями.",
+    "В избранном ролик «Высокое качество», открываешь — 360p. Даже реставрации в HD не рад. Вот на этой секунде в оригинале справа должен вылететь лук-порей из символов.",
+    "Много ли сейчас молодёжи знает ryo?",
+    "Вот раньше у вокалоидов была душа.",
+    "Тоскует по временам без коммерции, фанатских войн и мобильных игр. Насчёт войн у него избирательная память.",
+    "Песни, откопанные археологами, ты зовёшь «недавними новинками»."
+   ],
+   "B": [
+    "Вокалоидщик поколения альфа",
+    "Пришёл на волне «Mesmerizer», «Tetris» и «Dai Dai Dai Dai Daikirai». Наверняка шипперит Мику с Тэто, телефон забит их мемами.",
+    "[[A]] скинул старый клип. Четыре минуты неподвижного рисунка. Перемотал, перешёл на мобильный интернет, осторожно спросил «Брат, а у тебя картинка движется?»",
+    "Листает ленту, песни узнаёт по мемам. Узнаёт, кто рисовал вращение красной и бирюзовой, кто поменял их местами. Видел ли оригинал? Девять раз подряд. Сейчас разбирает мимику по кадрам.",
+    "Эта песня старше меня?!",
+    "А почему в твоей песне нет анимации?",
+    "Знает вокалоидов по Reels, TikTok и YouTube Shorts. Узнаёт GUMI, Кааи Юки, KAFU и Дзундамона. Золотой век [[A]] его совсем не трогает.",
+    "Другие узнают песню по вступлению, ты по кадру, где Тэто поворачивает голову."
+   ],
+   "C": [
+    "Любитель додзинси с персонажами",
+    "Узнал Мику Хацунэ на сайтах фанатских работ. Продюсеров знает мало, художников узнаёт сразу. Может знать Юкари Юдзюки и Луку Мэгуринэ. Слышал «Rabbit Hole» благодаря тому самому мультику.",
+    "В чат бросили половину рукава и спросили источник. [[A]] открыл старый плейлист, [[T]] полез в подписки на художников, [[C]] уже назвал сборник, номер стенда и события до и после этой страницы.",
+    "На первую встречу договорились принести по паре книжек для обмена. На месте выяснилось, что речь об электронных книгах. Обе его книжки пролежали в сумке до вечера. Обратно с ним ехал [[E]].",
+    "Так она ещё и поёт?",
+    "Продюсера придётся гуглить, художника ты узнаешь после трёх смен аккаунта."
+   ],
+   "D": [
+    "Фанат оригинальных героев Project SEKAI",
+    "Пришёл через PJSK. Знает всех героев игры, сэйю, группы, ивентовые карты и пейринги. Песен знает много, продюсеров не всегда. Путает песни на заказ, добавленные в игру и каверы.",
+    "Другие слушают мелодию, он раскрашивает текст по героям. Две строки без подлежащего дают ему с единомышленниками целую любовную линию на три групповых ивента.",
+    "[[P]] поправил год первой публикации. Поблагодарил и дописал в фанфик, что оба героя ещё детьми по отдельности слышали оригинал. [[P]] зря спросил, в каком это было ивенте. С тех пор разоблачают друг друга в разных чатах.",
+    "Так это же песня «25-го часа»?",
+    "Зачем Мику Хацунэ перепела песню моей любимицы?",
+    "Этот пейринг вообще не подтверждён сюжетом!",
+    "При виде него у [[A]] скачет давление.",
+    "В одной строчке дуэта ты слышишь намёки из двадцати прошлых глав."
+   ],
+   "E": [
+    "Фанат Мику по интернету",
+    "Знает почти одну Мику. Слышал «Сэмбондзакуру», песню с луком и «KING». Уверен, что «Мику Хацунэ — программа» это тайное знание. При каждом обсуждении героев спешит просветить публику.",
+    "Случайно появляется в комментариях. Видит два бирюзовых хвоста, пишет «любовь детства». Ему объясняют, что на рисунке другая героиня. «Ну похожа же».",
+    "Напел любимую песню секунд пятнадцать. [[A]] говорит, мимо нот, [[B]] спорит с темпом, [[Q]] узнаёт какой-то кавер. Наконец [[E]] нашёл в галерее видео с открытия парикмахерской. В правом нижнем углу дядька рекламирует завивку с окраской.",
+    "О-о, Мику! Знаю ту, где «сыра дай»!",
+    "Мику Хацунэ ведь просто программа?",
+    "С [[C]] наверняка много общего.",
+    "Ты знаешь Мику. Мику пока пытается узнать, что ты напеваешь."
+   ],
+   "F": [
+    "Зритель витуберов",
+    "«Я за третье поколение! Зацени вчерашний мерч!»",
+    "Две недели сидит в чате, до сих пор ни одной нарезки. Все отмечают годовщину дебюта. Спросил, будет ли вечером стрим с новым нарядом. Мигом получил шесть картинок в разной одежде.",
+    "[[G]] объяснил, что наряды надо разблокировать. [[F]] спросил, сколько донатить. [[G]] сказал, хватит пройти на нормальной сложности. Оба долго изучали переписку и пришли к одному выводу. У собеседника там затейливые админы.",
+    "А вы что, стримы не смотрите?",
+    "Сколько уже Мику не выходила в эфир?",
+    "С самого начала ошибся чатом.",
+    "Попал не туда, зато единственный вспомнил, что человека интересовала песня."
+   ],
+   "G": [
+    "Ветеран Project DIVA",
+    "Начинал с Project DIVA на PSP, Vita, PS3, PS4 или автоматах. Разбирается в модулях, клипах, картах и раскладках. О разнице Future Tone и Mega39’s расскажет до утра.",
+    "Покажет свободу игры. Для «Romeo and Cinderella» выберет ростовой костюм лука, в «World is Mine» поставит KAITO в плавках. Уже смеёшься? Погоди, ещё тёмные очки забыл.",
+    "PSP из ящика давно не включается. Четыре кнопки справа нажимаются каждая по-своему. На вопрос, какая сломана, отвечает, что можно играть и крестовиной, надо только чередовать руки.",
+    "Когда SEGA выпустит новую Project DIVA?",
+    "Сойдёт даже движок FT с новыми моделями.",
+    "Дали бы исходники, сам бы сделал.",
+    "В мобильных играх не хватает отдачи настоящих кнопок.",
+    "Новой DIVA так и нет, а старые напарники уже семьи завели."
+   ],
+   "H": [
+    "Завсегдатай ритм-автоматов",
+    "Открыл вокалоидов в maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin или SOUND VOLTEX. Помнит BPM, внутренний рейтинг сложности, паттерны, автора карты, подвохи и процент прохождения.",
+    "За шашлыком напеваешь полпесни. Не слышал. Откладываешь палочки, ведёшь рукой круг по кромке стола слева направо. Он вскидывает голову. «А! Тут я вчера SSS+ и слил!»",
+    "Назавтра зовёт послушать новинку. Сперва за перчатками на стойку. Сорок минут очереди к «стиралке», и он выбирает песню, которую ты слушаешь восемь лет. В игре с сегодняшнего дня, фиолетовую карту ещё никто не пробовал.\n\nВ очереди на maimai играет в PJSK на телефоне. Спрашиваешь, куда делся [[J]], тоже обещал прийти. «А какой мой аккаунт ты добавил?»",
+    "Любимая песня вокалоидов?",
+    "«Исчезновение Мику Хацунэ».",
+    "Почему?",
+    "Трудно играть.",
+    "А слова?",
+    "Потом прочитал.",
+    "Под музыку руки не лежат спокойно. На обеденном столе уже фулл-комбо."
+   ],
+   "I": [
+    "Фанат виртуальных певцов PJSK",
+    "Играет ради Мику и остальных пяти виртуальных певцов. Следит за картами, одеждой, 3D-клипами и версиями Virtual Singer. Считает долю Мику в песнях каждой группы в Excel.",
+    "В тизере [[D]] ловит кадр со встречей взглядов. [[I]] трижды слушает каналы по отдельности и клянётся, что справа «а-а» поёт Лука Мэгуринэ. Завтра выходит полная версия. Гитара.",
+    "Чат советует удалить таблицу, чтобы не беситься ежедневно. Удалил. Те же люди первыми просят восстановить. Завтра день рождения MEIKO, срочно нужны таймкоды, где она одна в кадре.",
+    "Один вопрос, сколько строк дали Мику?",
+    "Почему здесь никого из шестёрки?",
+    "Опять четверо из игры?",
+    "Можно добавить и оригинал?",
+    "Для [[D]] он не уважает героев игры, для [[A]] кормит PJSK деньгами. С обеих сторон не угодил.",
+    "Любимице достались две с половиной строки. Половинка тоже в таблице."
+   ],
+   "J": [
+    "Игрок PJSK на результат",
+    "Играет в то же, что [[D]] и [[I]], говорить почти не о чем. Сюжет, пейринги, певцы, дни рождения мимо. Важны AP, FC, ранг, задержка попаданий, частота экрана и место в топе.",
+    "В первый учебный день сосед увидел на столе нескользящий коврик, напальчники, вентилятор и тальк. Побоялся спросить, чем тот занят ночами. После отбоя услышал. Тап-тап-тап-тап. Пауза. «Блин, GREAT на последней ноте».",
+    "Вечером после гонки за топом случайно включилась «Hitorinbo Envy». На первых звуках рука сама ткнула в воздух. Дойдя до вырезанного в игре фрагмента, впервые понял, какая же песня длинная.",
+    "Чей ивент?",
+    "Не знаю.",
+    "А зачем в топ лезешь?",
+    "Титул красивый.",
+    "В споре про автоматы и мобилки всегда ждёт, пока скажет [[H]]. Переключить аккаунт тоже время.",
+    "Сюжет ивента пропустил одним тапом, титул носишь третий год."
+   ],
+   "K": [
+    "Ортодоксальный фанат Мику",
+    "Только Мику Хацунэ. Другим певцам место есть, но главная роль на афишах, концертах, в играх и промо безоговорочно её. Знает каждый образ и его происхождение.",
+    "Не спрашивайте перед уходом, какая эпоха Мику ему милее. К концу показа конкурсных эскизов Снежной Мику за все годы официанты уже поставят стулья на столы.",
+    "Раскритиковал опрос о любимом виртуальном певце и сделал свой. Мику Хацунэ, Снежная Мику, Сакура Мику, Гоночная Мику, прочие. [[L]] открыл, посмотрел и вышел.",
+    "Конечно, я уважаю остальных пятерых.",
+    "Но зачем такой огромный KAITO на афише?",
+    "Это же мероприятие Мику?",
+    "По композиции требование одно. Лук по центру."
+   ],
+   "L": [
+    "Фанат кого-то из остальных пяти Crypton",
+    "Только Рин или Лен Кагаминэ, Лука Мэгуринэ, MEIKO или KAITO. На [[K]] давно зуб. На праздничной картинке со всеми сразу приближает и ищет любимца.",
+    "Если из коробочки-сюрприза выпал не тот, первым делом идут к нему. В местном чате вместо ника давно зовут «А тот, что старшую забирал, тут?»",
+    "Тяжелее всего после концерта. Друзья смакуют бис, а он у входа сверяет субботний и воскресный сет-листы. Хорошая новость, соло было. Плохая, вчера.",
+    "А обещали шестерых!",
+    "Почему опять одна Мику?",
+    "Нашёл KAITO справа внизу, возле копирайта.",
+    "С [[K]] воюет за композицию афиш и распределение песен. При совместной покупке вместе решают, как разделить ходовые и залежалые товары.",
+    "На общем портрете ты находишь любимца быстрее, чем официалы постят сольный."
+   ],
+   "M": [
+    "Вокалоиды на других языках",
+    "Ищет песни за пределами японской сцены. Вперемешку звучат Ло Тяньи на китайском, SeeU на корейском, MAIKA на испанском и AVANNA на английском. Попросишь перевод, даст ссылку. Попросишь перевести самому, даст ту же ссылку ещё раз.",
+    "В караоке выбрал песню, которую наизусть знает по-испански. После вступления на экране японский текст. «Пропустить?» «Нет, я справлюсь». Спел целиком по-испански. С экраном совпало два слова. «Oh yeah».",
+    "В чате выбирают десять любимых песен вокалоидов. Трижды переключил раскладку, вписал десять названий. В личку пришло «Прости, забыли уточнить, только на японском».",
+    "MAIKA на испанском перестаёт быть вокалоидом?",
+    "До ночи спорят, определять язык песни по банку голоса, по словам или по тому, что реально спели в караоке.",
+    "За столом четыре языка. На «Oh yeah» все вступают вместе."
+   ],
+   "N": [
+    "Фанат всех синтезаторов пения",
+    "Кроме VOCALOID слушает UTAU, Synthesizer V и CeVIO. Любит Тэто Касанэ, KAFU, Stardust и Тифую Ханакуму. Сменят движок, продолжит слушать.",
+    "Два кавера с разной настройкой Тэто. Один хрипит, как старый радиоприёмник, в другом дыхание щекочет ухо. Любит оба. Кто-то сказал, что новая версия окончательно заменит старую. В тот же вечер нарезал сорок минут лучших моментов старой.",
+    "Админ попросил разбить плейлист на категории. Получил песни с подписями, где указан банк, движок и настройщик. «Я просил разделить китайские и японские».",
+    "Мне нравится этот голос.",
+    "Почему обязательно VOCALOID?",
+    "А UTAU вы к вокалоидам относите?",
+    "Последнего вопроса хватит на три дня войны определений.",
+    "На два уха четыре движка. Терминология подождёт."
+   ],
+   "O": [
+    "Фанат продюсера",
+    "Любит самого автора и его стиль. Пусть поют Мику, GUMI, KAFU, Тэто или потом сам автор. Покупает диски, знает ранние работы и псевдонимы.",
+    "Через восемь тактов объявляет «По басу слышно, это он». Открывает описание. С композитором и аранжировщиком промахнулся. В самом конце титров бас и вправду сыграл тот самый. [[O]] засчитывает себе полную победу.",
+    "Каждый новый проект любимого автора отмечает прослушиванием дебюта. Новичок спросил, где найти. После долгих поисков вручил снятый с продажи диск и поинтересовался, остался ли дома привод.",
+    "Кто поёт, неважно.",
+    "Я слушаю композицию.",
+    "Люблю и раннего Кэнси Ёнэдзу.",
+    "[[K]] считает, что [[O]] неверен Мику. [[O]] считает, что [[K]] не разбирается в музыке.",
+    "Автор сменил певца, псевдоним и аватар. Тебя не сменил."
+   ],
+   "P": [
+    "Поборник оригиналов",
+    "Свято чтит исходную песню, первого исполнителя, дату публикации и подпись автора. Мгновенно возникает под комментарием «Кавер лучше оригинала». Принять кавер за оригинал — смертный грех.",
+    "В закладках папка «Когда опять спросят». Оригинал, разрешённый перезалив, авторская перепевка, китайские субтитры одной песни. Прямые ссылки на комментарии со ссорами в комплекте.",
+    "Под оригиналом восемь лет назад какой-то дурак со стандартным аватаром спросил, почему звучит хуже живой версии. Уже собрался ответить, как справа от комментария заметил кнопку «Удалить».",
+    "Ссылка на оригинал где?",
+    "Уважайте автора.",
+    "Песня вышла в 2012-м. Как она стала песней 2024-го?",
+    "Терпеть не может [[D]] и [[E]]. Хотя последних находок [[B]] сам мог и не слышать.",
+    "Ссылку на оригинал ты даёшь быстрее, чем новичок допечатает «а что за трек»."
+   ],
+   "Q": [
+    "Фанат утаитэ",
+    "Пришёл через утаттэмита, кавер-альбомы и живых исполнителей. Различает тембры, приёмы, дуэты и даже концертные записи разных лет. Песни любит, к синтезу не всегда привык.",
+    "Собрал семнадцать версий песни. Просишь архив. Тебе где на два тона ниже, где вдвоём или где один вступил на полдоли раньше, а второй за спиной так хохочет, что петь не может?",
+    "Любимая версия в отрывке стрима. Сначала настройка микрофона, потом спасибо за донаты, между ними четыре строчки. Вышел официальный кавер. В комментариях просит полную версию тех четырёх строчек.",
+    "Человек эту песню поёт лучше.",
+    "К электронному голосу оригинала всё не привыкну.",
+    "[[P]] печатает…\n[[K]] печатает…\n[[N]] печатает…\nАдмин печатает…",
+    "Тот смешок, ради которого ты сохранил запись, в релизе вырезали."
+   ],
+   "R": [
+    "Настоящий настройщик вокала и продюсер",
+    "Редактор VOCALOID действительно установлен. Фонемы, параметры, дыхание, динамика, сведение, мастеринг и аранжировка. Пока спорят, любит ли Мику кого-то, выясняет, почему она проглотила слоги.",
+    "В два ночи за стеной девушка повторяет «Вернись, вернись, вернись». За завтраком родные наконец спросили, не поссорились ли они. Говорит, «вер» никак не получалось.",
+    "Утром прислал две версии, какая естественнее? Победа со счётом семнадцать к трём. Проверил историю экспорта. Дважды прислал один файл.",
+    "Есть VSQX?",
+    "Не слишком резко звучит согласный?",
+    "Кто умеет сводить?",
+    "Кто-нибудь запишет гитару?",
+    "В теории воплощает саму идею клуба музыки VOCALOID. На деле молчит больше всех, ему нечего добавить к местным спорам.",
+    "Чат ждёт песню, ты ждёшь, когда сдастся один согласный."
+   ],
+   "S": [
+    "Аудиофил",
+    "Покупает винил, CD, альбомы высокого разрешения, плееры, наушники, акустику и ЦАПы. Фанатично требователен к динамике мастера, слоям аранжировки, сцене и записи. В залах автоматов слушать музыку не может.",
+    "В магазине наушников ставит старый полутораминутный трек. Продавец нервничает. На втором куплете слева трещит. [[S]] доволен. «Точно, в исходнике тоже есть. В прошлой паре не слышал».",
+    "Под закрытие выбрал самые точные. Дома сразу открыл эквалайзер и прибрал тот самый треск, который искал полдня.",
+    "Вы что, слушаете это через динамик телефона?",
+    "В этой версии перебор с компрессией.",
+    "Концерт и студия — разные вещи.",
+    "[[H]] достаёт блютус-наушники.\n[[S]] уходит.",
+    "Прочие пришли слушать музыку, ты пришёл подавить шум самого громкого кондиционера в зале."
+   ],
+   "T": [
+    "Фанат художников и пейрингов",
+    "Свой на Pixiv, X, LOFTER и AO3. Следит за отношениями героев, фанатскими работами, заказами и пейрингами. Виртуальных певцов каждый волен трактовать как хочет.",
+    "Жалуются, что по редкой паре год ни крошки. [[T]] просит подождать. Завтра девять рисунков. На трёх встречаются, на трёх расстаются, на трёх встречаются в прошлой жизни. К вечеру все четыре фаната разбились на два лагеря.",
+    "[[D]] спрашивает, они хоть словом в каноне перекинулись? [[T]] вписывает в облачко «Привет». Теперь да.",
+    "Зачем вам подтверждение в каноне?",
+    "Потому что хочу нарисовать.",
+    "Нет контента, сделаю сам.",
+    "Всю кухню редкого пейринга кормишь ты один."
+   ],
+   "U": [
+    "Экономист по мерчу",
+    "Знает цены на значки, акрил, сикиси, бонусы, хаппи, фигурки и кукол. Навскидку назовёт исходную цену, вторичку, наценку и насколько с утра подешевел твой вчерашний значок.",
+    "С ходу называет три цены. Официальную, последнюю сделку и сколько сказал родителям. А вот траты за два года не назовёт. Таблица есть, протянуть формулу суммы до конца страшно.",
+    "Каждая совместная закупка последняя. В день рассылки клянётся над пузырчатой плёнкой больше никогда никому ничего не фасовать, а на новом анонсе уже обвёл две вещи себе.",
+    "Кто заберёт эту Мику?",
+    "KAITO оставляю себе.",
+    "Можно вскладчину, но лотом.",
+    "Международную доставку доплатим по прибытии.",
+    "Переиздали?! Вот же чёрт.",
+    "Ценник, сделка, отчёт семье. Три разных бухгалтерии."
+   ],
+   "V": [
+    "Концертный заводила",
+    "Вехи года — Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, встречи и показы. Разбирается в розыгрышах билетов, категориях мест, выездах, светящихся палочках, хаппи и кричалках.",
+    "За полгода изучает выходы, по плану назовёт, какая колонна закроет какой экран. Где сидел в прошлый раз? На чёрном фото показывает три огонька слева внизу. «Всё наши».",
+    "На выходе голос сел. Дюжина людей жестами выбирает, где поужинать. Через дорогу кто-то напел вступление. Тот, кто не мог выговорить название блюда, прокричал всю партию поддержки через две полосы.",
+    "На какой концерт в этом году?",
+    "Билет SS выпал?",
+    "У кого лишний билет?",
+    "Где ночуем?",
+    "Кто после концерта за шаурмой?",
+    "В телефоне сплошные фото с друзьями у входа. Для [[A]] это сплошная коммерция. [[V]] удивляется, как [[A]] строит в сети ветерана, никуда не выезжая.",
+    "Билетов ещё нет в продаже, столик после концерта уже забронирован."
+   ],
+   "W": [
+    "Косплей, итася, фото и куклы",
+    "Воплощает героев в жизни. Костюм Мику, парик, камера, машина с аниме-оклейкой или кукла DD с отдельным гардеробом и аксессуарами. Суммы способны потрясти простого слушателя.",
+    "Фотограф просит пять сантиметров влево. Шагает косплеер, за ним папа куклы с дочкой. Владелец итася понуро идёт за ключами. Оказалось, мешал человек, который внизу поддерживал хвостики.",
+    "Снимали до темноты, получили за девятьсот исходников. Назавтра чат разнёс случайный снимок прохожего. Пять Мику Хацунэ в ряд у магазинчика ждут одну микроволновку.",
+    "Цвет парика не тот.",
+    "На площадку можно заехать?",
+    "Отражатель кто-то взял?",
+    "Ветер дочке причёску растрепал.",
+    "Как и [[R]], создаёт что-то на деле. Правда, результаты у них совсем разные.",
+    "Двести портретов дочки, а вместе так и не снялись."
+   ],
+   "X": [
+    "Техноархеолог и хранитель игр",
+    "Изучает программы и игры без поддержки, серверов или продажи. Старые редакторы VOCALOID, аркадная Project DIVA, Miku Flick, приложения для старых iOS, форматы моделей и ресурсов.",
+    "Вспомнишь игру детства, где тыкали по словам, он спросит версию ОС, цвет значка и были ли цифры в названии. Думаешь, подскажет название? Уже роется в ящике за зарядкой.",
+    "Прислал заставку. Все хлопают. Он просит рано не радоваться. В прошлый раз до этого экрана тоже добрался он же. Судя по дате, семь лет назад.",
+    "Под 64 бита есть?",
+    "У кого остался установщик?",
+    "Старый сервер закрыли?",
+    "На Apple Silicon перенесём?",
+    "Думаю, с ИИ можно восстановить.",
+    "С [[G]] и [[R]] есть о чём поговорить.",
+    "Сервер на пенсии, меню выбора песен у тебя ещё работает."
+   ],
+   "Y": [
+    "Фанат Crypton и Хироюки Ито",
+    "Назубок знает историю Crypton Future Media, бизнес-модель, лицензии, сообщество авторов и выступления руководства за все годы.",
+    "На вопрос, во сколько в пятницу стартуют продажи билетов, скидывает полуторачасовую отраслевую лекцию. Особенно важна вторая половина. Нет китайских субтитров? [[Y]] тут же шлёт четыре экрана своего перевода на слух.",
+    "Пошли с [[K]] на выставку. [[K]] десять минут на корточках выбирал ракурс у ростовой фигуры. [[Y]] рядом переснял весь стенд истории компании. Оба вернулись со словами «Наконец увидел кумира».",
+    "Ты совсем не знаешь Crypton.",
+    "Знаешь, сколько Ито сделал для авторов?",
+    "Нам стоит перенять подход Crypton к развитию.",
+    "Советую внимательно перечитать то интервью.",
+    "[[K]] говорит «Я, блин, люблю Мику Хацунэ, при чём тут Хироюки Ито?»\n\n[[Y]] собирается издать «Избранные труды Хироюки Ито».",
+    "Другие собирают лимитки, ты собираешь оригиналы интервью директора."
+   ],
+   "Z": [
+    "Блюститель чистоты фандома",
+    "Может не сочинять, не настраивать голоса, не рисовать, не играть и не иметь лицензии на программу. Зато точно знает, кто вправе любить VOCALOID. Изучает стаж, редкости, оригиналы и чистоту культуры.",
+    "Новичок назвал три песни. Фу, все в Зале славы. Просит редкостей. Любимую выдавать нельзя, слишком многие узнают. Нашёл сам? «Откуда про неё знаешь?»",
+    "Страшнее всего раскопать его комментарии десятилетней давности. Со стандартной аватаркой трижды подряд просил название песни под популярным кавером. В последний раз с вереницей рыдающих рожиц.",
+    "Даже этого не знаешь?",
+    "С какого года слушаешь?",
+    "Сейчас любой назовёт себя фанатом.",
+    "Вот такие, как вы, и погубили вокалоидов.",
+    "[[Z]] встречается почти в любой группе от [[A]] до [[Y]].\n\nКроме [[F]].\n[[F]] пока не понял, что происходит.",
+    "Твои вопросы на вход такие сложные, что ты уже в третий раз отклонил собственный второй аккаунт."
+   ],
+   "AA": [
+    "Архивариус",
+    "Хранит удалённые публикации, редкие CD, старые клипы, блоги авторов, скрины сайтов и концерты. Кто-то прислал скрин из двух мутных пятен. Помнит ли кто эту песню?",
+    "Папка «Временное» старше части чата. Скажет «поищу», и ясно, что спать сегодня не придётся. Ещё найдутся другая версия, демо и заменённая обложка.",
+    "Раз спросил, есть ли у кого старый рисунок. Чат замер. «У меня справа вверху курсор, хочу чистую копию». Все выдохнули.",
+    "Оригинал или исправленную?",
+    "Есть ещё версия, что провисела на Niconico два часа.",
+    "Поищу на диске.",
+    "Чат встаёт в знак уважения.",
+    "Даже хранители архивов за копиями идут к тебе."
+   ],
+   "AB": [
+    "Организатор платных мероприятий",
+    "У него ждут всех от [[A]] до [[Z]]. С билетом.",
+    "По фото площадки обсуждают свет. Он считает розетки. Единогласно решили вход бесплатный, бонусы и напитки всем, пригласить звёзд. Новый опрос от него. Кто из проголосовавших платит?",
+    "Главное, говорит, атмосфера. За полчаса до открытия самый тревожный звонок от друга, который отвечает за атмосферу. Стоит в канцтоварах. Двусторонний скотч брать узкий или широкий?",
+    "Хватит спорить.",
+    "Сегодня последний день льготных билетов.",
+    "Будет эксклюзивный мерч.",
+    "Есть знакомые на площадке?",
+    "Спросишь, любит он Мику или PJSK.\n«Обоих».\n\nСпросишь, выиграл или проиграл. Он ответит «Я заработал».",
+    "Оба враждующих лагеря уже в списке купивших билеты по ранней цене."
+   ],
+   "AC": [
+    "Политик фандома",
+    "Любит заводить чаты, назначать админов, выпускать заявления и мирить фракции. Ты только узнал о ссоре, он уже собрал админский чат специально для неё.",
+    "Свой чат создал потому, что в прошлом слишком много правил. Через полгода опубликовал новую редакцию правил. В приложении разъяснения, как правильно понимать предыдущую редакцию.",
+    "За семнадцать, против шестнадцать. Спросили, как быть с остальными четырьмя сотнями. Заменил в заявлении «все участники» на «широкие круги участников» и разослал.",
+    "Товарищи, надо сплотиться.",
+    "Админы, согласуйте позицию.",
+    "Не ведитесь на провокации.",
+    "Успех мероприятия обеспечило ваше доверие ко мне.",
+    "Чтобы сократить число чатов, ты завёл координационный чат."
+   ],
+   "AD": [
+    "Любитель попкорна",
+    "Всего понемногу слушает, во всём чуть-чуть разбирается. Любимое дело — смотреть, как спорят все вышеперечисленные. Едва спор утихает, приносит скрин из соседнего чата.",
+    "Когда двое пожелали друг другу спокойной ночи, добавляет «А, так вы вообще о разном говорили». Через десять минут оба снова в сети. Он откидывается в кресле и ставит телефон на зарядку.",
+    "Админ пытался выяснить, кто слил скрины. Сверил время и края обрезки каждого. Чем больше сверял, тем тише становился. В итоге поменял цвет своих сообщений.",
+    "У соседей сказали, это у вас пиратка.",
+    "Я ни на что не намекаю.",
+    "Просто переслал.",
+    "А чего ещё не ругаются?",
+    "Пока стороны жали руки, твой скрин уже отыграл первый тайм у соседей."
+   ],
+   "AE": [
+    "Просто слушатель",
+    "Слушает, что нравится. Ни к кому из перечисленных не примыкал. Услышал в магазине красивую песню, дома вступил в чат фанатов и отправил запись.",
+    "Делит песни на велосипедные, для мытья посуды и перед сном. Месяц крутил шестиминутную песню. От дома до метро ровно шесть минут, на красный успеваешь дослушать финал.",
+    "Стеснялся, вдруг вопрос глупый. За пять секунд ответили восемь человек. Аж тепло стало, какие люди хорошие. Вернулся после мытья посуды. Админ уже собирал доказательства переписки с обеих сторон.",
+    "Подскажите, как называется песня, которую я прислал?",
+    "Прошло три часа. В чате 729 новых сообщений.",
+    "Ты всего лишь спросил название песни. Как успели сменить владельца чата?"
+   ],
+   "end0": [
+    "спорят, какая эпоха вокалоидов лучше."
+   ],
+   "end1": [
+    "спорят, погубила ли PJSK Мику."
+   ],
+   "end2": [
+    "спорят, кого из героев обделили."
+   ],
+   "end3": [
+    "спорят об оригиналах и каверах."
+   ],
+   "end4": [
+    "ругают SEGA."
+   ],
+   "end5": [
+    "выложил скрин с результатом 100,5000 %."
+   ],
+   "end6": [
+    "ищет звукорежиссёра для сведения."
+   ],
+   "end7": [
+    "сомневается в качестве записи."
+   ],
+   "end8": [
+    "заблокировали друг друга из-за пейринга."
+   ],
+   "end9": [
+    "требует доплатить за заказы."
+   ],
+   "end10": [
+    "организует общий ужин."
+   ],
+   "end11": [
+    "выложил фото своей итася."
+   ],
+   "end12": [
+    "ищет старую версию клиента."
+   ],
+   "end13": [
+    "выложил интервью Хироюки Ито."
+   ],
+   "end14": [
+    "проверяет, в каком году [[AE]] попал в фандом."
+   ],
+   "end15": [
+    "продаёт билеты."
+   ],
+   "end16": [
+    "запретил всем писать в чат."
+   ],
+   "end17": [
+    "переслал переписку семи соседним чатам."
+   ],
+   "topic0": [
+    "Музыка для звонка",
+    "Школьное радио просит выбрать песню вокалоидов на перемену. Есть 30 секунд. Кидайте названия, лучше с таймкодом.",
+    "С радио ответили «Поздно, наше проверочное „раз-раз-раз“ уже слышала вся школа»."
+   ],
+   "say0A": [
+    "«Melt» с начала. Если на вступлении учитель запоёт, буду знать, на каком сайте он раньше сидел."
+   ],
+   "say0B": [
+    "Там, где Тэто просит помощи в «Mesmerizer». Подставим лицо классного, заглядывающего с задней двери. Кадры у меня."
+   ],
+   "say0C": [
+    "«Rabbit Hole». С какой секунды, надо показать по видео."
+   ],
+   "say0D": [
+    "«Lower» в исполнении Мидзуки и Эны. Дайте пять минут объяснить, почему именно с этого места."
+   ],
+   "say0E": [
+    "Можно с луком. У кого есть запись без примешанного телефонного звонка?"
+   ],
+   "say0F": [
+    "Вчерашний песенный стрим, два часа семь минут. Посреди песни мама зовёт её есть. Идеально на обед."
+   ],
+   "say0G": [
+    "«PoPiPo» с начала. Посмотрим, кто ещё сможет спуститься по лестнице по прямой."
+   ],
+   "say0H": [
+    "Последние 30 секунд «Исчезновения Мику Хацунэ». Ещё до конца звонка придётся заменить все парты."
+   ],
+   "say0I": [
+    "Пишите версии. В прошлом году выбрали дуэт с Мику, а радио вырезало ровно те 30 секунд, где она молчит."
+   ],
+   "say0J": [
+    "В «Hitorinbo Envy» даже с закрытыми глазами знаю, где сейчас играю. Стоп, в полной ещё кусок есть?"
+   ],
+   "say0K": [
+    "«World is Mine». Пусть вся школа восемь раз в день слышит, кто тут принцесса номер один."
+   ],
+   "say0L": [
+    "На обед «Sweet Magic». Дайте Рин допеть. В прошлый раз перешли на меню столовой, даже складно получилось."
+   ],
+   "say0M": [
+    "Корейскую песню SeeU, 30 секунд с начала припева. Услышите второй куплет, звонок сломался."
+   ],
+   "say0N": [
+    "Можно «Ochame Kinou» Тэто? Если нет, спрошу у соседей на радио, нужны ли им люди."
+   ],
+   "say0O": [
+    "«Матрёшка». И верните в бланк графу «Композитор». Кто её стёр?"
+   ],
+   "say0P": [
+    "Кто опять вписал Мику Хацунэ первой исполнительницей «KING»?"
+   ],
+   "say0Q": [
+    "Кавер на «Roki», где они друг на друга орут. Завуч решит, что забыл выключить микрофон."
+   ],
+   "say0R": [
+    "Пришлите, добавлю разрешение в конце. Прошлый звонок оборвался на доминантсептаккорде. Весь урок в себя приходил."
+   ],
+   "say0S": [
+    "Сначала почините динамик на третьем этаже восточного корпуса. Слушал «Расплав активной зоны», думал, реально рвануло."
+   ],
+   "say0T": [
+    "Дуэт из «magnet». Вы займитесь звонком, я рисую плакат о наборе на радио."
+   ],
+   "say0U": [
+    "Сфоткайте бланк до сдачи. Хочу глянуть, как Мику смотрится под школьным гербом. Могут выйти значки-лимитки."
+   ],
+   "say0V": [
+    "«39». Распахнём окна на стадион и будем перекрикиваться с разных этажей."
+   ],
+   "say0W": [
+    "«Tell Your World» после последнего урока каждую пятницу, можно? Полсеместра жду, чтобы снять под неё тачку у ворот."
+   ],
+   "say0X": [
+    "Видел компьютер на радио. Хватит MP3. Не копируйте туда установщик всей ритм-игры."
+   ],
+   "say0Y": [
+    "Реклама с «Tell Your World» тоже короткая. Пусть радио заодно расскажет о творческом замысле."
+   ],
+   "say0Z": [
+    "Есть подходящая. Но если её услышат две тысячи человек, чем я потом буду делиться как редкостью?"
+   ],
+   "say0AA": [
+    "Целый семестр ставили «Black★Rock Shooter». У меня есть версия, где физрук командует строиться."
+   ],
+   "say0AB": [
+    "Все 30 секунд наши? В первых пяти есть местечко объявить, где купить билеты на встречу в выходные?"
+   ],
+   "say0AC": [
+    "Сначала выберем фон для голосования. Столько кандидатов, на оглашение голосов уйдёт два урока."
+   ],
+   "say0AD": [
+    "Переслал соседям «только 30 секунд». Уже гадают, какого продюсера запретила школа."
+   ],
+   "say0AE": [
+    "А можно и звонок на урок сменить? От моей любимой песни уже мутит."
+   ],
+   "topic1": [
+    "Дополнительный концерт",
+    "Официально добавили субботний вечер! Продажи через пять минут. Кто со мной?",
+    "Через пять минут чат «В субботу вместе на Мику» стал чатом «В субботу вместе фоткаемся у входа»."
+   ],
+   "say1A": [
+    "А во время отсчёта перед началом можно пустить бегущий комментарий? Хочу написать «Сейчас будет мясо»."
+   ],
+   "say1B": [
+    "Можно с другом, который полных версий не слышал? Друг — я."
+   ],
+   "say1C": [
+    "Иду. Давно подписан на художника афиши. Как нашёл, при встрече не спрашивайте."
+   ],
+   "say1D": [
+    "На билетах таинственный гость, в углу афиши треугольник. Вдруг вся группа «25-й час»?"
+   ],
+   "say1E": [
+    "Если она в субботу вечером здесь, как она одновременно в соседнем городе? Где настоящая?"
+   ],
+   "say1F": [
+    "За пять минут успею продлить платную подписку? Почему про предпродажу для подписчиков ни слова?"
+   ],
+   "say1G": [
+    "Под «Ura-Omote Lovers» руки тянутся к кнопкам. Есть место, где локтями никого не задену?"
+   ],
+   "say1H": [
+    "В зале рядом одна maimai. Кто ещё раз скинет в чат автоматов время окончания, будет иметь дело со мной."
+   ],
+   "say1I": [
+    "В прошлый раз обещали всех шестерых. Вместе с поклоном моя любимица на сцене была четыре минуты восемь секунд."
+   ],
+   "say1J": [
+    "Иду. После концерта до конца ивента двенадцать минут. У какого выхода раньше ловит сеть?"
+   ],
+   "say1K": [
+    "Кто поменяется? Хочу туда, куда Мику может дотянуться левым хвостом."
+   ],
+   "say1L": [
+    "В этот раз зовём MEIKO вместе. Тогда только после крика понял, что все пятеро вокруг — моё эхо."
+   ],
+   "say1M": [
+    "Я с вами! Если бис на испанском, толкните. В прошлый раз во всю глотку пел корейскую версию."
+   ],
+   "say1N": [
+    "Друг спросил, будет ли Тэто. Я ещё печатаю объяснение. Вы ведь ещё не оплатили?"
+   ],
+   "say1O": [
+    "Обещал этому продюсеру прийти, когда его песню сыграют на большой сцене. О ценах он тогда умолчал."
+   ],
+   "say1P": [
+    "Спросили про песню из трейлера. Дал ссылку на оригинал. В очереди передо мной прибавилось семь человек."
+   ],
+   "say1Q": [
+    "В прошлый раз сосед так классно пел. В каком он секторе? Хочу послушать ещё."
+   ],
+   "say1R": [
+    "Иду. В прошлый раз на четыре такта отдельно вывели гитару, которую никак не мог подобрать на слух."
+   ],
+   "say1S": [
+    "Мне прямо перед пультом. Делите первый ряд сами. В прошлый раз всю ударную установку слушал левым ухом."
+   ],
+   "say1T": [
+    "Сделал парные подарки. Каждому по половинке, надо меняться. В прошлый раз свёл так две пары. Соседей по номеру."
+   ],
+   "say1U": [
+    "Кто со мной за мерчем? Нужен человек, который зажмёт мне рот до слов «целую коробку»."
+   ],
+   "say1V": [
+    "Машину заказал, гостиницу и ресторан забронировал. Осталась мелочь. Право войти."
+   ],
+   "say1W": [
+    "Двоих подвезу. Спереди пассажирка с длинными волосами. Я про куклу. Вы оба назад."
+   ],
+   "say1X": [
+    "Как вы уже в очереди? Я ещё освобождаю место под обновление на старом телефоне, куда приходит код."
+   ],
+   "say1Y": [
+    "В тот же день встреча с продюсерами. Займите мне первый ряд, на концерт я сам добегу."
+   ],
+   "say1Z": [
+    "Ещё билетов нет, а новички уже про кричалки спрашивают? Скину файл, начните с оглавления. Текста многовато."
+   ],
+   "say1AA": [
+    "На старой схеме обвёл ряды за колонной. Погодите, а почему теперь сама колонна в VIP?"
+   ],
+   "say1AB": [
+    "Кто знает место на сорок человек рядом? С билетами на концерт, без билетов ко мне на разбор полётов."
+   ],
+   "say1AC": [
+    "Кто идёт, пишите 1, без билета 2. Без голосовых. Восемь секунд визга я только что записал как восемь человек."
+   ],
+   "say1AD": [
+    "Одни сулят провал, другие аншлаг за три секунды. Позову обоих админов, вы пока берите билеты."
+   ],
+   "say1AE": [
+    "Выбираю место, ты в каком секторе? Почему у меня всё серое?"
+   ],
+   "topic2": [
+    "Новая аватарка чата",
+    "Вечером меняем аватарку. Условие одно. Даже в крошечном кружке должно быть ясно, что чат про вокалоидов.",
+    "Админ поставил картинку. Через две минуты первая заявка. «Подскажите, покупаете мерч третьего поколения?»"
+   ],
+   "say2A": [
+    "Гифку с луком. Я восстановил исходное качество. Кто опять повысил чёткость нейросетью?"
+   ],
+   "say2B": [
+    "Сложил по пол-лица Мику и Тэто. Почему чем дольше смотрю, тем сильнее кажется, что она просит о помощи?"
+   ],
+   "say2C": [
+    "Есть одна с отличной композицией. Обрежу до плеч. В общий чат оригинал не пойдёт."
+   ],
+   "say2D": [
+    "Голосую за Мику из Пустого SEKAI. Можно в опросе больше не писать «та белая»?"
+   ],
+   "say2E": [
+    "Просто лук? А, тогда как у мамы в чате закупки овощей."
+   ],
+   "say2F": [
+    "Сколько у вас вообще поколений в агентстве? Почему у всех разные дебютные фото?"
+   ],
+   "say2G": [
+    "Экран паузы Project DIVA. Слева сверху SAFE, чтобы при каждом взгляде пульс подскакивал."
+   ],
+   "say2H": [
+    "Круг, в центре название песни, снаружи восемь кнопок. Чёрт, почему опять нарисовал maimai?"
+   ],
+   "say2I": [
+    "Проверил. От Лена Кагаминэ на общем фото в круг попадает один хохолок. Засчитаем появление?"
+   ],
+   "say2J": [
+    "Можно как титул ивента? Напишем ТОП-32, хватит всем."
+   ],
+   "say2K": [
+    "У меня шесть вариантов, голосуем демократично. Отличаются в основном тем, какой глаз Мику открыт."
+   ],
+   "say2L": [
+    "Договорились по очереди. Почему моему любимцу в прошлом году февраль достался и в этом тоже?"
+   ],
+   "say2M": [
+    "Ло Тяньи и SeeU с одним микрофоном. Уменьшил. Две чёлки и микрофон."
+   ],
+   "say2N": [
+    "Собрал всех синтезированных певцов. Почему после загрузки похоже на тарелку цветного кунжута?"
+   ],
+   "say2O": [
+    "Обложку альбома? За десять лет только сейчас понял, что луна там — дырка в диске."
+   ],
+   "say2P": [
+    "Кто автор? Прошёл пять слоёв водяных знаков. Последний ведёт на наше прошлое объявление о смене аватарки."
+   ],
+   "say2Q": [
+    "Предложил обложку кавера «KING». Почему у всех разные люди на одном стуле?"
+   ],
+   "say2R": [
+    "Настроил «Всем привет» так, что график высоты получился смайликом. Картинку берите, звук не включайте."
+   ],
+   "say2S": [
+    "Винил. И так круглый. Попробовал тёмную тему, чат исчез."
+   ],
+   "say2T": [
+    "Готово. Чтобы обеих не обрезало, им пришлось так прижаться. Специально? Да."
+   ],
+   "say2U": [
+    "Не сжимайте, круг идеален для значка 58 мм. Кто уже просит отдельно девушку слева?"
+   ],
+   "say2V": [
+    "Общее фото после концерта. Приблизьте зелёное море. Палочка, где забыли сменить батарейки, моя."
+   ],
+   "say2W": [
+    "Десять минут, переставлю машину. На уменьшенной фотке видно только меня с камерой на корточках в зеркале."
+   ],
+   "say2X": [
+    "Старый значок программы узнаётся даже в 16 на 16. Сейчас найду просмотрщик, который ещё читает этот формат."
+   ],
+   "say2Y": [
+    "А первый эскиз? Нашёл интервью с объяснением двух хвостов. Закрепите в объявлениях в двух частях."
+   ],
+   "say2Z": [
+    "Слишком узнаваемо, набежит кто попало. Может, лепесток из «Сэмбондзакуры»? Вход тем, кто назовёт секунду."
+   ],
+   "say2AA": [
+    "Все аватарки по годам у меня. В папке «На этот раз точно последняя» ещё девятнадцать."
+   ],
+   "say2AB": [
+    "Свободный низ круга оставим спонсору? Всего три слова, «Купить билеты здесь»."
+   ],
+   "say2AC": [
+    "Просьба объединить три самых популярных эскиза. Никто не выиграет, не придётся выпускать три заявления."
+   ],
+   "say2AD": [
+    "Пока не оглашай результаты. Я только что лично поздравил с первым местом троих художников."
+   ],
+   "say2AE": [
+    "Переименовал у себя в «Где песни». Теперь хоть что ставьте, найду."
+   ],
+   "q0": [
+    "Друг прислал запись на пятнадцать секунд, спрашивает, знаешь ли песню. Твой ответ?",
+    "Да! Там ещё «сыра дай»!",
+    "Погоди, сразу после этого Тэто поворачивает голову.",
+    "По напеву не помню. Дай по столу постучать.",
+    "Старенькая. Уже вижу бегущие комментарии.",
+    "С какого песенного стрима? Дай таймкод."
+   ],
+   "q1": [
+    "Вышел официальный праздничный арт со всеми. Уже приближаешь. Что ищешь?",
+    "Художника. Сменил аккаунт, а колени рисует так же.",
+    "Где KAITO? А, под меню «Сохранить картинку».",
+    "На них опять парные браслеты с прошлого ивента!",
+    "Центр. Мику чуть левее, чем в прошлом году?",
+    "Свободное место, дорисую пару любимице."
+   ],
+   "q2": [
+    "Очередь у концертного зала завернула за три угла. Чем занят?",
+    "Спрашиваю, сколько стендов войдёт на пустырь.",
+    "Причёсываю дочку. Ветер поднял парик выше её роста.",
+    "Слушаю саундчек. У меня на месте будут одни басы?",
+    "Узнаю, когда кто придёт, бронирую столик на вечер.",
+    "Меняюсь значками с соседом. Одного не хватает.",
+    "Спрашиваю, продадут ли старое хаппи и остался ли корешок билета."
+   ],
+   "q3": [
+    "По дороге снова попалось пять версий одной песни. Какую оставишь?",
+    "Авторскую перепевку. Хватило ему своих пауз на вдох?",
+    "Первую. Моя остановка.",
+    "Испанскую версию MAIKA. Даже под японскую пою эти слова.",
+    "Где утаитэ рассмеялся на втором куплете. На альбоме вырезали.",
+    "Эстафету четырёх голосов. Гадаю, кто держал последнюю ноту.",
+    "Склейку maimai и PJSK. Пальцы знают, где менять карту."
+   ],
+   "q4": [
+    "Нашёл компьютер десятилетней давности. Что первым делом?",
+    "Проверю, остался ли клип, удалённый через два часа.",
+    "Найду в чате, кто обещал игре полгода жизни.",
+    "Открою недоделанный проект. Да, опять этот согласный.",
+    "Попробую выйти в выбор песен старого клиента.",
+    "Верну сохранение DIVA. Три дня подбирал модули!",
+    "Отсканирую купленные вчера старые билеты, разложу по годам концертов."
+   ],
+   "q5": [
+    "Админ проснулся, в чате 729 сообщений. Какое твоё?",
+    "Пока не выходите, создам чат админов.",
+    "Сколько сейчас надо для топ-1000?",
+    "Не обрезайте цитату. Нашёл то интервью Ито.",
+    "Вот оригинал. Поправьте «оригинального исполнителя» в названии.",
+    "Просчитался, дописал бэк-вокал Мику в таблицу."
+   ],
+   "q6": [
+    "Сосед за столом тоже любит Мику. Что скажешь?",
+    "Тоже ждёшь новую игру SEGA?",
+    "Шестьсот её сольных рисунков хватит на выставку?",
+    "Что хорошего недавно слушал?",
+    "С какого года? Погоди, дальше ещё два вопроса.",
+    "Наверняка видел, как она танцует с Тэто!",
+    "Угадай, какого года мой костюм."
+   ],
+   "q7": [
+    "Чат выпускает фанатский CD. Нужен ещё человек. Что возьмёшь?",
+    "Съёмку обложки. Машина есть, кто подержит отражатель?",
+    "Дайте послушать дорожки до сведения. Одну строчку перенастрою.",
+    "Заказ песни. Слушаю автора ещё с прошлого псевдонима.",
+    "Распишу цены бонусов. Кому сикиси?",
+    "Принесу три пары наушников. Громкость заранее выровняю."
+   ],
+   "q8": [
+    "В чате крик «ОЖИЛО!!!». Что надеешься увидеть?",
+    "Любимый стример вернулся. Стоп, это какой чат?",
+    "Заработала старая ритм-игра, даже установщика уже не найти.",
+    "Автор, которого слушал на Niconico, вдруг выпустил песню.",
+    "Снова открыли лимитный баннер, который дважды пропустил.",
+    "Утаитэ, давно не певшие дуэтом, снова спели вместе."
+   ],
+   "q9": [
+    "В анкете встречи на выходных есть «Другие пожелания». Что впишешь?",
+    "Можно MEIKO хотя бы одно целое соло?",
+    "До автоматов далеко? К концу встречи моя очередь подойдёт.",
+    "Хочу обменяться книгами. Можно стенды по соседству?",
+    "Кто разделит номер? Беру два комплекта палочек.",
+    "Нарисую бесплатные открытки. У кого две ручки?",
+    "На фото поставьте меня в ряд ветеранов."
+   ],
+   "q10": [
+    "Владелец чата передал тебе микрофон. Что слушаем следующим?",
+    "«Сэмбондзакуру». Тут все подпоют.",
+    "Можно ту же в версии Virtual Singer?",
+    "Секунду, нашёл самую первую публикацию.",
+    "Где припев на четырёх языках! Корейскую часть мне.",
+    "Можно UTAU? Решим сразу, чтобы не спорить три дня."
+   ],
+   "q11": [
+    "Владелец распускает чат. Что успеешь в последнюю секунду?",
+    "Последний скрин. Семь чатов ждут финала.",
+    "Скопирую файлы. Запасная ссылка в закрепе тоже требует запасной.",
+    "Дошлю интервью о лицензиях Crypton.",
+    "Спрошу напоследок, кто завтра утром подхватит гонку за топом.",
+    "Создам чат только для знатоков вокалоидов. Вопросы на вход готовы."
+   ],
+   "AF": [
+    "Новичок с покупным стажем",
+    "В фандоме три месяца, в шкафу сорок лет стажа. Выложил состояние за красное хаппи «Большой красный халат» с MIKU EXPO 2019 ASIA. Каждого новичка спрашивает, в каком тот тогда сидел секторе.",
+    "[[A]] вспомнил дождь после концерта. Он потрогал манжету. «Вот откуда развод». [[A]] уточнил, что говорил о другом концерте.",
+    "Боится встретить продавца. На общем фото шестилетней давности обвёл красное хаппи в последнем ряду. «Вот и я!» Через полминуты прежний владелец обвёл того же человека.",
+    "Корешок билета, браслет и программку можно комплектом?",
+    "Фото в этой куртке с концерта есть? Желательно без лица.",
+    "[[U]] проверил. Куртка настоящая.",
+    "Когда ты пришёл в фандом, хаппи уже было ветераном."
+   ],
+   "say0AF": [
+    "Ту, которую я тогда вживую слышал. Погодите, уточню у продавца."
+   ],
+   "say1AF": [
+    "Кому только на концерт? Корешок куплю."
+   ],
+   "say2AF": [
+    "Старое общее фото. Не обрезайте, я ещё куртку не нашёл."
+   ],
+   "end18": [
+    "уточняет у продавца, где тогда сидел он сам."
+   ]
+  },
+  "shelf": [
+   "Торговля звуком",
+   "Рождение голоса",
+   "Сцена и творчество",
+   "18 статей",
+   "Читать дальше",
+   "Скопировать ссылку на статью",
+   "Скопировано"
+  ]
+ },
+ "de": {
+  "ui": {
+   "V家图鉴": "V-Fanhandbuch",
+   "我们都是": "Wir sind alle ",
+   "V家厨": "Vocaloid-Fans",
+   "我们都是V家厨": "Wir sind alle Vocaloid-Fans",
+   "我是V家厨。": "Ich bin Vocaloid-Fan.",
+   "啊，我也是……哈哈。": "Ach, ich auch … haha.",
+   "哇，你们也是？！": "Was, ihr beiden auch?!",
+   "我们好好相处吧！": "Lasst uns Freunde werden!",
+   "没问题！": "Abgemacht!",
+   "然而，这五个人却": "Und doch konnten diese fünf ",
+   "无法成为朋友。": "nie Freunde werden.",
+   "群聊现场": "Gruppenchat",
+   "随机一位": "Zufälliger Fan",
+   "我的成分": "Mein Mix",
+   "测测我的成分": "Zum Quiz",
+   "拉个群试试": "Chat starten",
+   "全部": "Alle",
+   "入坑方式": "Einstieg",
+   "音游玩家": "Rhythmusspiele",
+   "单推与声库": "Lieblinge & Stimmbanken",
+   "音乐与创作": "Musik & Produktion",
+   "同人与线下": "Fanwerke & Treffen",
+   "圈内生态": "Fandom-Alltag",
+   "隐藏角色": "Geheime Figuren",
+   "搜字母、歌名、梗…": "Buchstabe, Lied, Meme …",
+   "选择分类": "Kategorie wählen",
+   "清空搜索": "Suche löschen",
+   "互动": "Mitmachen",
+   "语言": "Sprache",
+   "三个小时后，群里多了729条消息。": "Drei Stunden später, 729 neue Nachrichten.",
+   "所以那首歌到底叫什么？": "Und wie heißt jetzt eigentlich das Lied?",
+   "围观群聊": "Chat lesen",
+   "同好玩梗，测试结果仅供娱乐。": "Von Fans zum Spaß gemacht. Nehmt das Quiz mit Humor.",
+   "回到开头": "Nach oben",
+   "你是第{n}位访问本站的用户": "Du bist Besucher Nr. {n}",
+   "正在获取访客编号…": "Deine Nummer wird abgerufen …",
+   "计数暂不可用": "Zähler nicht verfügbar",
+   "离线版不计数": "Offline-Besuche zählen nicht",
+   "重试": "Erneut versuchen",
+   "按浏览器首次访问计数，刷新保留原编号。": "Jeder Browser erhält beim ersten Besuch eine Nummer. Sie bleibt beim Neuladen gleich.",
+   "这不就是我吗": "Das bin ich!",
+   "查看全部": "Alle zeigen",
+   "找到 {n} 位群友": "Treffer · {n}",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Uns gehen die Buchstaben aus. Ein paar Fans verdienen trotzdem ihren eigenen Eintrag.",
+   "查看": "Ansehen",
+   "读全文": "Weiterlesen",
+   "这个群里暂时没找到。": "Keine Treffer.",
+   "试试在全部群友里找找。": "Versuch es in allen Kategorien.",
+   "换个关键词，也可以输入群友的字母。": "Probier ein anderes Wort oder den Buchstabencode eines Fans.",
+   "搜索全部分类": "Alle Kategorien durchsuchen",
+   "回到全部群友": "Alle Fans zeigen",
+   "关闭": "Schließen",
+   "返回上文": "Zurück",
+   "返回结果": "Zurück zu den Ergebnissen",
+   "回到群聊": "Zurück zum Chat",
+   "再抽一位": "Neu würfeln",
+   "回到成分": "Zurück zu meinem Mix",
+   "上一位": "Zurück",
+   "下一位": "Weiter",
+   "已加入成分": "Gespeichert",
+   "这不就是我": "Das bin ich",
+   "已加入我的成分": "Zum Mix hinzugefügt",
+   "已移除": "Entfernt",
+   "移除": "Entfernen",
+   "你是哪种V家厨？": "Was für ein Vocaloid-Fan bist du?",
+   "点一下卡片右上角的爱心。": "Tippe auf das Herz oben rechts auf einer Karte.",
+   "可以多选，成分复杂很正常。": "Wähle so viele aus, wie du willst. Wir sind alle eine Mischung.",
+   "先测一测": "Quiz starten",
+   "仅保存在当前浏览器。": "Nur in diesem Browser gespeichert.",
+   "当前浏览器未开启本地保存，刷新后选择将清空。": "Lokaler Speicher deaktiviert. Beim Neuladen geht die Auswahl verloren.",
+   "复制成分": "Mix kopieren",
+   "我的V家厨成分": "Mein Vocaloid-Fanmix",
+   "已复制": "Kopiert",
+   "选中文字手动复制": "Text auswählen und kopieren",
+   "请长按复制": "Zum Kopieren gedrückt halten",
+   "V家同好群（32）": "Vocaloid-Fans (32)",
+   "三小时后 · 729 条新消息": "3 Stunden später · 729 neue Nachrichten",
+   "依然没有人告诉AE这首歌叫什么名字。": "Dabei hat [[AE]] den Titel des Lieds immer noch nicht erfahren.",
+   "最后谁找到了？": "Wer hat’s am Ende rausgefunden?",
+   "最后，F通过听歌识曲找到了答案。": "Am Ende hat [[F]] eine App zur Musikerkennung benutzt.",
+   "F是谁来着？": "Wer war noch mal F?",
+   "成分测试": "Fanquiz",
+   "上一题": "Zurück",
+   "单选，选最像你的一句": "Was passt am besten zu dir?",
+   "分": "Pkt.",
+   "最像你的群友": "Das passt am besten",
+   "这三位怎么算出来的？": "Wie kommen die drei zustande?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Jede Antwort gibt drei Typen jeweils 3, 2 und 1 Punkt. Bei Gleichstand zählen zuerst die meisten Dreier, dann der letzte Treffer, dann dessen Punktwert. Die Top 3 sind nur zum Spaß. Ein Tipp auf den Buchstaben öffnet das Profil.",
+   "加入我的成分": "Im Mix speichern",
+   "让这三位聊聊": "Die drei chatten lassen",
+   "你的V家厨成分": "Dein Vocaloid-Fanmix",
+   "重新测": "Noch mal",
+   "保存结果卡": "Ergebniskarte speichern",
+   "我的成分  /  TOP 3": "Mein Mix  /  TOP 3",
+   "V家图鉴    /    12 道题  ·  32 种群友": "V-Fanhandbuch   /   12 Fragen · 32 Fantypen",
+   "仅供娱乐": "Nur zum Spaß",
+   "图片还没加载好，请返回结果页再试。": "Bild noch nicht bereit. Zurück zum Ergebnis und erneut versuchen.",
+   "结果卡": "Ergebniskarte",
+   "正在生成图片…": "Bild wird erstellt …",
+   "V家厨前三项成分及分数": "Deine drei besten Treffer samt Punkten",
+   "点字母看介绍，手机上可长按图片保存。": "Buchstaben für Details antippen. Auf dem Handy das Bild zum Speichern gedrückt halten.",
+   "下载 PNG": "PNG herunterladen",
+   "清空": "Leeren",
+   "随机组局": "Zufallsgruppe",
+   "选 3–5 位，点字母看介绍": "Wähle 3–5 aus. Buchstaben öffnen die Profile.",
+   "还差 {n} 位": "Noch {n} auswählen",
+   "开聊 · {n} 人": "Chat starten · {n}",
+   "临时群聊 · {n} 人": "Spontanchat · {n}",
+   "换群友": "Gruppe bearbeiten",
+   "随机换一桌": "Neu mischen",
+   "已满 5 位，先取消一位。": "Schon fünf. Entferne erst jemanden.",
+   "已满 5 位。点亮着的名字可以取消选择。": "Alle fünf Plätze sind belegt. Tippe zum Abwählen auf einen markierten Namen.",
+   "已满 5 位 · 开聊": "Chat starten · 5",
+   "群聊番外": "Chat-Extras",
+   "空耳揭晓": "Was singt sie da?",
+   "《六兆年与一夜物语》": "Sechs Billionen Jahre und die Geschichte einer Nacht",
+   "五位虚拟歌手围在一起看手机。": "Fünf virtuelle Sänger drängen sich um ein Handy.",
+   "阅读番外": "Extra lesen",
+   "累计访问本站的用户共{n}人": "Besuche insgesamt {n}",
+   "正在获取累计访客数…": "Gesamtzahl wird abgerufen …",
+   "刷新累计访客数": "Gesamtzahl aktualisieren"
+  },
+  "pair": "[[H]] und [[J]] sind beide da. Jemand hätte gern ein Foto von beiden zusammen. Konto wird gewechselt …",
+  "book": [
+   "Ausgewählte Werke von Hiroyuki Itoh",
+   "Die grüne Bibel",
+   "Band I",
+   "Herausgegeben von Y · Fanparodie",
+   "Buch aufschlagen",
+   "Einband",
+   "Inhalt",
+   "Zurück zu Y",
+   "Zurück",
+   "Weiter",
+   "Quelle",
+   "Anmerkung der Redaktion",
+   "Eine Fanparodie. Titel und Anmerkungen stammen von Y. Die Geschichten beruhen auf öffentlichen Berichten. Zitate mit japanischem Original, Übersetzungen inoffiziell.",
+   "Zur Frage der flinken Finger",
+   "Anderthalb Stunden saß Itoh als Oberschüler auf dem Weg zur Schule im Zug. Nach Schulschluss fuhr er schnurstracks heim, um allein Gitarre zu üben. Unter jungen Rockern ging es zu wie im Leistungssport. Flinke Finger waren ein Anfang, ein paar Kunststücke zum Angeben mussten auch her. Itoh hatte es bald satt. Ein Computer spielte, was man ihm einprogrammierte. Das gefiel ihm. Jahre später entdeckte ein Radiomoderator hinter ihm eine Gitarre und fragte, ob er noch spiele.",
+   "Ich greife nur noch zur Gitarre, um meine Finger ein bisschen zu rehabilitieren.",
+   "[[H]] übernahm das in die Entschuldigung für die Schule. Der Lehrer wollte wissen, wozu man für die Reha vierzig Spielmarken braucht.",
+   "Über die Reisezeit eines Liedes",
+   "Itoh und ein Musiker im Ausland besaßen zufällig die gleichen Geräte. Sie wollten zusammen komponieren. Itoh speicherte seinen Part auf Diskette und schickte sie per Luftpost. Der Freund spielte seinen Teil ein und schickte sie zurück. Nach einigen Reisen war das Stück fertig und Itoh konnte sich kaum noch an die anfängliche Begeisterung erinnern. An der Uni lernte er das Tempo des Internets schätzen. Erst recht nach der Sache mit der Post.",
+   "Das dauert Monate.",
+   "[[R]] sagt, heute verschickt man eine Spur in einer Sekunde. Auf die Frage, wann die Antwort kommt, schlug er wieder diese Seite auf.",
+   "Zur Frage der Kleinanzeige",
+   "Um 1988 oder 1989 arbeitete Itoh an einer Universität und bastelte nebenbei am Keyboard Klänge. In einer Buchhandlung fielen ihm die günstigen Kleinanzeigen der US-Zeitschrift KEYBOARD auf. Er gab eine auf. Täglich kamen zwei, drei Bestellungen oder Anfragen, per Fax oder Luftpost. Die Verkäufe deckten die Anzeigenkosten.",
+   "Meine besten Sounds zu verkaufen!",
+   "Bei „deckten die Anzeigenkosten“ machte [[AB]] ein Eselsohr.",
+   "Wie hat ein Maisfeld zu klingen?",
+   "Ein Professor aus dem Ausland fragte schriftlich an, ob Itoh den Klang eines Feuers habe, das über ein riesiges Maisfeld fegt. Itoh bastelte den Effekt selbst und schickte ihn ab. Genau richtig, schrieb der Professor zurück. Der Ton sei jetzt in einem Musical zu hören und Itoh solle vorbeikommen, falls er mal in der Gegend sei. Alles auf Englisch. Nach eigener Einschätzung reichte Itohs Englisch gerade so für eine Aufnahmeprüfung.",
+   "Das Englisch kam später.",
+   "[[S]] besteht auf einer verlustfreien Kopie. Brannte das Feld von links nach rechts oder hatte er den Kopfhörer verkehrt herum auf?",
+   "Was war zuerst da, die Firma oder die Ware?",
+   "Mit dem steigenden Yen verlor Itoh beim Klangexport immer mehr Geld. Freunde, mit denen er komponiert hatte, waren inzwischen ins Geschäft mit Samples eingestiegen. Könnte er ihre CDs bei sich verkaufen? Sie schickten die Platten vorab, er überwies den Erlös für die verkauften Exemplare. Seinen Hauptberuf behielt er. 1995 war der Freundschaftsdienst so gewachsen, dass er eine eigene Firma brauchte.",
+   "Irgendwie kam es dann zur Firmengründung.",
+   "[[U]] fragte im Chat, wer beim Merchverkauf auf Kommission helfen würde. Zehn fragten nach der Provision, einer nach Firmenanteilen.",
+   "Über den Zehn-Yen-Klingelton",
+   "Um 2001 suchte das Team aus rund einer Million Klängen 300 bis 400 aus. Der Download aufs Handy kostete zehn Yen pro Ton. Die Nachfrage schoss in die Höhe. Bis dahin hatten vor allem Profis Klänge gekauft. Jetzt konnte jeder einen kaufen und darauf warten, dass das Telefon klingelte.",
+   "Das nenne ich ein einträgliches Geschäft.",
+   "[[AB]] blätterte zum dritten Beitrag zurück und strich das Eselsohr glatt.",
+   "Über die Aushändigung von Liedtexten an den Chor",
+   "Anfang der 2000er konnte man am Rechner eine Band zusammenstellen. Klavier, Geige, Gitarre, Bass, alles da. Der Chor sang „Ah“ und auf Wunsch auch „Uh“. Mit einem Textblatt konnte er wenig anfangen. Der Gesangssynthesizer, den Itoh in der Betaversion hörte, klang noch roh. Doch darin steckte schon ein ganzes Lied mitsamt Text. Selbst der Hauch von Maschine, der bei den frühen Stimmen durchschimmerte, gefiel ihm.",
+   "Diese Science-Fiction-Atmosphäre machte auch Spaß.",
+   "In der gestrigen Demo von [[R]] war ebenfalls nur ein „Ah“ zu hören. Die Software könne das längst, sagt er. Er warte auf den Text.",
+   "Antrag auf Streichung der „Professional Edition“",
+   "2004 erwog Itoh für den ersten japanischsprachigen VOCALOID einen stattlichen Namen wie Virtual Singer 2004 Professional Edition. Später scherzte er, er hätte sich kaum vorstellen können, dass das jemand kauft. Die Stimme in der Schachtel gehörte einer echten Sängerin. Warum nicht ihren Namen nehmen? Ein Mitarbeiter mit Mangatalent entwarf die Figur. Allein in Japan ging MEIKO rund 3.000 Mal über den Ladentisch.",
+   "Irgendwie konnte ich mir nicht vorstellen, dass sich das verkauft (lacht).",
+   "[[L]] rief beim Konzert probehalber den ersten Namensvorschlag. Bei „Professional Edition“ war der Refrain vorbei.",
+   "Bericht zur Benennung einer Männerstimme",
+   "Für die zweite Stimme bat das Team öffentlich um Namensvorschläge. 200 bis 300 standen zur Wahl. Der Name sollte auch außerhalb Japans leicht über die Lippen gehen und neben MEIKO gut aussehen. KAITO gewann. Im Februar 2006 kam die Männerstimme in den Handel. Itoh erinnert sich an etwa 500 verkaufte Exemplare damals. Dass es weniger als bei MEIKO würden, hatte man erwartet. Selbst diese vorsichtige Schätzung war noch zu hoch.",
+   "Es verkaufte sich so gut wie gar nicht.",
+   "Könnte [[L]] bitte „damals“ einkreisen? Danke, das reicht. Gleich ist ein Loch im Papier.",
+   "Wo findet man eine Stimme?",
+   "Einige Sänger fürchteten, Mikus Software könnte sie Aufträge kosten. Das Team wandte sich an Synchronsprecher, kannte aber kaum einschlägige Agenturen. Ein Neuzugang kannte sich aus. Auf dessen Rat hin lieh man Demo-CDs aus. Der zuständige Mitarbeiter hörte von morgens bis abends zu.",
+   "Also änderten wir den Kurs und sahen uns unter Synchronsprechern um.",
+   "[[Z]], unterstreich „Neuzugang“. Kommt in der nächsten Aufnahmeprüfung für den Chat dran.",
+   "Über neue Bestellungen für alte Software",
+   "Ende 2006, als Itoh und seine Kollegen gerade Hatsune Miku planten, gingen plötzlich wieder Bestellungen für die zwei Jahre alte MEIKO ein. Wer hatte sich denn an sie erinnert? Im Büro forschte man nach. Auf Niconico kursierten Videos von ihr beim Singen. Hatsune Miku erschien am 31. August 2007. Bald sah sich das Team täglich neue Beiträge an. Eigentlich wegen der Eigenkompositionen, aber die Scherzlieder konnte man auch schlecht auslassen.",
+   "Anfangs kannte ich nicht mal Niconico.",
+   "Wir bitten [[Z]], den Firmenchef wieder in den Chat zu lassen. [[Z]] ist einverstanden, möchte aber erst einen Screenshot vom Anmeldedatum.",
+   "Über das Danken",
+   "Zeichner fanden ihre Bilder ungefragt in Miku-Videos wieder. Itoh erzählte, wie sein Team piapro aufbaute, damit Kreative ihre Nutzungsbedingungen angeben konnten. In Kyoto beschrieb er später, welche Art Kettenreaktion er sich erhoffte.",
+   "Ich wollte eine Kette, in der sich kreative Fans gegenseitig danken, statt einander zu hassen.",
+   "Ich wollte diese Seite an den ganzen Chat schicken. Zuerst bedankte ich mich bei dem Freund, der das Cover gezeichnet hatte.",
+   "Über das Verhältnis des dritten zum neunundzwanzigsten Lied",
+   "Beim Nachmittagskonzert des letzten Miku Day Thanksgiving Festival 2012 fiel nach „SPiCa“ der Vorhang. Die Menge rief Mikus Namen. Sie kam für drei Lieder zurück. Noch eins! Also erklang „World Is Mine“, Nummer drei der Setlist, erneut als Nummer 29. Danach dachte Itoh fünf Jahre zurück. Noch hatte sie weder Namen noch Gesicht. Da waren nur Stimmfetzen, die es zusammenzufügen galt.",
+   "Immer nur Stimmfetzen schneiden und zusammenfügen",
+   "Beim Archivieren der Setlist fehlte [[AA]] ein Lied. Nach langer Suche stand der Schuldige fest. Die Tabelle entfernte automatisch Duplikate.",
+   "Ein Aufkleber, zwei Treffpunkte",
+   "2012 schrieben Fans aus dem Ausland dem Team, wenn sie ein Treffen planten. Mikus offizieller Account machte Werbung, die Veranstalter bekamen Miku-Aufkleber mit der Adresse Mikubook.com zum Verteilen. Man überlegte sogar, jeden einzeln zu nummerieren. Zu Hause könnte man die Nummer online eingeben und einen digitalen Stempel als Andenken erhalten. Wie sich damit Geld verdienen ließe, hatte laut Itoh Zeit.",
+   "Geschäftsideen überlegen wir uns später.",
+   "[[AF]] hatte nur eine Frage. Wenn der Aufkleber den Besitzer wechselt, wer darf dann behaupten, dabei gewesen zu sein?",
+   "Zur Frage, wohin Miku reisen soll",
+   "Wo sollte die erste MIKU EXPO stattfinden? Weltweit gaben Fans über 100.000 Stimmen ab. Das Team kümmerte sich um den Veranstaltungsort, Visa und sogar das Essen hinter der Bühne. Zehn Jahre später erinnerte sich Itoh noch an die Schlange beim Auftakt 2014, die bis weit vors Gelände reichte. Manche trugen lokale Trachten im Miku-Stil. Jemand hatte sich ein T-Shirt im exakten Türkis von Mikus Haaren über den Kopf gezogen.",
+   "Wir haben alles selbst gemacht.",
+   "Nach langer Suche fand [[W]] in der Schublade das richtige Türkis. [[U]] packte ihn am Handgelenk. Erstauflage. Noch eingeschweißt.",
+   "Müssen wir der Klavierfabrik schreiben?",
+   "Als ein Universitätspräsident auf Miku-Fanwerke zu sprechen kam, lenkte Itoh das Gespräch aufs Klavier. Wer darauf ein Stück schreibt und veröffentlichen will, bittet doch auch nicht erst den Klavierbauer schriftlich um Erlaubnis, oder? Itoh betrachtete Miku aus der Sicht der Musiker. Was sie als Nächstes damit machen, wollte er ihnen überlassen.",
+   "Hatsune Miku ist Software zum Musikmachen, also könnte man sie ein Instrument nennen.",
+   "Noch am Abend strich [[Z]] das Feld „Klavierhersteller“ aus dem Aufnahmeantrag. Morgens war es wieder da. Er wollte wissen, wer das Klavier gestimmt hatte.",
+   "Über die schöpferische Praxis",
+   "Fragt man einen Hörsaal voll Studierender, ob sie eine Firma gründen wollen, erwartet Itoh wenig Begeisterung. Sein Vorschlag für den Einstieg lautet anders. Musik, Film, Tanz. Worin könntest du dich verlieren? Mach eine Kleinigkeit und zeig sie jemandem. Freut sich die Person darüber, willst du weitermachen. Wenn du überlegst, wie das auf Dauer gehen soll, kommst du vielleicht auf die Idee, eine Firma zu gründen.",
+   "Die Firmengründung ist bloß das Ergebnis.",
+   "[[R]] taufte den Chat „Lenkungsausschuss für Eigenkompositionen“ in „Wer hat kurz Zeit für acht Takte?“ um. Zum ersten Mal kam ein Ton aus dem gemeinsamen Ordner.",
+   "Über den Widerspruch in der Gesangsstimme",
+   "Im Vergleich zur akustischen Gitarre galt Verzerrung bei der E-Gitarre einst als Makel. Dann verliebten sich Rockmusiker genau in diesen Klang. Im Gespräch über generative KI erinnerte sich Itoh an eine ähnliche Wendung beim synthetischen Gesang. Computer sollten Sänger ersetzen. Das Publikum liebte ausgerechnet das bisschen Maschine, das keine menschliche Kehle zustande bringt. Welcher neue Klang kommt als Nächstes? Itoh hört noch hin.",
+   "Muss das, was wir uns von generativer KI an Ausdruck erhoffen, unbedingt menschlich klingen?",
+   "[[K]] schickte die Druckfahnen mit einer einzigen Änderung zurück. [[Y]] hatte geschrieben „Hier hört man die Synthese heraus.“ [[K]] setzte „Zum Glück“ an den Anfang."
+  ],
+  "misheard": "Schiri, nein",
+  "stories": {
+   "A": "Beim Oldie-Abend kündigte [[A]] im Chat einen Laufkommentar zur zweiten Strophe an. „Morgen Prüfung. Nach dem Lied geh ich schlafen.“ [[B]] fragte, wie es gelaufen sei. „Gerade so bestanden“, sagte [[A]]. In Strophe zwei schwebte hinter der alten Zeile eine neue durchs Bild. „Schreib morgen auch. Gib mir was von deinem Glück ab, alter Hase.“",
+   "B": "Der Nachwuchschat drängelte, bis [[B]] den Werbeclip schickte. Fünfzehn Sekunden, eine rote und eine blaue Diva drehen sich, das letzte Bild geht nahtlos ins erste über. [[A]] meldete zurück „Die ersten zwei Minuten super, danach wiederholt sich’s. Vielleicht kürzen?“ [[B]] heftete den Screenshot im Abschlussbericht unter „Durchschnittliche Wiedergabedauer“ ab.",
+   "C": "Gesucht war ein Cover fürs Clubheft. [[C]] reichte „Übungen zur Analysis“ ein. „Falscher Chat?“, fragte [[T]]. [[C]] bat, das ganze Bild zu öffnen. Ein Wendeumschlag, die Diva innen. Sieben Leute bestellten noch am selben Tag privat nur den Umschlag. In sieben Formaten.",
+   "D": "[[D]] sollte ein Duett aus dem Spiel untertiteln. Die Mädchen hatten Streit, also stand jede in ihrer Farbe auf einer Seite des Bildes. Beim Test fragte [[Q]], wieso die letzte Zeile so zusammengequetscht sei. „Die Versöhnung übersprungen?“, fragte [[D]]. „Die umarmen sich. Sollen die Untertitel weiter getrennt leben?“",
+   "E": "Beim Clubbeitritt ließ [[E]] das Lieblingslied frei. „Kennst du nicht mal eins?“, fragte [[Z]] im Chat. „Mit Titel könnte ich’s selbst finden“, sagte [[E]]. „Ich suche seit sieben Jahren. Darf ich hier summen?“ Zehn Minuten später hatte das Formular eine neue Schaltfläche. „Aufnahme hochladen“.",
+   "F": "Zwei Stunden Einführungsveranstaltung. Abends postete [[F]] Zeitmarken zum Mitschnitt. Minute acht, Debütstream. Minute 36, Skandal. Dreißig Sekunden später, öffentliche Entschuldigung. Letzte zwei Minuten, Abschluss. „Wessen Abschluss?“, fragte [[AC]]. [[F]] schickte den Clip, in dem der Clubchef um Feierabend bettelte. „Morgen früh verteidige ich meine Abschlussarbeit.“",
+   "G": "Am Abend vor dem Abtransport des alten Automaten schaltete [[G]] noch einmal alle Lieblingsoutfits der Stammgäste durch. [[H]] schickte Bilder in den Chat. Auch nach zehn Jahren wussten alle, wem welches gehörte. Dann kamen Badehose, Schal und Kochmütze. Ein seit acht Jahren stilles Konto meldete sich. „Falsche Mütze.“",
+   "H": "Das Motorrad von [[H]] sprang nicht an. Für die Reparatur wollte er Rhythmusspiel-Unterricht in der Spielhalle geben. [[G]] wusste was Schnelleres. Kurierfahrten auf zwei Rädern, sofort bezahlt. [[H]] kam mit Helm, um die Schlüssel fürs Ersatzmotorrad abzuholen. [[G]] gab ihm einen Controller. Abends hatte er das Geld zusammen. Der Mechaniker fragte nur „Kriegst du das Geld auch aus dem Spiel raus?“",
+   "I": "Nach der Vorführung kam wie immer die Tabelle von [[I]], alle sechs virtuellen Sänger sekundengenau erfasst. [[L]] vermisste bei der großen Schwester eine ganze Strophe. Zurückspulen. Auf der Leinwand hielt sie das Mikro ins Publikum. Im Saal sang nur [[L]] weiter. Die Tabelle bekam eine siebte Zeile.",
+   "J": "[[J]] lädt Spielhallenchat und PJSK-Chat zum Treffen ein. [[D]] will über die Story reden, [[I]] bringt Virtual-Singer-Karten zum Tauschen. Wie viele Stühle? [[J]] zählt die Profilbilder auf beiden Listen und fragt alle nach ihren Namen im anderen Chat. Die Hälfte der gebuchten Fläche wird wieder frei.",
+   "K": "[[K]] träumte, er trüge eine gefangene Sängerin in Sicherheit und bewache die Tür, bis sie die Decke etwas lockerer hielt. Kurz vorm Aufwachen erfuhr er ihren Namen. Nachmittags hatte er sich im Chat beschwert, dass genau sie seinem Idol auf dem Plakat Platz wegnahm. [[K]] löschte den Rest seines Entwurfs und fragte nach einem Solo von ihr.",
+   "L": "Für die Erinnerungstickets brauchte der Chat Einzelbilder der Lieblingsfiguren. [[L]] reichte ein Gruppenfoto mit sechs Leuten ein. Zweimal abgelehnt. Dritter Versuch, dasselbe Foto. „Hast du keins von ihm allein?“ „Doch, extra beim Solo aufgenommen.“ Nächstes Foto, sechs Hinterköpfe aus der ersten Reihe.",
+   "M": "Im Sprachchat ging es ums erste fremdsprachige Lied eines virtuellen Sängers, das man auswendig konnte. [[M]] summte den Anfang eines chinesischen Liedes. Aus der Küche kam der ganze Refrain. Alle wollten wissen, wie seine Mutter Fan wurde. Sie kam händetrocknend herüber. „Drei Schuljahre lang war das sein Wecker. Nur er ist davon kein einziges Mal wach geworden.“",
+   "N": "Zwei Nächte Streit im Chat darüber, welche Gesangssynthesizer zur selben Familie gehören. [[N]] ließ vier Programme je eine Zeile singen und den Chat blind abstimmen. Gewonnen hat der Typ, der am Anfang „eins, zwei, drei, vier“ zählt. „Wo gibt’s die Stimmbank?“ „Der schläft oben im Stockbett. Ich frag ihn, wenn er wach ist.“",
+   "O": "[[O]] leitet den Fanchat seines Lieblingskomponisten. Drei Monate Funkstille und du fliegst. Nach dem letzten Ausmisten kam eine Freundschaftsanfrage vom Komponisten selbst. „Sorry, sitze unter Hochdruck am neuen Album.“ Am selben Tag stand im Kleingedruckten, ein neuer Song gelte als neunzig Tage aktive Teilnahme.",
+   "P": "Im Chat kursierte eine schlummernde Katze mit der Aufschrift „Warte auf den Link zum Original“. Mit jedem Teilen gingen Pixel verloren. [[P]] wühlte sich durch sechs Jahre Chatverlauf bis zum Originalfoto. „Wer hat’s gemacht?“, fragte der Admin. „Ich.“ „Und die Katze?“ [[P]] schaltete die Kamera ein. Schlief immer noch am selben Fleck.",
+   "Q": "Mitten in der Vorführung fiel der Ton aus. Ein Mädchen hinten übernahm und traf jeden hohen Ton. [[Q]] fragte danach im ganzen Chat herum, wo die Coversängerin streame. Gegen Mitternacht antwortete sie selbst. „Meistens um zehn abends, live aus dem Bad. Wenn Mama klopft, ist Schluss.“",
+   "R": "Einen Monat zu spät schickte [[R]] die Hörprobe der Clubhymne. Im Refrain sangen acht Stimmen nacheinander „Fertig?“, pro Schlag eine, jede anders betont. Der Clubchef staunte über die Feinarbeit. „Die ersten sieben sind eure unbearbeiteten Sprachnachrichten, als ihr Druck gemacht habt. Nur Mama, die fragte, ob ich fertig geduscht hab, musste ich kürzen.“",
+   "S": "Kaum lief das Konzert, meldete [[S]] im Chat ein Echo von rechts, genau zwei Schläge zu spät. Der Tontechniker zog rechts den Stecker. Immer noch da. Ein halbes Lied lang lauschten sie an der Wand, dann klopften sie nebenan. „Zeigt ihr dasselbe Konzert? Könnt ihr mal zwei Schläge vorspulen?“",
+   "T": "Auf dem bemalten Banner von [[T]] standen die beiden vom Lieblingspaar ganz links und ganz rechts. „Habt ihr euch getrennt?“, fragte der Chat. Beim Aufbau kam das Banner um eine Säule im Foyer. Die beiden hielten Händchen. Alle wollten ein Foto von vorn mit beiden drauf. [[T]] schickte die Nahtstelle in Großaufnahme. Die Finger verschränkt.",
+   "U": "Ein Button aus der Sammelbestellung blieb übrig. [[U]] beschwerte damit die widerspenstige Luftpolsterfolie. Auf allen vierzig Verpackungsfotos im Chat war er zu sehen. Abends boten drei Leute richtig Geld dafür. [[U]] fragte, was sich geändert hatte. „Meiner hat kurz vor der Abreise noch ein Foto mit dem gemacht.“",
+   "V": "Zehn Minuten nach der Konzertvorführung beschwor [[V]] den Chat, sitzen zu bleiben. Nebenan rief man „Zugabe!“, da musste noch was kommen. [[AB]] sah in beide Säle. Beide Leinwände schwarz. Kaum verstummte der linke Saal, fing der rechte an und umgekehrt. Schließlich schrieb der Nachbarchat „Wie viele Zugaben kriegt ihr da drüben eigentlich?“",
+   "W": "Beim Abbau der Itasha-Schau vermisste [[W]] zwei Schilder neben seinem Auto. [[AA]] zoomte in die Nachmittagsaufnahme, bis man sah, wer sie weggetragen hatte. [[W]] wollte zehn Sekunden zurück, um den Auftraggeber zu hören. Lauter gedreht. Seine eigene Stimme. „Könnt ihr die beiden in meinen Kofferraum legen? Die sind mir im Bild.“",
+   "X": "Acht Jahre nach der Serverabschaltung brachte [[X]] den Übungsmodus des alten Rhythmusspiels zum Laufen. Der Chat wollte ein Video. Er fragte, ob es nach der Songwahl kurz gehakt hatte. [[G]] fand eine alte Bildschirmaufnahme. Tatsächlich. Eine halbe Stunde später kamen die Patchnotes von [[X]]. „Fehler behoben, durch den das Spiel nach der Songwahl sofort startete.“",
+   "Y": "[[Y]] stellte aus Interviews des Firmenchefs ein Buch zusammen und bat um Feedback. „Wette, ihm wär lieber, du würdest in der Zeit ein Lied schreiben“, sagte [[R]]. Um zwei Uhr nachts postete [[Y]] sein erstes eigenes Lied. Alle wollten den Text. Lange Pause. „Kann mir zuerst jemand zeigen, wie ich Kapitel siebzehn zitiere?“",
+   "Z": "Ein Neuling fragte nach dem Mädchen im Video, das den Lauch schwingt. „Benutz die Suche“, sagte [[Z]]. Das tat [[AA]]. Dieselbe Frage, vor über zehn Jahren gestellt, das Profilbild verdächtig vertraut. [[Z]] starrte auf den Screenshot und kramte dann die Einsteigerplaylist hervor, die ihm damals jemand geschickt hatte.",
+   "AA": "[[AA]] säuberte den Mitschnitt der ersten Vorführung. Das Brutzeln aus dem Wok unten, der scharrende Stuhl, der schiefe Ruf nach Zugabe von hinten, alles weg. Keiner wollte eine Kopie. Also das Original wieder hochgeladen. Jemand spulte genau zu dem Moment, als das Essen in die Pfanne fiel. „Hört mal. Da sind wir angekommen.“",
+   "AB": "Am Ticketschalter seines Fantreffens gähnte [[AB]] vor Langeweile. Beim Gruppenfoto füllten Itasha-Fahrer und Cosplayer mit Freikarten das Bild. Im Chat fragte jemand nach dem Veranstalter. Der Fotograf postete das unbeschnittene Bild. Hinten in der Ecke schob er auf Knien Merch-Kartons aus dem Bild.",
+   "AC": "[[AC]] wollte die verfeindeten Lager persönlich versöhnen. Der Treffpunkt löste neuen Streit aus. Dann kam die Nachricht von höheren U-Bahn-Preisen. Plötzlich likten die Gegner einander. „Jetzt soll ich auch noch dafür zahlen, dass du mich beleidigst?“ [[AC]] ließ sofort abstimmen. Erstmals einstimmig angenommen. Weiterstreiten im Netz.",
+   "AD": "[[AD]] schickte die Ränder eines Partyplakats in den Nachbarchat. Zum Geburtstag des Mädchens auf seinem Profilbild hatte der Absender geschwiegen, nun schnitt er mit seinem neuen Liebling Kuchen an. Der Streit um das Geburtstagskind rief sogar den Zeichner auf den Plan. Erst jetzt lieferte [[AD]] die Mitte nach. Auf der Torte prangte der Mitarbeiterausweis. Der Mann feierte den Geburtstag seiner Stelle.",
+   "AE": "Um ein Uhr nachts stritt der Chat noch über die perfekte Einstiegsversion. „Hab alle gehört“, meldete sich endlich [[AE]]. Alle hielten den Atem an. „Wer hat Stück drei hinter Stück zwei gesetzt? Der Atemzug geht perfekt über.“ Der Admin scrollte fünf Stunden zurück. Dateien nach Größe sortiert.",
+   "AF": "[[AF]] zeigte seinen sündhaft teuren roten Happi, zoomte auf den Rücken und schlug vor, beim Essen nach Fanjahren zu sitzen. Der Vorbesitzer fragte beiläufig, ob die Jacke auch mitzähle. Der Mod bejahte. Kaum war der Sitzplan online, schrieb [[AF]] ihm privat. „Könnte ich vielleicht mit meiner Jacke an einem Tisch sitzen?“"
+  },
+  "data": {
+   "A": [
+    "Niconico-Urgestein",
+    "Beim ersten großen Vocaloid-Boom eingestiegen. Hört Klassiker, kennt sämtliche alten Nico-Gags und hortet verpixelte Musikvideos auf dem PC. DECO*27 gehört für ihn schon zur mittleren Generation.",
+    "Fragt gleich, ob du mit „Melt“ oder „World Is Mine“ angefangen hast. Du erzählst, dass „Mesmerizer“ im Feed war. Er blinzelt und fängt lieber ganz vorne an. Wie man sich damals auf der Seite mit den Laufkommentaren registriert hat.",
+    "Ein Lesezeichen heißt „[SPITZENQUALITÄT]“. Maximal 360p. Du besorgst die HD-Fassung, er ist beleidigt. Genau an dieser Stelle muss im Original von rechts eine Lauchstange aus Schriftzeichen durchs Bild fliegen.",
+    "Wer von den Kids kennt heute noch ryo?",
+    "Damals hatte Vocaloid eine Seele.",
+    "Vermisst die Zeit vor Kommerz, Fankriegen und Handyspielen. Ob’s damals wirklich keine Fankriege gab, hat er selektiv vergessen.",
+    "Was alle aus den Archiven buddeln, nennst du „die neuen Sachen“."
+   ],
+   "B": [
+    "Vocaloid-Kid der Generation Alpha",
+    "Eingestiegen, als „Mesmerizer“, „Tetris“ und „Dai Dai Dai Dai Daikirai“ durch die Decke gingen. Shippt ziemlich sicher Miku × Teto. Sein Handy ist voll mit Reaktionsbildern der beiden.",
+    "[[A]] schickt ihm ein altes Musikvideo. Vier Minuten lang dieselbe Zeichnung. Er spult vor, wechselt auf mobile Daten und fragt vorsichtig „Bruder, bewegt sich das Bild bei dir?“",
+    "Findet Lieder beim Scrollen und erkennt sie an Memes. Weiß, wer die kreiselnden Mädchen in Rot und Blau gezeichnet und wer ihre Plätze getauscht hat. Ob er das Original kennt? Neunmal am Stück gesehen. Jetzt studiert er Bild für Bild die Mimik.",
+    "Das Lied ist älter als ich?!",
+    "Warum hat dein Lied keine Animation?",
+    "Über Reels, TikTok und YouTube Shorts zu Vocaloid gekommen. Kennt auch GUMI, Kaai Yuki, KAFU und Zundamon. Das goldene Zeitalter von [[A]] lässt ihn völlig kalt.",
+    "Andere erkennen Lieder am Intro. Du an dem einen Einzelbild, in dem Teto den Kopf dreht."
+   ],
+   "C": [
+    "Wegen der Dōjinshi hier",
+    "Kennt Hatsune Miku vor allem von Fancomic-Seiten. Vielleicht drei Produzenten, aber jeden Zeichner. Vielleicht auch Yuzuki Yukari und Megurine Luka. „Rabbit Hole“ kennt er wegen dieser einen kleinen Animation.",
+    "Im Chat fragt jemand mit einem halben Ärmel nach der Quelle. [[A]] öffnet die Klassiker-Playlist, [[T]] durchstöbert die abonnierten Künstler. [[C]] nennt schon Bildband, Standnummer und die Handlung der Seiten davor und danach.",
+    "Zum ersten Treffen sollten alle ein paar Hefte mitbringen. Die anderen meinten ihre Notebooks. Seine beiden Hefte bleiben den ganzen Tag in der Tasche. Auf dem Rückweg sitzt [[E]] im selben Zug.",
+    "Ach, die singt auch?",
+    "Den Produzenten musst du nachschlagen. Den Zeichner erkennst du noch beim vierten Account."
+   ],
+   "D": [
+    "Fan der Originalfiguren von Project SEKAI",
+    "Kennt dank PJSK jede Originalfigur, Synchronstimme, Unit, Event-Illustration und jedes Ship. Auch viele Vocaloid-Songs. Die Produzenten? Schwieriger. Verwechselt gelegentlich Auftragswerke, nachträglich aufgenommene Songs und Cover.",
+    "Andere hören erst auf die Melodie. Er färbt den Text nach Figuren ein. Zwei Zeilen ohne klares Subjekt reichen ihm und einem Mitfan für eine Liebesgeschichte über drei Unit-Events.",
+    "[[P]] korrigiert das Jahr des Originaluploads. Er bedankt sich und ergänzt seine Fanfic. Beide Hauptfiguren hörten das Original schon als Kinder, unabhängig voneinander. [[P]] fragt unvorsichtigerweise, in welchem Event das vorkam. Seither stellen sie einander in getrennten Chats an den Pranger.",
+    "Ist das kein Lied von Nightcord at 25:00?",
+    "Warum covert Miku das Lied meines Lieblings?",
+    "Für das Ship gibt’s im Kanon null Anhaltspunkte!",
+    "Schon sein Anblick treibt [[A]] den Blutdruck hoch.",
+    "Einmal zweistimmig gesungen, und du verstehst die Andeutungen der letzten zwanzig Kapitel."
+   ],
+   "E": [
+    "Kennt Miku aus dem Netz",
+    "Kennt fast nur Hatsune Miku. Hat „Senbonzakura“, das Lauchlied und „KING“ gehört. Hält „Hatsune Miku ist Software“ für hochspezialisiertes Fachwissen, das er bei jeder Figurendiskussion zum Besten gibt.",
+    "Taucht zufällig in Kommentarspalten auf. Türkise Zöpfe? „Mein Kindheitsschwarm!“ Jemand weist auf die völlig andere Figur hin. „Sieht ihr aber echt ähnlich.“",
+    "Nach seinem Lieblingslied gefragt, summt er fünfzehn Sekunden. [[A]] bemängelt die Tonhöhe, [[B]] das Tempo, [[Q]] erkennt ein Cover. Schließlich findet [[E]] es selbst im Handy. Eröffnungsvideo eines Friseursalons, unten rechts preist ein Typ Dauerwelle und Farbe zum Kombipreis an.",
+    "Ach, Miku! Ich kenn das mit „Schiri, nein“!",
+    "Ist Hatsune Miku nicht einfach Software?",
+    "Hat mit [[C]] wohl einiges gemeinsam.",
+    "Du kennst Miku. Miku rätselt noch, was du da summst."
+   ],
+   "F": [
+    "VTuber-Zuschauer",
+    "„Ich bin für die dritte Generation! Guck mal, was ich gestern an Merch ergattert hab!“",
+    "Zwei Wochen im Chat und kein einziger Streamclip. Alle feiern Debütjubiläum. Er fragt nach dem Outfit-Reveal heute Abend und bekommt sofort sechs Bilder mit verschiedenen Klamotten.",
+    "[[G]] erklärt, Outfits müsse man freischalten. [[F]] fragt, wie viele Geschenke nötig seien. [[G]] sagt, einmal auf Normal durchspielen reicht. Beide grübeln und kommen gleichzeitig zum Schluss, dass die Betreiber auf der anderen Seite echt was draufhaben.",
+    "Schaut ihr alle keine Streams?",
+    "Wie lange war Miku nicht mehr live?",
+    "Von Anfang an im falschen Chat.",
+    "Im falschen Chat gelandet und als Einziger dran gedacht, das Lied zu suchen."
+   ],
+   "G": [
+    "Project-DIVA-Veteran",
+    "Über Project DIVA auf PSP, Vita, PS3, PS4 oder am Automaten eingestiegen. Kennt Module, Videos, Notenfolgen und Tastenbelegung. Kann einen Abend lang Future Tone und Mega39’s vergleichen.",
+    "Demonstriert die spielerische Freiheit. Lauchmaskottchen in „Romeo and Cinderella“, dann KAITO in Badehose als Prinzessin in „World Is Mine“. Du lachst. „Warte, die Sonnenbrille fehlt noch.“",
+    "Seine alte PSP springt längst nicht mehr an. Rechts fühlen sich alle vier Tasten verschieden an. Welche ist kaputt? „Geht auch mit dem Steuerkreuz. Einfach die Hände abwechseln.“",
+    "Wann bringt Sega endlich ein neues Project DIVA?",
+    "Nehmt die FT-Engine und tauscht die Modelle aus.",
+    "Mit dem Quellcode krieg ich das selbst hin.",
+    "Handyspielen fehlt ihm der echte Tastendruck.",
+    "Ein neues DIVA steht noch aus. Die Leute von damals gründen schon Familien."
+   ],
+   "H": [
+    "Spielhallen-Rhythmusjunkie",
+    "Über maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin oder SOUND VOLTEX zu Vocaloid gekommen. Merkt sich BPM, interne Schwierigkeit, Muster, Chartdesigner, Problemstellen und Trefferquote.",
+    "Du summst beim Grillen ein halbes Lied. Kennt er nicht. Du legst die Stäbchen weg und ziehst mit der Hand einen Kreis von links nach rechts am Tischrand. Er fährt hoch. „Ach! Das hat mich gestern das SSS+ gekostet!“",
+    "Tags darauf will er dir einen neuen Song zeigen. Erst mal Handschuhe am Tresen kaufen. Vierzig Minuten an der Waschmaschine anstehen. Endlich dran. Das Lied hörst du seit acht Jahren. Heute kam’s ins Spiel, den lila Chart hat noch niemand probiert.\n\nBeim Warten auf maimai spielt er kurz PJSK am Handy. Wo bleibt eigentlich [[J]]? Der wollte doch mit. Er sieht dich an. „Welchen meiner Accounts hast du geaddet?“",
+    "Dein Lieblingslied von Vocaloid?",
+    "„The Disappearance of Hatsune Miku“.",
+    "Warum?",
+    "Schwer zu spielen.",
+    "Und der Text?",
+    "Später nachgeschlagen.",
+    "Bei Musik stehen deine Hände nie still. Am Esstisch hast du schon eine Full Combo."
+   ],
+   "I": [
+    "Virtual-Singer-Fan in PJSK",
+    "Spielt wegen Miku und der anderen fünf. Verfolgt Karten, Kostüme, 3D-Videos und Virtual-Singer-Versionen. Berechnet in Excel den Lauchanteil an den Liedern jeder Unit.",
+    "Im Teaser macht [[D]] einen Screenshot vom Blickkontakt zweier Figuren. [[I]] hört dreimal beide Kanäle einzeln und schwört, das „Ah“ rechts sei Megurine Luka. Tags darauf erscheint die Vollversion. Eine Gitarre.",
+    "Alle raten ihm, die Tabelle zu löschen, damit er sich weniger ärgert. Kaum ist sie weg, wollen dieselben Leute sie wiederhaben. Morgen hat MEIKO Geburtstag, sie brauchen alle Stellen, an denen nur sie im Bild ist.",
+    "Eine Frage. Wie viele Zeilen hat Miku?",
+    "Warum fehlt das Sextett?",
+    "Schon wieder nur die vier Originalfiguren?",
+    "Könnt ihr das Original auch aufnehmen?",
+    "[[D]] vermisst Respekt vor den Originalfiguren. [[A]] stört, dass er PJSK finanziert. Auf beiden Seiten unbeliebt.",
+    "Dein Liebling sang zweieinhalb Zeilen. Halbe zählen, steht in der Tabelle."
+   ],
+   "J": [
+    "PJSK-Ranglistenjäger",
+    "Spielt dasselbe Spiel wie [[D]] und [[I]] und hat kaum Gesprächsstoff mit ihnen. Story, Ships, Stimmen und Geburtstage sind egal. Es zählen AP, FC, Rang, Eingabeverzögerung, Bildfrequenz und Platzierung.",
+    "Am ersten Tag sieht sein Mitbewohner Antirutschmatte, Fingerlinge, Miniventilator und Babypuder. Traut sich nicht zu fragen, was nachts läuft. Nach dem Lichtausmachen hört er’s. Tacktacktacktack. Stille. „Scheiße, die letzte Note war GREAT.“",
+    "Nach dem Ranglistenmarathon spielt der Zufallsmodus „Hitorinbo Envy“. Beim Intro tippt er reflexartig in die Luft. Als der im Spiel gestrichene Teil kommt, merkt er erstmals, wie lang das Lied ist.",
+    "Welche Unit ist diesmal dran?",
+    "Keine Ahnung.",
+    "Warum dann die Rangliste?",
+    "Schöner Titel.",
+    "Beim Streit um Spielhalle oder Handy lässt er erst [[H]] ausreden. Ein Kontowechsel dauert eben.",
+    "Die Eventstory in einer Sekunde übersprungen, den Titel drei Jahre getragen."
+   ],
+   "K": [
+    "Hatsune-Miku-Purist",
+    "Nur Miku. Die anderen fünf dürfen gern existieren, solange Hatsune Miku auf Plakaten, bei Konzerten, in Spielen und Werbung unangefochten im Mittelpunkt steht. Kennt jeden Look samt Herkunft.",
+    "Frag beim Aufbruch bloß nicht „Welche Miku-Ära magst du am liebsten?“ Bis er alle jährlichen Snow-Miku-Finalisten gezeigt hat, stehen die Stühle schon umgedreht auf den Tischen.",
+    "Unzufrieden mit der Umfrage zum beliebtesten Virtual Singer, erstellt er eine eigene. Hatsune Miku, Snow Miku, Sakura Miku, Racing Miku, Sonstige. [[L]] klickt drauf, wirft einen Blick rein und geht.",
+    "Klar respektiere ich die anderen fünf.",
+    "Aber wieso ist KAITO so groß auf dem Plakat?",
+    "Ist das keine Hatsune-Miku-Veranstaltung?",
+    "Eine Regel für Plakatgestaltung. Der Lauch genau in die Mitte."
+   ],
+   "L": [
+    "Fan eines der anderen fünf von Crypton",
+    "Schwört auf Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO oder KAITO. Hat mit [[K]] eine alte Rechnung offen. Zoomt bei offiziellen Gruppenbildern sofort zum eigenen Liebling.",
+    "Wer aus der Überraschungspackung die falsche Figur zieht, sucht zuerst ihn. Im lokalen Chat hat er längst einen griffigeren Namen als seinen Nick. „Ist der noch da, der neulich die große Schwester genommen hat?“",
+    "Am härtesten ist der Heimweg nach dem Konzert. Die Freunde schwärmen von der Zugabe. Er hockt am Eingang und vergleicht die Setlisten von Samstag und Sonntag. Gute Nachricht, es gab ein Solo. Schlechte Nachricht, gestern.",
+    "Waren nicht alle sechs angekündigt?",
+    "Wieso schon wieder nur Miku?",
+    "KAITO gefunden! Unten rechts beim Copyright.",
+    "Mit [[K]] reicht der Krieg vom Bildaufbau bis zur Verteilung der Lieder. Bei Sammelbestellungen müssen sie sich trotzdem die Renner und Ladenhüter aufteilen.",
+    "Du findest deinen Liebling im Gruppenbild schneller, als der offizielle Account Einzelbilder postet."
+   ],
+   "M": [
+    "Fan von VOCALOID in anderen Sprachen",
+    "Sucht jenseits der japanischen Szene. Der Zufallsmodus spielt Luo Tianyi auf Chinesisch, SeeU auf Koreanisch, MAIKA auf Spanisch und AVANNA auf Englisch. Schickt gern Übersetzungen. Fragst du, ob er selbst übersetzen kann, kommt derselbe Link noch mal.",
+    "Beim Karaoke wählt er einen Song, den er auf Spanisch auswendig kann. Nach dem Intro erscheint japanischer Text. Überspringen? „Lass laufen. Ich kann das.“ Er singt alles auf Spanisch. In exakt zwei Wörtern stimmt er mit dem Bildschirm überein. „Oh yeah.“",
+    "Im Chat läuft eine Wahl der zehn besten VOCALOID-Songs. Er tippt alle Titel ein, wechselt dreimal die Tastatur. Private Nachricht. „Sorry, vergessen zu erwähnen, nur japanische Lieder.“",
+    "Ist MAIKA kein VOCALOID mehr, wenn sie Spanisch singt?",
+    "Der Chat diskutiert bis nachts, ob Stimmbank, Text oder der tatsächliche Karaokevortrag die Sprache bestimmen.",
+    "Vier Sprachen am Tisch. Bei „Oh yeah“ setzen alle gemeinsam ein."
+   ],
+   "N": [
+    "Fan synthetischer Stimmen aller Art",
+    "Hört neben VOCALOID auch UTAU, Synthesizer V und CeVIO. Mag Kasane Teto, KAFU, Stardust und Hanakuma Chifuyu, egal auf welcher Engine.",
+    "Zwei Teto-Versionen auf der Platte. Eine kratzt wie ein altes Radio, die andere haucht direkt ins Ohr. Er liebt beide. Jemand meint, die neue könne die alte endlich ablösen. Noch am Abend schneidet er der alten vierzig Minuten Best-of zusammen.",
+    "Der Admin bittet ihn, die Playlist zu sortieren. Zurück kommt jeder Song mit Stimmbank, Engine und Verantwortlichem fürs Tuning. „Ich meinte Chinesisch und Japanisch.“",
+    "Ich mag einfach die Stimme.",
+    "Wieso muss es unbedingt VOCALOID sein?",
+    "Zählt UTAU bei euch eigentlich mit?",
+    "Die letzte Frage reicht für drei Tage Definitionskrieg.",
+    "Zwei Ohren für vier Engines. Die Definition kann warten."
+   ],
+   "O": [
+    "Produzentenfan",
+    "Folgt dem Produzenten und seinem Stil. Miku, GUMI, KAFU, Teto oder später die eigene Stimme, er bleibt dabei. Sammelt physische Alben und kennt Frühwerk und Pseudonyme.",
+    "Nach acht Takten erkennt er seinen Liebling am Bass. Laut Beschreibung liegen Komposition und Arrangement komplett daneben. Ganz unten im Abspann steht besagter Name tatsächlich am Bass. [[O]] erklärt sich zum uneingeschränkten Sieger.",
+    "Bei jedem neuen Projekt führt er Neulingen das Debüt vor. Wo man das hören kann? Er sucht eine Weile, reicht eine vergriffene CD herüber und fragt, ob zu Hause noch ein Laufwerk steht.",
+    "Wer singt, ist egal.",
+    "Ich höre auf die Komposition.",
+    "Kenshi Yonezus alte Sachen mag ich auch.",
+    "[[K]] hält [[O]] für Miku untreu. [[O]] hält [[K]] für unmusikalisch.",
+    "Der Produzent wechselte Stimme, Namen und Profilbild. Dich wurde er nie los."
+   ],
+   "P": [
+    "Originalverfechter",
+    "Nimmt Originalversion, Erstinterpret, Uploaddatum und Urheber sehr ernst. Unter jedem „Das Cover ist besser“ sofort zur Stelle. Am schlimmsten ist es, wenn das Cover fürs Original gehalten wird.",
+    "Sein Lesezeichenordner „Wenn noch mal jemand fragt“ enthält für dasselbe Lied Original, genehmigten Repost, Eigeninterpretation des Autors und chinesische Untertitel. Sogar der Kommentarstreit ist direkt verlinkt.",
+    "Beim Stöbern findet er einen acht Jahre alten Kommentar mit Standardavatar. Welcher Idiot fragt unter dem Original, warum es schlechter klingt als die menschliche Version? Er will gerade antworten, da sieht er rechts „Löschen“.",
+    "Link zum Original?",
+    "Respektiert bitte die Urheber.",
+    "Das gab’s 2012 schon. Wieso soll das von 2024 sein?",
+    "Am schlimmsten findet er [[D]] und [[E]]. Ob er die neuesten Funde von [[B]] selbst kennt, ist fraglich.",
+    "Du schickst den Originallink schneller, als der Neuling „Titel bitte“ tippt."
+   ],
+   "Q": [
+    "Utaite-Fan",
+    "Kam über Gesangscover, Coveralben und menschliche Stimmen zu Vocaloid. Kennt Klangfarbe, Technik und Duettpartner der Utaite, unterscheidet Liveversionen nach Jahrgang. Mag die Lieder, fremdelt gelegentlich mit synthetischen Stimmen.",
+    "Hat siebzehn Versionen eines Liedes. Welche willst du? Die zwei Töne tiefer, das Duett oder die, wo einer im Refrain einen halben Schlag zu früh einsetzt und der andere vor Lachen nicht weitersingen kann?",
+    "Sein Favorit existiert nur als Streamclip. Erst Mikro einstellen, dann vier Zeilen Gesang, dann Dank für Geschenke. Unter dem offiziellen Cover bittet er um die Vollversion dieser vier Zeilen.",
+    "Von Menschen gesungen klingt das besser.",
+    "Mit dem elektronischen Klang des Originals werd ich nicht warm.",
+    "[[P]] tippt …\n[[K]] tippt …\n[[N]] tippt …\nAdmin tippt …",
+    "Genau der Lacher, der in der offiziellen Version fehlt, war dein Grund zum Speichern."
+   ],
+   "R": [
+    "Stimmprogrammierer und Musikproduzent",
+    "Hat den VOCALOID-Editor tatsächlich installiert. Studiert Phoneme, Parameter, Atem, Dynamik, Mix, Mastering und Arrangement. Während andere diskutieren, wen Miku liebt, untersucht er, warum sie in dieser Zeile nuschelt.",
+    "Nachts um zwei hört seine Familie durch die Wand ein Mädchen wiederholen „Komm zurück, komm zurück, komm zurück.“ Beim Frühstück fragt jemand vorsichtig, ob sie Streit hätten. „Ich krieg das K in Komm nicht hin.“",
+    "Morgens schickt er zwei Versionen in den Chat. Welche klingt natürlicher? Eindeutig, siebzehn zu drei. Ein Blick ins Exportprotokoll. Zweimal dieselbe Datei verschickt.",
+    "Hast du die VSQX?",
+    "Ist der Konsonant da zu hart?",
+    "Wer kann abmischen?",
+    "Kann jemand Gitarre einspielen?",
+    "Erfüllt theoretisch den Gründungszweck des VOCALOID-Musikclubs am besten. Praktisch oft der Stillste im Chat. Zu den Diskussionen der anderen fällt ihm nichts ein.",
+    "Der Chat wartet auf dein Lied. Du wartest, bis ein Konsonant nachgibt."
+   ],
+   "S": [
+    "Hi-Fi-Genießer",
+    "Kauft Vinyl, CDs, hochauflösende Downloads, Player, Kopfhörer, Lautsprecher und Wandler. Fast krankhaft hohe Ansprüche an Dynamik, Staffelung, Räumlichkeit und Aufnahmequalität. Spielhallenakustik ist die Hölle.",
+    "Beim Kopfhörertest kommt erst ein alter Vocaloid-Song von neunzig Sekunden. Dem Verkäufer wird mulmig, in der zweiten Strophe knistert es links. [[S]] strahlt. „Genau das! Ist in der Datei, beim letzten Kopfhörer hab ich’s nicht gehört.“",
+    "Kurz vor Ladenschluss entscheidet er sich für den originalgetreuesten. Daheim öffnet er sofort den Equalizer und filtert das Knistern heraus, das er den ganzen Nachmittag gesucht hat.",
+    "Ihr hört das über den Handylautsprecher?",
+    "Viel zu stark komprimiert, nur damit’s lauter klingt.",
+    "Live und Studio sind zwei Paar Schuhe.",
+    "[[H]] holt Bluetooth-Kopfhörer raus.\n[[S]] geht.",
+    "Andere hören Musik. Du filterst die lauteste Klimaanlage im Saal heraus."
+   ],
+   "T": [
+    "Fanartist und Shipper",
+    "Zu Hause auf Pixiv, X, LOFTER und AO3. Zeichnet, vergibt Aufträge und widmet sich Beziehungen und Lieblingspaaren. Virtuelle Sänger lassen sich für ihn frei interpretieren.",
+    "Ein Mitfan klagt, seit einem Jahr gebe es fürs Nischenpaar keinen Nachschub. [[T]] liefert am nächsten Tag neun Bilder. Dreimal verliebt, dreimal getrennt, dreimal im früheren Leben verliebt. Das gesamte Fandom, vier Personen, zerfällt noch abends in zwei Lager.",
+    "[[D]] fragt, ob die beiden im Original je miteinander geredet haben. [[T]] setzt den Stift an und schreibt „Hi“ in die Sprechblase. Jetzt schon.",
+    "Warum brauch ich eine offizielle Grundlage?",
+    "Weil ich’s zeichnen will.",
+    "Gibt’s kein Futter, mach ich’s selbst.",
+    "Für dein Nischenpaar schmeißt du die ganze Küche allein."
+   ],
+   "U": [
+    "Merch-Ökonom",
+    "Kennt den Markt für Buttons, Acrylaufsteller, Shikishi, Extras, Happi, Figuren und Puppen. Erkennt Neupreis, Gebrauchtwert, Aufschlag und den heutigen Kursverlust deines gestrigen Buttons auf einen Blick.",
+    "Nennt drei Preise aus dem Stand. Listenpreis, letzter Verkauf und die Zahl, die er zu Hause nennt. Gesamtausgaben der letzten zwei Jahre? Die Tabelle gibt’s. Die Summenformel runterzuziehen traut er sich noch nicht.",
+    "Nach dieser Sammelbestellung hört er wirklich auf. Beim Versand flucht er über Luftpolsterfolie, schwört, nie wieder umzupacken, und kreist auf dem nächsten Werbebild schon zwei Favoriten ein.",
+    "Wer nimmt die Miku hier?",
+    "KAITO behalte ich.",
+    "Mitbestellen geht, aber nur im Paket.",
+    "Auslandsporto zahlen wir bei Ankunft nach.",
+    "Wird das neu aufgelegt? Scheiße.",
+    "Listenpreis, Verkaufspreis, Familienpreis. Du führst drei Bücher."
+   ],
+   "V": [
+    "Konzert- und Anfeuerprofi",
+    "Sein Jahr dreht sich um Magical Mirai, MIKU EXPO, Miku With You, Hatsune Miku Symphony, Fantreffen und Vorführungen. Kennt Verlosungen, Preisklassen, Sitzpläne, Reisen, Leuchtstäbe, Happi und Sprechchöre.",
+    "Studiert sechs Monate vorher die Ausgänge. Zeigt auf dem Plan, welche Säule welchen Bildschirm verdeckt. Wo saß er letztes Mal? Auf einem pechschwarzen Foto zeigt er auf drei Leuchtstäbe unten links. „Alles unsere Leute.“",
+    "Danach sind alle heiser. Ein Dutzend Leute verständigt sich per Handzeichen übers Abendessen. Gegenüber summt jemand ein Intro. Eben bekam er noch kein Gericht heraus, jetzt ruft er über zwei Fahrspuren die ganze Anfeuerung.",
+    "Wohin dieses Jahr?",
+    "SS-Platz gewonnen?",
+    "Wer hat eine Karte übrig?",
+    "Diesmal welches Hotel?",
+    "Wer ist nach dem Konzert noch auf ’nen Döner dabei?",
+    "Sein Handy ist voller Gruppenbilder vor Konzerthallen. [[A]] findet das zu kommerziell. [[V]] fragt sich, warum [[A]] online den Veteranen spielt, ohne je hinzugehen.",
+    "Vor dem Vorverkauf ist dein Tisch für hinterher reserviert."
+   ],
+   "W": [
+    "Cosplay, Itasha, Fotografie und Puppen",
+    "Holt Figuren ins echte Leben. Miku-Kostüm, Perücke, Kamera, dekoriertes Auto oder eine Dollfie Dream mit eigener Garderobe. Die Kosten lassen reine Musikhörer am Leben zweifeln.",
+    "Der Fotograf bittet um fünf Zentimeter nach links. Cosplayer und Puppenpapa samt Puppe rücken, der Autobesitzer holt seufzend den Schlüssel. Im Bild war der Helfer am Boden, der die Zöpfe hielt.",
+    "Fotoshooting bis nachts, über neunhundert Rohbilder. Am nächsten Tag kursiert vor allem der Schnappschuss eines Passanten. Fünf Hatsune Mikus vor dem Laden warten auf dieselbe Mikrowelle.",
+    "Die Perücke hat die falsche Farbe.",
+    "Darf man da reinfahren?",
+    "Hat jemand einen Reflektor?",
+    "Der Wind hat meiner Tochter die Frisur ruiniert.",
+    "Produziert wie [[R]] tatsächlich etwas. Die Ergebnisse sehen allerdings grundverschieden aus.",
+    "Zweihundert Bilder der Tochter. Kein einziges von euch beiden."
+   ],
+   "X": [
+    "Technikarchäologe und Spielebewahrer",
+    "Spezialist für eingestellte Spiele und Software. Alte VOCALOID-Editoren, Project DIVA Arcade, Miku Flick, historische iOS-Apps, Modellformate und Spieldateien.",
+    "Du erwähnst ein Kindheitsspiel, bei dem man Text antippt. Er fragt nach Betriebssystem, Symbolfarbe und Zahlen im Titel. Du erwartest den Namen, er sucht in der Schublade schon das Ladekabel.",
+    "Endlich ein Foto vom Startbildschirm. Applaus im Chat. „Freut euch nicht zu früh.“ Der Letzte, der so weit kam, war ebenfalls er. Zeitstempel vor sieben Jahren.",
+    "Gibt’s eine 64-Bit-Version?",
+    "Hat wer den Installer aufgehoben?",
+    "Originalserver abgeschaltet?",
+    "Auf Apple Silicon portierbar?",
+    "Mit etwas KI beim Aufräumen des Codes müsste es gehen.",
+    "Viel Gesprächsstoff mit [[G]] und [[R]].",
+    "Der Server ist in Rente. Deine Songauswahl geht noch zur Arbeit."
+   ],
+   "Y": [
+    "Crypton- und Hiroyuki-Itoh-Fan",
+    "Kennt Firmengeschichte, Geschäftsmodell, Lizenzen und Kreativszene von Crypton Future Media sowie jede öffentliche Äußerung der Leitung.",
+    "Freitag, wann startet der Vorverkauf? Er postet einen neunzigminütigen Fachvortrag und empfiehlt besonders die zweite Hälfte. Keine chinesischen Untertitel? [[Y]] schickt sofort vier Screenshots seiner Übersetzung nach Gehör.",
+    "Besucht mit [[K]] eine Ausstellung. [[K]] sucht zehn Minuten vor einem lebensgroßen Aufsteller den besten Winkel. [[Y]] fotografiert nebenan die Firmenchronik von links nach rechts. Beide haben endlich ihr Idol getroffen.",
+    "Ihr versteht Crypton überhaupt nicht.",
+    "Wisst ihr, was Hiroyuki Itoh für Kreative getan hat?",
+    "Von Cryptons Wachstum können wir alle lernen.",
+    "Lest euch das damalige Interview gründlich durch.",
+    "[[K]] sagt „Ich bin verdammt noch mal Hatsune-Miku-Fan. Wer redet von Hiroyuki Itoh?“\n\n[[Y]] bereitet die Herausgabe der Ausgewählten Werke von Hiroyuki Itoh vor.",
+    "Andere sammeln limitierte Karten, du vollständige Interviewmitschnitte des Chefs in Textform."
+   ],
+   "Z": [
+    "Vocaloid-Türsteher",
+    "Vielleicht nie komponiert, Stimmen bearbeitet, gezeichnet, musiziert oder Software legal gekauft. Weiß aber genau, wer VOCALOID mögen darf. Spezialgebiete sind Einstiegsjahr, Geheimtipps, Originaluploads und kulturelle Reinheit.",
+    "Ein Neuling nennt drei Lieder. „Alles Hall-of-Fame-Hits.“ Gefragt nach Geheimtipps will er seinen Liebling geheim halten. Findet ihn der Neuling selbst, fragt er, wer’s verraten hat.",
+    "Fürchtet seine zehn Jahre alten Kommentare. Standardavatar, dreimal „wie heißt der song bitte“ unter einem viralen Cover, beim letzten Mal eine ganze Kette weinender Gesichter.",
+    "Nicht mal das kennst du?",
+    "Seit wann bist du dabei?",
+    "Heute nennt sich jeder Vocaloid-Fan.",
+    "Ihr habt Vocaloid kaputt gemacht.",
+    "[[Z]] kommt fast überall von [[A]] bis [[Y]] vor.\n\nAußer bei [[F]].\n[[F]] versteht immer noch nicht, was los ist.",
+    "Deine Aufnahmeprüfung ist so hart, dass du deinen Zweitaccount zum dritten Mal abgelehnt hast."
+   ],
+   "AA": [
+    "Fandom-Archivar",
+    "Rettet verschwundene Uploads, vergriffene CDs, frühe Videos, Künstlerblogs, Websites und Konzertmitschnitte. Jemand postet zwei verwaschene Farbkleckse und fragt nach dem Lied.",
+    "Sein Ordner „Temporär“ ist älter als manche Leute im Chat. Sagt er „Ich schau mal“, schläft heute keiner. Es gibt bestimmt noch eine andere Fassung, eine Hörprobe und das ersetzte Cover.",
+    "Einmal fragt er nach einem alten Bild. Totenstille. Erst bei „Bei mir ist oben rechts ein Mauszeiger, ich wollte eine saubere Kopie“ atmen alle auf.",
+    "Original oder Korrektur?",
+    "Dann gibt’s noch die Version, die nach zwei Stunden von Nico gelöscht wurde.",
+    "Ich schau mal auf der Platte.",
+    "Der Chat erstarrt in Ehrfurcht.",
+    "Sogar die Archivare bitten dich, ihr Archiv zu retten."
+   ],
+   "AB": [
+    "Kommerzieller Veranstalter",
+    "Von [[A]] bis [[Z]] sind alle willkommen. Mit Ticket.",
+    "Andere diskutieren das Licht auf den Saalfotos, er zählt Steckdosen. Einstimmig beschlossen sind freier Eintritt, Geschenke, Ehrengäste und Freigetränke. Er startet eine neue Abstimmung. Wer davon übernimmt die Rechnung?",
+    "Stimmung ist alles, sagt er. Der hektischste Anruf kommt eine halbe Stunde vor Einlass vom Stimmungsbeauftragten im Schreibwarenladen. Doppelseitiges Klebeband breit oder schmal?",
+    "Hört kurz auf zu streiten.",
+    "Frühbucherfrist endet heute.",
+    "Exklusiver Merch vor Ort.",
+    "Kennt jemand die Saalverwaltung?",
+    "Magst du Miku oder PJSK lieber?\n„Beides.“\n\nFrag ihn, ob er gewonnen oder verloren hat. Er sagt „Ich hab Geld verdient.“",
+    "Beide Streitparteien stehen auf deiner Frühbucherliste."
+   ],
+   "AC": [
+    "Fandom-Politiker",
+    "Gründet Chats, ernennt Moderatoren, veröffentlicht Erklärungen und vermittelt. Bis der Streit bekannt wird, hat er einen eigenen Mod-Chat dafür aufgemacht.",
+    "Der alte Chat hatte zu viele Regeln, deshalb gründete er einen eigenen. Ein halbes Jahr später erscheinen überarbeitete Regeln samt Anhang zur korrekten Auslegung der vorherigen Überarbeitung.",
+    "Siebzehn dafür, sechzehn dagegen. Was ist mit den anderen vierhundert? Er ändert in der letzten Zeile „alle Mitglieder“ in „breite Teile der Mitgliedschaft“ und schickt die Erklärung ab.",
+    "Genossen, wir müssen zusammenhalten.",
+    "Mods, stimmt eure Aussagen ab.",
+    "Lasst euch nicht von Leuten mit Hintergedanken aufhetzen.",
+    "Nur euer Vertrauen in mich ermöglichte diesen Erfolg.",
+    "Um die Zahl der Gruppenchats zu senken, gründest du einen Koordinationschat."
+   ],
+   "AD": [
+    "Nur fürs Drama hier",
+    "Hört und kennt von allem etwas. Schaut am liebsten zu, wie die obigen Typen aneinandergeraten. Kaum legt sich der Streit, bringt er einen Screenshot aus dem Nachbarchat.",
+    "Sobald beide gute Nacht gesagt haben, schreibt er „Ach, ihr habt von zwei verschiedenen Sachen geredet.“ Zehn Minuten später sind beide online. Er lehnt sich zurück und steckt das Ladekabel ein.",
+    "Der Admin fragt, wer die Screenshots weitergegeben hat. Er vergleicht Bildränder und Zeiten, wird dabei immer stiller. Schließlich ändert er die Farbe seiner eigenen Sprechblasen.",
+    "Nebenan sagt jemand, eures sei eine Raubkopie.",
+    "Ganz ohne Hintergedanken.",
+    "Ich leite das nur weiter.",
+    "Wieso streitet noch keiner?",
+    "Hier reichen sie sich die Hand, nebenan hat dein Screenshot die erste Halbzeit hinter sich."
+   ],
+   "AE": [
+    "Einfach nur Zuhörer",
+    "Was ihm gefällt, hört er. Gehört keinem Lager an. Im Laden hört er eines Tages ein wunderschönes Lied, tritt daheim einem Vocaloid-Chat bei und schickt die Aufnahme.",
+    "Drei Liedkategorien. Radfahren, Abwasch, Einschlafen. Einen Monat lang hörte er denselben Sechsminutensong, weil er genau sechs Minuten zur U-Bahn läuft. Bei Rot schafft er sogar das Outro.",
+    "Er fürchtet, die Frage sei zu simpel. Acht Antworten in fünf Sekunden. Was für eine liebe Szene! Als er vom Abwasch zurückkommt, sammeln die Mods Chatprotokolle beider Seiten.",
+    "Entschuldigung, wie heißt das Lied, das ich gerade gepostet habe?",
+    "Drei Stunden später. 729 neue Nachrichten.",
+    "Du wolltest nur den Titel wissen. Wieso hat die Gruppe jetzt einen neuen Chef?"
+   ],
+   "end0": [
+    "streiten über die beste Vocaloid-Ära."
+   ],
+   "end1": [
+    "streiten darüber, ob PJSK Hatsune Miku ruiniert hat."
+   ],
+   "end2": [
+    "streiten über die Bevorzugung einzelner Figuren."
+   ],
+   "end3": [
+    "streiten über Originale und Cover."
+   ],
+   "end4": [
+    "schimpft über Sega."
+   ],
+   "end5": [
+    "postet ein Ergebnis von 100,5000 %."
+   ],
+   "end6": [
+    "sucht jemanden fürs Abmischen."
+   ],
+   "end7": [
+    "bezweifelt die Aufnahmequalität."
+   ],
+   "end8": [
+    "haben sich wegen eines Ships gegenseitig blockiert."
+   ],
+   "end9": [
+    "mahnt ausstehende Zahlungen an."
+   ],
+   "end10": [
+    "organisiert ein gemeinsames Essen."
+   ],
+   "end11": [
+    "zeigt ein Foto vom eigenen Itasha."
+   ],
+   "end12": [
+    "fragt nach einem alten Client."
+   ],
+   "end13": [
+    "postet ein Interview mit Hiroyuki Itoh."
+   ],
+   "end14": [
+    "prüft, wann [[AE]] eingestiegen ist."
+   ],
+   "end15": [
+    "verkauft Tickets."
+   ],
+   "end16": [
+    "verhängt eine Schreibsperre für alle."
+   ],
+   "end17": [
+    "leitet den Chatverlauf an sieben Gruppen weiter."
+   ],
+   "topic0": [
+    "Musik für die Pausenklingel",
+    "Das Schulradio sucht einen Vocaloid-Song als Pausenklingel. Nur 30 Sekunden. Titel und möglichst Zeitmarke bitte.",
+    "Antwort vom Schulradio. „Zu spät. Beim Test ging gerade ‚Hallo, hallo, hallo‘ durchs ganze Schulhaus.“"
+   ],
+   "say0A": [
+    "„Melt“ von Anfang an. Singt der Lehrer beim Intro mit, weiß ich, auf welcher Seite er früher unterwegs war."
+   ],
+   "say0B": [
+    "„Mesmerizer“, wo Teto um Hilfe bittet. Dazu der Kopf vom Klassenlehrer in der hinteren Tür. Material hab ich."
+   ],
+   "say0C": [
+    "„Rabbit Hole“. Für die genaue Sekunde muss ich euch das am Bild zeigen."
+   ],
+   "say0D": [
+    "„Lower“ mit Mizuki und Ena. Gebt mir fünf Minuten, um zu erklären, warum es genau da losgehen muss."
+   ],
+   "say0E": [
+    "Das Lauchlied. Hat’s wer ohne Handyklingelton drin?"
+   ],
+   "say0F": [
+    "Gestern im Gesangsstream bei 2:07:00 ruft ihre Mutter mitten im Lied zum Essen. Perfekt für die Mittagspause."
+   ],
+   "say0G": [
+    "„PoPiPo“ von Anfang an. Mal sehen, wer noch geradeaus die Treppe runterkommt."
+   ],
+   "say0H": [
+    "Die letzten 30 Sekunden von „The Disappearance of Hatsune Miku“. Noch vorm letzten Ton braucht die Klasse neue Tische."
+   ],
+   "say0I": [
+    "Schreibt erst die Version dazu. Beim letzten Miku-Duett erwischten sie genau die 30 Sekunden ohne sie."
+   ],
+   "say0J": [
+    "Bei „Hitorinbo Envy“ weiß ich blind, welche Noten kommen. Moment, in voller Länge gibt’s noch ’ne Strophe?"
+   ],
+   "say0K": [
+    "„World Is Mine“. Achtmal täglich soll die ganze Schule hören, wer die Prinzessin Nummer eins ist."
+   ],
+   "say0L": [
+    "Mittags „Sweet Magic“, und lasst Rin aussingen. Letztes Mal kam der Speiseplan dazwischen. Passte erstaunlich gut."
+   ],
+   "say0M": [
+    "Das koreanische Lied von SeeU, 30 Sekunden ab Refrain. Hört ihr Strophe zwei, ist die Klingel kaputt."
+   ],
+   "say0N": [
+    "Geht „Ochame Kinou“ von Kasane Teto? Sonst frag ich beim Schulradio nebenan, ob sie Leute suchen."
+   ],
+   "say0O": [
+    "„Matryoshka“. Und macht die Spalte „Komposition“ wieder rein. Wer hat die gelöscht?"
+   ],
+   "say0P": [
+    "Wer hat bei „KING“ schon wieder Hatsune Miku als Originalstimme eingetragen?"
+   ],
+   "say0Q": [
+    "Ein „Roki“-Cover, wo die beiden sich anschreien. Der Direktor denkt bestimmt, das Mikro sei noch an."
+   ],
+   "say0R": [
+    "Schickt mir eure Wahl, ich setze einen Schlussakkord drunter. Letztes Mal endete die Klingel auf der Dominantseptime. War die ganze Stunde durch den Wind."
+   ],
+   "say0S": [
+    "Repariert erst den Lautsprecher im dritten Stock im Ostflügel. Bei „Meltdown“ dachte ich letzte Woche, der wäre wirklich explodiert."
+   ],
+   "say0T": [
+    "Das Duett aus „magnet“. Ihr regelt die Klingel, ich male das Nachwuchsplakat fürs Schulradio."
+   ],
+   "say0U": [
+    "Fotografiert das Formular vorher. Miku unterm Schulwappen könnte als exklusiver Schulbutton funktionieren."
+   ],
+   "say0V": [
+    "„39“. Fenster zum Schulhof auf und oben und unten können sich die Rufe zuwerfen."
+   ],
+   "say0W": [
+    "„Tell Your World“ freitags nach der letzten Stunde? Ich warte seit Monaten auf die Musik für mein Autovideo vorm Tor."
+   ],
+   "say0X": [
+    "Ich kenne den Rechner im Studio. MP3 reicht, kopiert nicht gleich das komplette Rhythmusspiel drauf."
+   ],
+   "say0Y": [
+    "Der Werbespot zu „Tell Your World“ war kurz. Können sie gleich die Idee dahinter vorstellen."
+   ],
+   "say0Z": [
+    "Ich wüsste was. Aber wenn’s jetzt zweitausend Leute hören, was empfehle ich dann als Geheimtipp?"
+   ],
+   "say0AA": [
+    "„Black★Rock Shooter“ lief tatsächlich mal ein Halbjahr. Hab die Version mit dem Sportlehrer, der zum Antreten ruft."
+   ],
+   "say0AB": [
+    "Braucht ihr alle 30 Sekunden? In die ersten fünf passt der Ticketverkauf fürs Fantreffen am Wochenende."
+   ],
+   "say0AC": [
+    "Erst mal Hintergrundmusik für die Abstimmung wählen. Das Verlesen der Stimmen dauert zwei Schulstunden."
+   ],
+   "say0AD": [
+    "Hab „nur 30 Sekunden“ weitergeleitet. Nebenan raten sie schon, welcher Produzent an der Schule verboten ist."
+   ],
+   "say0AE": [
+    "Können wir auch die Klingel zum Stundenbeginn wechseln? Mein Lieblingslied hängt mir langsam zum Hals raus."
+   ],
+   "topic1": [
+    "Zusatzkonzert",
+    "Offizieller Zusatztermin! Samstagabend, Vorverkauf in fünf Minuten. Wer kommt mit?",
+    "Fünf Minuten später heißt der Chat statt „Samstag zusammen zu Miku“ jetzt „Samstag zusammen Fotos vor der Halle machen“."
+   ],
+   "say1A": [
+    "Kann man beim Countdown Laufkommentare schicken? Ich will „Achtung, jetzt geht’s los!“ schreiben."
+   ],
+   "say1B": [
+    "Darf ich jemanden mitbringen, der noch nie die Vollversion gehört hat? Ich bin der Jemand."
+   ],
+   "say1C": [
+    "Bin dabei. Dem Künstler vom Plakat folge ich seit Jahren. Fragt vor Ort bitte nicht, wie das kam."
+   ],
+   "say1D": [
+    "Auf der Ticketseite steht Überraschungsgast, am Plakatrand ist ein Dreieck. Vielleicht ganz Nightcord?"
+   ],
+   "say1E": [
+    "Wenn sie samstags hier ist, wie kann sie gleichzeitig in der Nachbarstadt sein? Welche ist echt?"
+   ],
+   "say1F": [
+    "Reichen fünf Minuten, um mein Abo zu verlängern? Wo steht denn der Mitgliedervorverkauf?"
+   ],
+   "say1G": [
+    "Bei „Two-Faced Lovers“ muss ich Tasten drücken. Kriege ich einen Platz, wo meine Ellbogen niemanden treffen?"
+   ],
+   "say1H": [
+    "Da in der Nähe steht nur ein maimai. Wehe, jemand postet das Konzertende in den Spielhallenchat."
+   ],
+   "say1I": [
+    "Letztes Mal waren laut Setlist alle sechs da. Inklusive Verbeugung stand mein Liebling vier Minuten und acht Sekunden auf der Bühne."
+   ],
+   "say1J": [
+    "Kann mit. Danach noch zwölf Minuten bis Eventende. An welchem Ausgang hat man zuerst Empfang?"
+   ],
+   "say1K": [
+    "Tauscht jemand? Ich will dahin, wo mich Mikus linker Zopf streifen kann."
+   ],
+   "say1L": [
+    "Rufen wir diesmal wirklich gemeinsam MEIKO? Letztes Mal waren die fünf anderen um mich herum mein eigenes Echo."
+   ],
+   "say1M": [
+    "Bin dabei! Stupst mich an, wenn die Zugabe auf Spanisch ist. Letztes Mal hab ich die koreanische Version gebrüllt."
+   ],
+   "say1N": [
+    "Ein Freund fragt, ob Teto kommt. Tippe noch die Erklärung. Ihr habt doch nicht etwa schon bezahlt?"
+   ],
+   "say1O": [
+    "Hab dem Produzenten versprochen, zu kommen, sobald sein Lied auf der großen Bühne läuft. Vom Ticketpreis war nie die Rede."
+   ],
+   "say1P": [
+    "Im Trailer fragte wer nach dem Lied. Hab das Original verlinkt. Jetzt stehen sieben Leute mehr vor mir."
+   ],
+   "say1Q": [
+    "Mein Sitznachbar hat letztes Mal so schön gesungen. Wo sitzt er diesmal? Den will ich wieder hören."
+   ],
+   "say1R": [
+    "Ich komme. Neulich spielten sie live diese eine Gitarrenspur, die ich nie raushören konnte, vier Takte lang solo."
+   ],
+   "say1S": [
+    "Direkt vorm Mischpult bitte. Erste Reihe könnt ihr haben. Mein linkes Ohr hatte letztes Mal das komplette Schlagzeug."
+   ],
+   "say1T": [
+    "Hab Gratisbilder in zwei Hälften zum Tauschen. Letztes Mal fanden sich dadurch zwei Paare. Zum Zimmerteilen."
+   ],
+   "say1U": [
+    "Wer kommt zum Merchstand? Jemand muss mir den Mund zuhalten, bevor ich „eine ganze Kiste“ sage."
+   ],
+   "say1V": [
+    "Fahrt, Zimmer und Restaurant gebucht. Fehlt nur eine Kleinigkeit. Einlass."
+   ],
+   "say1W": [
+    "Zwei passen ins Auto. Die mit den langen Haaren vorne ist meine Puppe. Ihr sitzt hinten."
+   ],
+   "say1X": [
+    "Wieso seid ihr schon in der Warteschlange? Ich schaffe noch Platz fürs App-Update auf dem alten Handy für die Bestätigungscodes."
+   ],
+   "say1Y": [
+    "Am selben Tag ist die Produzentenrunde. Hält mir da jemand vorn einen Platz frei? Zum Konzert renne ich selbst."
+   ],
+   "say1Z": [
+    "Schon vor dem Vorverkauf fragen Neulinge nach den Rufen? Schicke ein Dokument. Erst das Inhaltsverzeichnis lesen, der Rest ist länger."
+   ],
+   "say1AA": [
+    "Hab den alten Sitzplan mit markierten Säulen im Sichtfeld. Moment, warum ist die Säule diesmal VIP?"
+   ],
+   "say1AB": [
+    "Kennt jemand ein Lokal für vierzig? Mit Ticket ins Konzert, ohne Ticket zur gemeinsamen Selbstkritik bei mir."
+   ],
+   "say1AC": [
+    "Mit Karte 1, ohne 2. Keine Sprachnachrichten. Hab gerade acht Sekunden Geschrei als acht Leute gezählt."
+   ],
+   "say1AD": [
+    "Ein Chat sagt Flop, ein anderer in drei Sekunden ausverkauft. Ich hole beide Admins rein. Ihr kauft schon mal."
+   ],
+   "say1AE": [
+    "Bin bei der Platzwahl. Welcher Block noch mal? Warum ist alles grau?"
+   ],
+   "topic2": [
+    "Ein neues Gruppenbild",
+    "Heute Abend wechseln wir das Gruppenbild. Eine Bedingung. Auch im Minikreis muss man Vocaloid erkennen.",
+    "Zwei Minuten nach dem Wechsel kommt die erste Beitrittsanfrage. „Kauft ihr hier Merch der dritten Generation an?“"
+   ],
+   "say2A": [
+    "Nehmt das Lauch-GIF. Hab die alte Bildqualität wiederhergestellt. Wer hat’s jetzt mit KI scharf gemacht?"
+   ],
+   "say2B": [
+    "Eine Hälfte Miku, eine Teto, zusammen ein Gesicht. Wieso sieht das immer mehr nach Hilferuf aus?"
+   ],
+   "say2C": [
+    "Hab ein Bild mit toller Komposition. An den Schultern abschneiden. Das Original schicke ich lieber nicht hier rein."
+   ],
+   "say2D": [
+    "Ich stimme für Miku aus dem leeren SEKAI. Könnte die Option diesmal anders heißen als „die Weiße“?"
+   ],
+   "say2E": [
+    "Nehmt doch den Lauch. Ach nee, den hat schon Mamas Gemüsegruppe."
+   ],
+   "say2F": [
+    "Wie viele Generationen hat eure Agentur? Alle schicken andere Debütbilder."
+   ],
+   "say2G": [
+    "Pausenbildschirm von Project DIVA. Oben links ein SAFE und bei jedem Blick steigt der Puls."
+   ],
+   "say2H": [
+    "Ein Kreis, darin ein Lied, außen acht Tasten. Mist, hab ich schon wieder maimai gemalt?"
+   ],
+   "say2I": [
+    "Nachgemessen. Vom Sechserbild bleibt im Kreis von Len nur die Haartolle. Zählt das als Auftritt?"
+   ],
+   "say2J": [
+    "Wie ein Eventtitel? Einfach TOP 32, dann können ihn alle tragen."
+   ],
+   "say2K": [
+    "Sechs Vorschläge zur demokratischen Abstimmung. Hauptunterschied ist, ob Miku das linke oder rechte Auge öffnet."
+   ],
+   "say2L": [
+    "Wir wollten abwechseln. Mein Liebling hatte letztes Jahr Februar. Warum schon wieder Februar?"
+   ],
+   "say2M": [
+    "Luo Tianyi und SeeU teilen ein Mikro. Hab’s verkleinert. Zweimal Pony und ein Mikro."
+   ],
+   "say2N": [
+    "Hab alle synthetischen Stimmen aufs Familienfoto gepackt. Warum ist das nach dem Hochladen ein Teller bunter Sesam?"
+   ],
+   "say2O": [
+    "Ein Albumcover? Zehn Jahre Fan und jetzt merke ich, dass der Mond das Loch in der CD war."
+   ],
+   "say2P": [
+    "Wer hat das Original gezeichnet? Nach fünf Wasserzeichen landete ich bei unserer letzten Gruppenbildankündigung."
+   ],
+   "say2Q": [
+    "Ich sagte Coverbild einer „KING“-Coverversion. Warum schickt ihr denselben Stuhl mit lauter anderen Leuten drauf?"
+   ],
+   "say2R": [
+    "Hab „Hallo zusammen“ als lächelnde Tonhöhenkurve programmiert. Bild geht klar, Ton bloß nicht abspielen."
+   ],
+   "say2S": [
+    "Schallplatte, von Natur aus rund. Im Dunkelmodus getestet. Gruppe weg."
+   ],
+   "say2T": [
+    "Fertig gezeichnet. So nah müssen die zwei sich kommen, sonst werden sie abgeschnitten. Absicht? Ja."
+   ],
+   "say2U": [
+    "Nicht komprimieren. Perfekt für 58-mm-Buttons. Warum fragt schon jemand, ob’s die links einzeln gibt?"
+   ],
+   "say2V": [
+    "Gruppenfoto nach dem Konzert. Zoomt ins grüne Meer. Der eine Stab mit leeren Batterien bin ich."
+   ],
+   "say2W": [
+    "Zehn Minuten, ich parke um. Klein sieht man nur mich beim Fotografieren in der Hocke im Rückspiegel."
+   ],
+   "say2X": [
+    "Hab ein altes Programmsymbol, selbst mit 16 mal 16 Pixeln erkennbar. Suche noch einen Betrachter für das Format."
+   ],
+   "say2Y": [
+    "Der erste Figurenentwurf? Hab ein Interview über die Zöpfe. Bitte als Ankündigung anpinnen, in zwei Teilen."
+   ],
+   "say2Z": [
+    "Zu leicht erkennbar und jeder kommt rein. Ein Blütenblatt aus „Senbonzakura“? Rein darf, wer die Sekunde kennt."
+   ],
+   "say2AA": [
+    "Hab alle alten Gruppenbilder nach Jahr sortiert. Im Ordner „Jetzt aber endgültig“ sind noch neunzehn."
+   ],
+   "say2AB": [
+    "Platz unten frei für Sponsoren? Nur drei Wörter. Hier Tickets kaufen."
+   ],
+   "say2AC": [
+    "Bitte die drei beliebtesten Entwürfe zu einem verschmelzen. Niemand gewinnt, dann sparen wir drei Stellungnahmen."
+   ],
+   "say2AD": [
+    "Chef, warte mit den Stimmen. Hab gerade drei Künstlern privat zum ersten Platz gratuliert."
+   ],
+   "say2AE": [
+    "Hab den Chat lokal „Der mit der Musik“ genannt. Jetzt kann ich euch immer finden."
+   ],
+   "q0": [
+    "Ein Freund schickt dir 15 Sekunden Ton und fragt, ob du das kennst. Deine Antwort?",
+    "Ja! Das mit „Schiri, nein“!",
+    "Moment, gleich dreht Teto den Kopf.",
+    "Dein Summen sagt mir nichts. Leih mir den Tisch zum Klopfen.",
+    "Ein Klassiker. Ich seh schon die Kommentare vorbeifliegen.",
+    "Welcher Gesangsstream? Schick die Zeitmarke."
+   ],
+   "q1": [
+    "Offizielles Jubiläumsbild mit allen. Zwei Finger schon am Bildschirm. Wen suchst du?",
+    "Den Zeichner. Neuer Account, dieselben Knie.",
+    "KAITO? Ah, hinter „Bild speichern“.",
+    "Tragen die zwei schon wieder die Armbänder vom letzten Event?!",
+    "Die Mittellinie. Steht Miku weiter links als letztes Jahr?",
+    "Eine Lücke für die bessere Hälfte meines Lieblings."
+   ],
+   "q2": [
+    "Die Konzertschlange geht um drei Ecken. Du bist beschäftigt …",
+    "Den Veranstalter fragen, wie viele Stände hierherpassen.",
+    "Meine Tochter frisieren. Ihre Perücke weht höher, als sie groß ist.",
+    "Vom Soundcheck nebenan ableiten, ob ich nur Bässe abkriege.",
+    "Ankunftszeiten im Chat abfragen und den Tisch für danach buchen.",
+    "Buttons mit der Person vor mir tauschen. Einer fehlt noch.",
+    "Fragen, ob der alte Happi vor mir zu haben ist. Mit Ticketabriss?"
+   ],
+   "q3": [
+    "Unterwegs wieder fünf Versionen desselben Lieds. Welche speicherst du?",
+    "Die vom Produzenten selbst. Mal hören, ob ihm seine Atempausen reichen.",
+    "Die erste. Muss raus.",
+    "MAIKAs spanisches Cover. Den Text singe ich sogar zur japanischen Version.",
+    "Die, wo der Utaite in Strophe zwei loslacht. Auf dem Album fehlt das.",
+    "Die Staffel mit vier Stimmbanken. Wer hält den letzten Ton?",
+    "Den Mix aus maimai und PJSK. Meine Finger kennen die Stelle zum Chartwechsel."
+   ],
+   "q4": [
+    "Du startest einen zehn Jahre alten Rechner. Was zuerst?",
+    "Ist das nach zwei Stunden gelöschte Video noch da?",
+    "Wer schrieb damals „Das Spiel hält kein halbes Jahr“?",
+    "Das unfertige Projekt öffnen. Hängt am selben Konsonanten.",
+    "Kommt der alte Client noch zur Songauswahl?",
+    "DIVA-Spielstand retten. Drei Tage für die Module gebraucht.",
+    "Gestern gekaufte Ticketabrisse scannen und nach Konzertjahr ablegen."
+   ],
+   "q5": [
+    "Der Mod erwacht zu 729 neuen Nachrichten. Welche ist von dir?",
+    "Geht noch nicht, ich erstelle einen Mod-Chat.",
+    "Wie hoch liegt die Grenze für die Top 1000 inzwischen?",
+    "Nicht mitten im Satz abschneiden. Hab das Itoh-Interview gefunden.",
+    "Hier das Original. Bitte „Originalstimme“ im Titel korrigieren.",
+    "Verzählt. Mikus zweite Stimme ist jetzt in der Tabelle."
+   ],
+   "q6": [
+    "Am gemeinsamen Tisch sagt jemand „Ich mag Miku auch.“ Deine erste Antwort?",
+    "Wartest du auch aufs nächste Spiel von Sega?",
+    "Über 600 Einzelbilder. Reicht das für eine Miku-Ausstellung?",
+    "Was hast du zuletzt Schönes gehört?",
+    "Einstiegsjahr? Keine Eile, noch zwei Fragen.",
+    "Dann kennst du sicher den Tanz mit Teto!",
+    "Aus welchem Jahr ist mein Outfit? Rate mal."
+   ],
+   "q7": [
+    "Der Chat produziert eine Fan-CD. Ein Posten frei. Was übernimmst du?",
+    "Coverfoto. Auto hab ich, wer hält den Reflektor?",
+    "Vor dem Mix die Einzelspuren bitte. Eine Zeile braucht Feinschliff.",
+    "Song in Auftrag geben. Kenne ihn noch vom alten Pseudonym.",
+    "Extras einzeln durchrechnen. Wer nimmt das Shikishi?",
+    "Mit drei Kopfhörern probehören. Ja, Lautstärke gleiche ich an."
+   ],
+   "q8": [
+    "„WIEDER DA!!!“ Was hoffst du im Chat zu sehen?",
+    "Mein Liebling streamt wieder! Moment, welcher Chat?",
+    "Das uralte Rhythmusspiel läuft wieder. Selbst der Installer ist rar.",
+    "Mein Lieblingsproduzent von Nico lädt plötzlich ein Lied hoch.",
+    "Die zweimal verpasste limitierte Kartenaktion kehrt zurück.",
+    "Die zwei Utaite singen nach langer Pause wieder zusammen."
+   ],
+   "q9": [
+    "Fantreffen am Wochenende. Letztes Feld „Sonstige Wünsche“. Was trägst du ein?",
+    "Ein komplettes Solo für MEIKO bitte.",
+    "Weit zur Spielhalle? Beim Schluss müsste ich dran sein.",
+    "Stände nebeneinander zum Tauschen von Heften möglich?",
+    "Zimmer teilen? Habe zwei Sätze Leuchtstäbe.",
+    "Zeichne vor Ort Gratisbilder. Wer leiht mir zwei Stifte?",
+    "Beim Gruppenfoto bitte in die Reihe der alten Hasen."
+   ],
+   "q10": [
+    "Du bekommst das Mikro für den nächsten Liedwunsch. Was sagst du?",
+    "„Senbonzakura“. Das können doch alle mitsingen.",
+    "Das eben noch mal als Virtual-Singer-Version?",
+    "Moment, habe den frühesten Upload gefunden.",
+    "Das mit dem viersprachigen Refrain. Koreanisch singe ich!",
+    "Geht UTAU? Klären wir das gleich, bevor wir wieder drei Tage streiten."
+   ],
+   "q11": [
+    "Der Chat wird aufgelöst. Was tust du in letzter Sekunde?",
+    "Letzter Screenshot. Sieben andere Chats warten aufs Ende.",
+    "Dateien sichern. Der angepinnte Ersatzlink braucht einen Ersatzlink.",
+    "Den Rest des Interviews über Cryptons Lizenzen posten.",
+    "Letzte Frage, wer jagt morgen früh mit mir abwechselnd Ranglistenpunkte?",
+    "Einen Chat für echte Vocaloid-Kenner gründen und die Aufnahmeprüfung schreiben."
+   ],
+   "AF": [
+    "Neuling mit teuer erkauften Fanjahren",
+    "Seit drei Monaten Fan, im Schrank hängen vierzig Jahre Erfahrung. Hat für den roten Happi der MIKU EXPO 2019 ASIA ein Vermögen bezahlt. Fragt jeden Neuling „In welchem Block saßt ihr damals?“",
+    "[[A]] erinnert sich an den Regen nach dem Konzert. Er befühlt den Ärmel. „Daher also der Wasserfleck.“ [[A]] sagt „Ich meinte das andere Konzert.“",
+    "Fürchtet den Vorbesitzer. Auf einem sechs Jahre alten Gruppenfoto kreist er eine rote Jacke hinten ein. „Da bin ich!“ Dreißig Sekunden später markiert der Vorbesitzer dieselbe Person.",
+    "Ticketabriss, Armband und Programmheft zusammen abzugeben?",
+    "Gibt’s ein Foto von damals mit der Jacke? Möglichst ohne Gesicht.",
+    "[[U]] hat’s geprüft. Die Jacke ist echt.",
+    "Als du Fan wurdest, war dein Happi schon ein alter Hase."
+   ],
+   "say0AF": [
+    "Spielt das, was ich damals live gehört hab. Moment, frage den Verkäufer."
+   ],
+   "say1AF": [
+    "Geht jemand nur zum Konzert und braucht den Ticketabriss nicht? Ich kaufe."
+   ],
+   "say2AF": [
+    "Altes Gruppenfoto. Noch nicht zuschneiden, suche meine Jacke."
+   ],
+   "end18": [
+    "fragt beim Vorbesitzer nach, in welchem Block er damals saß."
+   ]
+  },
+  "shelf": [
+   "Das Geschäft mit dem Klang",
+   "Die Geburt des Gesangs",
+   "Bühne und Studio",
+   "18 Beiträge",
+   "Weiterlesen",
+   "Link zum Kapitel kopieren",
+   "Kopiert"
+  ]
+ },
+ "it": {
+  "ui": {
+   "V家图鉴": "Guida ai fan di V",
+   "我们都是": "Siamo tutti ",
+   "V家厨": "fan di Vocaloid",
+   "我们都是V家厨": "Siamo tutti fan di Vocaloid",
+   "我是V家厨。": "Sono fan di Vocaloid.",
+   "啊，我也是……哈哈。": "Ah, anch’io… ahah.",
+   "哇，你们也是？！": "Aspetta, anche voi due?!",
+   "我们好好相处吧！": "Diventiamo amici!",
+   "没问题！": "Affare fatto!",
+   "然而，这五个人却": "Eppure quei cinque ",
+   "无法成为朋友。": "non sarebbero mai diventati amici.",
+   "群聊现场": "Chat di gruppo",
+   "随机一位": "Fan a caso",
+   "我的成分": "Il mio mix",
+   "测测我的成分": "Fai il quiz",
+   "拉个群试试": "Avvia una chat",
+   "全部": "Tutti",
+   "入坑方式": "Primi passi",
+   "音游玩家": "Giochi ritmici",
+   "单推与声库": "Preferiti e banche vocali",
+   "音乐与创作": "Musica e creazione",
+   "同人与线下": "Opere dei fan e incontri",
+   "圈内生态": "Vita da fan",
+   "隐藏角色": "Personaggi segreti",
+   "搜字母、歌名、梗…": "Lettera, canzone, meme…",
+   "选择分类": "Scegli categoria",
+   "清空搜索": "Cancella ricerca",
+   "互动": "Attività",
+   "语言": "Lingua",
+   "三个小时后，群里多了729条消息。": "Tre ore dopo, 729 nuovi messaggi.",
+   "所以那首歌到底叫什么？": "Ma insomma, come si chiama la canzone?",
+   "围观群聊": "Leggi la chat",
+   "同好玩梗，测试结果仅供娱乐。": "Da fan, per gioco. Prendete il quiz con filosofia.",
+   "回到开头": "Torna su",
+   "你是第{n}位访问本站的用户": "Sei il visitatore numero {n}",
+   "正在获取访客编号…": "Recupero del tuo numero…",
+   "计数暂不可用": "Contatore non disponibile",
+   "离线版不计数": "Le visite offline non contano",
+   "重试": "Riprova",
+   "按浏览器首次访问计数，刷新保留原编号。": "Ogni browser riceve un numero alla prima visita. Ricaricando la pagina lo conserva.",
+   "这不就是我吗": "Sono io!",
+   "查看全部": "Mostra tutti",
+   "找到 {n} 位群友": "Risultati · {n}",
+   "26个字母用完了，但是还有几种特殊人物值得单独列出来。": "Abbiamo finito le lettere, ma altri fan meritano una voce tutta loro.",
+   "查看": "Apri",
+   "读全文": "Leggi di più",
+   "这个群里暂时没找到。": "Nessun risultato.",
+   "试试在全部群友里找找。": "Prova in tutte le categorie.",
+   "换个关键词，也可以输入群友的字母。": "Prova un’altra parola o il codice del fan.",
+   "搜索全部分类": "Cerca in tutte le categorie",
+   "回到全部群友": "Mostra tutti i fan",
+   "关闭": "Chiudi",
+   "返回上文": "Indietro",
+   "返回结果": "Torna ai risultati",
+   "回到群聊": "Torna alla chat",
+   "再抽一位": "Scegline un altro",
+   "回到成分": "Torna al mio mix",
+   "上一位": "Precedente",
+   "下一位": "Avanti",
+   "已加入成分": "Salvato",
+   "这不就是我": "Sono io",
+   "已加入我的成分": "Aggiunto al mio mix",
+   "已移除": "Rimosso",
+   "移除": "Rimuovi",
+   "你是哪种V家厨？": "Che fan di Vocaloid sei?",
+   "点一下卡片右上角的爱心。": "Tocca il cuore in alto a destra sulla scheda.",
+   "可以多选，成分复杂很正常。": "Scegline quanti vuoi. Siamo tutti un po’ di tutto.",
+   "先测一测": "Fai il quiz",
+   "仅保存在当前浏览器。": "Salvataggio solo in questo browser.",
+   "当前浏览器未开启本地保存，刷新后选择将清空。": "Memoria locale disattivata. Ricaricando perderai le scelte.",
+   "复制成分": "Copia il mio mix",
+   "我的V家厨成分": "Il mio mix da fan di Vocaloid",
+   "已复制": "Copiato",
+   "选中文字手动复制": "Seleziona e copia il testo",
+   "请长按复制": "Tieni premuto per copiare",
+   "V家同好群（32）": "Fan di Vocaloid (32)",
+   "三小时后 · 729 条新消息": "3 ore dopo · 729 nuovi messaggi",
+   "依然没有人告诉AE这首歌叫什么名字。": "E a [[AE]] nessuno ha ancora detto il titolo.",
+   "最后谁找到了？": "Chi l’ha scoperto alla fine?",
+   "最后，F通过听歌识曲找到了答案。": "Alla fine [[F]] ha usato un’app per riconoscere le canzoni.",
+   "F是谁来着？": "Chi era F, poi?",
+   "成分测试": "Quiz dei fan",
+   "上一题": "Indietro",
+   "单选，选最像你的一句": "Scegli la risposta che ti somiglia di più.",
+   "分": "pt",
+   "最像你的群友": "Il tipo che ti somiglia di più",
+   "这三位怎么算出来的？": "Perché proprio questi tre?",
+   "每题给三个相关类型依次加 3、2、1 分。总分相同时，先比拿到 3 分的次数，再看更靠后的命中题目和选项权重。取前三位，只图一乐。点字母可看完整介绍。": "Ogni risposta assegna 3, 2 e 1 punto a tre tipi diversi. A parità conta chi ha più risposte da 3 punti, poi la risposta più recente, poi il suo peso. Il podio è solo per gioco. Tocca una lettera per il profilo completo.",
+   "加入我的成分": "Salva nel mio mix",
+   "让这三位聊聊": "Mettili a chiacchierare",
+   "你的V家厨成分": "Il tuo mix da fan di Vocaloid",
+   "重新测": "Rifai il quiz",
+   "保存结果卡": "Salva la scheda",
+   "我的成分  /  TOP 3": "Il mio mix  /  TOP 3",
+   "V家图鉴    /    12 道题  ·  32 种群友": "Guida ai fan di V   /   12 domande · 32 tipi di fan",
+   "仅供娱乐": "Solo per gioco",
+   "图片还没加载好，请返回结果页再试。": "Immagine non ancora pronta. Torna ai risultati e riprova.",
+   "结果卡": "Scheda del risultato",
+   "正在生成图片…": "Creazione immagine…",
+   "V家厨前三项成分及分数": "I tuoi primi tre tipi di fan con i punteggi",
+   "点字母看介绍，手机上可长按图片保存。": "Tocca una lettera per i dettagli. Sul telefono tieni premuta l’immagine per salvarla.",
+   "下载 PNG": "Scarica PNG",
+   "清空": "Azzera",
+   "随机组局": "Gruppo casuale",
+   "选 3–5 位，点字母看介绍": "Scegline da 3 a 5. Tocca le lettere per i profili.",
+   "还差 {n} 位": "Scegline ancora {n}",
+   "开聊 · {n} 人": "Avvia chat · {n}",
+   "临时群聊 · {n} 人": "Chat improvvisata · {n}",
+   "换群友": "Modifica gruppo",
+   "随机换一桌": "Rimescola",
+   "已满 5 位，先取消一位。": "Siete già in cinque. Rimuovi prima qualcuno.",
+   "已满 5 位。点亮着的名字可以取消选择。": "I cinque posti sono occupati. Tocca un nome evidenziato per deselezionarlo.",
+   "已满 5 位 · 开聊": "Avvia chat · 5",
+   "群聊番外": "Extra della chat",
+   "空耳揭晓": "Che cosa cantava?",
+   "《六兆年与一夜物语》": "Seimila miliardi di anni e la storia di una notte",
+   "五位虚拟歌手围在一起看手机。": "Cinque cantanti virtuali attorno a un telefono.",
+   "阅读番外": "Leggi l’extra",
+   "累计访问本站的用户共{n}人": "Visitatori totali {n}",
+   "正在获取累计访客数…": "Recupero del totale…",
+   "刷新累计访客数": "Aggiorna il totale dei visitatori"
+  },
+  "pair": "[[H]] e [[J]] sono entrati entrambi. Qualcuno ha chiesto una foto insieme. Cambio di account in corso…",
+  "book": [
+   "Opere scelte di Hiroyuki Itoh",
+   "La Bibbia verde",
+   "Volume I",
+   "A cura di Y · Parodia dei fan",
+   "Apri il libro",
+   "Copertina",
+   "Indice",
+   "Torna a Y",
+   "Precedente",
+   "Avanti",
+   "Fonte",
+   "Nota del curatore",
+   "Una parodia dei fan. Titoli e note sono di Y. I racconti rielaborano testimonianze pubbliche. Citazioni con originale giapponese e traduzione non ufficiale.",
+   "Sulla questione della velocità delle dita",
+   "Alle superiori Itoh impiegava un’ora e mezza di treno per andare a scuola. Finite le lezioni, dritto a casa a esercitarsi da solo con la chitarra. All’epoca i ragazzi del rock gareggiavano come atleti. Dita veloci per cominciare, poi qualche virtuosismo da sfoggiare. Itoh si stancò. Un computer suonava tutto quel che gli programmavi. L’idea gli piaceva. Anni dopo, un conduttore radiofonico notò una chitarra alle sue spalle e gli chiese se suonasse ancora.",
+   "La prendo in mano solo per fare un po’ di riabilitazione alle dita.",
+   "[[H]] l’ha copiato sulla giustificazione per la scuola. Il professore ha chiesto perché la riabilitazione richiedesse quaranta gettoni da sala giochi.",
+   "Sui tempi di andata e ritorno di una canzone",
+   "Itoh e un musicista all’estero avevano per caso la stessa attrezzatura. Decisero di comporre insieme. Itoh salvò la sua parte su un dischetto e lo spedì per posta aerea. L’amico aggiunse una parte e lo rispedì indietro. Qualche viaggio dopo il brano era finito e Itoh ricordava appena l’entusiasmo iniziale. All’università la velocità di Internet gli fece vedere sotto un’altra luce i tempi della posta.",
+   "Ci vogliono mesi.",
+   "[[R]] dice che oggi basta un secondo per inviare una traccia. Alla domanda su quanto ci voglia per ricevere risposta, è tornato a questa pagina.",
+   "Sulla questione di un annuncio economico",
+   "Verso il 1988 o il 1989 Itoh lavorava all’università e nel tempo libero creava suoni con una tastiera. In libreria notò che gli annunci sulla rivista americana KEYBOARD costavano poco e ne comprò uno. Arrivavano due o tre ordini o richieste al giorno, via fax o per posta aerea. Le vendite coprivano il costo dell’annuncio.",
+   "Vendo i miei suoni migliori!",
+   "Alla frase «coprivano il costo dell’annuncio» [[AB]] ha fatto un’orecchia alla pagina.",
+   "Come deve suonare un campo di mais?",
+   "Un professore straniero scrisse a Itoh per chiedergli se avesse il suono di un incendio che divampa in un immenso campo di mais. Itoh creò l’effetto e glielo spedì. La risposta diceva che era proprio quello che cercavano, che l’avevano usato in un musical e che passasse a trovarli se mai si fosse trovato in zona. Tutto in inglese. A detta di Itoh, ne sapeva appena quanto bastava per affrontare un esame d’ammissione.",
+   "L’inglese è venuto dopo.",
+   "[[S]] pretende una copia senza perdita di qualità. Il fuoco si propagava da sinistra a destra o aveva le cuffie al contrario?",
+   "Nacque prima l’azienda o il magazzino?",
+   "Con lo yen in rialzo, vendere suoni all’estero costava a Itoh perdite crescenti. Intanto gli amici con cui componeva erano entrati nel commercio di campioni sonori. Poteva vendere i loro CD in patria? Gli avrebbero mandato i dischi in anticipo. Lui avrebbe pagato con un bonifico solo le copie vendute. Conservò il posto e vendette i CD nel tempo libero. Nel 1995 quel favore era cresciuto al punto da richiedere un’azienda tutta sua.",
+   "E così mi sono ritrovato a fondare un’azienda.",
+   "[[U]] ha chiesto in chat una mano a vendere gadget in conto vendita. Dieci hanno chiesto della provvigione. Uno delle quote societarie.",
+   "Sulla suoneria da dieci yen",
+   "Verso il 2001 la squadra scelse da 300 a 400 suoni da un archivio di circa un milione. Scaricarli sul cellulare costava dieci yen l’uno. La domanda esplose. Prima compravano suoni soprattutto i professionisti. Ora chiunque poteva comprarsene uno e aspettare che squillasse il telefono.",
+   "Questo sì che è un affare redditizio.",
+   "[[AB]] è tornato al terzo scritto e ha spianato l’orecchia alla pagina.",
+   "Sulla consegna del testo al coro",
+   "Nei primi anni Duemila si poteva mettere insieme una band al computer. Pianoforte, violino, chitarra, basso, c’era tutto. Il coro cantava «ah» e all’occorrenza anche «uh». A dargli un foglio con le parole, però, niente da fare. Il sintetizzatore di canto che Itoh sentì in versione beta era grezzo, ma già prometteva una canzone intera, parole comprese. Gli piaceva persino quel tocco meccanico che affiorava nelle prime voci.",
+   "Era divertente anche quell’aria da fantascienza.",
+   "Anche nel provino di ieri di [[R]] c’era solo un «ah». Dice che il programma ha risolto il problema da tempo. Aspetta ancora il testo.",
+   "Proposta di abolizione della «Professional Edition»",
+   "Nel 2004 Itoh pensò per il primo VOCALOID in giapponese a un nome altisonante come Virtual Singer 2004 Professional Edition. Poi scherzò che faticava a immaginare chi l’avrebbe comprato. La voce nella scatola apparteneva a una cantante vera. Perché non prenderne in prestito il nome? Chiese a un dipendente capace di disegnare manga di creare il personaggio. MEIKO vendette circa tremila copie nel solo Giappone.",
+   "Chissà perché, proprio non riuscivo a immaginare che vendesse (ride).",
+   "[[L]] ha provato a gridare quel primo nome a un concerto. A «Professional Edition» il ritornello era già finito.",
+   "Relazione sulla scelta del nome di una voce maschile",
+   "Per la seconda voce la squadra chiese proposte al pubblico. Ne arrivarono fra duecento e trecento. Il nome doveva essere facile da pronunciare anche fuori dal Giappone e stare bene accanto a MEIKO. Vinse KAITO. La voce maschile uscì nel febbraio 2006. Itoh ricorda circa cinquecento copie vendute allora. Non speravano di eguagliare MEIKO, ma persino quella previsione prudente si rivelò ottimista.",
+   "Non vendette quasi nulla.",
+   "[[L]] può cerchiare «allora»? Bene, basta così. Si buca la pagina.",
+   "Dove trovare una voce",
+   "Alcuni cantanti temevano di perdere lavoro a causa del programma di Miku. La squadra si rivolse ai doppiatori, ma conosceva a malapena le agenzie da contattare. Una persona appena assunta conosceva il settore. Su suo consiglio presero in prestito dei CD dimostrativi. Il responsabile li ascoltava dalla mattina alla sera.",
+   "Così cambiammo rotta e rivolgemmo l’attenzione ai doppiatori.",
+   "[[Z]], sottolinea «appena assunta». Esce al prossimo esame di ammissione alla chat.",
+   "Sui nuovi ordini per un vecchio programma",
+   "A fine 2006, mentre Itoh e i colleghi cominciavano a progettare Hatsune Miku, ricominciarono ad arrivare ordini per MEIKO, uscita due anni prima. Chi si era ricordato di lei? In ufficio indagarono. Su Niconico giravano video in cui cantava. Hatsune Miku uscì il 31 agosto 2007. Presto in ufficio guardavano i nuovi video ogni giorno. Cercavano brani originali ma non riuscivano a saltare neanche quelli comici.",
+   "All’inizio non conoscevo nemmeno Niconico.",
+   "Chiediamo a [[Z]] di riammettere il presidente nella chat. [[Z]] è d’accordo, ma prima vuole una schermata con la data d’iscrizione.",
+   "Sul ringraziare",
+   "Gli artisti ritrovavano i propri disegni nei video di Miku senza che nessuno avesse chiesto il permesso. Itoh raccontò come la squadra avesse creato piapro per consentire agli autori di indicare le condizioni d’uso. A Kyoto descrisse poi la catena creativa che aveva in mente.",
+   "Volevo una catena in cui i fan che creano potessero ringraziarsi invece di odiarsi.",
+   "Stavo per mandare questa pagina a tutta la chat. Prima ho ringraziato l’amico che ha disegnato la copertina.",
+   "Sul rapporto fra il terzo e il ventinovesimo brano",
+   "Al pomeridiano dell’ultimo Miku Day Thanksgiving Festival, nel 2012, il sipario calò dopo «SPiCa». Il pubblico scandì il nome di Miku. Tornò per tre canzoni. Ancora una! Così «World Is Mine», terza in scaletta, tornò al numero ventinove. Dopo lo spettacolo Itoh ripensò a cinque anni prima. Lei non aveva ancora nome né volto, solo frammenti di voce da montare.",
+   "Sempre a tagliare e unire frammenti di voce",
+   "Archiviando la scaletta, [[AA]] si è trovato con un brano in meno. Dopo lunghe ricerche è emerso il colpevole. Il foglio di calcolo eliminava i duplicati.",
+   "Un adesivo, due luoghi d’incontro",
+   "Nel 2012 i fan all’estero scrivevano alla squadra per organizzare raduni. L’account ufficiale di Miku diffondeva la notizia e gli organizzatori ricevevano adesivi di Miku con l’indirizzo Mikubook.com da distribuire. Si pensò persino di numerarli. A casa si sarebbe potuto inserire il numero online e ottenere un timbro digitale di presenza. A come guadagnarci, diceva Itoh, si poteva pensare più avanti.",
+   "Alle idee commerciali penseremo dopo.",
+   "[[AF]] aveva una sola domanda. Se l’adesivo cambia proprietario, chi può dire di esserci stato?",
+   "Sulla questione di dove mandare Miku",
+   "Dove tenere la prima MIKU EXPO? Oltre centomila voti dai fan di tutto il mondo. La squadra si occupò della sede, dei visti, persino dei pasti dietro le quinte. Dieci anni dopo Itoh ricordava ancora la coda che nel 2014, alla prima tappa, usciva dal recinto. Qualcuno aveva reinterpretato gli abiti tradizionali locali in stile Miku. Un fan si era infilato in testa una maglietta dello stesso identico verde acqua dei suoi capelli.",
+   "Abbiamo fatto tutto da soli.",
+   "Dopo aver rovistato in ogni cassetto, [[W]] ha trovato il colore giusto. [[U]] gli ha afferrato il polso. Era una prima edizione ancora sigillata.",
+   "Dobbiamo scrivere alla fabbrica di pianoforti?",
+   "Quando un rettore gli chiese delle opere dei fan di Miku, Itoh portò il discorso sul pianoforte. Chi scrive un brano al piano e vuole pubblicarlo chiede forse il permesso per lettera al costruttore? Guardando Miku dalla parte di chi fa musica, voleva lasciare agli autori la libertà di decidere cosa creare dopo.",
+   "Hatsune Miku è un programma per fare musica, quindi la si potrebbe definire uno strumento.",
+   "Quella sera [[Z]] ha cancellato «fabbricante del pianoforte» dal modulo d’ammissione. Al mattino era di nuovo lì. Voleva sapere chi l’aveva accordato.",
+   "Sulla pratica creativa",
+   "A chiedere a un’aula di studenti di fondare un’azienda, Itoh si aspetta un’accoglienza gelida. Proponeva di partire da un’altra domanda. Musica, cinema, danza. In cosa ti perderesti per ore? Crea qualcosa di piccolo e mostralo a qualcuno. Se gli dà gioia, ti viene voglia di rifarlo. Quando inizi a domandarti come continuare, potrebbe venirti in mente di aprire un’attività.",
+   "Fondare un’azienda è soltanto il risultato.",
+   "[[R]] ha ribattezzato la chat «Comitato direttivo per la produzione di musica originale» in «Chi ha tempo di ascoltare otto battute?». Per la prima volta dalla cartella condivisa è uscito un suono.",
+   "Sulla contraddizione nella voce che canta",
+   "Un tempo la distorsione penalizzava la chitarra elettrica nel confronto con l’acustica. Poi i musicisti rock si innamorarono proprio di quel suono. Parlando di IA generativa, Itoh ricordò una svolta simile nella storia del canto sintetico. Il computer doveva sostituire i cantanti. Gli ascoltatori si affezionarono a quel poco di meccanico che nessuna gola umana poteva produrre. Quale sarà il prossimo suono nuovo? Itoh resta in ascolto.",
+   "L’espressione che ci aspettiamo dall’IA generativa deve per forza suonare umana?",
+   "[[K]] ha restituito le bozze con un’unica correzione. [[Y]] aveva scritto «Qui si sente la sintesi». [[K]] ha aggiunto «Per fortuna» all’inizio."
+  ],
+  "misheard": "Scialla, dai",
+  "stories": {
+   "A": "Alla serata dei classici, [[A]] avvisò la chat di tenere d’occhio un commento durante la seconda strofa. «Domani esame. Dopo questa vado a letto.» [[B]] chiese com’era andata. «Passato per un pelo», rispose [[A]]. Alla seconda strofa, dietro al vecchio commento ne scivolò uno nuovo. «Domani tocca anche a me. Mandami un po’ di fortuna, veterano.»",
+   "B": "La chat delle iscrizioni sollecitava il video promozionale di [[B]]. Quindici secondi, una diva rossa e una blu giravano in tondo, l’ultimo fotogramma combaciava col primo. [[A]] commentò «Bellissimi i primi due minuti, poi si ripete. Accorciarlo?» [[B]] inserì la schermata nella relazione finale alla voce «Tempo medio di visione».",
+   "C": "Cercavano una copertina per la fanzine. [[C]] propose «Esercizi di analisi». «Chat sbagliata?», chiese [[T]]. [[C]] invitò tutti ad aprire l’immagine intera. Una sovraccoperta reversibile, la diva dall’altro lato. Quel giorno arrivarono sette richieste in privato per la sola sovraccoperta. In sette formati.",
+   "D": "La chat affidò a [[D]] i sottotitoli di un duetto del gioco. Le ragazze avevano litigato, perciò i versi stavano ai lati opposti dello schermo, ciascuna col proprio colore. Alla prova [[Q]] chiese perché l’ultima riga fosse tutta appiccicata. «Hai saltato la scena in cui fanno pace?», disse [[D]]. «Loro si abbracciano e i sottotitoli devono vivere separati?»",
+   "E": "Sul modulo d’iscrizione al circolo musicale, [[E]] lasciò in bianco la canzone preferita. «Non ne sai nemmeno una?», chiese [[Z]] in chat. «Col titolo la troverei da me», disse [[E]]. «Cerco la mia preferita da sette anni. Posso canticchiarla qui?» Dieci minuti dopo il modulo aveva un pulsante nuovo. «Carica una registrazione».",
+   "F": "Due ore di presentazione. La sera [[F]] mandò in chat i minutaggi della registrazione. Ottavo minuto, diretta d’esordio. Trentaseiesimo, scandalo. Trenta secondi dopo, scuse pubbliche. Ultimi due minuti, laurea. «Chi si laurea?», chiese [[AC]]. [[F]] mandò la clip del presidente che supplicava tutti di chiudere. «Domattina discuto la tesi.»",
+   "G": "La sera prima che si portassero via il vecchio cabinato, [[G]] passò in rassegna i costumi preferiti degli habitué. [[H]] mandò le foto in chat. Dopo dieci anni tutti sapevano ancora di chi fosse ciascuno. Poi arrivarono costume da bagno, sciarpa e cappello da cuoco. Un account muto da otto anni intervenne. «Cappello sbagliato.»",
+   "H": "La moto di [[H]] non partiva. Per pagare le riparazioni avrebbe dato lezioni di giochi ritmici in sala. [[G]] aveva un lavoretto più rapido. Consegne in moto, pagate subito. [[H]] arrivò col casco per ritirare le chiavi della moto di scorta. [[G]] gli porse un controller. A sera aveva già guadagnato tutto. Il meccanico aveva una sola domanda. «Riesci a farli uscire dal gioco, quei soldi?»",
+   "I": "Dopo la proiezione [[I]] mandò in chat la solita tabella, i tempi dei sei cantanti virtuali al secondo. [[L]] sosteneva che alla sorellona mancasse una strofa. Tornarono indietro. Sullo schermo lei porgeva il microfono al pubblico. In sala a cantare era solo [[L]]. Alla tabella si aggiunse una settima riga.",
+   "J": "[[J]] invita a un raduno la chat della sala giochi e quella di PJSK. [[D]] vuole parlare della trama dal vivo. [[I]] porta carte dei Virtual Singer da scambiare. Quante sedie servono? [[J]] conta gli avatar nelle due liste e chiede a ciascuno come si chiama nell’altra chat. Rinunciano a metà dello spazio prenotato.",
+   "K": "[[K]] sognò di portare in salvo una cantante prigioniera e di sorvegliare la porta finché lei allentò la presa sulla coperta. Poco prima di svegliarsi ne sentì il nome. Nel pomeriggio si era lamentato in chat proprio di lei, che sul manifesto rubava spazio alla sua cantante preferita. [[K]] cancellò il resto dello sfogo in bozza e chiese se qualcuno avesse un suo assolo.",
+   "L": "Per i biglietti ricordo della proiezione serviva una foto del personaggio preferito di ciascuno. [[L]] ne mandò una di gruppo, in sei. Respinta due volte. Al terzo tentativo, stessa foto. «Non ne hai una di lui da solo?» «Sì, scattata apposta durante l’assolo.» Foto successiva, sei nuche in prima fila.",
+   "M": "Si parlava della prima canzone in lingua straniera di un cantante virtuale imparata a memoria. [[M]] accennò in vocale un brano cinese. Dalla cucina qualcuno cantò tutto il ritornello. Tutti chiesero alla madre come fosse diventata fan. Si avvicinò asciugandosi le mani. «È stata la sua sveglia per tre anni alle medie. Ha svegliato tutti tranne lui.»",
+   "N": "Dopo due notti di discussioni su quali motori di sintesi del canto fossero della stessa famiglia, [[N]] ne fece cantare quattro, un verso a testa. Voto alla cieca in chat. Vinse il tipo che contava «uno, due, tre, quattro» all’inizio. «Dove si compra quella banca vocale?» «Dorme nella cuccetta di sopra. Glielo chiedo quando si sveglia.»",
+   "O": "[[O]] gestisce la chat dei fan del suo compositore preferito. Tre mesi di silenzio e sei fuori. Dopo l’ultima pulizia arrivò una richiesta d’amicizia dal compositore in persona. «Scusa, sto correndo per finire il disco nuovo.» Quella sera il regolamento si allungò di una riga in piccolo. Pubblicare un brano vale novanta giorni di partecipazione.",
+   "P": "In chat girava un gatto assopito con la scritta «Aspettando il link all’originale». A ogni inoltro sparivano pixel. [[P]] scavò in sei anni di messaggi fino a trovare la foto originale. «Chi l’ha scattata?», chiese l’amministratore. «Io.» «E il gatto?» [[P]] accese la videocamera. Dormiva ancora nello stesso punto.",
+   "Q": "A metà proiezione saltò l’audio. Una ragazza in fondo riprese la canzone centrando tutti gli acuti. Dopo, [[Q]] chiese in giro per la chat dove facesse le dirette quella cantante di cover. A mezzanotte rispose lei. «Di solito alle dieci di sera, dal bagno. Appena mamma bussa finisce la diretta.»",
+   "R": "Con un mese di ritardo [[R]] mandò in chat un assaggio dell’inno del circolo. Al ritornello otto voci cantavano «Finito?», una per battito, ciascuna con un tono diverso. Il presidente ammirò il lavoro sulle voci. «Le prime sette sono i vostri solleciti vocali, intatti. Ho solo accorciato mamma che chiedeva se avevo finito la doccia.»",
+   "S": "Appena iniziata la proiezione, [[S]] segnalò in chat un’eco a destra, in ritardo di due battiti esatti. Il tecnico staccò la cassa destra. Ancora lì. Dopo mezza canzone con l’orecchio al muro bussarono alla sala accanto. «Anche voi lo stesso concerto? Potreste andare avanti di due battiti?»",
+   "T": "Sullo striscione illustrato per le firme che [[T]] mandò in chat, i due della coppia preferita erano alle estremità opposte. «Li hai fatti lasciare?» Il giorno dell’allestimento avvolsero lo striscione intorno a una colonna dell’atrio. Le mani combaciavano. Tutti volevano una foto frontale con entrambi. [[T]] mandò un primo piano della giuntura. Dita intrecciate.",
+   "U": "Una spilletta dell’ordine di gruppo rimase senza padrone. [[U]] la usò per tenere fermo il pluriball che si arrotolava. Comparve in tutte e quaranta le foto dei pacchi in chat. Quella sera tre persone offrirono fior di quattrini per averla. [[U]] chiese cos’era cambiato. «La mia si è fatta una foto con lei prima di partire.»",
+   "V": "Dieci minuti dopo la proiezione [[V]] diceva ancora a tutti di restare. Accanto gridavano «Bis!», doveva esserci una scena extra. [[AB]] sbirciò nelle due sale. Schermi spenti. Appena finiva di gridare quella di sinistra, attaccava la destra e viceversa. Infine arrivò un messaggio dall’altra chat. «Ma quanti bis vi hanno concesso di là?»",
+   "W": "Alla chiusura del raduno di itasha, [[W]] scrisse allarmato in chat che erano spariti i due cartelli accanto all’auto. [[AA]] ingrandì il video del pomeriggio finché si vide chi li aveva spostati. [[W]] volle tornare indietro di dieci secondi per sentire chi l’avesse ordinato. Alzarono il volume. Era la sua voce. «Me li mettete nel bagagliaio? Mi entrano nell’inquadratura.»",
+   "X": "Otto anni dopo la chiusura dei server, [[X]] fece funzionare la modalità allenamento del vecchio gioco ritmico. La chat voleva un video. Lui chiedeva se dopo la scelta del brano ci fosse un piccolo blocco. [[G]] recuperò un filmato. C’era. Mezz’ora dopo [[X]] pubblicò le note della patch. «Corretto un errore che faceva partire il gioco subito dopo la scelta del brano.»",
+   "Y": "[[Y]] raccolse le interviste del presidente in un libro e chiese pareri in chat. «Scommetto che preferirebbe che usassi quel tempo per scrivere una canzone», disse [[R]]. Alle due di notte [[Y]] pubblicò il suo primo brano originale. Tutti volevano il testo. Lunga pausa. «Qualcuno mi spiega prima come citare il capitolo diciassette?»",
+   "Z": "Un nuovo arrivato chiese chi fosse la ragazza che faceva roteare il porro nel video. «Usa la ricerca», disse [[Z]]. Lo fece [[AA]]. Stessa domanda, oltre dieci anni prima, avatar familiare. [[Z]] fissò la schermata per un po’, poi ripescò la playlist per principianti che gli avevano mandato quel giorno.",
+   "AA": "[[AA]] ripulì l’audio della prima proiezione. Via lo sfrigolio del wok al piano di sotto, la sedia trascinata e la richiesta stonata di un bis dall’ultima fila. Nessuno volle una copia. Tornò online l’originale. Qualcuno andò dritto all’istante in cui il cibo toccava la padella. «Sentite. È lì che siamo arrivati noi.»",
+   "AB": "Alla biglietteria del suo raduno [[AB]] sbadigliava dalla noia. Nella foto di gruppo, cosplayer e proprietari di itasha entrati gratis riempivano l’inquadratura. In chat chiesero dove fosse l’organizzatore. Il fotografo pubblicò la foto intera. Eccolo in un angolo, accovacciato a spingere fuori campo gli scatoloni di gadget.",
+   "AC": "[[AC]] voleva riunire le fazioni nemiche per fare pace. Litigarono sul posto. Poi si seppe che aumentava il prezzo della metro. Di colpo spuntarono like reciproci. «Adesso per sentirmi insultare da te devo pure pagare il biglietto?» [[AC]] colse l’attimo e mise ai voti la prima mozione approvata all’unanimità nella storia della chat. Continuare a litigare online.",
+   "AD": "[[AD]] inoltrò nell’altra chat i bordi di un manifesto. L’autore del post, muto al compleanno della ragazza del suo avatar, tagliava la torta con la nuova preferita. La lite su chi festeggiasse attirò persino il disegnatore. Solo allora [[AD]] rimise il centro. Sulla torta era stampato il tesserino aziendale del tizio. Festeggiava il compleanno del suo posto di lavoro.",
+   "AE": "All’una di notte il gruppo litigava ancora sulla versione migliore per iniziare. «Le ho sentite tutte», disse infine [[AE]]. Tutti trattennero il fiato. «Chi ha messo la terza dopo la seconda? Il respiro si lega alla perfezione.» L’amministratore risalì cinque ore di chat. File ordinati per dimensione.",
+   "AF": "[[AF]] sfoggiò la costosissima giacca happi rossa, ingrandì il disegno sul dorso e propose posti a cena per anzianità di fan. Il vecchio proprietario chiese se contasse anche la giacca. Il moderatore disse di sì. Appena pubblicati i posti, [[AF]] gli scrisse in privato. «Potrei sedermi allo stesso tavolo della mia giacca?»"
+  },
+  "data": {
+   "A": [
+    "Veterano di Niconico",
+    "Entrato al primo boom di Vocaloid, ascolta i classici. Conosce mille meme del vecchio Nico e conserva video sgranati sul PC. Per lui DECO*27 è arrivato a metà strada.",
+    "Ti chiede subito se hai cominciato con «Melt» o con «World Is Mine». Tu dici che ti è capitato «Mesmerizer» nel feed. Batte le palpebre e decide di partire da come ci si registrava al sito dei commenti scorrevoli.",
+    "Tra i preferiti ha un video «[ALTA QUALITÀ]» che arriva a 360p. Gli passi il restauro in HD e si offende. Nell’originale, proprio su quella nota, da destra deve volare un porro fatto di simboli della tastiera.",
+    "Quanti ragazzi oggi sanno chi è ryo?",
+    "Ai miei tempi Vocaloid aveva un’anima.",
+    "Rimpiange l’epoca prima del commercio, delle guerre tra fan e dei giochi per telefono. Sulle guerre di allora ha la memoria selettiva.",
+    "Chiami «le ultime novità» le canzoni che gli altri dissotterrano dagli archivi."
+   ],
+   "B": [
+    "Fan della generazione Alpha",
+    "Arrivato quando spopolavano «Mesmerizer», «Tetris» e «Dai Dai Dai Dai Daikirai». Quasi certamente shippa Miku × Teto. Telefono pieno di immagini delle due da usare come reazioni.",
+    "[[A]] gli manda un vecchio video. Fissa lo stesso disegno per quattro minuti, scorre avanti, passa ai dati mobili e infine azzarda «Fra, da te l’immagine si muove?»",
+    "Trova i pezzi scorrendo il feed, li riconosce dai meme. Sa chi ha disegnato la rossa e l’azzurra che girano e chi le ha scambiate di posto. L’originale? Visto nove volte di fila. Ora studia le espressioni fotogramma per fotogramma.",
+    "Questa canzone è più vecchia di me?!",
+    "Perché il brano che hai detto non ha l’animazione?",
+    "Conosce Vocaloid dai Reels, da TikTok e dagli Short di YouTube. Conosce anche GUMI, Kaai Yuki, KAFU e Zundamon. L’età dell’oro di [[A]] lo lascia indifferente.",
+    "C’è chi riconosce i brani dall’intro. Tu dal fotogramma in cui Teto si gira."
+   ],
+   "C": [
+    "Qui per i dōjinshi",
+    "Ha conosciuto Hatsune Miku soprattutto sui siti di fumetti amatoriali. Conosce forse tre produttori, ma riconosce ogni disegnatore. Magari conosce pure Yuzuki Yukari e Megurine Luka. Ha sentito «Rabbit Hole» grazie a quella certa animazione.",
+    "In chat chiedono la fonte di mezza manica ritagliata. [[A]] apre i classici, [[T]] scorre gli artisti che segue. [[C]] ha già dato titolo della raccolta, numero dello stand e trama delle pagine prima e dopo.",
+    "Al primo incontro si erano detti di portare qualche «book» da confrontare. Solo sul posto capisce che gli altri intendevano MacBook. I suoi due restano nello zaino tutto il giorno. Al ritorno [[E]] prende lo stesso treno.",
+    "Ah, ma canta anche?",
+    "Il produttore devi cercarlo. Il disegnatore ha cambiato account tre volte e lo riconosci ancora."
+   ],
+   "D": [
+    "Fan dei personaggi originali di Project SEKAI",
+    "Entrato da PJSK. Conosce personaggi originali, doppiatori, gruppi, illustrazioni delle carte evento e coppie. Tanti brani Vocaloid, meno produttori. A volte confonde commissioni, brani preesistenti aggiunti al gioco e cover.",
+    "Gli altri ascoltano la melodia. Lui colora il testo per personaggio. Due versi dal soggetto ambiguo bastano a lui e a un altro fan per tracciare una storia d’amore lungo tre eventi del gruppo.",
+    "[[P]] lo corregge sull’anno di pubblicazione. Ringrazia e a casa aggiunge alla fanfiction che entrambi i protagonisti avevano sentito l’originale da piccoli, separatamente. [[P]] commette l’errore di chiedere in quale evento succeda. Da allora si sputtanano in chat diverse.",
+    "Non è dei Nightcord at 25:00?",
+    "Perché Miku fa una cover della canzone del mio preferito?",
+    "Questa coppia non ha alcun fondamento nella trama!",
+    "Basta vederlo per far salire la pressione a [[A]].",
+    "Una riga a due voci e cogli tutti gli indizi dei venti capitoli precedenti."
+   ],
+   "E": [
+    "Conosce Miku da Internet",
+    "Conosce quasi solo Hatsune Miku. Ha sentito «Senbonzakura», la canzone del porro e «KING». Ritiene «Hatsune Miku è un programma» una perla da esperti da dispensare a ogni discussione sui personaggi.",
+    "Appare a caso nei commenti. Vede due code turchesi e scrive «la mia cotta d’infanzia». Gli dicono che è un altro personaggio. «Però le somiglia parecchio.»",
+    "Canticchia la preferita per quindici secondi. Per [[A]] sbaglia tonalità, per [[B]] velocità, [[Q]] ci riconosce una cover. Alla fine [[E]] la trova nella galleria del telefono. Inaugurazione di un parrucchiere, in basso a destra un tizio offre permanente e tinta in promozione.",
+    "Ah, Miku! Conosco quella che fa «Scialla, dai»!",
+    "Ma Hatsune Miku non è solo un programma?",
+    "Probabilmente ha molto in comune con [[C]].",
+    "Tu conosci Miku. Miku cerca ancora di capire cosa canticchi."
+   ],
+   "F": [
+    "Spettatore di VTuber",
+    "«Io tifo per la terza generazione! Guarda che gadget ho preso ieri!»",
+    "Due settimane in chat senza vedere una clip. Tutti festeggiano l’anniversario del debutto. Chiede se stasera presentano un costume nuovo e riceve subito sei immagini con sei abiti diversi.",
+    "[[G]] spiega che i costumi vanno sbloccati. [[F]] chiede quanti regali occorrano. [[G]] dice che basta finire il brano a difficoltà normale. Dopo lunga riflessione concludono entrambi che dall’altra parte sanno proprio come gestire lo spettacolo.",
+    "Ma nessuno guarda le dirette?",
+    "Da quanto Miku non va in diretta?",
+    "Ha sbagliato gruppo dall’inizio.",
+    "Chat sbagliata, eppure sei l’unico ad aver pensato a cercare la canzone."
+   ],
+   "G": [
+    "Nostalgico di Project DIVA",
+    "Ha iniziato con Project DIVA su PSP, Vita, PS3, PS4 o in sala giochi. Conosce moduli, video, sequenze e configurazioni dei tasti. Può passare la notte a confrontare Future Tone e Mega39’s.",
+    "Ti mostra la libertà del gioco. Mascotte da porro in «Romeo and Cinderella», poi KAITO in costume da bagno protagonista di «World Is Mine». Ridi. «Aspetta, mancano gli occhiali da sole.»",
+    "La PSP nel cassetto non si accende più. A destra i quattro tasti danno quattro sensazioni diverse. Quale si è rotto? «Puoi usare anche la croce direzionale. Alterna le mani.»",
+    "Quando esce un nuovo Project DIVA di Sega?",
+    "Basta cambiare i modelli nel motore di FT.",
+    "Col codice sorgente lo faccio anch’io.",
+    "Si lamenta che sul telefono non sente la pressione dei tasti veri.",
+    "Aspetti ancora un nuovo DIVA. Intanto i compagni di allora hanno messo su famiglia."
+   ],
+   "H": [
+    "Fanatico dei giochi ritmici da sala",
+    "Arrivato a Vocaloid tramite maimai DX, CHUNITHM, ONGEKI, Taiko no Tatsujin o SOUND VOLTEX. Ricorda BPM, difficoltà interna, sequenze, autore della mappa, passaggi critici e percentuale.",
+    "Alla grigliata gli canticchi mezza canzone. Mai sentita. Posi le bacchette e tracci un cerchio da sinistra a destra lungo il bordo del tavolo. Alza la testa di scatto. «Ah! Lì ieri ho perso la SSS+!»",
+    "L’indomani ti invita a sentire un pezzo nuovo. Prima i guanti al bancone. Quaranta minuti di fila alla lavatrice. Finalmente tocca a voi. Sceglie un pezzo che ascolti da otto anni. Nel gioco è uscito oggi, nessuno ha provato la mappa viola.\n\nIn fila per maimai gioca a PJSK sul telefono. Gli chiedi dov’è [[J]], che doveva venire anche lui. Ti guarda. «Quale dei miei account hai aggiunto?»",
+    "Canzone Vocaloid preferita?",
+    "«The Disappearance of Hatsune Miku».",
+    "Perché?",
+    "Difficile da giocare.",
+    "E il testo?",
+    "L’ho letto dopo.",
+    "Con la musica le mani non stanno ferme. Sul tavolo da pranzo hai già fatto Full Combo."
+   ],
+   "I": [
+    "Fan dei Virtual Singer di PJSK",
+    "Gioca per Miku e gli altri cinque. Segue carte, costumi, video 3D e versioni Virtual Singer. Calcola in Excel la percentuale di porro nelle canzoni di ogni gruppo.",
+    "Nel trailer [[D]] immortala lo scambio di sguardi fra due personaggi. [[I]] ascolta tre volte i canali separati e giura che l’«ah» a destra è Megurine Luka. Esce la versione intera. Era la chitarra.",
+    "Gli amici gli consigliano di cancellare la tabella per evitare arrabbiature. Appena lo fa, gli stessi chiedono di recuperarla. Domani è il compleanno di MEIKO, servono subito tutti i minuti in cui è sola in scena.",
+    "Una domanda sola. Quanti versi ha Miku?",
+    "Perché mancano i sei?",
+    "Ancora solo i quattro personaggi originali?",
+    "Possiamo avere anche la versione originale?",
+    "Per [[D]] non rispetta i personaggi originali. Per [[A]] finanzia PJSK. Sgradito da entrambe le parti.",
+    "Il tuo preferito ha cantato due versi e mezzo. Il mezzo conta, sta in tabella."
+   ],
+   "J": [
+    "Agonista di PJSK",
+    "Stesso gioco di [[D]] e [[I]], quasi niente da dirsi. Ignora trama, coppie, cantanti e compleanni. Contano AP, FC, grado, latenza, frequenza dello schermo e classifica.",
+    "Il primo giorno il coinquilino vede sul tavolo tappetino antiscivolo, copridita, ventilatore e talco. Non osa chiedere che faccia la notte. A luci spente lo sente. Tatatatatà. Silenzio. «Cazzo, GREAT sull’ultima nota.»",
+    "Finita la scalata, la riproduzione casuale pesca «Hitorinbo Envy». All’intro picchietta l’aria per riflesso. Sentendo la parte tagliata nel gioco si accorge per la prima volta di quanto sia lunga.",
+    "Di chi è l’evento?",
+    "Boh.",
+    "Allora perché scali la classifica?",
+    "Bel titolo.",
+    "Nelle liti su sala giochi e telefono lascia sempre parlare prima [[H]]. Cambiare account richiede tempo.",
+    "Salti la storia in un tocco, tieni il titolo tre anni."
+   ],
+   "K": [
+    "Purista di Hatsune Miku",
+    "Solo Miku. Gli altri cinque possono esistere, purché Miku domini manifesti, concerti, giochi e campagne pubblicitarie. Conosce ogni abito e la sua origine.",
+    "Mai chiedergli «Quale periodo di Miku preferisci?» mentre si va via. Finite le finaliste di Snow Miku di ogni anno, il personale ha già rovesciato le sedie sui tavoli.",
+    "Non approva le opzioni del sondaggio sul cantante virtuale preferito. Ne crea uno suo. Hatsune Miku, Snow Miku, Sakura Miku, Racing Miku, altro. [[L]] apre, guarda ed esce.",
+    "Certo che rispetto gli altri cinque.",
+    "Ma perché KAITO è enorme sul manifesto?",
+    "Non era un evento di Hatsune Miku?",
+    "Un solo criterio di composizione. Il porro al centro esatto."
+   ],
+   "L": [
+    "Devoto di uno degli altri cinque di Crypton",
+    "Ama alla follia Kagamine Rin, Kagamine Len, Megurine Luka, MEIKO o KAITO. Ha un vecchio conto con [[K]]. Ingrandisce subito ogni illustrazione collettiva per cercare il suo idolo.",
+    "Chi trova il personaggio indesiderato in una scatola a sorpresa cerca lui. Nella chat locale ha un nome più efficace del soprannome. «C’è ancora quello che l’altra volta prendeva la sorellona?»",
+    "Il peggio viene dopo il concerto. Gli amici ricordano il bis, lui accovacciato fuori confronta le scalette di sabato e domenica. Buona notizia, c’era un assolo. Cattiva, ieri.",
+    "Non dovevano esserci tutti e sei?",
+    "Perché di nuovo solo Miku?",
+    "Trovato KAITO, in basso a destra accanto al copyright.",
+    "Con [[K]] litiga dalla grafica alla divisione dei brani. Negli ordini collettivi devono comunque spartirsi i pezzi più e meno richiesti.",
+    "Trovi il tuo idolo nella foto di gruppo prima che escano i ritratti singoli."
+   ],
+   "M": [
+    "Fan di VOCALOID in altre lingue",
+    "Cerca canzoni fuori dalla scena giapponese. In riproduzione casuale trovi Luo Tianyi in cinese, SeeU in coreano, MAIKA in spagnolo e AVANNA in inglese. Ti manda volentieri una traduzione. Se gli chiedi di tradurre lui, ti rimanda il link.",
+    "Al karaoke sceglie un brano che sa a memoria in spagnolo. Dopo l’intro appare il testo giapponese. Saltare? «Lascia, ce la faccio.» Lo canta tutto in spagnolo. Concorda con lo schermo su due parole esatte. «Oh yeah.»",
+    "In chat votano i dieci migliori brani VOCALOID. Scrive tutti i titoli cambiando tastiera tre volte. Messaggio privato. «Scusa, ho dimenticato di dire solo brani in giapponese.»",
+    "Se MAIKA canta in spagnolo smette di essere un VOCALOID?",
+    "Passano la notte a discutere se la lingua dipenda dalla banca vocale, dal testo o da quello che si è cantato al karaoke.",
+    "Quattro lingue a tavola. Su «Oh yeah» entrano tutti insieme."
+   ],
+   "N": [
+    "Fan delle voci sintetiche in generale",
+    "Oltre a VOCALOID ascolta UTAU, Synthesizer V e CeVIO. Ama Kasane Teto, KAFU, Stardust e Hanakuma Chifuyu, qualunque sia il motore.",
+    "Ha due versioni di Teto, una graffia come una vecchia radio, l’altra respira all’orecchio. Le adora entrambe. Qualcuno dice che la nuova può mandare in pensione la vecchia. Quella sera monta quaranta minuti di successi della vecchia.",
+    "L’amministratore gli chiede di classificare la playlist. Ogni canzone torna con banca vocale, motore e responsabile della voce. «Intendevo in cinese e in giapponese.»",
+    "Mi piace quella voce, tutto qui.",
+    "Perché per forza VOCALOID?",
+    "Quando dite Vocaloid includete UTAU?",
+    "L’ultima domanda basta per tre giorni di guerra sulle definizioni.",
+    "Quattro motori in due orecchie. Le definizioni possono aspettare."
+   ],
+   "O": [
+    "Fan del produttore",
+    "Segue il produttore e lo stile. Miku, GUMI, KAFU, Teto o infine la voce dell’autore stesso, resta fedele. Colleziona dischi e conosce esordi e pseudonimi.",
+    "Dopo otto battute riconosce il suo preferito dal basso. Sbaglia sia compositore che arrangiatore. In fondo ai crediti però il bassista è proprio lui. [[O]] dichiara di aver azzeccato tutto.",
+    "A ogni progetto nuovo fa ascoltare agli altri il brano d’esordio. Dove trovarlo? Dopo lunga ricerca porge un CD fuori catalogo e chiede se a casa ci sia ancora un lettore.",
+    "Non importa chi canta.",
+    "Ascolto la composizione.",
+    "Mi piacciono anche i primi lavori di Kenshi Yonezu.",
+    "Per [[K]], [[O]] tradisce Miku. Per [[O]], [[K]] non capisce la musica.",
+    "Il produttore ha cambiato voce, pseudonimo e avatar. Tu sei rimasto."
+   ],
+   "P": [
+    "Paladino dell’originale",
+    "Tiene a originale, primo interprete, data e crediti. Basta un «meglio la cover» per farlo accorrere. Non sopporta che una cover venga scambiata per l’originale.",
+    "La cartella dei preferiti «Per la prossima volta che lo chiedono» contiene originale, ripubblicazione autorizzata, versione dell’autore e sottotitoli cinesi dello stesso brano. Persino il link preciso alla lite nei commenti.",
+    "Trova un idiota con avatar predefinito che otto anni fa chiedeva sotto l’originale perché fosse peggio della versione umana. Sta per rispondere quando nota il pulsante «Elimina» sulla destra.",
+    "Link all’originale?",
+    "Rispettate l’autore.",
+    "Esisteva nel 2012. Come fa a essere del 2024?",
+    "Sopporta meno di tutti [[D]] e [[E]]. Forse ignora anche lui gli ultimi ascolti di [[B]].",
+    "Mandi l’originale prima che il nuovo arrivato finisca di scrivere «titolo?»."
+   ],
+   "Q": [
+    "Fan degli utaite",
+    "È arrivato dai video di cover, dagli album di reinterpretazioni e dai cantanti in carne e ossa. Conosce timbri, tecniche e collaborazioni degli utaite, distingue i concerti per annata. Ama i brani Vocaloid, a volte fatica con le voci sintetiche.",
+    "Ha diciassette versioni della stessa canzone. Vuoi quella abbassata di due toni, il duetto o quella in cui uno attacca mezzo battito prima e l’altro non riesce più a cantare dalle risate?",
+    "La preferita esiste solo in una clip. Regolazione del microfono, quattro versi, ringraziamenti per i regali. Quando esce la cover ufficiale chiede nei commenti la versione integrale di quei quattro versi.",
+    "Cantata da una persona mi piace di più.",
+    "Quel suono elettronico dell’originale mi fa strano.",
+    "[[P]] sta scrivendo…\n[[K]] sta scrivendo…\n[[N]] sta scrivendo…\nL’amministratore sta scrivendo…",
+    "La risata tagliata nella versione ufficiale era proprio il motivo per cui l’avevi salvata."
+   ],
+   "R": [
+    "Programmatore di voci e produttore musicale",
+    "Ha davvero installato l’editor VOCALOID. Studia fonemi, parametri, respiri, dinamica, missaggio, mastering e arrangiamento. Mentre gli altri discutono di chi ami Miku, lui cerca di capire perché biascichi quel verso.",
+    "Alle due di notte la famiglia sente una ragazza ripetere oltre il muro «Torna, torna, torna». A colazione qualcuno osa chiedere se abbiano litigato. «Non mi veniva la T di torna.»",
+    "Al mattino manda in chat due versioni. Quale suona più naturale? Vittoria netta, diciassette a tre. Controlla le esportazioni. Ha mandato due volte lo stesso file.",
+    "Hai il VSQX?",
+    "La consonante qui è troppo marcata?",
+    "Chi sa mixare?",
+    "Qualcuno mi registra la chitarra?",
+    "In teoria incarna alla perfezione lo scopo del circolo musicale VOCALOID. In pratica è forse il più silenzioso. Nelle discussioni altrui non sa come inserirsi.",
+    "La chat aspetta il brano. Tu aspetti che una consonante ceda."
+   ],
+   "S": [
+    "Audiofilo dell’alta fedeltà",
+    "Compra vinili, CD, album ad alta risoluzione, lettori, cuffie, casse e convertitori. Esigenze quasi patologiche su dinamica del master, piani sonori, spazialità e registrazione. Non tollera l’acustica delle sale giochi.",
+    "Per provare le cuffie mette un vecchio brano Vocaloid di novanta secondi. Il commesso suda, a sinistra nella seconda strofa si sente un fruscio. [[S]] sorride. «È lui! Nel file c’è, con le cuffie di prima non si sentiva.»",
+    "Quasi alla chiusura sceglie le più fedeli. A casa apre subito l’equalizzatore ed elimina il fruscio che ha passato il pomeriggio a ritrovare.",
+    "Ascoltate con l’altoparlante del telefono?",
+    "Hanno compresso troppo per alzare il volume.",
+    "Dal vivo e in studio sono due mondi.",
+    "[[H]] tira fuori gli auricolari Bluetooth.\n[[S]] se ne va.",
+    "Altri ascoltano musica. Tu filtri il condizionatore più rumoroso della sala."
+   ],
+   "T": [
+    "Artista fan e amante delle coppie",
+    "Di casa su Pixiv, X, LOFTER e AO3. Segue relazioni, disegna, commissiona opere e abbina personaggi. Per lui i cantanti virtuali si possono interpretare liberamente.",
+    "Un fan lamenta un anno di carestia per la coppia di nicchia. [[T]] porta nove disegni l’indomani. Tre da innamorati, tre mentre si lasciano, tre da innamorati nella vita precedente. L’intero fandom, quattro persone, si spacca in due la sera stessa.",
+    "[[D]] chiede se nell’originale i due si siano mai parlati. [[T]] prende la penna e aggiunge «Ciao» in un fumetto. Adesso sì.",
+    "Perché servono prove ufficiali?",
+    "Perché ho voglia di disegnarlo.",
+    "Se non c’è da mangiare cucino io.",
+    "Per la tua coppia di nicchia mandi avanti tutta la cucina da solo."
+   ],
+   "U": [
+    "Economista dei gadget",
+    "Conosce le quotazioni di spillette, sagome in acrilico, shikishi, extra, happi, statuine e bambole. A occhio sa prezzo di listino, usato, rincaro e quanto ha perso oggi la spilletta arrivata ieri.",
+    "Cita al volo tre prezzi. Listino, ultima compravendita e quello detto a casa. Totale speso in due anni? Il foglio di calcolo esiste, ma non osa trascinare la formula della somma.",
+    "Dopo questo ordine collettivo smette. Il giorno delle spedizioni impreca contro il pluriball, giura di non impacchettare mai più nulla e intanto cerchia i due pezzi che vuole della serie nuova.",
+    "Chi prende questa Miku?",
+    "KAITO lo tengo io.",
+    "Si può partecipare, ma in abbinamento.",
+    "Saldiamo la spedizione internazionale all’arrivo.",
+    "L’hanno ristampato? Cazzo.",
+    "Listino, prezzo pagato, prezzo dichiarato a casa. Tieni tre registri contabili."
+   ],
+   "V": [
+    "Fan dei concerti e del tifo",
+    "L’anno ruota attorno a Magical Mirai, MIKU EXPO, Miku With You, Hatsune Miku Symphony, raduni e proiezioni. Sa tutto di sorteggi, fasce di prezzo, posti, trasferte, bastoncini luminosi, happi e cori.",
+    "Studia le uscite sei mesi prima. Sulla piantina indica quale colonna coprirà quale schermo. Dov’era seduto l’ultima volta? Foto nera, tre luci in basso a sinistra. «Tutti dei nostri.»",
+    "All’uscita sono afoni, una dozzina decide a gesti dove cenare. Dall’altro marciapiede parte un’intro. Quello che non riusciva a dire il nome di un piatto urla tutto il coro attraverso due corsie.",
+    "Quest’anno a quale andiamo?",
+    "Hai pescato il settore SS?",
+    "Chi ha un biglietto in più?",
+    "Che albergo stavolta?",
+    "Dopo il concerto ci prendiamo una pizza al taglio?",
+    "Telefono pieno di foto con la chat fuori dai palazzetti. Per [[A]] è troppo commerciale. [[V]] si chiede come faccia [[A]] a fare il veterano online senza mai venire dal vivo.",
+    "Prima della prevendita hai già prenotato la cena del dopoconcerto."
+   ],
+   "W": [
+    "Cosplay, itasha, fotografia e bambole",
+    "Porta i personaggi nella vita reale. Costumi di Miku, parrucche, fotocamera, auto decorata o una Dollfie Dream con guardaroba proprio. La spesa manda in crisi chi ascolta e basta.",
+    "Il fotografo chiede cinque centimetri a sinistra. Si sposta il cosplayer, si sposta il papà con la bambola, il proprietario dell’auto va a prendere le chiavi sconsolato. A coprire l’obiettivo era quello accovacciato a tenere le code.",
+    "Scatti fino al buio, oltre novecento originali. L’indomani la foto più condivisa è quella di un passante. Cinque Hatsune Miku in fila davanti al minimarket aspettano lo stesso microonde.",
+    "La parrucca è del colore sbagliato.",
+    "Qui si può entrare in auto?",
+    "Qualcuno ha un pannello riflettente?",
+    "Che vento, ha spettinato tutta mia figlia.",
+    "Come [[R]], produce davvero qualcosa. I risultati sono decisamente diversi.",
+    "Duecento foto di tua figlia. Nemmeno una insieme."
+   ],
+   "X": [
+    "Archeologo digitale e custode dei giochi",
+    "Specialista di programmi e giochi dismessi, non più aggiornati o fuori commercio. Vecchi editor VOCALOID, Project DIVA Arcade, Miku Flick, app storiche per iOS, formati di modelli e file di gioco.",
+    "Citi un gioco d’infanzia in cui toccavi le parole. Chiede sistema operativo, colore dell’icona e numeri nel titolo. Ti aspetti il nome. Sta già cercando nel cassetto il cavo di ricarica.",
+    "Finalmente una foto della schermata iniziale. Applausi in chat. Dice di non festeggiare ancora. L’ultimo ad arrivare fin lì era sempre lui, data di sette anni fa.",
+    "Esiste a 64 bit?",
+    "Qualcuno salvò il programma d’installazione?",
+    "Hanno spento il server originale?",
+    "Possiamo portarlo su Apple Silicon?",
+    "Forse basta riordinare il codice con un po’ di IA.",
+    "Ha molto da dirsi con [[G]] e [[R]].",
+    "Server in pensione. La tua schermata di selezione timbra ancora il cartellino."
+   ],
+   "Y": [
+    "Devoto di Crypton e Hiroyuki Itoh",
+    "Conosce storia, modello commerciale, licenze, comunità creativa di Crypton Future Media e ogni dichiarazione pubblica della dirigenza.",
+    "A che ora si aprono le vendite venerdì? Manda una conferenza di novanta minuti sul settore, raccomandando la seconda metà. Mancano i sottotitoli cinesi? [[Y]] invia quattro schermate della sua traduzione a orecchio.",
+    "Alla mostra con [[K]]. Mentre [[K]] cerca per dieci minuti l’angolazione perfetta davanti alla sagoma a grandezza naturale, [[Y]] fotografa da sinistra a destra la cronologia aziendale accanto. Entrambi hanno finalmente incontrato il loro idolo.",
+    "Non capite niente di Crypton.",
+    "Sapete quanto ha fatto Hiroyuki Itoh per i creatori?",
+    "Possiamo imparare tutti dalla crescita di Crypton.",
+    "Rileggete attentamente quell’intervista dell’epoca.",
+    "[[K]] dice «Sono fan di Hatsune Miku, cazzo. Chi ha parlato di Hiroyuki Itoh?»\n\n[[Y]] prepara la raccolta delle Opere scelte di Hiroyuki Itoh.",
+    "Loro collezionano carte limitate. Tu trascrizioni integrali delle interviste al presidente."
+   ],
+   "Z": [
+    "Guardiano del cancello di Vocaloid",
+    "Forse mai composto, regolato una voce, disegnato, suonato o comprato legalmente il programma. Sa con certezza chi ha diritto di amare VOCALOID. Specialità, anno d’ingresso, rarità, prime pubblicazioni e purezza culturale.",
+    "Un nuovo arrivato cita tre canzoni. Sbuffa, tutte nella Hall of Fame. Gli chiedono una rarità. Preferisce tenere il suo gioiello nascosto. Quando il nuovo lo trova da solo vuole sapere chi ha fatto la spia.",
+    "Teme che qualcuno ritrovi i commenti di dieci anni fa. Avatar predefinito, tre «titolo pls» di fila sotto una cover virale, l’ultimo seguito da una fila di faccine in lacrime.",
+    "Neanche questa conosci?",
+    "Da che anno segui Vocaloid?",
+    "Oggi chiunque si dice fan di Vocaloid.",
+    "Avete rovinato voi Vocaloid.",
+    "[[Z]] compare quasi ovunque da [[A]] a [[Y]].\n\nTranne da [[F]].\n[[F]] ancora non ha capito cosa sta succedendo.",
+    "Il tuo test d’ammissione è così difficile che hai respinto il tuo secondo account per la terza volta."
+   ],
+   "AA": [
+    "Archivista del fandom",
+    "Salva video spariti, CD fuori catalogo, filmati storici, blog degli autori, schermate di siti e registrazioni dei concerti. Qualcuno posta due macchie di colore sfocate chiedendo chi ricordi il brano.",
+    "La cartella «Temporanei» è più vecchia di alcuni membri della chat. Quando dice «Controllo», nessuno dorme stanotte. Ci saranno anche una versione alternativa, un’anteprima e la copertina sostituita.",
+    "Una volta chiese se qualcuno avesse una vecchia immagine. Silenzio di tomba. Solo quando aggiunse «La mia ha il cursore in alto a destra, ne vorrei una pulita» tutti tornarono a respirare.",
+    "Vuoi l’originale o la versione corretta?",
+    "C’è anche quella rimasta su Nico due ore prima della rimozione.",
+    "Controllo il disco.",
+    "La chat si inchina.",
+    "Persino chi ripristina i link persi viene da te per ripristinare i suoi."
+   ],
+   "AB": [
+    "Organizzatore di eventi commerciali",
+    "Ai suoi eventi sono benvenuti tutti da [[A]] a [[Z]]. Col biglietto.",
+    "Sulle foto della sala gli altri discutono delle luci, lui conta le prese. Voto unanime per ingresso libero, omaggi, ospiti e bevande gratis. Apre un altro sondaggio. Chi si offre di pagare il conto?",
+    "Ripete che conta l’atmosfera. La chiamata più agitata arriva mezz’ora prima dell’apertura dall’amico incaricato dell’atmosfera, fermo in cartoleria. Nastro biadesivo largo o stretto?",
+    "Un attimo di tregua.",
+    "La tariffa anticipata scade oggi.",
+    "Gadget esclusivi sul posto.",
+    "Chi conosce i gestori della sala?",
+    "Preferisci Miku o PJSK?\n«Entrambi.»\n\nGli chiedi se ha vinto o perso. Risponde «Ci ho guadagnato».",
+    "Entrambi gli schieramenti hanno comprato in prevendita da te."
+   ],
+   "AC": [
+    "Politico del fandom",
+    "Crea chat, nomina moderatori, pubblica comunicati e media. Quando gli altri scoprono la lite ha già una chat di moderatori per discuterne.",
+    "Fondò il gruppo perché quello vecchio aveva troppe regole. Sei mesi dopo pubblica il regolamento aggiornato con un allegato sulla corretta interpretazione dell’aggiornamento precedente.",
+    "Diciassette favorevoli, sedici contrari. E gli altri quattrocento? Nell’ultima riga del comunicato sostituisce «tutti i membri» con «ampi settori del gruppo» e invia.",
+    "Compagni, dobbiamo restare uniti.",
+    "Moderatori, concordate una versione comune.",
+    "Non fatevi manipolare da chi ha secondi fini.",
+    "Il successo dipende dalla fiducia che avete riposto in me.",
+    "Per ridurre il numero di chat hai aperto una chat di coordinamento."
+   ],
+   "AD": [
+    "Qui solo per lo spettacolo",
+    "Ascolta e conosce un po’ di tutto. Ama soprattutto osservare i tipi precedenti litigare. Appena si calmano porta una schermata da un altro gruppo.",
+    "Quando due si sono appena augurati la buonanotte, scrive «Ah, parlavate di due cose diverse». Dieci minuti dopo sono di nuovo online. Si mette comodo e collega il caricatore.",
+    "L’amministratore chiede chi abbia divulgato le schermate. Confronta ritagli e orari, sempre più silenzioso. Alla fine cambia il colore dei propri messaggi.",
+    "Nell’altra chat dicono che la vostra è una copia pirata.",
+    "Senza secondi fini.",
+    "Inoltro soltanto.",
+    "Come mai non litigate ancora?",
+    "Qui si stringono la mano, di là la tua schermata ha già giocato il primo tempo."
+   ],
+   "AE": [
+    "Uno che ascolta e basta",
+    "Se gli piace una canzone, la ascolta. Nessuno schieramento. Un giorno sente un bel pezzo al minimarket, a casa entra in una chat di Vocaloid e manda la registrazione.",
+    "Tre categorie. In bici, lavando i piatti, prima di dormire. Un mese in loop con un brano di sei minuti perché da casa alla metro ci vogliono sei minuti. Col semaforo rosso sente persino il finale.",
+    "Teme che la domanda sia banale. Otto risposte in cinque secondi. Che bella comunità! Finisce di lavare i piatti e trova i moderatori che raccolgono i messaggi di entrambe le fazioni.",
+    "Scusate, come si chiama la canzone che ho appena mandato?",
+    "Tre ore dopo. 729 nuovi messaggi.",
+    "Volevi solo il titolo. Com’è che è cambiato pure il capo del gruppo?"
+   ],
+   "end0": [
+    "litigano sull’epoca migliore di Vocaloid."
+   ],
+   "end1": [
+    "discutono se PJSK abbia rovinato Hatsune Miku."
+   ],
+   "end2": [
+    "discutono su chi riceva il trattamento migliore."
+   ],
+   "end3": [
+    "litigano su originali e cover."
+   ],
+   "end4": [
+    "impreca contro Sega."
+   ],
+   "end5": [
+    "mostra un punteggio del 100,5000%."
+   ],
+   "end6": [
+    "cerca un tecnico del missaggio."
+   ],
+   "end7": [
+    "mette in dubbio la qualità della registrazione."
+   ],
+   "end8": [
+    "si sono bloccati a vicenda per una coppia."
+   ],
+   "end9": [
+    "sollecita i saldi degli ordini."
+   ],
+   "end10": [
+    "inizia a organizzare la cena."
+   ],
+   "end11": [
+    "pubblica una foto della sua itasha."
+   ],
+   "end12": [
+    "chiede chi abbia il vecchio client."
+   ],
+   "end13": [
+    "pubblica un’intervista a Hiroyuki Itoh."
+   ],
+   "end14": [
+    "indaga sull’anno in cui [[AE]] ha scoperto Vocaloid."
+   ],
+   "end15": [
+    "vende biglietti."
+   ],
+   "end16": [
+    "toglie a tutti il permesso di scrivere."
+   ],
+   "end17": [
+    "inoltra la conversazione a sette gruppi."
+   ],
+   "topic0": [
+    "La campanella dell’intervallo",
+    "La radio scolastica ci lascia scegliere un brano Vocaloid per la campanella. Solo 30 secondi. Titolo e possibilmente minutaggio.",
+    "Risposta della radio. «Troppo tardi. Il “prova, prova, prova” è appena risuonato in tutta la scuola.»"
+   ],
+   "say0A": [
+    "«Melt» dall’inizio. Se il prof canta già dall’intro so che sito frequentava."
+   ],
+   "say0B": [
+    "«Mesmerizer» quando Teto chiede aiuto, col prof che si affaccia dalla porta sul retro. Ho il materiale."
+   ],
+   "say0C": [
+    "«Rabbit Hole». Per indicare il secondo preciso devo farvi vedere il gesto guardando il video."
+   ],
+   "say0D": [
+    "«Lower» nella versione di Mizuki ed Ena. Datemi cinque minuti per spiegare perché cominciare proprio lì."
+   ],
+   "say0E": [
+    "La canzone del porro. Chi ce l’ha senza la suoneria del telefono in mezzo?"
+   ],
+   "say0F": [
+    "Nella diretta di ieri a due ore e sette minuti entra sua madre a chiamarla a tavola mentre canta. Perfetta per il pranzo."
+   ],
+   "say0G": [
+    "«PoPiPo» dall’inizio. Voglio vedere chi scende le scale in linea retta."
+   ],
+   "say0H": [
+    "Gli ultimi 30 secondi di «The Disappearance of Hatsune Miku». Prima che finisca dovremo cambiare tutti i banchi."
+   ],
+   "say0I": [
+    "Specificate la versione. L’anno scorso col duetto di Miku hanno preso proprio i 30 secondi in cui lei non cantava."
+   ],
+   "say0J": [
+    "«Hitorinbo Envy» la gioco a occhi chiusi. Aspetta, nella versione intera c’è un’altra strofa?"
+   ],
+   "say0K": [
+    "«World Is Mine». Che la scuola senta otto volte al giorno chi è la principessa numero uno al mondo."
+   ],
+   "say0L": [
+    "A mezzogiorno «Sweet Magic». Lasciate finire Rin. L’altra volta è partito il menù della mensa, peraltro ci stava benissimo."
+   ],
+   "say0M": [
+    "Quel brano coreano di SeeU, 30 secondi dall’inizio del ritornello. Se sentite la seconda strofa la campanella è guasta."
+   ],
+   "say0N": [
+    "Posso chiedere «Ochame Kinou» di Kasane Teto? Altrimenti sento se la radio della scuola accanto cerca personale."
+   ],
+   "say0O": [
+    "«Matryoshka». E rimettete la casella del compositore sul modulo. Chi l’ha tolta?"
+   ],
+   "say0P": [
+    "Chi ha messo di nuovo Hatsune Miku sotto «interprete originale» per «KING»?"
+   ],
+   "say0Q": [
+    "Una cover di «Roki», il pezzo in cui si urlano addosso. Il preside penserà che abbiamo lasciato aperto il microfono."
+   ],
+   "say0R": [
+    "Mandatemi la scelta, aggiungo un accordo di chiusura. L’ultima volta si è interrotta sulla settima di dominante e non mi sono ripreso per tutta l’ora."
+   ],
+   "say0S": [
+    "Prima riparate la cassa al terzo piano dell’ala est. Con «Meltdown» la settimana scorsa ho pensato fosse esplosa davvero."
+   ],
+   "say0T": [
+    "Il duetto di «magnet». Voi occupatevi della campanella, io disegno la locandina per reclutare gente alla radio."
+   ],
+   "say0U": [
+    "Fotografatemi il modulo prima di consegnarlo. Miku sotto lo stemma scolastico potrebbe diventare una spilletta esclusiva."
+   ],
+   "say0V": [
+    "«39». Apriamo le finestre sul cortile e ci rispondiamo da un piano all’altro."
+   ],
+   "say0W": [
+    "«Tell Your World» fissa all’ultima ora del venerdì? Aspetto da mesi questa colonna sonora per filmare l’auto al cancello."
+   ],
+   "say0X": [
+    "Ho visto il computer dello studio. Basta un MP3, non copiateci tutto il pacchetto d’installazione del gioco."
+   ],
+   "say0Y": [
+    "Lo spot di «Tell Your World» era corto. La radio potrebbe spiegare anche la filosofia creativa."
+   ],
+   "say0Z": [
+    "Ne avrei una perfetta. Ma se la sentono duemila persone che rarità consiglio poi agli altri?"
+   ],
+   "say0AA": [
+    "«Black★Rock Shooter» l’hanno davvero usata per un semestre. Ho ancora la versione col prof di ginnastica che ci chiama a raccolta."
+   ],
+   "say0AB": [
+    "Servono tutti e 30 i secondi? Nei primi cinque posso dire dove comprare i biglietti del raduno del weekend?"
+   ],
+   "say0AC": [
+    "Votiamo prima la musica di sottofondo per lo scrutinio. Con tutte queste candidate ci vorranno due ore di lezione."
+   ],
+   "say0AD": [
+    "Ho inoltrato «solo 30 secondi» all’altra chat. Già scommettono su quale produttore abbia censurato la scuola."
+   ],
+   "say0AE": [
+    "Cambiamo anche la campanella d’inizio? La mia canzone preferita comincia a darmi la nausea."
+   ],
+   "topic1": [
+    "Data aggiuntiva",
+    "È ufficiale, altra data sabato sera! Vendite fra cinque minuti. Chi viene con me?",
+    "Cinque minuti dopo, «Sabato insieme a vedere Miku» diventa «Sabato insieme a fare foto davanti al palazzetto»."
+   ],
+   "say1A": [
+    "Durante il conto alla rovescia si possono mandare commenti scorrevoli? Voglio scrivere «Attenti, arriva il bello!»."
+   ],
+   "say1B": [
+    "Posso portare un amico che non ha mai sentito la versione intera? L’amico sono io."
+   ],
+   "say1C": [
+    "Vengo. Seguo l’artista del manifesto da anni. Sul posto non chiedetemi come l’ho scoperto."
+   ],
+   "say1D": [
+    "La biglietteria parla di ospiti a sorpresa, sul manifesto in un angolo c’è un triangolo. E se fossero tutti i Nightcord?"
+   ],
+   "say1E": [
+    "Se sabato è qui, come fa a essere alla stessa ora nella città accanto? Quale delle due è vera?"
+   ],
+   "say1F": [
+    "Cinque minuti bastano per rinnovare l’abbonamento? Dove sta la prevendita per gli iscritti?"
+   ],
+   "say1G": [
+    "Appena parte «Two-Faced Lovers» devo premere tasti. Mi trovate un posto dove non prenda nessuno a gomitate?"
+   ],
+   "say1H": [
+    "In quella sala lì vicino c’è un solo maimai. Guai a chi manda l’orario di fine concerto nella chat della sala giochi."
+   ],
+   "say1I": [
+    "L’altra scaletta prometteva tutti e sei. Inchino compreso, il mio preferito è rimasto sul palco quattro minuti e otto secondi."
+   ],
+   "say1J": [
+    "Ci sono. Alla fine mancheranno dodici minuti alla chiusura dell’evento. Da quale uscita torna prima il segnale?"
+   ],
+   "say1K": [
+    "Chi scambia il posto? Vorrei quello dove mi può sfiorare la coda sinistra di Miku."
+   ],
+   "say1L": [
+    "Stavolta gridiamo davvero MEIKO insieme? L’altra volta gli altri cinque erano la mia eco."
+   ],
+   "say1M": [
+    "Ci sto! Se il bis è in spagnolo datemi una gomitata. L’altra volta ho urlato la versione coreana."
+   ],
+   "say1N": [
+    "Un amico chiede se viene Teto e sto scrivendo la spiegazione. Non avrete già pagato?"
+   ],
+   "say1O": [
+    "Gli avevo promesso che quando la sua canzone fosse arrivata su un grande palco ci sarei stato. Non aveva detto quanto costava il biglietto."
+   ],
+   "say1P": [
+    "Chiedevano il titolo del brano del trailer e ho linkato l’originale. Adesso ho sette persone in più davanti."
+   ],
+   "say1Q": [
+    "L’altra volta il vicino cantava benissimo. In che settore è stavolta? Vorrei risentirlo."
+   ],
+   "say1R": [
+    "Vengo. Dal vivo hanno isolato per quattro battute quella chitarra che non riuscivo mai a tirare giù a orecchio."
+   ],
+   "say1S": [
+    "Io davanti al mixer. La prima fila tenetevela, l’altra volta l’orecchio sinistro ha sentito tutta la batteria."
+   ],
+   "say1T": [
+    "Ho fatto omaggi da ricomporre scambiando le due metà. L’altra volta sono nate due coppie. Per dividere la camera."
+   ],
+   "say1U": [
+    "Chi viene in fila ai gadget? Mi serve qualcuno che mi tappi la bocca prima che dica «una cassa intera»."
+   ],
+   "say1V": [
+    "Viaggio, camera e ristorante prenotati. Manca solo una cosetta. Il diritto di entrare."
+   ],
+   "say1W": [
+    "Ho due posti in auto. Quella coi capelli lunghi davanti è la bambola. Voi dietro."
+   ],
+   "say1X": [
+    "Come fate a essere già in coda? Sto liberando spazio per aggiornare l’app sul vecchio telefono che riceve i codici."
+   ],
+   "say1Y": [
+    "Lo stesso giorno c’è la tavola rotonda dei produttori. Qualcuno mi tiene un posto davanti? Al concerto ci corro io."
+   ],
+   "say1Z": [
+    "Già chiedono i cori prima delle vendite? Vi mando il documento. Partite dall’indice, il resto è lungo."
+   ],
+   "say1AA": [
+    "Ho la vecchia piantina con le file coperte dalla colonna cerchiate. Aspetta, stavolta la colonna è VIP?"
+   ],
+   "say1AB": [
+    "Conoscete un locale per quaranta qui vicino? Chi ha il biglietto al concerto, gli altri da me a fare autocritica."
+   ],
+   "say1AC": [
+    "Scrivete 1 se venite, 2 se non avete il biglietto. Niente vocali, ho appena contato un urlo di otto secondi come otto persone."
+   ],
+   "say1AD": [
+    "Un gruppo dice fiasco, un altro tutto esaurito in tre secondi. Invito i due capi, voi intanto comprate."
+   ],
+   "say1AE": [
+    "Sto scegliendo il posto. In che settore sei? Perché da me è tutto grigio?"
+   ],
+   "topic2": [
+    "Cambiamo l’avatar",
+    "Stasera cambiamo immagine del gruppo. Una regola sola. Anche in un cerchietto si deve capire che qui si parla di Vocaloid.",
+    "Due minuti dopo il cambio arriva la prima richiesta d’ingresso. «Scusate, ritirate gadget della terza generazione?»"
+   ],
+   "say2A": [
+    "La GIF del porro. Avevo ripristinato la qualità dell’epoca. Chi l’ha rimessa a fuoco con l’IA?"
+   ],
+   "say2B": [
+    "Metà Miku e metà Teto insieme fanno un viso. Perché più lo guardo più sembra una richiesta d’aiuto?"
+   ],
+   "say2C": [
+    "Ho una foto dalla composizione perfetta. Basta tagliare alle spalle. L’originale evito di mandarlo nel gruppo grande."
+   ],
+   "say2D": [
+    "Voto Miku del SEKAI vuoto. Nel sondaggio possiamo smettere di chiamarla «quella bianca»?"
+   ],
+   "say2E": [
+    "Mettiamo il porro e basta? Ah, ce l’ha già il gruppo della spesa di mamma."
+   ],
+   "say2F": [
+    "Ma quante generazioni ha la vostra agenzia? Ognuno manda un’immagine di debutto diversa."
+   ],
+   "say2G": [
+    "Schermata di pausa di Project DIVA. Aggiungi SAFE in alto a sinistra e il cuore accelera a ogni occhiata."
+   ],
+   "say2H": [
+    "Disegno un cerchio, una canzone al centro, otto tasti fuori. Accidenti, ho ridisegnato maimai?"
+   ],
+   "say2I": [
+    "Ho misurato. Dei sei, a Len dopo il ritaglio tondo resta solo il ciuffo. Conta come presenza?"
+   ],
+   "say2J": [
+    "Come un titolo evento? Scriviamo TOP 32 così possiamo metterlo tutti."
+   ],
+   "say2K": [
+    "Ho sei proposte, votiamo democraticamente. Cambia soprattutto se Miku apre l’occhio destro o il sinistro."
+   ],
+   "say2L": [
+    "Dovevamo fare a turno. Al mio preferito l’anno scorso è toccato febbraio. Perché di nuovo febbraio?"
+   ],
+   "say2M": [
+    "Luo Tianyi e SeeU allo stesso microfono. Ho provato a rimpicciolirle. Due frange e un microfono."
+   ],
+   "say2N": [
+    "Ho fatto la foto di famiglia di tutte le voci sintetiche. Perché una volta caricata sembra un piatto di sesamo multicolore?"
+   ],
+   "say2O": [
+    "La copertina del disco? Dopo dieci anni ho scoperto che quella che credevo la luna è il foro del CD."
+   ],
+   "say2P": [
+    "Chi ha disegnato l’originale? Ho seguito cinque filigrane e l’ultima porta all’annuncio dell’ultimo cambio di avatar."
+   ],
+   "say2Q": [
+    "Ho detto copertina di una cover di «KING». Perché mandate tutti la stessa sedia con gente diversa seduta sopra?"
+   ],
+   "say2R": [
+    "Ho fatto dire «ciao a tutti» con la curva d’intonazione a forma di sorriso. Usate l’immagine, guai a riprodurre l’audio."
+   ],
+   "say2S": [
+    "Un vinile è tondo per natura. Ho provato il tema scuro. Gruppo sparito."
+   ],
+   "say2T": [
+    "Disegno pronto. Per non finire tagliate devono stare così vicine. Se l’ho fatto apposta? Sì."
+   ],
+   "say2U": [
+    "Non comprimete ancora. Tonda va benissimo per una spilletta da 58 mm. Chi chiede già se si può prendere solo quella a sinistra?"
+   ],
+   "say2V": [
+    "La foto di gruppo a fine concerto. Ingrandite il mare verde. Quello col bastoncino scarico sono io."
+   ],
+   "say2W": [
+    "Dieci minuti, sposto l’auto. In piccolo si vede solo il mio riflesso nello specchietto, accovacciato a scattare."
+   ],
+   "say2X": [
+    "Ho una vecchia icona leggibile a 16 per 16 pixel. Aspettate che trovi un programma che apra ancora quel formato."
+   ],
+   "say2Y": [
+    "Il primo bozzetto? Ho un’intervista che spiega le due code. Mettetela negli annunci in due puntate."
+   ],
+   "say2Z": [
+    "Se è troppo riconoscibile entra chiunque. Un petalo da «Senbonzakura» e si entra solo indovinando il secondo?"
+   ],
+   "say2AA": [
+    "Ho tutti gli avatar ordinati per anno. Nella cartella «Questo resta per sempre» ce ne sono altri diciannove."
+   ],
+   "say2AB": [
+    "Lo spazio sotto al cerchio lo lasciamo allo sponsor? Solo quattro parole, compra qui i biglietti."
+   ],
+   "say2AC": [
+    "Chiedo agli artisti di unire i tre disegni più votati. Nessuno vince e ci risparmiamo tre comunicati."
+   ],
+   "say2AD": [
+    "Aspetta a pubblicare i voti, capo. Ho appena scritto in privato a tre artisti «Complimenti per il primo posto»."
+   ],
+   "say2AE": [
+    "Ho rinominato la chat «Quella della musica». Ora vi trovo con qualunque immagine."
+   ],
+   "q0": [
+    "Un amico manda quindici secondi di audio e chiede se li conosci. Rispondi…",
+    "Sì! Quella che fa «Scialla, dai»!",
+    "Aspetta, subito dopo Teto si gira.",
+    "Canticchiata così non mi dice nulla. Prestami il tavolo che batto due colpi.",
+    "È vecchiotta. Vedo già i commenti scorrere.",
+    "Da quale diretta canora? Dammi il minuto."
+   ],
+   "q1": [
+    "Illustrazione ufficiale di gruppo per l’anniversario. Hai già due dita sullo schermo. Chi cerchi?",
+    "L’artista. Account nuovo, ginocchia disegnate uguali.",
+    "KAITO? Ah, sotto «Salva immagine».",
+    "Portano ancora i bracciali dell’ultimo evento, tutte e due?!",
+    "Il centro. Miku è più a sinistra dell’anno scorso?",
+    "Uno spazio per disegnare l’altra metà della mia coppia preferita."
+   ],
+   "q2": [
+    "La coda del concerto ha già fatto tre curve. Tu intanto…",
+    "Chiedo allo staff quanti stand ci stanno qui.",
+    "Pettino mia figlia. Il vento solleva la parrucca più in alto di lei.",
+    "Ascolto la prova per capire se dal mio posto sentirò solo i bassi.",
+    "Chiedo a tutti a che ora arrivano e prenoto il tavolo per dopo.",
+    "Scambio spillette con chi mi precede. Me ne manca una.",
+    "Chiedo se vendono il vecchio happi che vedo davanti. Hanno anche la matrice del biglietto?"
+   ],
+   "q3": [
+    "In viaggio ecco altre cinque versioni dello stesso brano. Quale salvi?",
+    "Quella cantata dal produttore. Vediamo se si è lasciato tempo per respirare.",
+    "La prima. È la mia fermata.",
+    "La cover spagnola di MAIKA. Canto quel testo anche sulla versione giapponese.",
+    "Quella in cui l’utaite scoppia a ridere alla seconda strofa. Sul disco l’hanno tagliato.",
+    "La staffetta di quattro banche vocali. Provo a indovinare chi tiene l’ultima nota.",
+    "Il mix dei tagli di maimai e PJSK. Le dita sanno dove cambiare mappa."
+   ],
+   "q4": [
+    "Riaccendi un computer di dieci anni fa. Prima cosa?",
+    "Cercare il video rimosso due ore dopo la pubblicazione.",
+    "Scoprire chi scrisse «Questo gioco non dura sei mesi».",
+    "Aprire il progetto incompiuto. Bloccato sulla stessa consonante.",
+    "Vedere se il vecchio client arriva alla selezione dei brani.",
+    "Recuperare il salvataggio di DIVA. Tre giorni per quei moduli.",
+    "Scansionare i vecchi biglietti presi ieri e archiviarli per anno del concerto."
+   ],
+   "q5": [
+    "Al risveglio il moderatore trova 729 messaggi. Qual è il tuo?",
+    "Non uscite, lasciatemi radunare i moderatori in una chat.",
+    "Qualcuno sa a quanto è salita la soglia dei primi mille stavolta?",
+    "Non tagliate a metà frase. Ho trovato l’intervista a Hiroyuki Itoh.",
+    "Ecco l’originale. Correggete «interprete originale» nel titolo.",
+    "Avevo sbagliato il conto. Ho aggiunto alla tabella l’armonia di Miku."
+   ],
+   "q6": [
+    "A tavola qualcuno dice «Piace anche a me Hatsune Miku». Prima risposta?",
+    "Aspetti anche tu il nuovo gioco di Sega?",
+    "Ho più di seicento immagini di lei da sola. Bastano per una mostra personale?",
+    "Che bella canzone hai scoperto di recente?",
+    "Da che anno? Con calma, ci sono altre due domande.",
+    "Allora avrai visto quel ballo con Teto!",
+    "Indovina di che anno è il mio costume."
+   ],
+   "q7": [
+    "La chat prepara un CD autoprodotto. Manca una persona. Di che ti occupi?",
+    "Foto di copertina. Ho l’auto, chi regge il riflettore?",
+    "Prima del mix fatemi sentire le tracce separate. Voglio rifare un verso.",
+    "Commissiono il brano. Lo seguo dallo pseudonimo precedente.",
+    "Divido i costi degli extra. A chi interessa lo shikishi?",
+    "Ascolto con tre paia di cuffie. Sì, prima pareggio i volumi."
+   ],
+   "q8": [
+    "In chat gridano «È TORNATO!!!» Cosa speri di trovare?",
+    "Il mio preferito è finalmente in diretta. Aspetta, in che chat sono?",
+    "Funziona il vecchio gioco ritmico di cui quasi non si trova più l’installer.",
+    "Il produttore che seguivo su Nico ha pubblicato a sorpresa.",
+    "Torna la serie di carte limitate che ho mancato due volte.",
+    "Quei due utaite hanno pubblicato un altro duetto dopo tanto tempo."
+   ],
+   "q9": [
+    "Raduno nel weekend. Ultima casella del modulo, «Altre esigenze». Scrivi…",
+    "Un assolo intero per MEIKO, per favore.",
+    "È lontana la sala giochi? A fine raduno dovrebbe toccare a me.",
+    "Possiamo avere stand vicini per scambiarci i fumetti?",
+    "Chi divide la stanza? Ho due set di bastoncini luminosi.",
+    "Disegno omaggi sul posto. Mi prestate due penne?",
+    "Nella foto mettetemi in fila con i veterani."
+   ],
+   "q10": [
+    "Il capo ti passa il microfono per scegliere il prossimo pezzo. Dici…",
+    "«Senbonzakura». Questa la sapranno cantare tutti.",
+    "Quella di prima, ma possiamo passare alla versione Virtual Singer?",
+    "Aspettate, ho trovato la prima pubblicazione in assoluto.",
+    "Quella col ritornello in quattro lingue. Lasciatemi la parte in coreano!",
+    "Posso chiedere UTAU? Decidiamolo prima di litigare altri tre giorni."
+   ],
+   "q11": [
+    "Il capo scioglie il gruppo. Cosa fai all’ultimo secondo?",
+    "Salvo l’ultima schermata. Altre sette chat aspettano il finale.",
+    "Salvo i file. Scopro che anche il link di riserva fissato in alto ha bisogno di un link di riserva.",
+    "Finisco di mandare l’intervista sulle licenze di Crypton.",
+    "Ultima domanda, chi si alterna con me domattina per salire in classifica?",
+    "Apro un gruppo per chi capisce davvero Vocaloid e preparo il test d’ingresso."
+   ],
+   "AF": [
+    "Novellino con l’anzianità comprata a peso d’oro",
+    "Fan da tre mesi, quarant’anni d’esperienza appesi nell’armadio. Ha speso una fortuna per l’happi rosso di MIKU EXPO 2019 ASIA. A ogni nuovo arrivato chiede «Voi in che settore eravate quella volta?»",
+    "[[A]] ricorda la pioggia all’uscita. Lui si tocca il polsino. «Ecco perché c’è un alone.» [[A]] risponde «Parlavo dell’altra data».",
+    "Teme soprattutto il vecchio proprietario. In una foto di sei anni fa cerchia un happi rosso in fondo. «Eccomi!» Trenta secondi dopo il vecchio proprietario cerchia la stessa persona.",
+    "Biglietto usato, braccialetto e programma della serata in blocco?",
+    "Hai una foto della giacca al concerto di allora? Meglio senza faccia.",
+    "[[U]] ha verificato. La giacca è autentica.",
+    "Quando sei diventato fan tu, l’happi era già un veterano."
+   ],
+   "say0AF": [
+    "Mettete quella che ho sentito dal vivo quella volta. Aspettate, chiedo al venditore."
+   ],
+   "say1AF": [
+    "Qualcuno va solo per il concerto e non tiene il biglietto usato? Lo compro."
+   ],
+   "say2AF": [
+    "La vecchia foto di gruppo. Non tagliate ancora, non ho trovato la mia giacca."
+   ],
+   "end18": [
+    "chiede al vecchio proprietario conferma del settore in cui sedeva allora."
+   ]
+  },
+  "shelf": [
+   "Il commercio dei suoni",
+   "La nascita del canto",
+   "Sul palco e in studio",
+   "18 scritti",
+   "Continua a leggere",
+   "Copia link al capitolo",
+   "Copiato"
+  ]
  }
 };

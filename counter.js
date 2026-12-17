@@ -1,47 +1,96 @@
-// One anonymous browser profile keeps its first ordinal. No reading of other storage.
+// The original browser number stays fixed. Only the second line polls Abacus.
 function initCounter(){
-  const button=document.getElementById('visitor'),key='vc31.visit.v1',digits=button.querySelector('b');
-  let busy=false, state='',ordinal=0;
-  function display(){
-    const [left,right]=tr('你是第{n}位访问本站的用户').split('{n}');
-    const tip=state==='ok'?tr('按浏览器首次访问计数，刷新保留原编号。'):state==='error'?tr('计数暂不可用')+' · '+tr('重试'):state==='offline'?tr('离线版不计数'):tr('正在获取访客编号…');
-    digits.textContent=ordinal?String(ordinal).padStart(9,'0'):'---------';
-    button.firstElementChild.textContent=ordinal?left:tip;
-    button.lastElementChild.textContent=ordinal?right:'';
-    button.title=tip;
-    button.disabled=state!=='error';
-  }
+  const visitor=document.getElementById('visitor'), totalButton=document.getElementById('visitTotal');
+  if(!visitor||!totalButton||visitor.dataset.counterReady)return;
+  visitor.dataset.counterReady='1';
+  const key='vc31.visit.v1', interval=120000;
+  const hosted=/^https?:$/.test(location.protocol);
+  const namespace=location.hostname==='monzetsushonen.github.io'?'vocalo-club-31':'vc31-preview';
+  const stores=['localStorage','sessionStorage'];
+  let ordinal=hosted?saved():0, total=0, busy=false, failed=false, attemptedHit=false;
+  let nextRead=0, timer, loadingOrdinal=false;
+
   function saved(){
-    for(const name of ['localStorage','sessionStorage']){
-      try{const value=Number(window[name].getItem(key));if(Number.isSafeInteger(value)&&value>0)return value}catch{}
+    for(const name of stores){
+      try{
+        const value=Number(window[name].getItem(key));
+        if(Number.isSafeInteger(value)&&value>0)return value;
+      }catch{}
     }
-    return 0
+    return 0;
+  }
+  function line(button,label,value,tip,enabled){
+    const [left,right]=label.split('{n}');
+    button.firstElementChild.textContent=value?left:tip;
+    button.querySelector('b').textContent=value?String(value).padStart(9,'0'):'---------';
+    button.lastElementChild.textContent=value?right:'';
+    button.title=tip;
+    button.disabled=!enabled;
+    button.setAttribute('aria-label',value?label.replace('{n}',String(value))+' · '+tip:tip);
+  }
+  function render(){
+    const online=hosted&&navigator.onLine!==false;
+    const retry=tr('计数暂不可用')+' · '+tr('重试');
+    const unavailable=!hosted?tr('离线版不计数'):!online?tr('计数暂不可用'):retry;
+    const firstTip=ordinal?tr('按浏览器首次访问计数，刷新保留原编号。'):
+      online&&loadingOrdinal?tr('正在获取访客编号…'):unavailable;
+    const totalTip=!online?unavailable:busy?tr('正在获取累计访客数…'):
+      failed?retry:tr('刷新累计访客数');
+    line(visitor,tr('你是第{n}位访问本站的用户'),ordinal,firstTip,online&&!busy&&!ordinal);
+    line(totalButton,tr('累计访问本站的用户共{n}人'),total,totalTip,online&&!busy);
+  }
+  async function request(action){
+    const controller=new AbortController(), timeout=setTimeout(()=>controller.abort(),12000);
+    try{
+      const response=await fetch('https://abacus.jasoncameron.dev/'+action+'/'+namespace+'/visitors-39a',{
+        credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:controller.signal
+      });
+      if(!response.ok)throw Error('Counter unavailable');
+      const {value}=await response.json();
+      if(!Number.isSafeInteger(value)||value<=0||value<ordinal)throw Error('Bad count');
+      return value;
+    }finally{clearTimeout(timeout)}
   }
   async function allocate(){
-    ordinal=saved();if(ordinal)return;
-    const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),12000);
-    try{
-      const path=location.hostname==='monzetsushonen.github.io'?'vocalo-club-31':'vc31-preview';
-      const r=await fetch('https://abacus.jasoncameron.dev/hit/'+path+'/visitors-39a',{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:controller.signal});
-      if(!r.ok)throw Error('Counter unavailable');
-      const n=Number((await r.json()).value);
-      if(!Number.isSafeInteger(n)||n<=0)throw Error('Bad count');
-      ordinal=n;
-      for(const name of ['localStorage','sessionStorage'])try{window[name].setItem(key,String(n))}catch{}
-    }finally{clearTimeout(timer)}
+    // Recheck inside the cross-tab lock, after any earlier tab finished its hit.
+    ordinal=saved();
+    if(ordinal)return false;
+    attemptedHit=true;
+    ordinal=total=await request('hit');
+    for(const name of stores)try{window[name].setItem(key,String(ordinal))}catch{}
+    return true;
   }
-  async function visit(){
-    if(busy||ordinal)return;
-    if(!/^https?:$/.test(location.protocol)){state='offline';display();return}
-    busy=true;state='loading';display();
+  async function refresh(allowHit){
+    if(busy)return;
+    if(!hosted||navigator.onLine===false){render();return}
+    busy=true;
+    clearTimeout(timer);
+    loadingOrdinal=allowHit&&!ordinal;
+    failed=false;
+    render();
     try{
-      if(navigator.locks)await navigator.locks.request(key,allocate);else await allocate();
-      state='ok'
-    }catch{state='error'}
-    busy=false;display()
+      let hit=false;
+      if(loadingOrdinal)hit=navigator.locks?await navigator.locks.request(key,allocate):await allocate();
+      if(!hit)total=await request('get');
+    }catch{failed=true}
+    finally{
+      busy=loadingOrdinal=false;
+      nextRead=Date.now()+interval;
+      render();
+      schedule();
+    }
   }
-  button.onclick=visit;
-  window.addEventListener('languagechange-vc',display);
-  window.addEventListener('online',()=>{if(state==='error')visit()});
-  visit()
+  function schedule(){
+    clearTimeout(timer);
+    if(!hosted||busy||document.hidden||navigator.onLine===false)return;
+    // Timers never increment the counter, even if a previous hit timed out.
+    timer=setTimeout(()=>refresh(false),Math.max(0,nextRead-Date.now()));
+  }
+  visitor.onclick=()=>refresh(true);
+  totalButton.onclick=()=>refresh(false);
+  window.addEventListener('languagechange-vc',render);
+  window.addEventListener('offline',()=>{schedule();render()});
+  window.addEventListener('online',()=>refresh(!attemptedHit));
+  document.addEventListener('visibilitychange',schedule);
+  refresh(true);
 }
