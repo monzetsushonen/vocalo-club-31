@@ -2618,7 +2618,7 @@ const locales = {
    ],
    "V": [
     "現地参戦・応援ガチ勢",
-    "年の最重要行事はマジカルミライ、MIKU EXPO、未来有你、初音ミクシンフォニー、各地のファンの集いや上映会。抽選、席種、座席、遠征、ペンライト、法被、コールに詳しい。",
+    "年の最重要行事はマジカルミライ、MIKU EXPO、MIKU WITH YOU、初音ミクシンフォニー、各地のファンの集いや上映会。抽選、席種、座席、遠征、ペンライト、法被、コールに詳しい。",
     "半年前から会場の出口を研究し、座席表を見ればどの柱がどのスクリーンにかぶるか指させる。前回どこに座ってたか聞くと真っ黒な写真を出してきて、左下のペンライト3本を指さし「これ全部うちの連中」。",
     "終演後、声を枯らした十数人が身ぶり手ぶりで打ち上げの店を相談中。通りの向こうからイントロの鼻歌が聞こえた途端、さっきまで「ラーメン」のひと言すら出なかった人が、二車線先まで響く声でコールを一節まるごと叫び切った。",
     "今年はどの公演行く？",
@@ -14399,7 +14399,7 @@ const locales = {
    ],
    "V": [
     "Konzertprofi und Stimmungsmacher",
-    "Sein Jahr dreht sich um Magical Mirai, MIKU EXPO, Miku With You, Hatsune Miku Symphony, Fantreffen und Vorführungen. Kennt Verlosungen, Preisklassen, Sitzpläne, Reisen, Leuchtstäbe, Happi und Sprechchöre.",
+    "Sein Jahr dreht sich um Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, Fantreffen und Vorführungen. Kennt Verlosungen, Preisklassen, Sitzpläne, Reisen, Leuchtstäbe, Happi und Sprechchöre.",
     "Studiert sechs Monate vorher die Ausgänge. Zeigt auf dem Plan, welche Säule welchen Bildschirm verdeckt. Wo saß er letztes Mal? Auf einem pechschwarzen Foto zeigt er auf drei Leuchtstäbe unten links. „Alles unsere Leute.“",
     "Nach dem Konzert sind alle heiser. Zwölf Leute verständigen sich mit Händen und Füßen, wo’s jetzt was zu essen gibt. Auf der anderen Straßenseite summt jemand ein Intro. Eben hat er noch kein „Döner mit allem“ rausgekriegt, jetzt brüllt er den kompletten Fangesang über zwei Fahrspuren.",
     "Wohin dieses Jahr?",
@@ -15470,7 +15470,7 @@ const locales = {
    ],
    "V": [
     "Quello che lancia i cori ai concerti",
-    "L’anno ruota attorno a Magical Mirai, MIKU EXPO, Miku With You, Hatsune Miku Symphony, raduni e proiezioni. Sa tutto di sorteggi, fasce di prezzo, posti, trasferte, bastoncini luminosi, happi e cori.",
+    "L’anno ruota attorno a Magical Mirai, MIKU EXPO, MIKU WITH YOU, Hatsune Miku Symphony, raduni e proiezioni. Sa tutto di sorteggi, fasce di prezzo, posti, trasferte, bastoncini luminosi, happi e cori.",
     "Studia le uscite sei mesi prima. Sulla piantina indica quale colonna coprirà quale schermo. Dov’era seduto l’ultima volta? Foto nera, tre luci in basso a sinistra. «Tutti dei nostri.»",
     "All’uscita sono afoni, una dozzina decide a gesti dove cenare. Dall’altro marciapiede parte un’intro. Quello che non riusciva a dire il nome di un piatto urla tutto il coro attraverso due corsie.",
     "Quest’anno a quale andiamo?",
