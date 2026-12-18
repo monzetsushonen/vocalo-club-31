@@ -206,55 +206,76 @@ function report(){
     quizBtn('save-poster',tr('保存结果卡'),'primary'))
 }
 
-// Each scene uses local fan archetypes, never a global character lookup.
+// Speaker codes describe each scene. A shared line has one link per speaker.
 const [stageWords,...skits]=stageTranslations[lang];
-let stageIndex=-1,stageFilter=0,stageByLine=false;
-const actOf=i=>i<2?1:i<4?2:3;
-const stageVisible=()=>Array.from(skits.keys()).filter(i=>!stageFilter||actOf(i)===stageFilter);
+const [stageName,stagePrev,stageNext,stageRandom,stageList,stageHint,stageReplay,stageLineMode,stageFull,stageMore,stageAll]=stageWords;
+const stageCast=cueSheets.map(row=>[...new Set(row.filter(id=>id!=='-').flatMap(id=>id.split('+')))]);
+const stageCastLinks=ids=>ids.map(id=>person(id)).join('');
+const stageFor=id=>Array.from(skits.keys()).filter(i=>!id||stageCast[i].includes(id));
+let stageIndex=-1,stageFilter='',stageByLine=false;
 function nextStage(dir){
-  const available=stageVisible(),i=available.indexOf(stageIndex);
+  const available=stageFor(stageFilter),i=available.indexOf(stageIndex);
   return available[(i+dir+available.length)%available.length]
 }
 function randomStage(){
-  const available=stageVisible().filter(i=>i!==stageIndex);
-  return available[Math.floor(Math.random()*available.length)]
+  const available=stageFor(stageFilter).filter(i=>i!==stageIndex);
+  return available.length?available[Math.floor(Math.random()*available.length)]:stageIndex
 }
-function stageMenu(filter=0){
+function stageMenu(filter='',resume=false){
   mode='stageMenu';stageFilter=filter;
-  const tabs=[0,1,2,3].map(i=>quizBtn('stage-filter',stageWords[i||13],'roomTab',
-    'data-part="'+i+'" aria-pressed="'+(filter===i)+'"')).join('');
-  const items=stageVisible().map(i=>{
-    const cast=[...new Set(cueSheets[i].filter(s=>s!=='-'))];
-    const tags=cast.map(id=>person(id)).join('');
-    return '<div class="stageRow">'+quizBtn('show-stage','<small>'+stageWords[actOf(i)]+' · '+padQuiz(i+1)+
+  const available=stageFor(filter);
+  const choices=['',...data.map(p=>p.id)].map(id=>{
+    const count=stageFor(id).length;
+    if(!count)return '';
+    return '<option value="'+id+'"'+(id===filter?' selected':'')+'>'+
+      (id?id+' · '+byId[id].name:stageAll)+' ('+count+')</option>'
+  }).join('');
+  const select='<select id="stageCast" aria-label="'+stageList+' · '+stageAll+'">'+choices+'</select>';
+  const items=available.slice().reverse().map(i=>{
+    const tags=stageCastLinks(stageCast[i]);
+    return '<div class="stageRow">'+quizBtn('show-stage','<small>#'+padQuiz(i+1)+
       '</small><b>'+skits[i][0]+'</b>','episodeLink','data-scene="'+i+'"')+'<div class="cast">'+tags+'</div></div>'
   }).join('');
-  const toggle=quizBtn('stage-toggle','<i aria-hidden="true"></i>'+stageWords[10],'stageToggle','aria-pressed="'+stageByLine+'"');
-  modal(stageWords[0],ic('stage'),'<div class="rooms">'+tabs+'</div><div class="stageControl"><p class="stageNote">'+stageWords[8]+'</p>'+toggle+'</div>'+items,
-    '<span class="faint">'+padQuiz(stageVisible().length)+' / '+padQuiz(skits.length)+'</span>'+quizBtn('random-stage',ic('dice')+stageWords[6],'primary'))
+  const toggle=quizBtn('stage-toggle','<i aria-hidden="true"></i>'+stageLineMode,'stageToggle','aria-pressed="'+stageByLine+'"');
+  modal(stageName,ic('stage'),'<div class="stageControl">'+select+toggle+'</div><p class="stageNote">'+stageHint+'</p>'+items,
+    '<span class="faint">'+padQuiz(available.length)+' / '+padQuiz(skits.length)+'</span>'+
+    (available.length>1?quizBtn('random-stage',ic('dice')+stageRandom,'primary'):quizBtn('show-stage',stageName+' ›','primary','data-scene="'+available[0]+'"')));
+  if(resume){
+    const b=inner.querySelector('[data-scene="'+stageIndex+'"]');
+    if(b){b.focus({preventScroll:true});b.scrollIntoView({block:'center'})}
+  }
 }
+panel.addEventListener('change',e=>{
+  if(mode==='stageMenu'&&e.target.id==='stageCast'){
+    stageMenu(e.target.value);
+    $('#stageCast').focus({preventScroll:true})
+  }
+});
 function runStage(index,stepwise=stageByLine){
   mode='stage';stageIndex=index;
   const [title,...lines]=skits[index],cues=cueSheets[index];
-  const cast=[...new Set(cues.filter(s=>s!=='-'))];
-  const body='<div class="sceneCover"><small>'+stageWords[actOf(index)]+'　/　'+padQuiz(index+1)+'</small><h3>'+title+
-    '</h3><div class="cast">'+cast.map(id=>person(id)).join('')+'</div></div>'+
-    '<p class="stageNote">'+stageWords[8]+'</p><div class="stageReader" aria-live="polite" aria-relevant="additions text">'+
+  const body='<div class="sceneCover"><small>#'+padQuiz(index+1)+'</small><h3>'+title+
+    '</h3><div class="cast">'+stageCastLinks(stageCast[index])+'</div></div>'+
+    '<p class="stageNote">'+stageHint+'</p><div class="stageReader" aria-live="polite" aria-relevant="additions text">'+
     lines.map((line,i)=>{
-      const id=cues[i],attr=' data-cue="'+i+'"'+(stepwise&&i>0?' hidden':'');
-      return id==='-'?'<p class="stageAside"'+attr+'>'+line+'</p>':
-        '<div class="skitLine" style="'+tint(byId[id])+'"'+attr+'>'+person(id)+'<p>'+line+'</p></div>'
+      const cue=cues[i],attr=' data-cue="'+i+'"'+(stepwise&&i>0?' hidden':'');
+      if(cue==='-')return '<p class="stageAside"'+attr+'>'+line+'</p>';
+      const speakers=cue.split('+');
+      return '<div class="skitLine" style="'+tint(byId[speakers[0]])+'"'+attr+'><div class="speakers">'+
+        stageCastLinks(speakers)+'</div><p>'+line+'</p></div>'
     }).join('')+'</div><div class="stageRead"></div>';
-  const foot=quizBtn('prev-stage','‹ '+stageWords[4],'bare')+quizBtn('stage-index',stageWords[7],'secondary')+
-    quizBtn('next-stage',stageWords[5]+' ›','primary');
-  modal(stageWords[0],ic('stage'),body,foot);
+  const list=quizBtn('stage-index',stageList,'secondary');
+  const foot=stageFor(stageFilter).length>1?quizBtn('prev-stage','‹ '+stagePrev,'bare')+list+
+    quizBtn('next-stage',stageNext+' ›','primary'):'<div class="stageSolo">'+list+'</div>';
+  modal(stageName,ic('stage'),body,foot);
   stageReadBar(stepwise,false)
 }
 function stageReadBar(stepwise,replay){
   const bar=inner.querySelector('.stageRead');
-  bar.innerHTML=stepwise?quizBtn('stage-all',stageWords[11],'bare')+quizBtn('stage-more',stageWords[12]+' ↓','secondary'):
-    quizBtn('stage-start',replay?stageWords[9]:stageWords[10],'secondary')+quizBtn('random-stage',ic('dice')+stageWords[6],'bare');
+  bar.innerHTML=stepwise?quizBtn('stage-all',stageFull,'bare')+quizBtn('stage-more',stageMore+' ↓','secondary'):
+    quizBtn('stage-start',replay?stageReplay:stageLineMode,'secondary')+(stageFor(stageFilter).length>1?quizBtn('random-stage',ic('dice')+stageRandom,'bare'):'')
 }
+
 function revealScene(all){
   const remaining=inner.querySelectorAll('[data-cue][hidden]');
   if(!remaining.length)return;
@@ -386,12 +407,11 @@ document.addEventListener('click',e=>{
     case 'again':confirmQuiz(play.ids.length);break;
     case 'theatre':stageMenu();break;
     case 'stage-toggle':stageByLine=!stageByLine;b.setAttribute('aria-pressed',stageByLine);break;
-    case 'stage-filter':stageMenu(+b.dataset.part);break;
     case 'show-stage':runStage(+b.dataset.scene);break;
     case 'random-stage':runStage(randomStage());break;
     case 'prev-stage':runStage(nextStage(-1));break;
     case 'next-stage':runStage(nextStage(1));break;
-    case 'stage-index':stageMenu(stageFilter);break;
+    case 'stage-index':stageMenu(stageFilter,true);break;
     case 'stage-all':revealScene(true);break;
     case 'stage-more':revealScene(false);break;
     case 'stage-start':runStage(stageIndex,true);break;

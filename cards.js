@@ -286,7 +286,7 @@ const ClubCards=(()=>{
     if(p.has('stage')){
       const i=Number(p.get('stage'))-1;
       if(Number.isInteger(i)&&skits[i])return {...layout,kind:'stage',id:'stage-'+(i+1),tag:stageWords[0],
-        issue:stageWords[actOf(i)]+' · '+num(i+1),heading:skits[i][0],teaser:skits[i][1]}
+        issue:'#'+num(i+1),heading:skits[i][0],teaser:skits[i][1]}
     }
     if(p.has('radio')){
       const n=Number(p.get('radio')), {original,spots,features,labels,station}=radioAds[code];

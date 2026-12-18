@@ -135,7 +135,7 @@
    active=true;
    for(const file of ['i18n','book','app','activities']){
      const js=document.createElement('script');
-     js.src='./'+file+'.js?v=52';
+     js.src='./'+file+'.js?v='+(file==='activities'?'53':'52');
      const loaded=await new Promise(resolve=>{
        js.onload=()=>resolve(true);
        js.onerror=()=>resolve(false);

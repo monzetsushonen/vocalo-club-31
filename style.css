@@ -411,7 +411,6 @@ dialog[data-page=quiz]{width:min(790px,94vw)}
 .skitLine p{padding:10px 15px;line-height:1.65;color:#f4f4fc;background:color-mix(in srgb,var(--t) 7%,#2b2d36);border-radius:3px 15px 15px 15px;min-width:0}
 .stageRead{margin:18px auto 0;justify-content:center}
 .stageRead button{overflow-wrap:anywhere}
-[data-page=stageMenu] .rooms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:670px){
  [data-page=quiz] .choices{grid-template-columns:minmax(0,1fr);gap:8px}
  [data-page=quiz] .choice{padding:12px}
@@ -422,10 +421,8 @@ dialog[data-page=quiz]{width:min(790px,94vw)}
  .cast .mark{width:32px;height:32px}
  .stageRow .cast{gap:4px}
  .episodeLink{padding-left:2px}
- #panel[data-page=stageMenu] .roomTab{font-size:.86rem;padding:9px 3px;line-height:1.35}
 }
 @media(max-width:460px){
- #panel[data-page=stageMenu] .rooms{grid-template-columns:repeat(2,minmax(0,1fr))}
  #panel:is([data-page=quiz],[data-page=stage]) .footbar{gap:6px;padding:10px}
  [data-page=quiz] .dialogBody{padding:13px}
  .modeTile{padding:17px 12px;gap:10px}
@@ -439,7 +436,6 @@ dialog[data-page=quiz]{width:min(790px,94vw)}
  #panel:is([data-page=quiz],[data-page=stage]) .footbar{padding-block:6px}
 }
 .stageControl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:9px 0 12px;flex-wrap:wrap}
-.stageControl .stageNote{flex:1 1 200px;text-align:left;margin:0}
 .stageToggle{line-height:1.35;min-height:42px;font-size:.93rem;overflow-wrap:anywhere}
 .stageToggle i{width:34px;height:20px;border-radius:10px;background:#505465;padding:3px;flex:none}
 .stageToggle i::before{content:"";display:block;background:#f2f4fc;width:14px;height:14px;border-radius:50%}
@@ -453,4 +449,28 @@ dialog[data-page=quiz]{width:min(790px,94vw)}
  #air #acceptDJ{max-width:none}
  #air #entry span{text-align:center}
  .stageControl{gap:3px}
+}
+.stageRow .episodeLink{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;justify-content:start;gap:12px;padding-block:13px}
+.stageRow .episodeLink b{margin:0;line-height:1.45}
+.stageRow .episodeLink small,.sceneCover small{font:700 .92rem/1.4 ui-monospace,monospace;letter-spacing:.01em;white-space:nowrap}
+.stageRow .cast{flex:none}
+.sceneCover h3{text-wrap:balance}
+.speakers{display:flex;flex-direction:column;align-items:flex-start;gap:4px;flex:none}
+#stageCast{min-width:0;max-width:100%;flex:1 1 55%;padding:10px 12px;border-radius:10px;font:inherit;font-size:.95rem;color:var(--green);background:#191b23;border:1px solid #474c5c;cursor:pointer;text-overflow:ellipsis}
+.stageControl .stageToggle{flex:0 1 auto}
+.stageSolo{grid-column:1/-1;text-align:center}
+.stageSolo button{width:min(100%,300px)}
+@media(max-width:430px){
+ .stageControl{gap:6px}
+ .stageRow .episodeLink{gap:7px;padding:10px 0}
+ .stageRow .episodeLink small{font-size:.82rem}
+ .stageControl .stageToggle{font-size:.88rem}
+ #stageCast{padding-inline:7px;flex-basis:48%}
+ .stageRow .cast{gap:3px}
+ .stageRow .cast .mark{width:30px;height:33px}
+ .stageRow{gap:6px}
+}
+@media(max-width:355px){
+ .stageRow .episodeLink{display:block}
+ .stageRow .cast .mark{width:29px}
 }
