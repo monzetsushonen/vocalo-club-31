@@ -118,9 +118,94 @@ const ClubShare=(()=>{
     }
     return canvas.toDataURL('image/png')
   }
+// A website cannot preselect a share target on the system sheet. Inside QQ,
+  // use its friend picker only when the host actually exposes the bridge.
+  const qqPoster='https://monzetsushonen.github.io/vocalo-club-31/v-radio-39-quiz.jpg';
+  const qqHints={
+    'zh-CN':'在系统分享菜单里选 QQ。没有 QQ？复制链接到聊天窗口，或长按上方图片保存后发送。',
+    'zh-Hant':'在系統分享選單中選擇 QQ。找不到 QQ？可複製連結貼到對話中，或長按上方圖片儲存後傳送。',
+    en:'Choose QQ in the share sheet. If it’s missing, paste the link into a QQ chat or press and hold the image above to save and send it.',
+    ja:'共有先で QQ を選んでください。見つからない場合は、リンクをコピーしてトークに貼り付けるか、上の画像を長押しして保存し、送信してください。',
+    ko:'공유 메뉴에서 QQ를 선택하세요. 보이지 않으면 링크를 복사해 채팅에 붙여넣거나 위 이미지를 길게 눌러 저장한 뒤 보내세요.',
+    fr:'Choisissez QQ dans le menu de partage. Si QQ n’apparaît pas, collez le lien dans la discussion ou appuyez longuement sur l’image pour l’enregistrer et l’envoyer.',
+    es:'Elige QQ en el menú para compartir. Si no aparece, pega el enlace en el chat o mantén pulsada la imagen de arriba para guardarla y enviarla.',
+    vi:'Chọn QQ trong menu chia sẻ. Nếu không thấy QQ, hãy dán liên kết vào cuộc trò chuyện hoặc nhấn giữ ảnh phía trên để lưu rồi gửi.',
+    th:'เลือก QQ ในเมนูแชร์ หากไม่พบ ให้วางลิงก์ในแชต QQ หรือแตะรูปด้านบนค้างไว้เพื่อบันทึกแล้วส่ง',
+    ms:'Pilih QQ dalam menu perkongsian. Jika tiada, tampal pautan dalam sembang QQ atau tekan lama imej di atas untuk menyimpan dan menghantarnya.',
+    id:'Pilih QQ di menu berbagi. Jika tidak ada, tempel tautan di obrolan QQ atau tekan lama gambar di atas untuk menyimpan lalu mengirimnya.',
+    pt:'Escolha QQ no menu de compartilhamento. Se não aparecer, cole o link na conversa ou toque e segure a imagem acima para salvar e enviar.',
+    ru:'Выберите QQ в меню «Поделиться». Если QQ нет в списке, вставьте ссылку в чат или нажмите и удерживайте картинку выше, чтобы сохранить и отправить её.',
+    de:'Wähle QQ im Teilen-Menü. Fehlt QQ, füge den Link in den Chat ein oder halte das Bild oben gedrückt, um es zu speichern und zu verschicken.',
+    it:'Scegli QQ nel menu di condivisione. Se non compare, incolla il link nella chat o tieni premuta l’immagine qui sopra per salvarla e inviarla.'
+  };
+  function phoneQQ(){
+    const ua=navigator.userAgent;
+    const inApp=/\bQQ\/\d/i.test(ua);
+    return {inApp,mobile:inApp||navigator.userAgentData?.mobile===true||
+      /Android|iPhone|iPad|iPod|Mobile|HarmonyOS|OpenHarmony|MQQBrowser/i.test(ua)||
+      (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
+  }
+  function bindQQ(dialog,button,inApp,field,title,code,copyLink){
+    const help=dialog.querySelector('#qqHelp');
+    const copy=help.querySelector('#qqCopy');
+    help.querySelector('p').textContent=qqHints[code];
+    copy.onclick=copyLink;
+    const preview=help.querySelector('#qqPreview');
+    preview.onclick=()=>{
+      const frame=dialog.querySelector('.cardFrame');
+      frame.scrollIntoView({block:'center'});
+      const control=dialog.querySelector('#saveCard:not([hidden]),#retryCard:not([hidden])');
+      control?.focus({preventScroll:true})
+    };
+    let timer,request=0;
+    function reset(){
+      request++;clearTimeout(timer);help.hidden=true;
+      button.setAttribute('aria-expanded','false')
+    }
+    button.setAttribute('aria-controls','qqHelp');
+    button.setAttribute('aria-expanded','false');
+    dialog.addEventListener('close',reset);
+    button.onclick=async()=>{
+      reset();
+      const id=request,url=field.value;
+      const fallback=()=>{
+        if(id!==request||!dialog.open)return;
+        help.hidden=false;button.setAttribute('aria-expanded','true');
+        help.scrollIntoView({block:'nearest'})
+      };
+      try{
+        if(inApp&&typeof window.mqq?.ui?.shareMessage==='function'){
+          // Missing callbacks are possible in restricted webviews. Offer a manual
+          // alternative, never start a second send or write to the clipboard.
+          timer=setTimeout(fallback,1800);
+          window.mqq.ui.shareMessage({
+            title,desc:locales[code].ui['我们都是V家厨'],share_url:url,image_url:qqPoster,
+            share_type:0,shareElement:'news',back:true
+          },result=>{
+            if(id!==request)return;
+            const ret=Number(result?.ret??result?.retCode);
+            if(ret===0||ret===1)reset();
+            else{clearTimeout(timer);fallback()}
+          });
+          return
+        }
+        // Keep the user gesture. A mixed PNG + URL can hide some share targets.
+        const data={title,url};
+        if(typeof navigator.share==='function'&&(!navigator.canShare||navigator.canShare(data))){
+          await navigator.share(data);
+          return
+        }
+      }catch{
+        // Aborting may also mean there are no installed share targets.
+        clearTimeout(timer)
+      }
+      fallback()
+    };
+    return reset
+  }
   function links(url,title){
     const href=encodeURIComponent(url),caption=encodeURIComponent(title),post=caption+'%0A'+href;
-    const image=encodeURIComponent('https://monzetsushonen.github.io/vocalo-club-31/v-radio-39-quiz.jpg');
+    const image=encodeURIComponent(qqPoster);
     return {
       QQ:'https://connect.qq.com/widget/shareqq/index.html?url='+href+'&title='+caption+'&pics='+image,
       LINE:'https://social-plugins.line.me/lineit/share?url='+href+'&text='+caption,
@@ -237,6 +322,8 @@ const ClubShare=(()=>{
     const dialog=document.createElement('dialog');
     dialog.id='clubShare';dialog.lang=code;dialog.setAttribute('aria-labelledby','shareHeading');
     const native=typeof navigator.share==='function';
+    const qq=phoneQQ();
+    let resetQQ;
     dialog.innerHTML='<div class="shareHead">'+glyph+'<h2 id="shareHeading">'+heading+'</h2>'+
       '<button class="shareClose" type="button" aria-label="'+locales[code].ui['关闭']+'">×</button></div>'+
       '<p class="shareSubject"></p>'+
@@ -251,6 +338,8 @@ const ClubShare=(()=>{
       '<div class="shareCopy"><input readonly aria-label="URL"><button type="button">'+copy+'</button></div>'+
       '<label class="shareOption"><input type="checkbox">'+pin+'</label>'+
       '<div class="shareGrid"></div><div id="shareQR" hidden><img alt="WeChat QR"><p>'+instructions+'</p></div>'+
+      (qq.mobile?'<div id="qqHelp" hidden><p></p><div><button type="button" id="qqCopy">'+copy+
+        '</button><button type="button" id="qqPreview">'+t[12]+'</button></div></div>':'')+
       (native?'<button class="shareNative" type="button">'+glyph+more+'</button>':'')+
       '<div role="status" aria-live="polite"></div>';
     const find=s=>dialog.querySelector(s);
@@ -258,7 +347,8 @@ const ClubShare=(()=>{
     const qr=find('#shareQR'),field=find('.shareCopy input'),lock=find('.shareOption input'),status=find('[role=status]:last-child');
     const renderCard=prepareCard(dialog,code,url,title);
     for(const [name,icon,color] of badges){
-      const wechat=name==='WeChat',item=document.createElement(wechat?'button':'a');
+      const wechat=name==='WeChat',mobileQQ=name==='QQ'&&qq.mobile;
+      const item=document.createElement(wechat||mobileQQ?'button':'a');
       if(wechat){
         item.type='button';item.setAttribute('aria-controls','shareQR');item.setAttribute('aria-expanded','false');
         item.onclick=()=>{
@@ -270,7 +360,13 @@ const ClubShare=(()=>{
           }
         }
       }else{
-        item.target='_blank';item.rel='noopener noreferrer';item.dataset.network=name
+        item.dataset.network=name;
+        if(mobileQQ){
+          item.type='button';
+          resetQQ=bindQQ(dialog,item,qq.inApp,field,title,code,copyLink)
+        }else{
+          item.target='_blank';item.rel='noopener noreferrer'
+        }
       }
       const label=wechat&&code.startsWith('zh')?'微信':name;
       item.innerHTML='<i aria-hidden="true" style="--badge:'+color+'">'+icon+'</i>'+label;
@@ -279,25 +375,29 @@ const ClubShare=(()=>{
     function update(){
       if(lock.checked)url.searchParams.set('lang',code);
       else url.searchParams.delete('lang');
+      resetQQ?.();
       field.value=url.href;field.scrollLeft=0;status.textContent='';
       const routes=links(url.href,title);
-      for(const item of dialog.querySelectorAll('[data-network]'))item.href=routes[item.dataset.network];
+      for(const item of dialog.querySelectorAll('a[data-network]'))item.href=routes[item.dataset.network];
       if(!qr.hidden)find('#shareQR img').src=qrImage(url.href);
       renderCard()
     }
     lock.onchange=update;
     field.onclick=()=>field.select();
-    find('.shareCopy button').onclick=async()=>{
+    find('.shareCopy button').onclick=copyLink;
+    async function copyLink(){
       const value=field.value;
       try{
         await navigator.clipboard.writeText(value);
         if(value===field.value)status.textContent=copied
       }catch{
+        if(!dialog.open||field.value!==value)return;
         field.focus();field.select();field.setSelectionRange(0,field.value.length);
         let ok=false;
         try{ok=document.execCommand('copy')}catch{}
         status.textContent=ok?copied:manual
       }
+      if(dialog.open&&value===field.value&&status.textContent===copied)status.scrollIntoView({block:'nearest'})
     };
     if(native)find('.shareNative').onclick=async()=>{
       try{await navigator.share({title,url:field.value})}

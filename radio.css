@@ -173,3 +173,12 @@
  #clubShare .cardActions:has(#copyCard[hidden]){display:flex}
 }
 @media(max-height:720px){#clubShare .shareHead{padding-block:5px}#clubShare .shareGrid i{max-width:36px;max-height:36px;border-radius:11px}}
+
+/* Mobile QQ fallback lives in the share dialog; no jump to a login widget. */
+#clubShare .shareGrid [data-network=QQ] i{letter-spacing:-1px;font-size:18px}
+#qqHelp{margin:10px 0 0;padding:12px 14px;border-radius:13px;background:#181620;border:1px solid #53475f}
+#qqHelp p{margin:0 0 10px;line-height:1.55;font-size:14px;overflow-wrap:anywhere}
+#qqHelp div{display:flex;gap:8px;flex-wrap:wrap}
+#qqHelp button{flex:1 1 7em;min-width:0;font-size:14px;padding:7px;min-height:40px;background:#3a3446;border-radius:9px;overflow-wrap:anywhere}
+#qqHelp #qqCopy{background:#66efd8;color:#10242c}
+@media(max-width:380px){#clubShare .shareGrid [data-network=QQ] i{font-size:13px}}
