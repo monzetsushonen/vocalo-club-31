@@ -9,6 +9,9 @@
  const autoOption=new Option(ClubShare.autoLabel(language),'auto');
  pick.add(autoOption);
  const size=1+radioAds[language].spots.length+radioAds[language].features.length;
+ // Track numbers are permanent because they are also share URLs.
+ const seriesStart=20, seriesEnd=28;
+ const seriesName='FAME OR SHAME';
  const rotationKey='vc31.radio.rotation.3';
  let state={last:-1,bag:[]}, number, active=false, savedTitle;
  // A shuffle bag gives every spot one turn before repeating, even on reload.
@@ -17,7 +20,14 @@
      const old=JSON.parse(localStorage.getItem(rotationKey));
      const valid=n=>Number.isInteger(n)&&n>=0&&n<size;
      if(old&&valid(old.last)&&Array.isArray(old.bag)&&old.bag.every(valid)&&
-        old.bag.length===new Set(old.bag).size&&!old.bag.includes(old.last))state=old;
+        old.bag.length===new Set(old.bag).size&&!old.bag.includes(old.last)){
+       state=old;
+       // Existing listeners should hear the new shows in their current round.
+       const prior=state.size??seriesStart;
+       if(Number.isInteger(prior)&&prior>=seriesStart&&prior<size){
+         for(let i=prior;i<size;i++)if(i!==state.last&&!state.bag.includes(i))state.bag.push(i)
+       }
+     }
    }catch{}
    if(Number.isInteger(request)&&request>=0&&request<size){
      number=request;
@@ -29,7 +39,7 @@
      number=choices[Math.floor(Math.random()*choices.length)];
      state.bag=state.bag.filter(i=>i!==number);
    }
-   state.last=number;
+   state.last=number;state.size=size;
    try{localStorage.setItem(rotationKey,JSON.stringify(state))}catch{}
    draw();
  }
@@ -48,10 +58,16 @@
    if(!active)document.documentElement.lang=code;
    pick.setAttribute('aria-label',loc.ui['语言']);
    track.setAttribute('aria-label',select);
-   track.replaceChildren(...[full,...spots.map(s=>s[0]),...features.map(s=>s[0])].map((name,i)=>
-     new Option(String(i+1).padStart(2,'0')+'  ·  '+name,String(i))));
+   const special=number>=seriesStart&&number<seriesEnd;
+   const group=document.createElement('optgroup');
+   group.label=seriesName;
+   const choices=[full,...spots.map(s=>s[0]),...features.map(s=>s[0])].map((name,i)=>
+     new Option(String(i+1).padStart(2,'0')+'  ·  '+name,String(i)));
+   group.append(...choices.splice(seriesStart,seriesEnd-seriesStart));
+   choices.splice(seriesStart,0,group);
+   track.replaceChildren(...choices);
    track.selectedIndex=number;
-   track.title=track.options[number].text;
+   track.title=(special?seriesName+' · ':'')+track.options[number].text;
    shuffle.title=random;
    shuffle.setAttribute('aria-label',random);
    $('nowDJ').textContent=track.title;
@@ -66,7 +82,7 @@
    let lines=original, headline=title, band=vice+'   /   '+drive+'     •     1986';
    if(feature){
      [headline,...lines]=feature;
-     const city=index<2?liberty:index<4?santos:vice;
+     const city=index<2?liberty:(index<4||special)?santos:vice;
      band='V-RADIO 39.0 FM   /   '+city+'   •   '+(number+1)+' / '+size;
    }else if(number){
      const [name,sfx,intro,exchange,plug,tag]=spots[number-1];
@@ -74,6 +90,15 @@
         '~V-RADIO 39.0 FM   •   '+name];
    }
    const fragment=document.createDocumentFragment();
+   if(special){
+     const mast=document.createElement('div');
+     mast.className='showDJ';
+     const logo=document.createElement('b');logo.lang='en';
+     logo.textContent=seriesName;
+     const issue=document.createElement('span');
+     issue.textContent=String(number-seriesStart+1).padStart(2,'0')+' / '+String(seriesEnd-seriesStart).padStart(2,'0');
+     mast.append(logo,issue);fragment.append(mast)
+   }
    for(const text of ['~'+band,'#'+headline,...lines]){
      const tag=({'#':'h1','!':'strong','~':'aside','>':'blockquote'})[text[0]];
      const el=document.createElement(tag||'p');
@@ -89,6 +114,17 @@
      if(text.startsWith('~>>'))el.className='legalDJ';
      if(tag==='h1')el.id='radioHeading';
      fragment.append(el)
+   }
+   if(special){
+     const next=number+1===seriesEnd?seriesStart:number+1;
+     const advance=document.createElement('button');
+     advance.type='button';advance.className='nextDJ';
+     advance.textContent=track.options[next].text;
+     const arrow=document.createElement('span');
+     arrow.textContent=next===seriesStart?'↻':'→';
+     advance.append(arrow);
+     advance.onclick=()=>{tune(next);copy.focus({preventScroll:true})};
+     fragment.append(advance)
    }
    copy.replaceChildren(fragment);copy.scrollTop=0;
  }

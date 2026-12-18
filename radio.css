@@ -182,3 +182,11 @@
 #qqHelp button{flex:1 1 7em;min-width:0;font-size:14px;padding:7px;min-height:40px;background:#3a3446;border-radius:9px;overflow-wrap:anywhere}
 #qqHelp #qqCopy{background:#66efd8;color:#10242c}
 @media(max-width:380px){#clubShare .shareGrid [data-network=QQ] i{font-size:13px}}
+
+#copyDJ .showDJ{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:2px 2px 16px}
+.showDJ b{padding:6px 10px 5px;background:var(--hot);color:#1d102b;font:italic 1000 clamp(16px,1.6vw,28px)/1 Arial,sans-serif;letter-spacing:-.04em;transform:skew(-7deg);box-shadow:3px 3px #fff0bf}
+.showDJ span{font:800 13px/1.3 monospace;letter-spacing:.05em;color:#fff0bf}
+#copyDJ .showDJ+aside{margin-top:0;letter-spacing:.04em}
+#copyDJ .nextDJ{margin-top:1em;display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:start;line-height:1.5;font-size:1em;padding:.8em 1em;border:1px solid #ff78aa80;border-radius:8px;color:#fff3dd;background:#ff509d16;overflow-wrap:anywhere}
+#copyDJ .nextDJ:hover,#copyDJ .nextDJ:focus-visible{background:#ff509d38;border-color:var(--hot)}
+#copyDJ .nextDJ span{font:900 24px/1 Arial,sans-serif;color:var(--sea)}
